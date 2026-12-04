@@ -6,6 +6,8 @@ A free video course on YouTube. You make one short film of your own, 45 to 60 se
 
 This repository holds the files for every lesson: the prompt templates, worksheets, cost sheets, practice clips and the captions. Each lesson's video description links to its folder here.
 
+**The videos** are on YouTube, and each lesson's video, captions and files can be downloaded from the [course page](https://micheal-lanham.com/courses/learn-ai-filmmaking/) on the day it's released.
+
 - **Course page:** https://micheal-lanham.com/courses/learn-ai-filmmaking/
 - **Watch on YouTube:** https://www.youtube.com/@bearded-ai-guy (The Bearded AI Guy; the course playlist link goes here at launch)
 - **The book:** *Learn AI Filmmaking* (BPB), https://micheal-lanham.com/books/learn-ai-filmmaking/

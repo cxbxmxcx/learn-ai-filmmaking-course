@@ -43,6 +43,8 @@ top = [f"# {C['title']}: the course files",
        "This repository holds the files for every lesson: the prompt templates, worksheets, cost sheets, practice clips and the captions. "
        "Each lesson's video description links to its folder here.",
        "",
+       f"**The videos** are on YouTube, and each lesson's video, captions and files can be downloaded from the [course page]({K['course_page']}) on the day it's released.",
+       "",
        links(),
        "",
        "## The schedule",
@@ -82,6 +84,7 @@ for l in C["lessons"]:
     body = [f"# {l['lesson']} {l['title']}", "",
             f"Lesson {l['lesson']} of **{C['title']}**, Module {l['module']}: {m['name']}.", "",
             f"- **Video:** {l['youtube'] or 'released ' + nice(l['release']) + ' on ' + (K['playlist'] or K['channel'])}",
+            f"- **Download the video:** from the [course page]({K['course_page']}) on its release day",
             f"- **All lessons:** [the course files](../../README.md) · [course page]({K['course_page']})", ""]
     if l["files"]:
         body += ["## Files", ""]

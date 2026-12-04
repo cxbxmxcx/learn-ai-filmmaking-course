@@ -3,6 +3,7 @@
 Lesson 4.2 of **Learn AI Filmmaking**, Module 4: Editing in Resolve.
 
 - **Video:** released Mon 28 Dec 2026 on https://www.youtube.com/@bearded-ai-guy
+- **Download the video:** from the [course page](https://micheal-lanham.com/courses/learn-ai-filmmaking/) on its release day
 - **All lessons:** [the course files](../../README.md) · [course page](https://micheal-lanham.com/courses/learn-ai-filmmaking/)
 
 ## Files
