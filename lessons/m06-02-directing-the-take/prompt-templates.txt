@@ -1,0 +1,98 @@
+PROMPT TEMPLATES
+Learn AI Filmmaking, lesson 6.2: Directing the take
+
+Every prompt this lesson shows, in the order it shows them, ready to copy. Replace each {blank in curly brackets} with your own film's details and leave the rest word for word. Under each is ours, for Point Last Seen, so you can see one filled in.
+
+
+1. NAME THE FAULT (before you change anything)
+   Write it down in this shape, from the take against its row:
+
+    WHAT: {what is wrong}. WHERE: {where in the frame}. WHEN: {from which second or frame}.
+
+   Ours, lesson 2.2's eleventh headlamp, take 1:
+
+    WHAT: a hand in a dark sleeve. WHERE: the right edge. WHEN: from frame 20.
+
+
+2. CHANGE ONE THING
+   Copy your last prompt and change only the words the fault names. Run it again, and read the new take the same way.
+
+    {your last prompt, word for word, with one change}
+
+   Ours, take 1 (Seedance 2.5, 5 s, 150 credits), word for word:
+
+    The mimic's pale head tilts slowly toward the light, then stops. Its body, its fingers and the birch trunk stay still; its face stays turned away and lost in rain and mist. Static locked-off camera. Rain keeps falling through the beams. Horror film at night, photoreal, no text, no logos.
+
+   The fault: the head hardly moves. Ours, take 2, the one change ("slowly" became "sharply, about thirty degrees"):
+
+    The mimic's pale head tilts sharply toward the light, about thirty degrees, then stops. Its body, its fingers and the birch trunk stay still; its face stays turned away and lost in rain and mist. Static locked-off camera. Rain keeps falling through the beams. Horror film at night, photoreal, no text, no logos.
+
+   What not to do: lesson 2.2 answered a fault by rewriting the whole prompt. The new take fixed it and broke three other things, and we couldn't tell why. Lesson 2.2's take 2, word for word:
+
+    Locked-off static camera, one continuous take. Only the single bright lamp high in the dark moves: very slowly it tilts down and turns to point straight at the camera, and its glow grows. The thin pale fingers stay curled around the birch trunk, unmoving. The right edge of the frame stays empty black darkness and birch trunks the whole time. The searchers keep their backs to us and stand still. Steady rain. Slow, quiet, unsettling. No text.
+
+
+3. GIVE IT THE ENDING: FIRST AND LAST FRAMES
+   In Runway: Video, then Keyframe. Your row's still goes in First Video Frame, the frame it must end on goes in Last Video Frame, and the prompt is the same action prompt as before.
+
+    {What changes between the two frames: one action}. {What must not move}. {The camera}. {One line of style}, no text, no logos.
+
+   Ours, word for word (sent three times: prompt only; with panel 10 as the last frame; with the fixed panel 10):
+
+    At the far right end of the search line, one more headlamp switches on, higher than the rest. Daniel and the line stay still; rain keeps falling. Static locked-off camera. Horror film at night, photoreal, no text, no logos.
+
+   Check the last frame before you send it: both our takes landed on it exactly. Ours first said "one more small dot", so the lamp faded to a dot.
+
+
+4. ASK A CHAT IF IT'S GOOD ENOUGH
+   Make a contact sheet of the take: frames half a second apart, labelled with their times (screenshots pasted into one image will do, or ffmpeg: ffmpeg -i take.mp4 -vf "fps=2,scale=480:-2,tile=5x2" sheet.png). Attach it, and send this:
+
+    Here is one take from my film, as a contact sheet: ten frames, half a second apart, left to right, top row then bottom row. Judge it against my row, and be strict.
+
+    The row: {the row: what happens, the cut}. The cut needs about {seconds}: {what the cut must show}.
+
+    The film's rules: {the rules every shot keeps}.
+
+    Answer each check with yes or no and one sentence:
+    1. Does it do the row's one action?
+    2. Does anything else move that shouldn't?
+    3. Does it break either of the film's rules?
+    4. Are the {seconds} the cut needs clean?
+    5. Keep it, or pay {credits} credits for another take?
+    Then tell me which seconds you would use.
+
+   Ours, word for word. Our session couldn't take an attachment, so its last line gave the contact sheet as a file; in a chat app, attach it instead and leave that line out:
+
+    Here is one take from my film, as a contact sheet: ten frames, half a second apart, left to right, top row then bottom row. Judge it against my row, and be strict.
+    
+    The row: Panel 6, "The head tilts". The creature's pale head, half-hidden behind a birch trunk, tilts toward the light and stops. Cut: L-cut. The cut needs about two seconds: the tilt and the moment it stops.
+    
+    The film's rules: the creature's face is never seen clearly, and it stays half-hidden behind the tree.
+    
+    Answer each check with yes or no and one sentence:
+    1. Does it do the row's one action?
+    2. Does anything else move that shouldn't?
+    3. Does it break either of the film's rules?
+    4. Are the two seconds the cut needs clean?
+    5. Keep it, or pay 150 credits for another take?
+    Then tell me which seconds you would use.
+    
+    [The contact sheet is this image file; open it with your Read tool: G:\My Drive\Courses\Learn_AI_Filmmaking\videos\m06-02-directing-the-take\assets\chat\t2-contact-sheet.png . Read only that file.]
+
+   What came back, unedited (Claude Sonnet):
+
+    Verdict: keep the take. Use 1.5 to 3.5 s.
+    
+    I judged this from the contact sheet, plus enlarged crops of the head area in each frame.
+    
+    1. Does it do the row's one action? Yes. The head sits still from 0.0 to about 1.5 s. It then tilts out toward the light and settles by about 3.0 s. From 3.0 to 4.5 s it holds the same pose, so it does stop.
+    2. Does anything else move that shouldn't? No. The rain, the flashlight beams, the other trees and the gripping hand look steady in every frame. The shoulder shifts a little with the tilt, which is natural. The head also leans toward camera and looks about 30 to 40 percent larger by 2.5 s.
+    3. Does it break either of the film's rules? No, though it is close on both. No face is ever visible. The head is turned away and shows only a smooth, ridged, bare surface. For half-hidden, the head is fully clear of the trunk and silhouetted against the fog from 2.5 s on. The trunk, the shoulder and the gripping hand still hide most of the body, so the creature still reads as half-hidden. A strict reviewer could say the head is exposed.
+    4. Are the two seconds the cut needs clean? Yes. The 1.5 to 3.5 s stretch shows no flicker, no pop or morph, and no change in the trunk or the light. The head is just a little dim and soft at 3.0 s, which comes from shadow on it, not from a glitch.
+    5. Keep it, or pay 150 credits for another take? Keep it. The take does the action, breaks no rule and has no artefacts, so another take buys you nothing. The one risk is the head drifting further out of cover. That matters only if a later cut needs it more hidden, and 150 credits would not fix it.
+    
+    Which seconds to use: 1.5 to 3.5 s. It opens on the last still beat, so the tilt starts on screen. It then shows the whole tilt, the settle at about 3.0 s, and half a second of hold. For the L-cut, the next scene's audio can start under the hold at 3.0 to 3.5 s.
+    
+    Limits: the sheet samples every 0.5 s, so a one-frame glitch inside a gap would not show. It also ends at 4.5 s. Play 1.5 to 3.5 s at full speed once before locking it.
+
+   We kept it, and used 1.5 to 3.5 s. The chat called the head close to exposed and let it pass; we call the lean a small fault. Ours was a coding agent and made its own enlarged crops; a chat app may not. The chat finds; you decide.

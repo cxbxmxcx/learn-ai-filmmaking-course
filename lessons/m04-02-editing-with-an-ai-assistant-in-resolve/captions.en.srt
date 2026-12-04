@@ -1,0 +1,423 @@
+1
+00:00:00,600 --> 00:00:03,935
+No Quarter is this lesson's
+example film again.
+
+2
+00:00:03,979 --> 00:00:08,077
+In the last lesson, you made four
+edits by hand, as version two.
+
+3
+00:00:08,117 --> 00:00:12,436
+Here, your assistant in Resolve
+makes the same four on a fresh copy,
+
+4
+00:00:12,480 --> 00:00:15,374
+version three, from one message.
+
+5
+00:00:15,415 --> 00:00:19,075
+Then you check its work with
+the same tools, and give it notes.
+
+6
+00:00:19,119 --> 00:00:22,608
+We do it on ours first,
+then you do it on yours.
+
+7
+00:00:27,721 --> 00:00:29,855
+First, connect them.
+
+8
+00:00:29,895 --> 00:00:32,706
+This needs Resolve Studio,
+the paid version.
+
+9
+00:00:32,746 --> 00:00:35,277
+The manual names two assistants
+that work with it:
+
+10
+00:00:35,317 --> 00:00:38,194
+Claude Desktop and Claude Code.
+
+11
+00:00:38,235 --> 00:00:43,423
+In Resolve Studio, open the File menu,
+choose Setup AI Assistants, and wait.
+
+12
+00:00:43,466 --> 00:00:45,592
+It tells you which assistants it found.
+
+13
+00:00:45,633 --> 00:00:47,228
+Restart yours.
+
+14
+00:00:47,270 --> 00:00:49,854
+From then on, you type
+to it in its own window,
+
+15
+00:00:49,894 --> 00:00:53,040
+not in Resolve,
+and it does the work in Resolve.
+
+16
+00:00:53,080 --> 00:00:56,990
+It works with your permissions,
+so start with one standing instruction:
+
+17
+00:00:57,030 --> 00:01:01,231
+which project to work in, and to tell
+you what it did and what it couldn't.
+
+18
+00:01:01,271 --> 00:01:04,094
+If yours isn't found,
+or you're on the free version,
+
+19
+00:01:04,141 --> 00:01:07,592
+make these edits by hand,
+as in the last lesson.
+
+20
+00:01:07,632 --> 00:01:10,139
+The checks are the same either way.
+
+21
+00:01:12,664 --> 00:01:14,612
+Here's our message, word for word.
+
+22
+00:01:14,653 --> 00:01:17,160
+Everything an edit needs is in it.
+
+23
+00:01:17,200 --> 00:01:20,556
+Where the film is:
+the project, and the timeline.
+
+24
+00:01:20,596 --> 00:01:22,908
+What's on it now, with its times.
+
+25
+00:01:22,950 --> 00:01:26,338
+Keep the old version: make a copy,
+and work only on that.
+
+26
+00:01:26,378 --> 00:01:29,677
+Then one edit per step,
+each with exact seconds:
+
+27
+00:01:29,727 --> 00:01:32,743
+where in the take,
+and where on the timeline.
+
+28
+00:01:32,786 --> 00:01:36,509
+Say what mustn't move:
+lock the music, and mark the hit.
+
+29
+00:01:36,549 --> 00:01:38,804
+And ask for numbers back: every clip,
+
+30
+00:01:38,844 --> 00:01:42,378
+its start and end,
+and what's on screen at the hit.
+
+31
+00:01:44,824 --> 00:01:46,798
+About a minute later, it replied.
+
+32
+00:01:46,842 --> 00:01:49,800
+It made all six edits:
+the copy, the marker,
+
+33
+00:01:49,987 --> 00:01:52,620
+the lock, and the four
+from the last lesson.
+
+34
+00:01:52,660 --> 00:01:54,709
+Three things in its reply matter.
+
+35
+00:01:54,754 --> 00:01:57,865
+It couldn't press Insert,
+so it rebuilt the track,
+
+36
+00:01:57,905 --> 00:02:00,067
+clip by clip, to the same result.
+
+37
+00:02:00,111 --> 00:02:03,140
+It also said it couldn't ripple,
+and that part is wrong:
+
+38
+00:02:03,180 --> 00:02:05,656
+Resolve's scripting can close a gap.
+
+39
+00:02:05,704 --> 00:02:08,473
+And it didn't see the marker
+drawn on the timeline.
+
+40
+00:02:08,514 --> 00:02:10,080
+It worked from numbers.
+
+41
+00:02:10,120 --> 00:02:12,142
+It didn't look at the picture.
+
+42
+00:02:14,542 --> 00:02:16,969
+So check its work, three ways.
+
+43
+00:02:17,011 --> 00:02:19,380
+First, its numbers against yours.
+
+44
+00:02:19,430 --> 00:02:21,869
+Every clip matches our plan.
+
+45
+00:02:21,909 --> 00:02:24,100
+Second, open the timeline and look.
+
+46
+00:02:24,140 --> 00:02:28,733
+The marker sits on the music at eight
+seconds, and the flag is on screen.
+
+47
+00:02:28,797 --> 00:02:32,389
+Third, watch it,
+with the arrow keys over every cut.
+
+48
+00:02:32,429 --> 00:02:38,377
+The numbers can be right,
+and the film still wrong.
+
+49
+00:02:38,417 --> 00:02:41,961
+Then give it notes,
+in editing words, with numbers.
+
+50
+00:02:42,004 --> 00:02:43,976
+The ship goes by too fast to read,
+
+51
+00:02:44,030 --> 00:02:47,088
+so make it a second longer, three seconds,
+
+52
+00:02:47,130 --> 00:02:51,211
+and take that second from the end
+of the sail, so the flag stays on the hit.
+
+53
+00:02:51,251 --> 00:02:53,442
+Bring her reaction in a second earlier.
+
+54
+00:02:53,485 --> 00:02:54,307
+Render it.
+
+55
+00:02:54,347 --> 00:02:56,611
+And we asked one thing
+numbers don't answer:
+
+56
+00:02:56,651 --> 00:02:59,146
+does the cut back to the flag work?
+
+57
+00:03:01,281 --> 00:03:05,753
+It made both notes, rendered,
+and listed every cut.
+
+58
+00:03:05,797 --> 00:03:10,505
+Then it answered honestly:
+clean on paper, and it thinks it works.
+
+59
+00:03:10,545 --> 00:03:13,733
+But it warned that the cut might
+land in the middle of her turn,
+
+60
+00:03:13,773 --> 00:03:16,098
+and said it hadn't checked the frame.
+
+61
+00:03:16,142 --> 00:03:17,506
+So we looked.
+
+62
+00:03:19,166 --> 00:03:22,552
+[The render before the third note:
+its music, the cut back to the flag.]
+
+63
+00:03:23,541 --> 00:03:27,413
+At 10.4 seconds,
+she's halfway through turning away.
+
+64
+00:03:27,454 --> 00:03:30,850
+The cut back to the flag lands
+in the middle of her move.
+
+65
+00:03:33,780 --> 00:03:36,095
+One more note,
+with the frame that fixes it:
+
+66
+00:03:36,139 --> 00:03:38,500
+start her at 0.8 seconds into the take,
+
+67
+00:03:38,540 --> 00:03:42,001
+and end her at two,
+on her look, before she turns.
+
+68
+00:03:42,044 --> 00:03:44,494
+That's 1.2 seconds of her.
+
+69
+00:03:44,535 --> 00:03:47,839
+It worked out that point eight
+seconds falls between frames,
+
+70
+00:03:47,883 --> 00:03:50,895
+took the nearer one, and rendered again.
+
+71
+00:03:50,935 --> 00:03:54,389
+On the timeline, she now ends at 10.21,
+
+72
+00:03:54,430 --> 00:03:57,589
+and the cut back comes while
+she's looking straight at us.
+
+73
+00:03:57,630 --> 00:03:59,270
+Here's version three.
+
+74
+00:04:00,783 --> 00:04:08,383
+[Version three plays:
+its music, no voices.]
+
+75
+00:04:08,583 --> 00:04:15,583
+[The hit lands on the flag.]
+
+76
+00:04:16,860 --> 00:04:18,526
+That's the split.
+
+77
+00:04:18,568 --> 00:04:21,151
+The assistant makes
+exact edits, keeps count,
+
+78
+00:04:21,203 --> 00:04:23,895
+renders, and can tell you where to look.
+
+79
+00:04:23,935 --> 00:04:26,961
+It worked from numbers,
+and it never looked at the picture.
+
+80
+00:04:27,009 --> 00:04:28,788
+Judging the cut is yours.
+
+81
+00:04:28,830 --> 00:04:30,967
+You watch, and you decide.
+
+82
+00:04:31,013 --> 00:04:33,386
+Whoever makes the cut, you check it.
+
+83
+00:04:36,101 --> 00:04:40,067
+Every prompt in this lesson is
+in your resources, as a template.
+
+84
+00:04:40,109 --> 00:04:44,747
+Copy it, fill in the blanks for your film,
+and check it against ours.
+
+85
+00:04:47,661 --> 00:04:49,514
+Now direct yours.
+
+86
+00:04:49,562 --> 00:04:51,529
+Start with a standing instruction,
+
+87
+00:04:51,569 --> 00:04:56,000
+then send your assistant one message
+for the four edits you made by hand,
+
+88
+00:04:56,040 --> 00:04:58,122
+on a copy of your timeline.
+
+89
+00:04:58,189 --> 00:05:03,203
+Check its numbers against yours,
+look at the timeline, and watch every cut.
+
+90
+00:05:03,243 --> 00:05:05,891
+Give it one note,
+and look again where it didn't.
+
+91
+00:05:05,931 --> 00:05:08,093
+You're done when its
+numbers match your plan,
+
+92
+00:05:08,133 --> 00:05:11,403
+you've watched every cut,
+and version three is saved.
+
+93
+00:05:11,446 --> 00:05:16,150
+Next: the cuts themselves, and what
+each one looks like on the timeline.

@@ -1,0 +1,51 @@
+LOGLINE CHECK
+Lesson 2.1, Learn AI Filmmaking
+
+THE FIVE PARTS
+Protagonist: who the story follows, with one detail about who they are.
+Goal: what they have to do before the story ends.
+Inciting incident: the event that starts the story.
+Conflict: what stands in the way. A person, a force or a situation.
+Hook: the odd detail that makes someone say, tell me more.
+
+STEP 1. WRITE IT
+Start from the film goal you wrote in lesson 0.3. Then fill in this shape:
+
+When {something happens}, a {specific person} must {do something}, but {something stands in the way}.
+
+Then find the one odd detail that makes it yours, and work it in.
+
+My logline:
+
+
+STEP 2. PASTE THIS INTO YOUR AI ASSISTANT
+Put your logline where {your logline} is. This check is also in prompt-templates.txt, beside this file.
+
+------------------------------------------------------------
+Here is my film's logline:
+
+{your logline}
+
+Check it against these five parts: protagonist, goal, inciting incident, conflict, hook. For each part, quote the exact words that do that job. If no words do it, write MISSING. Don't rewrite the logline, and don't suggest a new one.
+------------------------------------------------------------
+
+STEP 3. FIX IT YOURSELF
+Fix whatever comes back missing, then run the check again. Save the finished sentence in your script folder.
+
+You're done when it is one sentence, all five parts are there, and you can say it in one breath.
+
+
+WHAT THE ASSISTANT SAID ABOUT OUR MODULE 1 LINE
+Claude, 9 November 2026, unedited. Yours will be worded differently.
+
+Our line: A lookout sees a sail in the fog, and it's flying the black flag.
+
+Logline check — "A lookout sees a sail in the fog, and it's flying the black flag."
+
+- Protagonist: "A lookout" — present but thin; a role, not a characterized person.
+- Goal: MISSING
+- Inciting incident: "sees a sail in the fog" — the moment the status quo breaks.
+- Conflict: MISSING. "flying the black flag" implies an approaching threat, but no words put the lookout in opposition to anything — no stakes or struggle stated. A threat appearing isn't yet conflict.
+- Hook: "it's flying the black flag" — pirates in the fog; the image that makes someone lean in.
+
+Net: 2.5 of 5 parts land (protagonist, inciting incident, hook). Goal and conflict are absent, which is why it reads as a strong opening image rather than a story. No rewrite offered, per the request.

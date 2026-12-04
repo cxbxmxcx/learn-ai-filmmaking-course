@@ -1,0 +1,42 @@
+NO QUARTER: DISCLOSURE AND RIGHTS LOG (Learn AI Filmmaking, lesson 11.1, checked 1 Dec 2026)
+This is a worked example, not legal advice. Rules change: check each source on the day you post.
+
+1. YOUTUBE DESCRIPTION
+How this film was made: No Quarter's picture and sound were generated with AI. We chose the takes, cut them and placed the sound by hand;
+the grade was built from our notes by an AI assistant in DaVinci Resolve Studio, which also did the AI upscale.
+Picture: five takes from Runway Gen-4.5. Music: Eleven Music. The sea and the bell: Runway's Sound Effects model.
+The shout: a stock ElevenLabs voice. All made through Runway. Ama and the ships are invented.
+
+2. AT UPLOAD (YouTube Studio > Attributes > AI use): Yes.
+Why: "Generates a realistic scene that didn't actually occur." (YouTube Help, Disclosing use of GenAI content)
+Not why: the music. It sits under the picture; YouTube's music case is music that's the main focus of the video.
+Exempt on their own: the grade ("Color adjustment or lighting filters") and the upscale ("Video sharpening, upscaling or repair").
+
+3. END CREDIT
+Picture and sound generated with AI (Runway Gen-4.5; Eleven Music, Runway Sound Effects and an ElevenLabs voice, through Runway).
+Cut and mixed by hand; graded from our notes with an AI assistant.
+
+4. RIGHTS LOG
+Shot / part | Where | Tool and model | Record | Terms | Human part
+S1 sail | 0-3 s | Runway Gen-4.5, 720p | shot-1-take-1, task 36d715b0, sha 8524d52adb62 | Runway ToU 4.4 | chosen, trimmed
+S2 lookout | 3-6 s | Runway Gen-4.5 | shot-2-take-1, task ce9b9e58, sha f6de1ce6f37f | Runway ToU 4.4 | chosen, trimmed
+S3 pirate ship | 6-8 s | Runway Gen-4.5; prompt drafted by an AI assistant, unedited | assistant-shot-3-draft, task 03231bc0, sha 0b2f724c224b | Runway ToU 4.4 | chosen, trimmed (the prompt adds no human authorship)
+S4 flag | 8-10 s | Runway Gen-4.5 | shot-3-take-1, task 887922a2, sha 13b3e0d056d7 | Runway ToU 4.4 | chosen, cut around S5
+S5 her reaction | 10-11.5 s | Runway Gen-4.5 | shot-2-take-2-many-actions, task b055641d, sha 7db5ed371339 | Runway ToU 4.4 | chosen from a rejected test
+S6 flag again | 11.5-13 s | Runway Gen-4.5 | shot-3-take-1 (again) | Runway ToU 4.4 | chosen, placed
+Music | whole film | Eleven Music v2.5, through Runway | score-take-1, task f659d13c | Runway ToU 4.4 | trimmed, its hit placed at 8 s, dipped
+Sea | whole film | Runway Sound Effects | sea-take-1, task 1efd8f10 | Runway ToU 4.4 | level -6 dB, fades
+Shout "Black flag! All hands!" | 10.58 s | Eleven v4, stock voice "Maya", through Runway | shout-take-1, task 5c5b6850 | Runway ToU 4.4 | placed as an L-cut
+Bell | 4.75-8.25 s | Runway Sound Effects | bell-take-1, task 33f34d75 | Runway ToU 4.4 | placed as a J-cut, +12 dB
+Upscale | S1, S2, S4-S6 | Resolve Studio Super Scale | lesson 10.2 | Resolve EULA: no claim on output | settings checked by us
+Grade | whole film | Resolve Studio, built by an AI assistant | lesson 10.4, its 4 messages and replies | Resolve EULA | the notes, the checks, the choices
+The cut | whole film | Resolve | Modules 1 and 4 | - | the order, lengths, cuts: ours
+
+5. WHAT THE TERMS SAY (read 1 Dec 2026)
+- Runway Terms of Use, last updated 23 Oct 2026, 4.4: Runway "does not claim ownership of any of your Inputs or Outputs" and "does not restrict your commercial use of your Outputs", subject to the Agreement. Runway may use them to train its models. 10.1(a): outputs "may not be unique".
+- US Copyright Office, Copyright and AI Part 2 (29 Jan 2025): "prompts alone do not provide sufficient human control" (p. 18); "a film that includes AI-generated special effects or background artwork is copyrightable, even if the AI effects and artwork separately are not" (p. 27).
+
+6. STILL TO CHECK
+- Where you post, that platform's own AI rule (TikTok, Meta and Vimeo all have one).
+- If you're in or posting to the EU: AI Act Art. 50 (since 2 Aug 2026). For a fictional work the credit line is the "appropriate manner". Whether it applies to you is a question for a lawyer.
+- Before any sale or festival entry: a lawyer, with this log.

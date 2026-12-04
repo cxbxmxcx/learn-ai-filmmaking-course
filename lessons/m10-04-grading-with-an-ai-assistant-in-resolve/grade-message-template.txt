@@ -1,0 +1,28 @@
+GRADE MESSAGE TEMPLATE
+Learn AI Filmmaking · Module 10 · Lesson 4
+
+Send this to an assistant that can reach DaVinci Resolve Studio (through Resolve's scripting, for example an MCP server),
+with your grade notes from lesson 3 attached. Fill in the {CAPITALS}. Ours, as sent, is in messages-and-replies.txt.
+
+----------------------------------------------------------------
+Grade my short film {TITLE} in DaVinci Resolve from my grade notes.
+
+The notes: {PATH TO YOUR GRADE NOTES}
+Resolve: project "{PROJECT}", timeline "{TIMELINE}" ({NUMBER} shots, ungraded).
+
+Follow the notes in order: the match, the look, then {YOUR SECONDARIES, e.g. notes 4, 5 and 6}.
+After each step, render the timeline, check it with the measures in the notes, and tell me the numbers.
+Save each step's renders in {A FOLDER}
+If Resolve won't let you do something the notes ask for, tell me, and tell me what you did instead.
+Then write the steps for building the same grade by hand in the free version of Resolve.
+
+Rules: work only in that project and timeline, through Resolve's scripting. Don't click or type in my Resolve window, and don't delete anything.
+----------------------------------------------------------------
+
+THEN CHECK THREE THINGS YOURSELF
+1. Its numbers, against your own measure (the same patch at every cut, on its renders).
+2. What each key touches, moving: the difference between the look with the key and without it, played through. A qualifier picks
+   colours, not objects: if it catches wood, cloth or brass, it needs a window that follows the person (a tracked window).
+3. The film, played through.
+
+If it stops and asks you to click something in Resolve (a file dialog, a question), read what it says, then click it yourself.

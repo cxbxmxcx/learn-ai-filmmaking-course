@@ -1,0 +1,44 @@
+DISCLOSURE AND RIGHTS: YOUR FILM (Learn AI Filmmaking, lesson 11.1)
+Not legal advice. Check each rule on the day you post. Before a sale, a festival or a client: a lawyer, with this log.
+
+1. THE RECORD: one line per part of the film
+Part | Where (seconds) | Tool and model | Record (task ID, file) | Terms (which, dated) | Your human part
+Shot 1 |  |  |  |  |
+Shot 2 |  |  |  |  |
+Music |  |  |  |  |
+Sound effects |  |  |  |  |
+Voices |  |  |  |  |
+Upscale / grade / effects |  |  |  |  |
+The cut |  |  | your timeline | - | order, lengths, cuts
+
+2. DISCLOSE? (YouTube: Studio > Attributes > AI use)
+Yes, if the film:
+- makes a real person appear to say or do something they didn't do;
+- alters footage of a real event or place;
+- generates a realistic scene that didn't actually occur;
+- creates music that's the main focus of the video.
+No disclosure needed for minor edits alone: colour adjustment, sharpening, upscaling, repair, captions, ideas, scripts.
+Other platforms (TikTok, Meta, Vimeo) have their own AI labels: read each one.
+In the EU (AI Act Art. 50, since 2 Aug 2026), a fictional work may disclose "in an appropriate manner that does not hamper the display or enjoyment of the work": the credits.
+
+3. THE DESCRIPTION LINE (fill in)
+How this film was made: [film]'s picture and sound were generated with AI. [Say what you did by hand, and what an assistant did: the cut, the mix, the grade.]
+Picture: [model]. Music: [tool]. Sound: [tool]. Voices: [stock / your own / licensed]. [Who and what is invented.]
+
+4. THE CREDIT LINE (fill in)
+Picture and sound generated with AI ([models], through [tool]). [What you did by hand; what an assistant did, from your notes.]
+
+5. BEFORE YOU POST
+- Have you read each tool's terms today? Who owns the outputs, may you use them commercially, and does a model's own terms reach through?
+- No commercial song under the film.
+- No real person's face or voice without their written permission.
+- Is the record kept: takes, timelines, notes? That is the evidence of your human work.
+- Does every line say only what the record shows? Don't claim by hand what an assistant did, or call the film fully AI-generated when you cut it.
+
+6. ASK AN ASSISTANT TO DRAFT IT (then check every line against the sources)
+I'm about to post my short film [title] on [platform]. Draft its disclosure and a rights log from the film's own records.
+The film: [path]. Its records: [paths].
+Give me: 1. the disclosure for the description, and whether to tick the platform's AI disclosure, and why; 2. one end-credit line;
+3. a rights log: every element, the tool and model that made it, who owns it under that tool's current terms, and anything I must check;
+4. your sources for every rule you rely on, with links and dates.
+Check the current rules yourself; don't rely on memory. If something isn't settled, say so. Don't post or sign in anywhere.

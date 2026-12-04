@@ -1,0 +1,250 @@
+1
+00:00:00,600 --> 00:00:03,231
+No Quarter is this lesson's example film.
+
+2
+00:00:03,271 --> 00:00:07,500
+This was its first cut, from Module One:
+three shots, and the music.
+
+3
+00:00:07,576 --> 00:00:10,420
+And this is where Module Four
+has brought it: a cutaway,
+
+4
+00:00:10,478 --> 00:00:14,506
+the sea, Ama's shout,
+and the music lowered under her.
+
+5
+00:00:19,601 --> 00:00:20,882
+This is the checkpoint.
+
+6
+00:00:20,922 --> 00:00:25,497
+Re-cut your first film with one
+sound layer and one J-cut or L-cut,
+
+7
+00:00:25,537 --> 00:00:26,433
+then post it.
+
+8
+00:00:26,473 --> 00:00:28,478
+We finish ours, then you do yours.
+
+9
+00:00:28,525 --> 00:00:32,945
+Our L-cut came in lesson four point four:
+Ama's shout runs on past the cut.
+
+10
+00:00:32,988 --> 00:00:35,126
+So here, we make a J-cut.
+
+11
+00:00:37,401 --> 00:00:40,933
+A J-cut needs a sound
+that belongs to one shot.
+
+12
+00:00:40,978 --> 00:00:44,818
+Ours is the ship's bell,
+from Runway's Audio tab, for five credits.
+
+13
+00:00:44,865 --> 00:00:46,175
+We asked for two strokes.
+
+14
+00:00:46,223 --> 00:00:47,945
+It gave us one, ringing out.
+
+15
+00:00:47,985 --> 00:00:49,266
+That's enough.
+
+16
+00:00:49,577 --> 00:00:53,056
+[The bell on its own:
+one stroke, ringing out.]
+
+17
+00:00:55,021 --> 00:00:56,691
+First, a straight cut.
+
+18
+00:00:56,731 --> 00:00:59,811
+The bell starts with the ship,
+at six seconds.
+
+19
+00:01:02,629 --> 00:01:09,041
+[Music. As the ship appears,
+a distant ship's bell rings once.]
+
+20
+00:01:09,440 --> 00:01:13,200
+Now drag the bell left,
+to four and three quarter seconds,
+
+21
+00:01:13,258 --> 00:01:15,346
+a second and a quarter before the ship.
+
+22
+00:01:15,388 --> 00:01:19,070
+On the tracks, the sound's edge
+sits left of the picture's cut.
+
+23
+00:01:19,110 --> 00:01:19,886
+That's the J.
+
+24
+00:01:19,926 --> 00:01:23,320
+Our first films have no sound of their
+own, so there's nothing to unlink.
+
+25
+00:01:23,360 --> 00:01:25,329
+You just move the clip.
+
+26
+00:01:27,379 --> 00:01:33,766
+[Music. A distant ship's bell rings;
+then the ship appears.]
+
+27
+00:01:34,160 --> 00:01:36,700
+Now Ama seems to hear
+the ship before we see it.
+
+28
+00:01:36,740 --> 00:01:39,884
+The bell came back quiet,
+so it's twelve decibels up,
+
+29
+00:01:39,924 --> 00:01:41,940
+and it still sits three under the music.
+
+30
+00:01:41,988 --> 00:01:44,150
+Far off, in the fog.
+
+31
+00:01:46,860 --> 00:01:48,675
+Or give your assistant the numbers.
+
+32
+00:01:48,722 --> 00:01:52,187
+The same standing instruction,
+with last lesson's line:
+
+33
+00:01:52,227 --> 00:01:54,615
+no mouse, no keyboard, no screenshots.
+
+34
+00:01:54,663 --> 00:01:56,992
+Then this message, on a copy.
+
+35
+00:02:01,519 --> 00:02:05,051
+It made the same J-cut, and its
+render sounds the same as ours.
+
+36
+00:02:05,091 --> 00:02:07,959
+But it put the bell on
+the bottom track, out of view,
+
+37
+00:02:07,999 --> 00:02:10,589
+and said scripting
+can only add a track there.
+
+38
+00:02:10,634 --> 00:02:11,772
+It never tried.
+
+39
+00:02:11,812 --> 00:02:14,489
+Our build added one below
+the music, by script.
+
+40
+00:02:14,541 --> 00:02:17,410
+So check what it says it can't do, too.
+
+41
+00:02:20,320 --> 00:02:22,511
+Here's the re-cut, whole.
+
+42
+00:02:24,296 --> 00:02:38,003
+[The sea under the music. A distant bell,
+then the ship. Ama shouts: “Black flag!
+All hands!” The music dips.]
+
+43
+00:02:38,400 --> 00:02:41,080
+Render it under a new name: version two.
+
+44
+00:02:41,120 --> 00:02:42,265
+Keep version one.
+
+45
+00:02:42,307 --> 00:02:44,800
+Post it with three short
+lines: what you added,
+
+46
+00:02:44,852 --> 00:02:48,032
+where to listen, and one
+question for whoever watches.
+
+47
+00:02:48,076 --> 00:02:50,707
+Then answer another learner's question.
+
+48
+00:02:53,701 --> 00:02:57,173
+Every prompt in this lesson is
+in your resources, as a template.
+
+49
+00:02:57,213 --> 00:03:01,190
+Copy it, fill in the blanks for your film,
+and check it against ours.
+
+50
+00:03:04,220 --> 00:03:05,178
+Now yours.
+
+51
+00:03:05,225 --> 00:03:09,108
+On a copy of your first film, take
+your sound from lesson four point four.
+
+52
+00:03:09,150 --> 00:03:13,420
+Start it before its shot for a J-cut,
+or let it run on after for an L-cut.
+
+53
+00:03:13,460 --> 00:03:16,973
+You're done when you can point
+to the sound's edge and the picture's cut,
+
+54
+00:03:17,013 --> 00:03:19,076
+and your version two is posted.
+
+55
+00:03:19,116 --> 00:03:22,630
+Next, Module Five,
+and a new film: Burnout.

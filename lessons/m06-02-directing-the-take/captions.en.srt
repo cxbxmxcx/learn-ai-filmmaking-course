@@ -1,0 +1,495 @@
+1
+00:00:00,580 --> 00:00:03,260
+Point Last Seen is this
+lesson's example film.
+
+2
+00:00:03,300 --> 00:00:05,760
+In lesson 2.2, we made one of its shots:
+
+3
+00:00:05,828 --> 00:00:08,740
+the eleventh headlamp,
+turning toward the camera.
+
+4
+00:00:08,780 --> 00:00:09,920
+Here's the first take.
+
+5
+00:00:09,960 --> 00:00:11,149
+Watch the right edge.
+
+6
+00:00:11,201 --> 00:00:11,900
+A hand.
+
+7
+00:00:11,949 --> 00:00:14,250
+An ordinary hand, in a dark sleeve,
+
+8
+00:00:14,291 --> 00:00:17,680
+comes in at frame twenty,
+in a film about a monster.
+
+9
+00:00:17,720 --> 00:00:19,609
+Every take comes back
+with something wrong.
+
+10
+00:00:19,649 --> 00:00:21,252
+Directing is what you do next.
+
+11
+00:00:21,296 --> 00:00:24,970
+We do it on Point Last Seen,
+then you do it on yours.
+
+12
+00:00:29,900 --> 00:00:32,080
+First, read the take against its row.
+
+13
+00:00:32,131 --> 00:00:33,624
+Not 'it's bad'.
+
+14
+00:00:33,673 --> 00:00:37,082
+Name the fault three ways:
+what, where, and when.
+
+15
+00:00:37,122 --> 00:00:40,220
+Here: a hand, at the right edge,
+from frame twenty.
+
+16
+00:00:40,260 --> 00:00:42,760
+A named fault tells you what to change.
+
+17
+00:00:42,807 --> 00:00:45,150
+'Make it better' doesn't.
+
+18
+00:00:47,280 --> 00:00:51,544
+In lesson 2.2, we answered that
+hand by rewriting the whole prompt:
+
+19
+00:00:51,593 --> 00:00:55,104
+a locked-off camera, the right
+edge empty, the fingers still.
+
+20
+00:00:55,153 --> 00:00:56,640
+The hand was gone.
+
+21
+00:00:56,680 --> 00:00:58,440
+But the lamp wandered, it pulsed,
+
+22
+00:00:58,484 --> 00:01:02,249
+and a second lamp appeared,
+in a scene about counting lamps.
+
+23
+00:01:02,301 --> 00:01:06,010
+We'd changed everything at once,
+so we couldn't tell what broke it.
+
+24
+00:01:08,120 --> 00:01:10,026
+So change one thing at a time.
+
+25
+00:01:10,066 --> 00:01:12,811
+This is panel six of the board:
+the head tilts.
+
+26
+00:01:12,856 --> 00:01:16,460
+Our prompt has lesson
+6.1's shape: what moves,
+
+27
+00:01:16,500 --> 00:01:19,433
+what stays still, the camera, the style.
+
+28
+00:01:19,478 --> 00:01:20,610
+Take one.
+
+29
+00:01:20,650 --> 00:01:24,695
+Nothing breaks, and nothing much
+happens: the head hardly moves.
+
+30
+00:01:24,739 --> 00:01:27,929
+Read it: the tilt is too
+small, the whole clip.
+
+31
+00:01:27,969 --> 00:01:32,513
+One change: slowly became sharply,
+about thirty degrees.
+
+32
+00:01:32,554 --> 00:01:33,705
+Take two.
+
+33
+00:01:33,745 --> 00:01:36,475
+Now the head tilts, and stops.
+
+34
+00:01:36,515 --> 00:01:39,624
+One change, one fix, and you know why.
+
+35
+00:01:42,782 --> 00:01:44,420
+But take two has a new fault.
+
+36
+00:01:44,460 --> 00:01:46,870
+The body leans out from behind
+the trunk with the head.
+
+37
+00:01:46,910 --> 00:01:49,080
+That's more of the creature
+than the board shows.
+
+38
+00:01:49,120 --> 00:01:50,601
+Hold that thought.
+
+39
+00:01:53,237 --> 00:01:55,060
+Some faults a prompt can't fix,
+
+40
+00:01:55,100 --> 00:01:57,828
+because the model doesn't know
+where the shot should end.
+
+41
+00:01:57,868 --> 00:02:00,398
+Panel nine: Daniel, and ten lamps.
+
+42
+00:02:00,445 --> 00:02:04,060
+The script says an eleventh lamp
+appears, higher than the rest.
+
+43
+00:02:04,100 --> 00:02:04,880
+Prompt only.
+
+44
+00:02:04,944 --> 00:02:06,102
+No eleventh lamp.
+
+45
+00:02:06,142 --> 00:02:07,702
+The new light went into the sky:
+
+46
+00:02:07,742 --> 00:02:10,240
+the helicopter's
+searchlight swells instead.
+
+47
+00:02:10,280 --> 00:02:11,515
+So give it the ending.
+
+48
+00:02:11,555 --> 00:02:14,995
+Runway's Keyframe tab has
+a second slot: Last Video Frame.
+
+49
+00:02:15,035 --> 00:02:17,964
+We put panel ten there,
+the same frame with an eleventh lamp,
+
+50
+00:02:18,004 --> 00:02:19,961
+and sent the same prompt.
+
+51
+00:02:21,863 --> 00:02:24,409
+The lamp appears, bright,
+at the end of the line.
+
+52
+00:02:24,450 --> 00:02:25,971
+Then it fades.
+
+53
+00:02:26,088 --> 00:02:28,137
+Our last frame told it to.
+
+54
+00:02:28,249 --> 00:02:32,000
+In panel ten, the eleventh
+lamp is one more small dot,
+
+55
+00:02:32,040 --> 00:02:34,080
+at the height of all the others.
+
+56
+00:02:34,120 --> 00:02:36,812
+The model kept the promise
+of the last frame exactly.
+
+57
+00:02:36,852 --> 00:02:38,550
+The fault was in the board.
+
+58
+00:02:38,590 --> 00:02:40,852
+So we fixed the frame, not the prompt.
+
+59
+00:02:40,892 --> 00:02:43,260
+A picture edit made
+the lamp bright and high,
+
+60
+00:02:43,300 --> 00:02:46,787
+and we kept only that patch,
+so nothing else in the frame changed.
+
+61
+00:02:46,832 --> 00:02:49,505
+Same prompt, new last frame.
+
+62
+00:02:49,545 --> 00:02:53,286
+Now the eleventh lamp switches on,
+high and bright, and stays.
+
+63
+00:02:53,328 --> 00:02:55,311
+A last frame is a promise.
+
+64
+00:02:55,353 --> 00:02:57,397
+Make sure it says what you mean.
+
+65
+00:02:59,464 --> 00:03:00,591
+Back to the hand.
+
+66
+00:03:00,631 --> 00:03:04,393
+In lesson 2.2, the retake
+cost sixty credits and failed.
+
+67
+00:03:04,433 --> 00:03:06,233
+The fix we used cost nothing.
+
+68
+00:03:06,273 --> 00:03:07,844
+The hand comes in at frame twenty,
+
+69
+00:03:07,884 --> 00:03:11,707
+so we kept frames zero to thirty-eight,
+and cropped off the right edge.
+
+70
+00:03:11,749 --> 00:03:15,091
+The lamp turns, the beam flares,
+and the hand never shows.
+
+71
+00:03:15,131 --> 00:03:17,849
+Before you pay for another take,
+ask what the edit can do.
+
+72
+00:03:17,889 --> 00:03:18,940
+Trim it. Crop it.
+
+73
+00:03:19,008 --> 00:03:19,860
+Slow it down.
+
+74
+00:03:19,907 --> 00:03:20,682
+Cut away.
+
+75
+00:03:20,722 --> 00:03:25,334
+What it can't do is add an action
+that isn't there, or take out a face.
+
+76
+00:03:27,439 --> 00:03:29,776
+So when is a take good enough?
+
+77
+00:03:29,864 --> 00:03:32,406
+Back to take two,
+and the body that leans out.
+
+78
+00:03:32,448 --> 00:03:34,300
+We gave a fresh chat a contact sheet,
+
+79
+00:03:34,344 --> 00:03:37,086
+ten frames half a second
+apart, and five checks.
+
+80
+00:03:37,128 --> 00:03:39,310
+Here's what we sent, word for word.
+
+81
+00:03:41,260 --> 00:03:43,407
+And here's what came back, unedited.
+
+82
+00:03:43,449 --> 00:03:45,338
+One action: yes.
+
+83
+00:03:45,385 --> 00:03:47,440
+Anything else moving: no,
+
+84
+00:03:47,480 --> 00:03:49,880
+though it measured the head
+leaning toward the camera.
+
+85
+00:03:49,920 --> 00:03:53,189
+The rules: no face,
+and close on half-hidden.
+
+86
+00:03:53,229 --> 00:03:56,879
+Its verdict: keep it, and use one
+and a half to three and a half seconds.
+
+87
+00:03:56,929 --> 00:03:58,425
+We agree, mostly.
+
+88
+00:03:58,468 --> 00:04:01,472
+It called the head close
+to exposed, and let it pass.
+
+89
+00:04:01,512 --> 00:04:03,531
+We'd call the lean a fault,
+but a small one:
+
+90
+00:04:03,571 --> 00:04:05,332
+the cut needs only those two seconds,
+
+91
+00:04:05,372 --> 00:04:07,891
+and in them most of the creature
+is still behind the tree.
+
+92
+00:04:07,931 --> 00:04:11,536
+Another take costs a hundred and fifty
+credits, and could come back worse.
+
+93
+00:04:11,576 --> 00:04:12,680
+The chat finds.
+
+94
+00:04:12,727 --> 00:04:14,202
+You decide.
+
+95
+00:04:16,449 --> 00:04:18,592
+Then log it, with the reason.
+
+96
+00:04:18,632 --> 00:04:22,464
+Panel six, Seedance, five seconds,
+a hundred and fifty credits,
+
+97
+00:04:22,513 --> 00:04:25,804
+take two: keep one and a half
+to three and a half seconds.
+
+98
+00:04:25,854 --> 00:04:29,512
+Take one's line says why it wasn't kept:
+the head barely tilts.
+
+99
+00:04:29,556 --> 00:04:33,833
+Today's five takes cost seven hundred
+and fifty credits, and we kept two.
+
+100
+00:04:36,879 --> 00:04:39,720
+Every prompt in this lesson is
+in your resources,
+
+101
+00:04:39,760 --> 00:04:42,100
+as a template, with the five checks.
+
+102
+00:04:42,153 --> 00:04:46,307
+Copy it, fill in the blanks for your film,
+and check it against ours.
+
+103
+00:04:49,321 --> 00:04:50,240
+Now yours.
+
+104
+00:04:50,290 --> 00:04:54,653
+Take the clip you made in lesson 6.1,
+for the hardest row of your animatic.
+
+105
+00:04:54,698 --> 00:04:57,684
+Read it against the row:
+what, where and when.
+
+106
+00:04:57,724 --> 00:05:02,126
+Then choose: change one thing, give it
+a last frame, or fix it in the edit.
+
+107
+00:05:02,168 --> 00:05:04,966
+Check it against the five
+checks, or ask a chat.
+
+108
+00:05:05,006 --> 00:05:07,880
+You're done when you've kept the take,
+with the seconds you'll use,
+
+109
+00:05:07,920 --> 00:05:11,350
+and its line, with the reason,
+is in your cost log.
+
+110
+00:05:11,395 --> 00:05:15,150
+Next: keeping a character
+the same from shot to shot.

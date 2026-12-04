@@ -1,0 +1,50 @@
+PROMPT TEMPLATES
+Learn AI Filmmaking, lesson 2.1: Writing a logline
+
+Every prompt this lesson shows, in the order it shows them, ready to copy. Replace each {blank in curly brackets} with your own film's details and leave the rest word for word. Under each template is ours, so you can see one filled in.
+
+The five parts, the mistakes to avoid and the steps are in logline-check.txt, beside this file.
+
+
+1. THE LOGLINE SHAPE
+   Start from the film goal you wrote in lesson 0.3. Fill in the shape, then work in the one odd detail that makes it yours (the hook).
+
+    When {something happens}, a {specific person} must {do something}, but {something stands in the way}.
+
+   Ours, for No Quarter's full film:
+
+    When pirates burn her ship, a young sailor ends up adrift in a longboat with one of the pirates who did it, and neither can reach land alone.
+
+   Ours, for Liability (the film the lesson opens on):
+
+    A rented security android, whose contract values the drilling rig above the scientists it guards, has one dust storm to decide what it's actually for.
+
+
+2. THE CHECK
+   Paste this into your assistant. Fix what comes back missing yourself, then run it again.
+
+    Here is my film's logline:
+
+    {your logline}
+
+    Check it against these five parts: protagonist, goal, inciting incident, conflict, hook. For each part, quote the exact words that do that job. If no words do it, write MISSING. Don't rewrite the logline, and don't suggest a new one.
+
+   Ours, with our Module 1 line in it:
+
+    Here is my film's logline:
+
+    A lookout sees a sail in the fog, and it's flying the black flag.
+
+    Check it against these five parts: protagonist, goal, inciting incident, conflict, hook. For each part, quote the exact words that do that job. If no words do it, write MISSING. Don't rewrite the logline, and don't suggest a new one.
+
+   What came back for us, unedited (Claude, 9 November 2026). Yours will be worded differently:
+
+    Logline check — "A lookout sees a sail in the fog, and it's flying the black flag."
+
+    - Protagonist: "A lookout" — present but thin; a role, not a characterized person.
+    - Goal: MISSING
+    - Inciting incident: "sees a sail in the fog" — the moment the status quo breaks.
+    - Conflict: MISSING. "flying the black flag" implies an approaching threat, but no words put the lookout in opposition to anything — no stakes or struggle stated. A threat appearing isn't yet conflict.
+    - Hook: "it's flying the black flag" — pirates in the fog; the image that makes someone lean in.
+
+    Net: 2.5 of 5 parts land (protagonist, inciting incident, hook). Goal and conflict are absent, which is why it reads as a strong opening image rather than a story. No rewrite offered, per the request.

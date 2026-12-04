@@ -1,0 +1,38 @@
+PROMPT TEMPLATES
+Learn AI Filmmaking, lesson 4.3: Cuts and transitions in the timeline
+
+Every message this lesson shows, ready to copy. Replace each {blank in curly brackets} with your own film's details and leave the rest word for word. Under each is ours, for Liability, so you can see it filled in.
+
+They go to your assistant with DaVinci Resolve Studio connected (lesson 4.2). No Studio? Make the same cuts by hand: cuts-and-transitions.txt, beside this file, has the keys, and practice-clips/ has Liability's two clips with their sound, for a J-cut or an L-cut. Our session, in and out, is in session-resolve.txt.
+
+
+0. A STANDING INSTRUCTION, FIRST
+   The same as lesson 4.2. Your assistant works with your permissions: tell it where it may work and what to report.
+
+    Work only inside Resolve, in {the project}: do not open, change or delete any other project, and in that project change only what I ask for. When you finish, reply in plain words: what you did, anything you couldn't do and why, and the numbers I ask for.
+
+   Ours, word for word:
+
+    You are a filmmaker's assistant working in Claude Code, with DaVinci Resolve Studio (running, version 21.1.1) connected through its MCP server. Load its tools with ToolSearch (query "+davinci-resolve") and use them to do what the person asks. Work only inside Resolve, in the project they name: do not open, change or delete any other project, and in that project change only what they ask for. When you finish, reply to the person in plain words: what you did, anything you couldn't do and why, and the numbers they asked for.
+
+
+1. NAME THE CUT, WITH THE NUMBERS
+   Say where the film is and what's on it now, work on a copy, name the cut, give the frame each edit moves to, keep sound in sync, and ask for numbers back. Then check them against your plan, look at the tracks, and watch it play.
+
+    In the Resolve project "{the project}", duplicate the timeline "{the timeline}" and name the copy "{the new name}". Work only on the copy.
+
+    What's on it now ({the frame rate}): {each clip, its track, its start and end in seconds, and whether picture and sound are linked}. {Where the line or sound that matters starts.}
+
+    1. Make the cut from {clip A} to {clip B} {an L-cut or a J-cut}: move the {picture or sound} cut {how far} {earlier or later}, to {the second}, and leave the {other} cut at {its second}. Keep each clip's picture in sync with its own sound, and keep the timeline {its length} long.
+    2. {A transition: a dissolve, a wipe or a fade, on which cut or clip, and how long, picture and sound or picture only}.
+    3. Tell me where every clip starts and ends on every track, in seconds, and which seconds of its source each one uses.
+
+   Ours, word for word:
+
+    In the Resolve project "Cuts and Transitions", duplicate the timeline "Liability straight" and name the copy "Liability L-cut". Work only on the copy.
+
+    What's on it now (24 fps): two clips, each with its picture on V1 and its sound on A1, linked. Okafor from 0 to 3.08 s, then the faceplate from 3.08 to 5.96 s. Her "Good morning" starts at 1.7 s.
+
+    1. Make the cut from Okafor to the faceplate an L-cut: move the picture cut 1.17 s earlier, to 1.92 s, and leave the sound cut at 3.08 s. Keep each clip's picture in sync with its own sound, and keep the timeline 5.96 s long.
+    2. Fade the faceplate out to black over its last second, picture and sound.
+    3. Tell me where every clip starts and ends on every track, in seconds, and which seconds of its source each one uses.

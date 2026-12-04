@@ -1,0 +1,646 @@
+1
+00:00:01,000 --> 00:00:04,280
+Seventh in Line is this
+lesson's example film.
+
+2
+00:00:04,320 --> 00:00:06,900
+The end of the same shot,
+twice, slowed down.
+
+3
+00:00:06,940 --> 00:00:09,260
+Watch the torch on the tower,
+at the right.
+
+4
+00:00:09,300 --> 00:00:11,480
+On the left,
+the glow stays where it was put,
+
+5
+00:00:11,520 --> 00:00:15,480
+and the tower slides out from under it,
+so the light ends up on the sky.
+
+6
+00:00:15,520 --> 00:00:17,960
+On the right,
+the glow rides with the torch.
+
+7
+00:00:18,000 --> 00:00:18,820
+Same glow.
+
+8
+00:00:18,860 --> 00:00:20,810
+One is pinned to the plate.
+
+9
+00:00:21,220 --> 00:00:24,500
+This lesson is a lab,
+on Resolve's Fusion page.
+
+10
+00:00:24,540 --> 00:00:25,780
+How to read the page.
+
+11
+00:00:25,820 --> 00:00:27,920
+The six nodes this module uses.
+
+12
+00:00:27,960 --> 00:00:31,620
+What your assistant can build,
+and the one step that stays yours.
+
+13
+00:00:31,660 --> 00:00:34,840
+Then we pin a glow to a moving tower,
+with a tracker.
+
+14
+00:00:34,880 --> 00:00:36,710
+Then you do it on yours.
+
+15
+00:00:40,240 --> 00:00:44,520
+First: for an assistant to do this,
+you need DaVinci Resolve Studio.
+
+16
+00:00:44,560 --> 00:00:48,300
+Since version 21.1,
+scripting is Studio only,
+
+17
+00:00:48,340 --> 00:00:51,000
+and scripting is how
+an assistant reaches Resolve.
+
+18
+00:00:51,040 --> 00:00:54,380
+In the free version you build
+exactly the same tree by hand.
+
+19
+00:00:54,420 --> 00:00:56,470
+I'll show you how, at the end.
+
+20
+00:00:57,440 --> 00:00:59,120
+This is the Fusion page.
+
+21
+00:00:59,160 --> 00:01:01,340
+Bottom: the node editor.
+
+22
+00:01:01,380 --> 00:01:04,740
+Each box is a node,
+and the picture flows from left to right:
+
+23
+00:01:04,780 --> 00:01:07,560
+from the clip coming in,
+to the clip going out.
+
+24
+00:01:07,600 --> 00:01:09,240
+Top: two viewers.
+
+25
+00:01:09,280 --> 00:01:11,500
+Each one shows whichever
+node you load into it.
+
+26
+00:01:11,540 --> 00:01:13,300
+Here, the plate on the left,
+
+27
+00:01:13,340 --> 00:01:15,740
+and the finished merge on the right,
+with the glow.
+
+28
+00:01:15,780 --> 00:01:17,780
+On the right: the Inspector.
+
+29
+00:01:17,820 --> 00:01:20,460
+It shows the controls
+of the node you've selected.
+
+30
+00:01:20,500 --> 00:01:24,620
+And under the viewers,
+the time ruler: 120 frames.
+
+31
+00:01:24,660 --> 00:01:26,150
+5 seconds.
+
+32
+00:01:28,120 --> 00:01:30,660
+Six nodes do most of the work
+in this module.
+
+33
+00:01:30,700 --> 00:01:33,200
+MediaIn is your clip coming in:
+here, the plate.
+
+34
+00:01:33,240 --> 00:01:35,980
+MediaOut sends the result
+back to the edit page.
+
+35
+00:01:36,020 --> 00:01:39,880
+Between them, a Merge lays
+a foreground over a background.
+
+36
+00:01:39,920 --> 00:01:44,120
+In its Inspector: the apply mode,
+here Screen, and the blend.
+
+37
+00:01:44,160 --> 00:01:47,360
+The order matters, as in lesson 9.4.
+
+38
+00:01:47,400 --> 00:01:50,040
+A keyer makes a matte
+from colour or brightness.
+
+39
+00:01:50,080 --> 00:01:54,140
+You saw one key the swarm,
+and the stone, in the last two lessons.
+
+40
+00:01:54,180 --> 00:01:56,880
+Transform moves, scales and rotates.
+
+41
+00:01:56,920 --> 00:02:00,480
+And Tracker follows a point in the plate,
+frame by frame.
+
+42
+00:02:00,520 --> 00:02:02,180
+Masks shape any of them.
+
+43
+00:02:02,220 --> 00:02:07,050
+Here, an Ellipse turns a flat orange
+Background into a soft pool of light.
+
+44
+00:02:08,400 --> 00:02:10,980
+Now read our tree, from left to right.
+
+45
+00:02:11,020 --> 00:02:13,880
+The plate comes in,
+and runs along the main line,
+
+46
+00:02:13,920 --> 00:02:15,480
+through the Merge, and out.
+
+47
+00:02:15,520 --> 00:02:19,280
+Above it, a second branch:
+the Ellipse shapes the orange Background,
+
+48
+00:02:19,320 --> 00:02:22,940
+a Transform scales it,
+and it joins the Merge as the foreground.
+
+49
+00:02:22,980 --> 00:02:25,580
+Below, the tracker hangs off
+the plate on a side branch.
+
+50
+00:02:25,620 --> 00:02:27,620
+It changes nothing in the picture.
+
+51
+00:02:27,660 --> 00:02:28,940
+It only watches.
+
+52
+00:02:28,980 --> 00:02:31,640
+Its result reaches the Ellipse
+through an expression:
+
+53
+00:02:31,680 --> 00:02:35,790
+a link you won't see as a wire,
+but you will see in the Inspector.
+
+54
+00:02:37,780 --> 00:02:39,040
+So who does what?
+
+55
+00:02:39,080 --> 00:02:41,420
+The assistant builds the nodes,
+wires them,
+
+56
+00:02:41,460 --> 00:02:43,860
+sets the numbers, renders, and measures.
+
+57
+00:02:43,900 --> 00:02:45,000
+You press Track.
+
+58
+00:02:45,040 --> 00:02:47,040
+You draw Magic Mask strokes.
+
+59
+00:02:47,080 --> 00:02:48,560
+And you judge the result.
+
+60
+00:02:48,600 --> 00:02:50,200
+That split isn't a preference.
+
+61
+00:02:50,240 --> 00:02:54,860
+We tested it: in Resolve 21.1,
+when a script pressed Track,
+
+62
+00:02:54,900 --> 00:02:58,920
+the tracker stuck at frame 0,
+until a person clicked Stop.
+
+63
+00:02:58,960 --> 00:03:01,630
+So it's one click, and it's yours.
+
+64
+00:03:03,760 --> 00:03:05,150
+Ours.
+
+65
+00:03:05,240 --> 00:03:08,380
+Message one:
+build a warm glow on the torch,
+
+66
+00:03:08,420 --> 00:03:11,180
+from Fusion's own tools, and render it.
+
+67
+00:03:11,220 --> 00:03:13,780
+It reported five nodes, and a faint glow.
+
+68
+00:03:13,820 --> 00:03:16,290
+Now look at its render, beside the plate.
+
+69
+00:03:16,920 --> 00:03:17,780
+Nothing.
+
+70
+00:03:17,820 --> 00:03:22,450
+Measured, the torch was no brighter than
+the noise anywhere else in the frame.
+
+71
+00:03:22,840 --> 00:03:26,660
+So we wrote back, with the number,
+and asked it to find out why.
+
+72
+00:03:26,700 --> 00:03:28,660
+When it looked, the composition was gone.
+
+73
+00:03:28,700 --> 00:03:30,900
+Its render was just the plate.
+
+74
+00:03:30,940 --> 00:03:35,150
+It rebuilt it, bigger and stronger:
+the orange Background,
+
+75
+00:03:35,460 --> 00:03:40,650
+an Ellipse 120 pixels across,
+merged with Screen.
+
+76
+00:03:40,780 --> 00:03:42,910
+Now there's light on the stone.
+
+77
+00:03:43,580 --> 00:03:46,150
+But watch the torch in the last second.
+
+78
+00:03:46,840 --> 00:03:49,660
+The tower drifts about
+30 pixels to the right.
+
+79
+00:03:49,700 --> 00:03:53,120
+The glow stays behind,
+on the edge of the tower and the sky.
+
+80
+00:03:53,160 --> 00:03:55,670
+That's the problem the tracker fixes.
+
+81
+00:03:57,980 --> 00:04:02,340
+Message two: add a tracker,
+on the iron sconce, not the flame.
+
+82
+00:04:02,380 --> 00:04:04,640
+A flame changes shape every frame.
+
+83
+00:04:04,680 --> 00:04:06,840
+A tracker needs a pattern
+that keeps its shape,
+
+84
+00:04:06,880 --> 00:04:09,360
+with good contrast,
+through the whole shot.
+
+85
+00:04:09,400 --> 00:04:13,280
+The green box in the viewer
+is the pattern: 40 by 60 pixels.
+
+86
+00:04:13,320 --> 00:04:17,140
+Around it, a wider search area,
+for where it might move next.
+
+87
+00:04:17,180 --> 00:04:20,120
+And the glow's Ellipse now takes
+its centre from the tracker,
+
+88
+00:04:20,160 --> 00:04:23,830
+3 pixels left and 25 up, on the flame.
+
+89
+00:04:25,160 --> 00:04:26,660
+Here's what a tracker does.
+
+90
+00:04:26,700 --> 00:04:30,940
+On the first frame, it remembers
+the pixels inside the pattern box.
+
+91
+00:04:30,980 --> 00:04:35,140
+On the next frame, it searches
+the wider area for the closest match,
+
+92
+00:04:35,180 --> 00:04:36,840
+and moves the box there.
+
+93
+00:04:36,880 --> 00:04:39,060
+Then again, frame after frame.
+
+94
+00:04:39,100 --> 00:04:41,340
+The list of positions is the path.
+
+95
+00:04:41,380 --> 00:04:43,520
+Anything wired to the path moves with it.
+
+96
+00:04:43,560 --> 00:04:46,860
+That's why the pattern has to stay
+the same: if it changes,
+
+97
+00:04:46,900 --> 00:04:50,390
+the best match drifts,
+and so does your layer.
+
+98
+00:04:51,240 --> 00:04:55,240
+Then the assistant stopped,
+and handed over: press Track Forward.
+
+99
+00:04:55,280 --> 00:04:57,880
+This button,
+at the top of the tracker's Inspector,
+
+100
+00:04:57,920 --> 00:04:59,900
+with the playhead on frame 0.
+
+101
+00:04:59,940 --> 00:05:03,120
+We pressed it,
+and the tracker ran through every frame,
+
+102
+00:05:03,160 --> 00:05:05,010
+and recorded its path.
+
+103
+00:05:06,260 --> 00:05:08,980
+32 pixels to the right, and 7 up.
+
+104
+00:05:09,020 --> 00:05:12,350
+Our own measure of the plate
+says the same, to a pixel.
+
+105
+00:05:14,520 --> 00:05:16,840
+Message three: render it.
+
+106
+00:05:16,880 --> 00:05:19,510
+Watch the torch again, in the last second.
+
+107
+00:05:20,980 --> 00:05:23,180
+The glow moves with it.
+
+108
+00:05:23,220 --> 00:05:26,620
+Measured on the render,
+the glow moves 32 pixels right,
+
+109
+00:05:26,660 --> 00:05:29,520
+and 7 up: exactly with the sconce.
+
+110
+00:05:29,560 --> 00:05:31,670
+The first version moved none.
+
+111
+00:05:32,760 --> 00:05:34,120
+Then one more node.
+
+112
+00:05:34,160 --> 00:05:36,160
+A real flame breathes.
+
+113
+00:05:36,200 --> 00:05:39,860
+Message four put a Transform
+between the glow and the merge.
+
+114
+00:05:39,900 --> 00:05:41,000
+In its Inspector:
+
+115
+00:05:41,040 --> 00:05:44,880
+the size swings between about 95
+and 105 percent,
+
+116
+00:05:44,920 --> 00:05:45,980
+unevenly.
+
+117
+00:05:46,020 --> 00:05:48,300
+And the pivot follows the tracked flame,
+
+118
+00:05:48,340 --> 00:05:52,170
+so the glow breathes in place,
+instead of sliding.
+
+119
+00:05:54,540 --> 00:05:57,460
+In the free version,
+you build this by hand.
+
+120
+00:05:57,500 --> 00:05:59,740
+Shift and Space opens Select Tool.
+
+121
+00:05:59,780 --> 00:06:02,500
+Type a few letters of a node's name,
+and add it.
+
+122
+00:06:02,540 --> 00:06:05,000
+Drag from one node's output
+to the next one's input.
+
+123
+00:06:05,040 --> 00:06:07,960
+For the tracker,
+put the playhead on your first frame,
+
+124
+00:06:08,000 --> 00:06:12,680
+set the pattern box on something rigid,
+with good contrast, and press Track.
+
+125
+00:06:12,720 --> 00:06:15,210
+Same nodes. Same order.
+
+126
+00:06:17,160 --> 00:06:18,820
+Three mistakes to watch for.
+
+127
+00:06:18,860 --> 00:06:21,160
+Tracking something that changes,
+like a flame,
+
+128
+00:06:21,200 --> 00:06:22,960
+or something that leaves the frame.
+
+129
+00:06:23,000 --> 00:06:26,380
+Starting on the wrong frame: put
+the playhead where your pattern is set.
+
+130
+00:06:26,420 --> 00:06:28,580
+And trusting the path without looking.
+
+131
+00:06:28,620 --> 00:06:31,840
+Step through the shot,
+and watch your layer against the plate.
+
+132
+00:06:31,880 --> 00:06:34,430
+That's how we caught a glow
+that wasn't there.
+
+133
+00:06:36,640 --> 00:06:40,510
+Every prompt in this lesson
+is in your resources, as a template.
+
+134
+00:06:40,740 --> 00:06:45,730
+Copy it, fill in the blanks for your film,
+and check it against ours.
+
+135
+00:06:47,280 --> 00:06:48,360
+Now yours.
+
+136
+00:06:48,400 --> 00:06:50,460
+Open your composite on the Fusion page,
+
+137
+00:06:50,500 --> 00:06:53,340
+and name every node, from left to right.
+
+138
+00:06:53,380 --> 00:06:56,140
+Anything that has to stick
+to the plate gets a tracker:
+
+139
+00:06:56,180 --> 00:06:58,160
+on something rigid, not a flame.
+
+140
+00:06:58,200 --> 00:06:59,440
+Let your assistant build it.
+
+141
+00:06:59,480 --> 00:07:00,700
+You press Track.
+
+142
+00:07:00,740 --> 00:07:02,760
+Then scrub through, and look.
+
+143
+00:07:02,800 --> 00:07:06,290
+Next: repairing shots,
+without regenerating them.

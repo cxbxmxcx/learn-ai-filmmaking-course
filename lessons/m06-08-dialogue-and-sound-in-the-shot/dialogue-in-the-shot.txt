@@ -1,0 +1,42 @@
+DIALOGUE AND SOUND IN THE SHOT
+Learn AI Filmmaking, lesson 6.8. Example film: Burnout.
+
+WHAT YOU NEED
+- One exchange from your film (two characters, a line each), your character sheets (lesson 3.5 shows how; ours for Burnout came from 5.2), and a video model that makes sound
+  with the picture. Use the best one you can: ours is Seedance 2.5, at 720p.
+
+1. ASK FOR THE PROMPT
+- A fresh chat, template 1. Give each character a voice in one line, the exact words, and the sounds of the scene. Ask for both of
+  them in frame, and for a check on whether each line has time. Attach the sheets in order; the model calls them @image1, @image2...
+- The model takes whole seconds: round the total up.
+- Read the reply's warnings before you generate. Ours warned us to check Rosa's lips and said how to fix it; we checked after, and
+  paid for a take to learn it.
+
+2. CHECK THE TAKE THREE WAYS
+- The words: run a transcript, and compare it with your script word for word.
+- Who says them: step through the frames. Can you see the speaker's mouth move, and the listener's stay shut? Ours: Vic, yes; Rosa, no:
+  the camera was behind her, so all we saw was the back of her head.
+- The timing: note when each line starts and ends. Ours came out in about one second in a 3-second shot: quick, not calm.
+
+3. MORE SECONDS WON'T SLOW A LINE
+- The time is a ceiling, not a target. On our first try (Seedance 2.5 Flash), cutting her shot to 2 seconds didn't change her speed.
+
+4. BACK TO THE SAME CHAT
+- Template 2: say what came out right and what didn't, and ask it to rewrite just that shot. Ours moved the camera in front of her,
+  split her line with the pause as an action, and filled the time around it (template 3).
+
+5. CHECK EVERYTHING AGAIN
+- Every take rolls everything again: check the words, every mouth and every shot, not only the one you fixed.
+
+6. LISTEN FOR THE SOUND
+- With headphones, tick off every sound you wrote (ours: rain, wipers, engine, sirens, no music). A transcript hears only words, and
+  a picture of the sound (a spectrogram) can only point you to where to listen.
+
+7. POST
+- Post your re-shot sequence beside your dailies, with what it cost.
+
+YOU'RE DONE WHEN
+- It's posted.
+
+NEXT
+- Module 7: the edit.

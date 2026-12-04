@@ -1,0 +1,369 @@
+1
+00:00:01,060 --> 00:00:03,420
+VIC: Pull over. I'm taking the car.
+
+2
+00:00:03,800 --> 00:00:04,660
+Burnout is this
+
+3
+00:00:04,700 --> 00:00:06,253
+lesson's example film.
+
+4
+00:00:06,293 --> 00:00:08,922
+In six point seven,
+each run spoke one line.
+
+5
+00:00:08,962 --> 00:00:12,940
+Now a whole exchange: Vic and Rosa,
+both talking, with the rain,
+
+6
+00:00:12,980 --> 00:00:16,193
+the engine and the sirens,
+all made in one generation.
+
+7
+00:00:16,233 --> 00:00:19,386
+We do it on Burnout first,
+then you do it on yours.
+
+8
+00:00:24,481 --> 00:00:26,928
+These video models make
+sound with the picture:
+
+9
+00:00:26,970 --> 00:00:29,840
+the voices, and the world around them.
+
+10
+00:00:29,880 --> 00:00:32,354
+So the prompt has to direct both.
+
+11
+00:00:32,394 --> 00:00:35,700
+We gave a fresh chat rows fourteen
+to seventeen, word for word:
+
+12
+00:00:35,740 --> 00:00:38,589
+who each person is,
+what their voice sounds like,
+
+13
+00:00:38,630 --> 00:00:41,868
+the exact lines, and that we
+want both of them in frame,
+
+14
+00:00:41,908 --> 00:00:43,934
+so we can see who's talking.
+
+15
+00:00:46,659 --> 00:00:48,025
+Here's what came back.
+
+16
+00:00:48,067 --> 00:00:51,317
+A header with each voice,
+and which picture is who.
+
+17
+00:00:51,452 --> 00:00:56,372
+Each line, with who says it, how,
+and the words exactly as written.
+
+18
+00:00:56,413 --> 00:00:58,393
+The sound under everything.
+
+19
+00:00:59,085 --> 00:01:00,500
+And a check on the timing:
+
+20
+00:01:00,540 --> 00:01:03,685
+it said Rosa's line was tight
+at two and a half seconds.
+
+21
+00:01:03,725 --> 00:01:08,046
+The model takes whole seconds,
+so we gave her three, nine in all.
+
+22
+00:01:08,086 --> 00:01:10,586
+It also warned us to check her lips.
+
+23
+00:01:13,321 --> 00:01:15,368
+We sent it to Seedance two point five,
+
+24
+00:01:15,410 --> 00:01:18,220
+for nine seconds:
+two hundred and seventy credits.
+
+25
+00:01:18,270 --> 00:01:19,550
+Listen.
+
+26
+00:01:20,820 --> 00:01:22,860
+VIC: Pull over. I'm taking the car.
+
+27
+00:01:26,480 --> 00:01:28,407
+ROSA: You can have it when it stops.
+
+28
+00:01:29,898 --> 00:01:30,972
+Check it three ways.
+
+29
+00:01:31,016 --> 00:01:35,286
+First, the words: a transcript says
+both lines came out exactly as written.
+
+30
+00:01:35,328 --> 00:01:37,223
+Second, who says them.
+
+31
+00:01:37,266 --> 00:01:38,783
+Vic's mouth moves on his line.
+
+32
+00:01:38,823 --> 00:01:41,080
+But on Rosa's line,
+the camera is behind her,
+
+33
+00:01:41,120 --> 00:01:42,772
+and all we see is the back of her head.
+
+34
+00:01:42,812 --> 00:01:44,067
+Third, the timing.
+
+35
+00:01:44,107 --> 00:01:45,953
+Her line takes about one second.
+
+36
+00:01:45,993 --> 00:01:50,077
+That's quick, not calm, and most
+of her three seconds is silence.
+
+37
+00:01:52,818 --> 00:01:54,947
+More seconds won't slow Rosa down.
+
+38
+00:01:54,996 --> 00:01:58,980
+On our first try, on the cheaper Flash,
+we cut Rosa's shot to two seconds,
+
+39
+00:01:59,127 --> 00:02:01,285
+and the line came out whole, just as fast.
+
+40
+00:02:01,328 --> 00:02:03,370
+The model speaks at its own pace.
+
+41
+00:02:03,415 --> 00:02:07,135
+The seconds you give a shot
+are a ceiling, not a target.
+
+42
+00:02:09,705 --> 00:02:12,811
+So take both problems
+back to the same chat.
+
+43
+00:02:12,851 --> 00:02:15,422
+This is what we sent, word for word.
+
+44
+00:02:17,736 --> 00:02:20,927
+It owned the mistake,
+and rewrote just her shot.
+
+45
+00:02:20,967 --> 00:02:23,940
+The camera moves in front of her,
+on the passenger side.
+
+46
+00:02:23,980 --> 00:02:27,980
+Her line is split in two,
+with the pause between them as an action.
+
+47
+00:02:28,020 --> 00:02:32,991
+And the time around it is filled:
+her eyes on the road, her lips closed.
+
+48
+00:02:33,031 --> 00:02:36,800
+Here's the retake: another two
+hundred and seventy credits.
+
+49
+00:02:37,370 --> 00:02:39,768
+VIC: Pull over. I'm taking the car.
+
+50
+00:02:43,130 --> 00:02:45,410
+ROSA: You can have it... when it stops.
+
+51
+00:02:48,590 --> 00:02:50,533
+ROSA: You can have it when it stops.
+
+52
+00:02:51,655 --> 00:02:53,955
+ROSA: You can have it... when it stops.
+
+53
+00:02:55,060 --> 00:02:57,012
+Now we see her mouth as she speaks.
+
+54
+00:02:57,060 --> 00:03:00,820
+Her line takes two seconds,
+with a beat after "have it."
+
+55
+00:03:00,860 --> 00:03:04,140
+And check all the rest again,
+because every take rolls everything.
+
+56
+00:03:04,180 --> 00:03:07,490
+Vic still says his line,
+and the shots around it hold.
+
+57
+00:03:10,200 --> 00:03:13,367
+Last, listen for the sound you asked for.
+
+58
+00:03:13,409 --> 00:03:15,435
+A transcript only hears the words.
+
+59
+00:03:15,487 --> 00:03:18,680
+So listen with headphones,
+and tick off every sound you wrote:
+
+60
+00:03:18,720 --> 00:03:23,301
+the rain, the wipers, the engine,
+the sirens, and no music.
+
+61
+00:03:23,341 --> 00:03:25,140
+Here's the retake again.
+
+62
+00:03:25,720 --> 00:03:28,152
+VIC: Pull over. I'm taking the car.
+
+63
+00:03:31,460 --> 00:03:33,740
+ROSA: You can have it... when it stops.
+
+64
+00:03:36,480 --> 00:03:39,564
+The bill on Seedance two point five:
+
+65
+00:03:39,604 --> 00:03:41,834
+two takes, five hundred and forty credits.
+
+66
+00:03:41,874 --> 00:03:44,340
+Our first try on the cheaper
+Flash, with a Kling test,
+
+67
+00:03:44,380 --> 00:03:46,485
+cost six hundred and twenty-seven more.
+
+68
+00:03:46,527 --> 00:03:49,896
+The retake is the one we'll cut,
+in module seven.
+
+69
+00:03:52,804 --> 00:03:56,660
+Every prompt in this lesson is
+in your resources, as a template:
+
+70
+00:03:56,700 --> 00:03:59,673
+the message to your assistant,
+the follow-up about the shot,
+
+71
+00:03:59,713 --> 00:04:01,600
+and the shape of a dialogue shot.
+
+72
+00:04:01,640 --> 00:04:06,150
+Copy them, fill in the blanks for your
+film, and check yours against ours.
+
+73
+00:04:09,160 --> 00:04:10,150
+Now yours.
+
+74
+00:04:10,195 --> 00:04:13,649
+Pick one exchange from your film:
+two characters, a line each.
+
+75
+00:04:13,689 --> 00:04:15,320
+Ask your assistant for one prompt,
+
+76
+00:04:15,360 --> 00:04:18,098
+with the voices,
+the exact lines, and the sound.
+
+77
+00:04:18,145 --> 00:04:20,444
+Generate it, and check it three ways:
+
+78
+00:04:20,490 --> 00:04:23,204
+the words, who says them, and the timing.
+
+79
+00:04:23,244 --> 00:04:25,860
+If you can't see a mouth,
+or a line is rushed,
+
+80
+00:04:25,900 --> 00:04:27,352
+take it back to the same chat.
+
+81
+00:04:27,392 --> 00:04:30,026
+Then post your re-shot
+sequence beside your dailies.
+
+82
+00:04:30,068 --> 00:04:31,672
+You're done when it's posted.
+
+83
+00:04:31,712 --> 00:04:34,550
+Next: module seven, the edit.

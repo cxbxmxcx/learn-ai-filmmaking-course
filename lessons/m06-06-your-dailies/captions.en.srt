@@ -1,0 +1,244 @@
+1
+00:00:00,600 --> 00:00:02,966
+Burnout is this lesson's example film.
+
+2
+00:00:03,008 --> 00:00:05,920
+Lesson six point five shot
+all forty-six rows of it.
+
+3
+00:00:05,960 --> 00:00:09,440
+Now the checkpoint: you post
+your dailies and your cost log.
+
+4
+00:00:09,480 --> 00:00:12,932
+We do it on Burnout first,
+then you post yours.
+
+5
+00:00:18,059 --> 00:00:21,020
+In six point five,
+we judged every take on its own,
+
+6
+00:00:21,073 --> 00:00:23,566
+and thirty-nine of the forty-six passed.
+
+7
+00:00:23,608 --> 00:00:26,180
+But nobody watches a film
+one take at a time.
+
+8
+00:00:26,227 --> 00:00:29,591
+So watch your dailies a second time,
+in order, as one film.
+
+9
+00:00:29,631 --> 00:00:32,800
+Here's ours: three frames from every row.
+
+10
+00:00:32,840 --> 00:00:34,932
+In row three, Vic is a different man.
+
+11
+00:00:34,976 --> 00:00:37,626
+In row eleven,
+he has a bleeding cut on his cheek.
+
+12
+00:00:37,668 --> 00:00:39,983
+One shot later, it's gone.
+
+13
+00:00:42,682 --> 00:00:45,472
+Then give your assistant the same pages.
+
+14
+00:00:45,516 --> 00:00:49,220
+We sent a fresh chat this message,
+word for word, with the four sheets.
+
+15
+00:00:49,285 --> 00:00:51,603
+And this is what came back.
+
+16
+00:00:54,722 --> 00:00:56,492
+It found more than we did.
+
+17
+00:00:56,536 --> 00:00:58,912
+Vic's hair goes from dark
+to grey and back.
+
+18
+00:00:58,956 --> 00:01:02,590
+It counted the car's doors:
+three in some rows, five in others.
+
+19
+00:01:02,630 --> 00:01:04,460
+The back seat
+and the steering wheel change.
+
+20
+00:01:04,500 --> 00:01:08,212
+And it said itself that three stills
+can't show which way a car is moving.
+
+21
+00:01:08,252 --> 00:01:09,498
+It was right to warn us.
+
+22
+00:01:09,545 --> 00:01:12,464
+We checked every direction
+call against the moving clips.
+
+23
+00:01:12,513 --> 00:01:14,407
+Two of its three were wrong.
+
+24
+00:01:14,447 --> 00:01:15,806
+And so were three of ours.
+
+25
+00:01:15,848 --> 00:01:19,688
+It also misread one moment,
+because it didn't have our script.
+
+26
+00:01:27,200 --> 00:01:28,364
+So sort the list.
+
+27
+00:01:28,413 --> 00:01:30,447
+Most of it, you can fix in the edit.
+
+28
+00:01:30,489 --> 00:01:31,724
+Trim around what breaks.
+
+29
+00:01:31,775 --> 00:01:33,347
+Crop out a stray hand.
+
+30
+00:01:33,389 --> 00:01:35,251
+Match the car's paint in the grade.
+
+31
+00:01:35,291 --> 00:01:37,540
+A few would need a new shot: Vic's face,
+
+32
+00:01:37,580 --> 00:01:40,447
+and the car in rows twelve,
+twenty-three and twenty-nine.
+
+33
+00:01:40,496 --> 00:01:43,331
+Shot one row at a time,
+nothing held them together.
+
+34
+00:01:43,371 --> 00:01:45,510
+The next lesson re-shoots
+one of these stretches
+
+35
+00:01:45,550 --> 00:01:48,454
+a better way:
+several shots in one prompt.
+
+36
+00:01:51,179 --> 00:01:52,346
+Then post it.
+
+37
+00:01:52,388 --> 00:01:55,180
+Your dailies sheet,
+with a verdict on every row.
+
+38
+00:01:55,220 --> 00:01:59,100
+Your cost log: ours is
+2,932 credits,
+
+39
+00:01:59,140 --> 00:02:00,984
+160 over the plan.
+
+40
+00:02:01,024 --> 00:02:03,660
+And three lines:
+what you shot, what it cost,
+
+41
+00:02:03,700 --> 00:02:05,220
+and what you'll fix in the edit.
+
+42
+00:02:05,260 --> 00:02:06,229
+Ask one question.
+
+43
+00:02:06,269 --> 00:02:08,623
+Then answer one other learner's.
+
+44
+00:02:11,662 --> 00:02:14,640
+Every prompt in this lesson is
+in your resources,
+
+45
+00:02:14,683 --> 00:02:18,340
+as a template, with our
+dailies sheet and our fix list.
+
+46
+00:02:18,390 --> 00:02:22,843
+Copy them, fill in the blanks for your
+film, and check yours against ours.
+
+47
+00:02:25,862 --> 00:02:26,912
+Now yours.
+
+48
+00:02:26,956 --> 00:02:29,531
+Put your takes in story order,
+three frames a row.
+
+49
+00:02:29,571 --> 00:02:32,110
+Watch them as one film,
+and list every break.
+
+50
+00:02:32,155 --> 00:02:35,913
+Give your assistant the same pages,
+and check its list against the clips.
+
+51
+00:02:35,974 --> 00:02:38,420
+Sort it: fix in the edit, or a new shot.
+
+52
+00:02:38,460 --> 00:02:41,855
+Then post your dailies,
+your cost log, and three lines.
+
+53
+00:02:41,903 --> 00:02:45,233
+You're done when they're posted,
+and your fix list is saved.
+
+54
+00:02:45,278 --> 00:02:48,430
+Next: several shots in one prompt.

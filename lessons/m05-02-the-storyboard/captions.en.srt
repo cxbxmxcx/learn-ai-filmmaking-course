@@ -1,0 +1,486 @@
+1
+00:00:00,600 --> 00:00:05,446
+Burnout is this lesson's example
+film: a ninety-second car chase.
+
+2
+00:00:05,491 --> 00:00:07,437
+We take each step on Burnout first,
+
+3
+00:00:07,481 --> 00:00:10,090
+then you take the same
+step on your own film.
+
+4
+00:00:10,140 --> 00:00:13,940
+Last lesson, we wrote
+Burnout's shot table.
+
+5
+00:00:14,369 --> 00:00:16,571
+This is that table as a storyboard:
+
+6
+00:00:16,611 --> 00:00:20,290
+forty-six frames, one
+for every row, in order.
+
+7
+00:00:20,420 --> 00:00:22,236
+Now read them two at a time.
+
+8
+00:00:22,344 --> 00:00:24,975
+In row seven, the car is heading right.
+
+9
+00:00:25,015 --> 00:00:27,170
+In row eight, it's heading left.
+
+10
+00:00:27,292 --> 00:00:28,651
+Each frame is fine.
+
+11
+00:00:28,693 --> 00:00:30,328
+The pair isn't.
+
+12
+00:00:35,821 --> 00:00:39,772
+A storyboard is a picture
+for every row of your shot table,
+
+13
+00:00:39,813 --> 00:00:42,201
+in the order the film plays.
+
+14
+00:00:42,537 --> 00:00:46,829
+It's the first time you see your whole
+film, before you pay for any of it.
+
+15
+00:00:46,869 --> 00:00:50,020
+And it's where you find
+the shots that won't work.
+
+16
+00:00:50,443 --> 00:00:51,878
+Three steps.
+
+17
+00:00:52,125 --> 00:00:55,457
+Make a sheet for everyone
+and everything that comes back.
+
+18
+00:00:55,572 --> 00:00:58,856
+Draw every row's first frame,
+with its sheets.
+
+19
+00:00:59,000 --> 00:01:02,654
+Then lay the frames out,
+and read them as a film.
+
+20
+00:01:04,739 --> 00:01:06,449
+Start with the sheets.
+
+21
+00:01:06,494 --> 00:01:11,260
+Last lesson, rows nine and forty-four
+carried the same words for Rosa.
+
+22
+00:01:11,300 --> 00:01:15,272
+They came back with different gloves,
+and earrings nobody asked for.
+
+23
+00:01:15,593 --> 00:01:17,804
+Words alone won't hold a face.
+
+24
+00:01:17,847 --> 00:01:19,240
+A picture will.
+
+25
+00:01:19,280 --> 00:01:22,323
+You made a character sheet in lesson 3.5.
+
+26
+00:01:22,363 --> 00:01:26,136
+Burnout needs three:
+Rosa, Vic and the car.
+
+27
+00:01:26,184 --> 00:01:28,458
+We asked our chat for the prompts.
+
+28
+00:01:29,005 --> 00:01:32,580
+We pasted each description
+from our notes, word for word,
+
+29
+00:01:32,620 --> 00:01:38,005
+and asked for four views on a plain
+background, with every detail in words.
+
+30
+00:01:38,956 --> 00:01:40,535
+Here's what came back.
+
+31
+00:01:42,379 --> 00:01:45,037
+Every detail from our notes, in all three.
+
+32
+00:01:45,184 --> 00:01:48,772
+And a warning: the scar
+and the ring are small, so check them.
+
+33
+00:01:49,093 --> 00:01:53,369
+Each prompt went to the picture
+model with one picture attached.
+
+34
+00:01:53,914 --> 00:01:55,374
+The scar is there.
+
+35
+00:01:55,415 --> 00:01:56,902
+So is the ring.
+
+36
+00:01:59,456 --> 00:02:01,933
+Now one frame for every row.
+
+37
+00:02:01,978 --> 00:02:05,327
+The prompt is the row's
+first frame, word for word.
+
+38
+00:02:05,367 --> 00:02:08,330
+Then attach the sheets
+for whoever's in the shot.
+
+39
+00:02:08,839 --> 00:02:13,832
+Row thirty-one has Rosa, Vic
+and the car, so all three go in.
+
+40
+00:02:14,173 --> 00:02:15,740
+This came back.
+
+41
+00:02:18,051 --> 00:02:21,687
+Forty-six rows, forty-six
+frames, each made once,
+
+42
+00:02:21,727 --> 00:02:25,954
+on the ChatGPT plan,
+with no video credits.
+
+43
+00:02:28,099 --> 00:02:32,450
+And here's row forty-four again,
+with the same words as last lesson.
+
+44
+00:02:32,490 --> 00:02:35,595
+Now she has the right gloves,
+and no earrings.
+
+45
+00:02:35,639 --> 00:02:38,237
+One face, all the way through.
+
+46
+00:02:40,324 --> 00:02:42,192
+Lay the frames out in order.
+
+47
+00:02:42,233 --> 00:02:45,200
+Under each one,
+copy three things from its row:
+
+48
+00:02:45,240 --> 00:02:48,394
+the number, the seconds and the cut.
+
+49
+00:02:50,919 --> 00:02:52,367
+Twelve to a page.
+
+50
+00:02:52,412 --> 00:02:54,230
+Ours fills four.
+
+51
+00:02:55,040 --> 00:02:58,516
+Now you can see the whole
+film at once: the alley,
+
+52
+00:02:58,570 --> 00:03:03,346
+the chase, the car park,
+the corner and the ferry.
+
+53
+00:03:05,821 --> 00:03:09,747
+Then read it as a film:
+each frame against the one before it.
+
+54
+00:03:09,787 --> 00:03:11,809
+Ask four things of every pair.
+
+55
+00:03:11,857 --> 00:03:13,830
+Same people, same car?
+
+56
+00:03:13,882 --> 00:03:14,957
+Same place?
+
+57
+00:03:15,008 --> 00:03:17,920
+Is everything moving the same
+way across the screen?
+
+58
+00:03:17,967 --> 00:03:19,878
+And will the cut work?
+
+59
+00:03:19,999 --> 00:03:22,268
+Ours held the people: the same Rosa,
+
+60
+00:03:22,310 --> 00:03:26,038
+the same Vic and the same car,
+all the way through.
+
+61
+00:03:26,176 --> 00:03:29,011
+What broke was direction, and place.
+
+62
+00:03:29,059 --> 00:03:31,392
+Row eight's car faces left.
+
+63
+00:03:31,733 --> 00:03:35,096
+Row thirty-six's flies off
+the ferry, not onto it.
+
+64
+00:03:35,390 --> 00:03:38,073
+And from row forty-one, the ferry's gone.
+
+65
+00:03:38,113 --> 00:03:40,718
+Through the windows,
+there's a city street.
+
+66
+00:03:40,839 --> 00:03:42,389
+One frame won't show you that.
+
+67
+00:03:42,430 --> 00:03:44,126
+Only the pair does.
+
+68
+00:03:46,641 --> 00:03:48,767
+Your chat can read the board too.
+
+69
+00:03:48,807 --> 00:03:52,819
+We attached the four pages, pasted
+the table under our message, and typed:
+
+70
+00:03:52,859 --> 00:03:57,200
+read the board as a sequence,
+each frame against the one before it.
+
+71
+00:03:57,240 --> 00:04:01,072
+List every frame that breaks it,
+with the row number and one line.
+
+72
+00:04:01,112 --> 00:04:03,131
+Don't suggest fixes yet.
+
+73
+00:04:03,646 --> 00:04:05,214
+Here's what came back.
+
+74
+00:04:07,016 --> 00:04:08,236
+Eighteen rows.
+
+75
+00:04:08,278 --> 00:04:10,223
+Ten were on our list.
+
+76
+00:04:10,266 --> 00:04:12,146
+Three we'd missed, and it was right.
+
+77
+00:04:12,186 --> 00:04:15,849
+Row twenty's jump cut flips Vic
+to the other side of the screen.
+
+78
+00:04:16,373 --> 00:04:19,538
+Row twenty-eight's motorbikes
+face away from the gap.
+
+79
+00:04:20,358 --> 00:04:21,689
+And in row thirty-eight,
+
+80
+00:04:21,731 --> 00:04:24,979
+the police lights are ahead
+of the car, not behind it.
+
+81
+00:04:25,303 --> 00:04:29,292
+But in rows seven and thirty-seven,
+it says the car faces left.
+
+82
+00:04:29,334 --> 00:04:30,524
+It faces right.
+
+83
+00:04:30,570 --> 00:04:32,597
+And it missed the car park.
+
+84
+00:04:32,732 --> 00:04:36,150
+So check its list against
+yours, one row at a time.
+
+85
+00:04:38,260 --> 00:04:40,870
+Then mark every frame that fails,
+
+86
+00:04:40,910 --> 00:04:44,517
+on the board, with one line on why.
+
+87
+00:04:44,561 --> 00:04:48,362
+Ours: sixteen frames, in nine places.
+
+88
+00:04:48,405 --> 00:04:50,760
+Five turn the car or the bikes round.
+
+89
+00:04:50,800 --> 00:04:54,373
+Two lose the place:
+the car park, and the ferry.
+
+90
+00:04:54,414 --> 00:04:55,840
+One cut flips Vic.
+
+91
+00:04:55,880 --> 00:04:58,717
+And one puts the dock in front of the car.
+
+92
+00:04:58,852 --> 00:05:00,430
+Most share one cause:
+
+93
+00:05:00,472 --> 00:05:03,493
+the picture needed something
+its first frame didn't say.
+
+94
+00:05:03,533 --> 00:05:06,319
+Which way things travel is
+only in the action column,
+
+95
+00:05:06,359 --> 00:05:08,911
+and a picture model never reads it.
+
+96
+00:05:09,007 --> 00:05:10,834
+These are your difficult shots.
+
+97
+00:05:10,879 --> 00:05:13,447
+We'll fix them in lesson 5.4.
+
+98
+00:05:13,489 --> 00:05:17,921
+Next, we plan a scene before we
+draw it, so fewer frames fail.
+
+99
+00:05:20,023 --> 00:05:23,890
+Every prompt in this lesson is
+in your resources, as a template.
+
+100
+00:05:24,280 --> 00:05:29,310
+Copy it, fill in the blanks for your film,
+and check it against ours.
+
+101
+00:05:32,240 --> 00:05:33,326
+Your turn.
+
+102
+00:05:33,366 --> 00:05:37,157
+Make a sheet for every person
+and thing that comes back.
+
+103
+00:05:37,272 --> 00:05:41,164
+Draw every row's first frame,
+with its sheets attached.
+
+104
+00:05:41,283 --> 00:05:45,478
+Lay the frames out in order,
+with each row's number, seconds and cut.
+
+105
+00:05:45,571 --> 00:05:50,029
+Read the board pair by pair,
+ask your chat to read it too,
+
+106
+00:05:50,071 --> 00:05:52,230
+and mark the frames that fail.
+
+107
+00:05:52,640 --> 00:05:54,846
+You're done when every row has a frame,
+
+108
+00:05:54,891 --> 00:05:58,474
+the board is in order,
+and the failures are marked.
+
+109
+00:05:58,826 --> 00:06:01,330
+Next: storyboard craft.

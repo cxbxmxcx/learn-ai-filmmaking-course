@@ -1,0 +1,93 @@
+LESSON 7.9 · CUTTING THE EXAMPLE FILM
+Learn AI Filmmaking · Module 7 (Editing)
+
+This file is a copy of the steps, the checklist and the messages from the video, so you can work from it. The teaching is in the video.
+
+THE REFINEMENT LOOP (the book, chapter 6, "Refining the scene")
+1. Ask whose scene it is: whose film, whose change.
+2. Find the lean-forward moments: the moments the audience leans in for.
+3. Qualify each cut: does it work, with the film playing around it?
+4. Refine: the cut, the shot, or the script.
+5. Get feedback: watch someone watch it, and see where they lean in.
+6. Iterate, and know when to stop.
+7. Remember the rule of threes: change one shot, and you change the shots on either side.
+Go round the loop on the whole film, not one scene at a time: the assembly, then the rough cut, then the fine cut. Substance first, then form.
+
+THE STEPS
+1. Give a chat your rows, the take each row uses, and every fix you've already decided (template 1). Ask it for whose film it is, its lean-forward moments, and a cut list with a positive reason for every cut. If fixes collide once they sit in one film, list the collisions and ask for an answer to each.
+2. Check its plan against your footage. It can't see your frames. Steer it where it's wrong, in a few lines.
+3. Turn the plan into one exact note to the assistant in Resolve (template 2): every piece, its source frames and timeline frames, the sound and the score.
+4. Check the render yourself, piece by piece. Then watch the whole film, and ask every cut the questions on the checklist.
+5. Write the next note: one change per line, each naming the piece, the frames, and why (template 2, "changes first").
+6. Show it to someone (template 3 if you use a chat as a test audience; a person is better). Sort what they say three ways (below).
+7. Go round again. Stop when the notes left aren't cutting notes.
+
+YOU'RE DONE WHEN
+Your film plays start to finish, and you can say why every cut is there.
+
+THE CHECKLIST
+Murch's Rule of Six, ranked (Walter Murch, In the Blink of an Eye). What a cut must do, and how much each counts:
+  Emotion 51 % · Story 23 % · Rhythm 10 % · Eye-trace 7 % · The flat picture (2D plane) 5 % · The space of the scene (3D) 4 %
+  When two pull against each other, the higher one wins.
+Dmytryk's seven rules, as questions to ask of every cut (Edward Dmytryk, On Film Editing, 1984):
+  1. Is there a reason? Never make a cut without a positive reason.
+  2. Not sure of the frame? Cut long rather than short.
+  3. Can it cut in movement?
+  4. Is the next shot fresh, not stale?
+  5. Does the scene start and end in motion?
+  6. Does it keep the feeling, not just the match? (Proper values, not proper matches.)
+  7. Substance before form?
+The ten cuts to choose from (lesson 4.3): straight cut, L-cut, J-cut, cutaway, match cut, jump cut, smash cut, dissolve, fade, wipe.
+
+SORTING FEEDBACK
+- Cut now: a note the edit can fix today. Make the change.
+- Keep, with a reason: a note about something you chose on purpose. Say why (emotion first), and keep it.
+- Not an edit note: a note only sound, colour, a new line or a new shot can fix. Log it for that stage (Module 8 is sound; Module 10 is colour).
+
+1 · THE PLAN · TEMPLATE (to a fresh chat; attach your sources file)
+    I'm cutting my short film, [TITLE], for the first time as a whole film, and I'd like your help to plan the rough cut. I make the choices; you draft.
+    Logline: [LOGLINE]
+    Attached, [SOURCES FILE]: all [N] rows, the take each one uses, and every fix I've already decided on single scenes. [At the end are the conflicts that only showed up once the scenes had to sit in one film.]
+    Please:
+    1. Tell me whose film it is, and its lean-forward moments (the moments we lean in for), by row.
+    2. Give me the cut list, piece by piece in order: row, take, frames, and the cut into it. Use only these: straight cut, L-cut, J-cut, cutaway, match cut, jump cut, smash cut, dissolve, fade, wipe. Give every cut a positive reason in a few words. "Just a cut" is a reason only if nothing else would serve better.
+    3. For each conflict, recommend one answer and say why. If one is really mine to decide, say so, and don't guess.
+    Rules for the choices: emotion first, then story, then rhythm (Murch). Never make a cut without a positive reason, and when unsure of the exact frame, cut long rather than short (Dmytryk). Don't invent footage: if a row has no usable picture, say so.
+
+2 · THE NOTE TO THE ASSISTANT · TEMPLATE
+(Paste it under your standing instruction from lesson 4.2. Fill in the brackets.)
+  The first note:
+    I'm cutting my short film, [TITLE], as a whole film for the first time, in DaVinci Resolve. Please make a new project called "[PROJECT]" ([WIDTH]x[HEIGHT], [FPS] fps), set so that clips of a different size fill the frame (scale full frame with crop), and import these into its Media Pool. I'll call them by the short names:
+    - [SHORT NAME]: [FULL PATH]
+    Build one timeline, "[TIMELINE] v1", starting at 0. Frame numbers count from 0, and an end frame is the first frame not used. Pictures on V1, each clip's own sound on A1 under its picture. These have no sound: [SHORT NAMES].
+    1. Row [N]: [SHORT NAME] frames [A] to [B], at timeline frames [C] to [D][, flipped / zoom / fade].
+    ...
+    Sound: A2: [extra sound pieces, with frames and why]. A3: [your bed], at [dB]. A4: [your score], frames [A] to [B] at timeline frames [C] to [D], at [dB].
+    The timeline is [N] frames long. Then render it as an H.264 MP4 file, [WIDTH]x[HEIGHT], [FPS] fps, with sound, into [FOLDER], named [NAME].
+    Tell me every clip on every track with its source and timeline frames, the flips, zooms and volumes as Resolve reads them back, anything you couldn't do, and the render's length.
+  Every note after it, changes first:
+    Watching [version] whole, [N] things are wrong, so please make a copy of the timeline called "[TIMELINE] v[N]" in the same project, change these things, and leave everything else as it is.
+    1. [What's wrong, in one line, and why it matters.] [The change: the piece, its source frames, its timeline frames.] [What moves because of it.]
+    2. ...
+    For exactness, here is the whole of v[N]: [the full list, as in the first note].
+    Render it like v1, named [NAME]. Tell me what you changed, every clip on every track as Resolve reads it back, anything you couldn't do, and the render's length.
+
+3 · THE SCREENING · TEMPLATE (to a fresh chat, as a test audience)
+    I've just cut a short film, [TITLE], [LENGTH] seconds, and I'd like you to be my test audience before I go further. Please watch it as a first-time viewer would, not as an editor.
+    The film is [PATH]. You can't hear it, so: pull frames from it with ffmpeg, four a second, into [FOLDER], and look at them in order. It has [N] spoken lines, given here as captions: [at about T s, WHO says "LINE"]. There's [what's under the rest].
+    Then tell me, briefly:
+    1. The story, as you understood it.
+    2. Where you leaned in, and where you drifted or got lost (times, please).
+    3. Anything you didn't understand.
+    4. The one change you'd ask me for.
+  A chat reads stills, not the film with its sound. Show a person too.
+
+OURS ON BURNOUT
+All under videos/m07-09-cutting-the-example-film/:
+- assets/film-sources.md: the 46 rows, their takes, every earlier fix, and the twelve conflicts.
+- assets/chat/sent-1.txt and reply-1.txt: the plan chat, word for word. assets/chat/steer-1.md: our three corrections.
+- assets/chat/sent-resolve-0.txt: the standing instruction. sent-resolve-1.txt, -2.txt and -4.txt: our three notes. reply-resolve-1.txt to -4.txt: its replies. sent-resolve-3.txt: our answer to its warning about the score.
+- assets/checklist-v1.md: the checklist run on rough cut v1, with the measurements.
+- assets/chat/sent-feedback-1.txt and reply-feedback-1.txt: the screening. assets/feedback-v2.md: how we sorted it.
+- assets/cutplan-v1.json, cutplan-v2.json, cutplan.json (v3): every piece, as built.
+- renders/burnout-rough-cut-v1.mp4, -v2.mp4, -v3.mp4: the three rough cuts, as the assistant rendered them.

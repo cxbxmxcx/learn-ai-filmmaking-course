@@ -1,0 +1,46 @@
+BURNOUT: THE CHANGE AND THE GUN (a fresh chat, Claude Sonnet, 18 Nov 2026)
+
+SENT, WORD FOR WORD
+
+This is a scene from my short film, Burnout, a car chase at night in the rain. I'm about to edit it.
+
+INT. CAR - NIGHT
+
+Rosa's eyes flick to the mirror, police lights flashing in it.
+
+Rain blows in through Vic's half-open window.
+
+Vic draws a gun and aims it at Rosa.
+
+                    VIC
+          Pull over. I'm taking the car.
+
+Rosa glances at the gun, then looks back at the road.
+
+                    ROSA
+          You can have it when it stops.
+
+Rosa clamps Vic's gun hand against the dashboard with her right hand.
+
+Rosa steers with her left hand alone.
+
+Vic wrenches against her grip, teeth gritted.
+
+The gun flies out of Vic's window.
+
+Vic stares at his empty hand.
+
+It's Rosa's scene. How does Rosa change during it, and where exactly does that change happen: which line or action? Answer in two or three sentences.
+
+Then the gun. I can show Vic drawing it at the very start, in the middle as written, or hold it back until Rosa's eyes drop to it. In a sentence or two each, what does each choice do to the audience? Which would you pick, and why?
+
+ITS REPLY, WORD FOR WORD
+
+**Rosa's change.** She starts the scene reacting: she checks the mirror, glances at the gun and looks away, and answers Vic with terms ("You can have it when it stops"). She ends it acting. The turn is the action line "Rosa clamps Vic's gun hand against the dashboard with her right hand." It is the first time she does something to Vic instead of managing him, and "Rosa steers with her left hand alone" proves she can handle both threats at once. The line "You can have it when it stops" sets that up but doesn't make the change.
+
+**The gun, three ways.**
+- **At the very start:** The audience knows the stakes from the first frame, so the scene runs on dread instead of surprise. Rosa's mirror glance and her calm reaction to the gun both read as composure under known danger. You lose the shock, but you gain tension for the whole scene.
+- **In the middle, as written:** The audience is surprised at the same moment Rosa is, and the scene turns from the police behind her to the threat beside her. It is clear and it works, but it is the default option. The reveal is Vic's action, so the beat belongs to him instead of Rosa.
+- **Held back until Rosa's eyes drop to it:** The audience first hears Vic's threat as a voice and a tone. Then they see the gun through Rosa's eyes, so the reveal and her reaction arrive in the same shot. We learn the stakes and her character at once.
+
+**My pick is the third.** It is Rosa's scene, and this choice makes the gun a piece of her story instead of Vic's. Her glance becomes the moment she weighs the threat, which sets up the clamp as a decision. One caution: don't hold the gun back so long that the clamp feels unmotivated. A short beat is enough, so cut from her eyes to the gun and let the clamp follow quickly.

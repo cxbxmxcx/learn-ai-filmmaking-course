@@ -1,0 +1,19 @@
+OUR FIX COLUMN
+Learn AI Filmmaking, lesson 5.4. Burnout's marked frames (lesson 5.2) and Point Last Seen's (lesson 5.3), with the fix each got.
+
+ROW      WHAT FAILED                                FIX                                     RESULT
+8        car faces left                             alter: facing right, written in         reads
+20>21    jump cut, Vic swaps sides                  composite: 21's hand onto 20, blended   reads
+25-27    car park doesn't keep its shape            grey-box: Blender, one repaint prompt   reads
+28       bikes face left                            alter: facing right                     faces right; the top level still has a roof: grey-box, with 25-27
+32, 33   car parked facing left                     alter: facing right                     reads
+36       car flies left, off the ferry              alter: facing right, deck lighting      reads
+38       police lights ahead of the car             alter: camera inside, looking back      reads
+39       car faces left on the deck                 alter: facing right                     reads
+41-45    the ferry is gone from the windows         alter: ferry named, deck lighting       reads
+
+POINT LAST SEEN
+5        too much of the creature                   alter by edit: keep only the fingers    reads
+6        too much of the creature                   alter by edit: keep only the head       the head hangs in the air: still marked
+
+15 of Burnout's 16 marked frames read. The cheapest fix comes first: alter, then composite, then grey-box; stage for bodies.

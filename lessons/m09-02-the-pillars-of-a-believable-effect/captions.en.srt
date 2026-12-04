@@ -1,0 +1,537 @@
+1
+00:00:00,700 --> 00:00:05,525
+[9.1'S TAKE C PLAYS · SILENT]
+
+2
+00:00:06,400 --> 00:00:09,260
+Seventh in Line is this
+lesson's example film.
+
+3
+00:00:09,300 --> 00:00:12,440
+Last lesson, we framed
+the chandelier's fall in the scene,
+
+4
+00:00:12,480 --> 00:00:14,080
+and the scene came out right.
+
+5
+00:00:14,120 --> 00:00:16,220
+But at frame 33 it's on the table,
+
+6
+00:00:16,260 --> 00:00:19,620
+and seven frames later it's
+back up at their heads.
+
+7
+00:00:19,660 --> 00:00:21,520
+Iron doesn't bounce.
+
+8
+00:00:21,560 --> 00:00:22,960
+So what was missing?
+
+9
+00:00:23,000 --> 00:00:26,360
+This lesson: the ten pillars
+of a believable effect.
+
+10
+00:00:26,400 --> 00:00:28,280
+What each one is, why they work,
+
+11
+00:00:28,320 --> 00:00:30,780
+a film that uses them,
+the book's own example,
+
+12
+00:00:30,820 --> 00:00:33,740
+the mistake that undoes them,
+and our chandelier again.
+
+13
+00:00:33,780 --> 00:00:35,190
+Then yours.
+
+14
+00:00:38,900 --> 00:00:41,380
+The book calls them the ten pillars:
+
+15
+00:00:41,420 --> 00:00:44,380
+ten things the world does
+around a real effect.
+
+16
+00:00:44,420 --> 00:00:46,550
+They come in five pairs.
+
+17
+00:00:48,680 --> 00:00:51,400
+One: cause, effect, aftermath.
+
+18
+00:00:51,440 --> 00:00:54,980
+Something sets it off, it peaks,
+and something is left behind.
+
+19
+00:00:55,020 --> 00:00:59,360
+An effect that comes from nowhere
+and leaves no trace reads as fake.
+
+20
+00:00:59,400 --> 00:01:00,680
+Two: light.
+
+21
+00:01:00,720 --> 00:01:02,280
+An effect is a light source.
+
+22
+00:01:02,320 --> 00:01:03,960
+Fire lights the walls warm.
+
+23
+00:01:04,000 --> 00:01:06,930
+Lightning lights everything cold and blue.
+
+24
+00:01:09,080 --> 00:01:11,120
+Three: shadows and depth.
+
+25
+00:01:11,160 --> 00:01:15,460
+Smoke has volume, and debris passes
+in front of things and behind them.
+
+26
+00:01:15,500 --> 00:01:16,800
+Four: scale.
+
+27
+00:01:16,840 --> 00:01:18,460
+You judge size by comparison,
+
+28
+00:01:18,500 --> 00:01:22,250
+so a big effect needs a person
+or a doorway beside it.
+
+29
+00:01:24,420 --> 00:01:25,940
+Five: physics.
+
+30
+00:01:25,980 --> 00:01:29,280
+Things fall with gravity,
+and heavy things don't float.
+
+31
+00:01:29,320 --> 00:01:32,340
+Six: particles, at every size at once,
+
+32
+00:01:32,380 --> 00:01:35,830
+from dust to chunks, each on its own path.
+
+33
+00:01:38,000 --> 00:01:39,420
+Seven: atmosphere.
+
+34
+00:01:39,460 --> 00:01:42,960
+Smoke and dust make the air
+visible, and catch the light.
+
+35
+00:01:43,000 --> 00:01:44,220
+Eight: the camera.
+
+36
+00:01:44,260 --> 00:01:45,940
+A real camera reacts.
+
+37
+00:01:45,980 --> 00:01:50,270
+It shakes with the blast,
+and its lens flares and blurs.
+
+38
+00:01:52,420 --> 00:01:54,400
+Nine: surfaces.
+
+39
+00:01:54,440 --> 00:01:59,600
+An effect marks what it touches:
+scorch, water, cracks, dust.
+
+40
+00:01:59,640 --> 00:02:01,600
+Ten: sound, in sync.
+
+41
+00:02:01,640 --> 00:02:06,770
+A sharp crack, a body, and a tail
+that dies away, timed to the picture.
+
+42
+00:02:09,700 --> 00:02:11,179
+Why do they work?
+
+43
+00:02:11,219 --> 00:02:13,240
+Your eye doesn't check them one by one.
+
+44
+00:02:13,280 --> 00:02:15,300
+It notices the one that's missing.
+
+45
+00:02:15,340 --> 00:02:17,500
+And the first pillar carries the most.
+
+46
+00:02:17,540 --> 00:02:22,930
+A cause before, and an aftermath after,
+turn a moment into an event.
+
+47
+00:02:24,860 --> 00:02:26,800
+A film that uses the first one.
+
+48
+00:02:26,840 --> 00:02:29,700
+Jurassic Park, again over our own sketch.
+
+49
+00:02:29,740 --> 00:02:34,040
+Before the T-rex appears,
+a cup of water ripples, ring by ring.
+
+50
+00:02:34,080 --> 00:02:37,300
+The cause arrives before
+the creature does, through a surface.
+
+51
+00:02:37,340 --> 00:02:38,860
+It was Spielberg's idea.
+
+52
+00:02:38,900 --> 00:02:41,320
+The effects supervisor, Michael Lantieri,
+
+53
+00:02:41,360 --> 00:02:45,070
+made the ripples with a guitar
+string, plucked out of sight.
+
+54
+00:02:47,020 --> 00:02:51,420
+The book builds the pillars up on
+one shot: lightning strikes a ship.
+
+55
+00:02:51,460 --> 00:02:55,630
+Here's its first prompt, two sentences,
+and its take, with sound.
+
+56
+00:02:55,832 --> 00:02:58,152
+[CREW, IN THE BOOK'S TAKE]
+Hold tight, the mast is struck.
+
+57
+00:02:58,192 --> 00:02:59,872
+We're losing her!
+
+58
+00:03:04,800 --> 00:03:08,780
+And here's the last prompt
+in the book's build, with all ten.
+
+59
+00:03:08,820 --> 00:03:10,010
+Watch.
+
+60
+00:03:15,333 --> 00:03:20,193
+[CREW, IN THE BOOK'S TAKE]
+The mast is down. Cut the lines quickly.
+
+61
+00:03:20,233 --> 00:03:22,673
+Fire on the deck. Get water.
+
+62
+00:03:24,340 --> 00:03:27,840
+The strike comes,
+and the mast falls onto a wet deck.
+
+63
+00:03:27,880 --> 00:03:31,740
+Splinters lie on the planks,
+and the fire and smoke stay.
+
+64
+00:03:31,780 --> 00:03:36,760
+The book adds a warning: as detail
+piles up, parts of a take can get worse.
+
+65
+00:03:36,800 --> 00:03:38,020
+Look at the deck.
+
+66
+00:03:38,060 --> 00:03:41,460
+The prompt wanted footprints
+from fleeing crew at the end.
+
+67
+00:03:41,500 --> 00:03:44,250
+They're there from the first
+frame, before the strike.
+
+68
+00:03:46,200 --> 00:03:47,780
+That's the common mistake:
+
+69
+00:03:47,820 --> 00:03:51,780
+treating the ten as a checklist
+to cram into every prompt.
+
+70
+00:03:51,820 --> 00:03:54,060
+The book calls them a toolkit.
+
+71
+00:03:54,100 --> 00:03:56,220
+Choose the pillars your effect needs.
+
+72
+00:03:56,260 --> 00:03:59,700
+Write them as a timeline: the cause,
+the effect, the aftermath.
+
+73
+00:03:59,740 --> 00:04:02,020
+And check every word against your picture.
+
+74
+00:04:02,060 --> 00:04:05,080
+When a prompt says one thing
+and the frame shows another,
+
+75
+00:04:05,120 --> 00:04:07,110
+the model has to choose.
+
+76
+00:04:09,020 --> 00:04:12,660
+Here's ours, from the same
+first frame as last lesson.
+
+77
+00:04:12,700 --> 00:04:16,060
+First, two pillars,
+aimed at take C's failure:
+
+78
+00:04:16,100 --> 00:04:19,180
+the cause first,
+and the physics of the fall.
+
+79
+00:04:19,220 --> 00:04:22,320
+Zero to one second,
+one to two, two to five.
+
+80
+00:04:22,360 --> 00:04:23,570
+Watch.
+
+81
+00:04:25,017 --> 00:04:29,858
+[TAKE D PLAYS · SILENT]
+
+82
+00:04:30,960 --> 00:04:32,780
+The dust comes first.
+
+83
+00:04:32,820 --> 00:04:36,380
+It lands, and this time it lifts
+only a little before it settles,
+
+84
+00:04:36,420 --> 00:04:38,760
+where take C went back up to their heads.
+
+85
+00:04:38,800 --> 00:04:39,940
+Then it stays.
+
+86
+00:04:39,980 --> 00:04:41,680
+Better, but still a bounce.
+
+87
+00:04:41,720 --> 00:04:43,890
+And Wren ends up behind it.
+
+88
+00:04:45,860 --> 00:04:48,020
+Then all ten, with sound on.
+
+89
+00:04:48,060 --> 00:04:50,340
+Each pillar has its words in the prompt.
+
+90
+00:04:50,380 --> 00:04:51,550
+Watch.
+
+91
+00:04:57,017 --> 00:05:01,858
+[TAKE E PLAYS · WITH ITS OWN SOUND]
+
+92
+00:05:02,960 --> 00:05:05,200
+It lifts higher than take D.
+
+93
+00:05:05,240 --> 00:05:10,460
+Then, at frame 36, the red cloth
+turns white, and the feast is gone.
+
+94
+00:05:10,500 --> 00:05:11,660
+That's our mistake.
+
+95
+00:05:11,700 --> 00:05:13,740
+Our prompt said the white cloth.
+
+96
+00:05:13,780 --> 00:05:17,610
+The hall's cloth is red,
+and the model followed the word.
+
+97
+00:05:19,560 --> 00:05:22,920
+So we changed one word: white to red.
+
+98
+00:05:22,960 --> 00:05:24,500
+Everything else stayed the same.
+
+99
+00:05:24,540 --> 00:05:25,850
+Listen, too.
+
+100
+00:05:27,267 --> 00:05:32,108
+[TAKE E2 PLAYS · WITH ITS OWN SOUND]
+
+101
+00:05:33,220 --> 00:05:35,100
+The cloth stays red.
+
+102
+00:05:35,140 --> 00:05:38,940
+It still lifts a little,
+about as much as D, then stays down.
+
+103
+00:05:38,980 --> 00:05:40,960
+That's not the word we changed.
+
+104
+00:05:41,000 --> 00:05:43,880
+The physics words are
+the same in E and E2,
+
+105
+00:05:43,920 --> 00:05:46,320
+and one take each proves nothing.
+
+106
+00:05:46,360 --> 00:05:48,320
+The crash lands as it hits.
+
+107
+00:05:48,360 --> 00:05:51,740
+And Wren sits in the middle
+of it all, chin on her hand.
+
+108
+00:05:51,780 --> 00:05:55,860
+All ten was our choice:
+a big effect, and a full hall.
+
+109
+00:05:55,900 --> 00:05:58,160
+A candle going out
+would need two or three.
+
+110
+00:05:58,200 --> 00:06:00,520
+So choose the pillars, write one timeline,
+
+111
+00:06:00,560 --> 00:06:02,620
+and check every word against the picture.
+
+112
+00:06:02,660 --> 00:06:04,580
+When a prompt can't hold the physics,
+
+113
+00:06:04,620 --> 00:06:07,100
+you can build the effect
+from layers instead.
+
+114
+00:06:07,140 --> 00:06:08,550
+That's next.
+
+115
+00:06:10,700 --> 00:06:14,590
+Every prompt in this lesson is
+in your resources, as a template.
+
+116
+00:06:14,840 --> 00:06:19,770
+Copy it, fill in the blanks for your film,
+and check it against ours.
+
+117
+00:06:21,700 --> 00:06:22,760
+Now yours.
+
+118
+00:06:22,800 --> 00:06:24,940
+Take the effect you framed last lesson.
+
+119
+00:06:24,980 --> 00:06:28,500
+Choose the pillars it needs most,
+and write them as a timeline:
+
+120
+00:06:28,540 --> 00:06:30,780
+the cause, the effect, the aftermath.
+
+121
+00:06:30,820 --> 00:06:33,620
+Then read every word
+against your first frame.
+
+122
+00:06:33,660 --> 00:06:36,330
+Next: prompt it, or composite it?

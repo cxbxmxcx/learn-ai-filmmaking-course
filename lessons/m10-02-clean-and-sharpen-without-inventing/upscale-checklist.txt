@@ -1,0 +1,33 @@
+CLEAN AND UPSCALE: THE 1:1 CHECKLIST
+Learn AI Filmmaking, lesson 10.2: Clean and sharpen without inventing
+
+In order: fix what changes frame to frame, then upscale, then sharpen gently (if at all). Grade after (10.3).
+
+DEFLICKER
+- Measure one patch of plain background in every shot, frame to frame. Flicker is a fast up and down, every frame or two.
+- A slow change is drift: often a push-in or a light in the story. Leave it, or fix it in the grade.
+- A shape that changes is morphing. No deflicker fixes it.
+- Deflicker only the shots that flicker. Start gentle.
+
+UPSCALE (Super Scale needs Resolve Studio; in the free version keep the standard resize)
+- Render the same cut with the upscale off, and at two settings.
+- Look at 1:1, never fit-to-screen: faces, edges against the sky, fine lines (rope, rigging, hair), cloth.
+- Look for: texture that isn't in the take (hatching, grain, brush strokes); outlines drawn twice; a bright rim along dark edges;
+  lines continued where the take fades them out.
+- Shrink the upscale back to the take's size and compare it with the take. If it differs more than the plain stretch does, it has
+  changed what was there.
+- An upscale can't fix morphing or any other generation fault. A blob stays a blob, only sharper.
+
+Ours, No Quarter (every 6th frame of every shot, shrunk back to 720p against the take; biggest changes, 99th percentile, in levels):
+        S1    S2    S3    S4    S5    S6
+plain   3.9   4.0   8.3   9.1   3.6   6.4
+0.5     4.3   4.3  12.9  10.7   3.6   7.2
+1.0    10.3   8.3  26.9  22.4   6.8  16.6
+Kept: sharpness 0.5, noise reduction 0, on five shots; S3 keeps the plain stretch (0.5 darkened its faint rigging); no sharpening after.
+
+YOUR FILM: STEPS
+[ ] Measure flicker on every shot; deflicker only what flickers.
+[ ] Render the cut three ways: upscale off, gentle, strong.
+[ ] Check each at 1:1 against the take, with the assistant's report beside you.
+[ ] Shrink the upscale back and compare it with the take.
+[ ] Keep the setting that adds detail without changing what's there.

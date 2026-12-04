@@ -1,0 +1,49 @@
+WHOSE SCENE IS IT?
+Learn AI Filmmaking, lesson 7.2. Example film: Burnout. (A copy of what the video teaches.)
+
+THE IDEA
+- "Whose scene is it?" is the editor's first question (Norman Hollyn, who taught editing at USC). Every scene is told through one
+  character's experience: the one who wants something, and changes. His three parts: whose scene is it? how do they change? where,
+  exactly, does the change happen? (This lesson is the first; 7.3 is the other two.)
+- Why it works: we feel what the face we're watching feels. The editor chooses whose face, and when, and so whose side we're on.
+  "The person who gets the first close-up gets the audience's attention" (Hollyn).
+- An example: Avengers: Endgame's final battle stays with Captain America: his face, what he sees, what he hears.
+- The common mistake: cutting to whoever is talking. Often the best shot during a line is the one listening.
+
+WHAT YOU NEED
+- A scene from your film with at least one line of dialogue, shot (ours: 6.8's retake, E2-S1, which the model cut into four shots).
+- DaVinci Resolve with its MCP connected, and the assistant set up as in lesson 4.2.
+
+1. ASK WHOSE SCENE IT IS
+- A fresh chat, template 1. Paste the scene from your script, word for word. Ask whose scene it is, and whose face we should be
+  watching on each line.
+- Ours said Rosa's: Vic makes demands, but she makes the decisions. For his line, start on Vic and move to Rosa before he finishes;
+  for hers, hold on her.
+
+2. FIND THE LINE ON THE WRONG FACE
+- Watch your cut, and note where each line lands. Ours, as the model cut it, held Vic's whole line on Vic: "car" (2.42-2.72 s) was on
+  his face, and Rosa's eyes dropped to the gun only after he had finished.
+
+3. KEEP THE SOUND, CHANGE THE PICTURE
+- No new take. Ask the assistant in Resolve for a second timeline (template 2): cut away in the breath after the speaker's first words
+  and run the rest of the line on A2, under the listener's shot. That's an L-cut (lesson 4.3). In 4.3 the next shot slid in earlier;
+  here there was nothing of Rosa before her shot to slide in, so the speaker's picture comes out and the cut gets shorter.
+- Ours cut away after "Pull over" (1.375 s) and ran the rest on A2 under Rosa's eyes. The new cut is 7.6 s against 9.0 s.
+
+4. CHECK ITS NUMBERS
+- Ask it where a word lands in each cut. If it says it didn't listen, check with a transcript of the render. Ours placed "car" by the
+  line's structure; the transcript put "car" at 2.42-2.72 s, inside Rosa's shot (1.375-2.958 s). It was right.
+
+5. WATCH BOTH
+- Keep the one that's about the right person. For every line, ask whose face we should be watching: often the one listening, not
+  the one speaking.
+
+IF RESOLVE STOPS RESPONDING
+- Ours hung on the first try, while making the project. Close Resolve yourself (save your other work first if you can), reopen it,
+  check whether the new project was half made, then send the same note again.
+
+YOU'RE DONE WHEN
+- You've compared the two cuts, and kept one.
+
+NEXT
+- 7.3: the lean-forward moment.

@@ -1,0 +1,84 @@
+PROMPT TEMPLATES
+Learn AI Filmmaking, lesson 5.3: Storyboard craft
+
+The two prompts this lesson shows, ready to copy. Replace each {blank in curly brackets} with your own film's details and leave the rest word for word. Under each is ours, for Point Last Seen, so you can see it filled in.
+
+The rules and the book's ten transitions are in board-craft-sheet.txt, beside this file. Our planning chat, in and out, is in session-plan.txt.
+
+
+1. PLAN A SCENE BEFORE YOU DRAW IT
+   Send it in a fresh chat. What comes back: an overhead plan and a panel list, each panel with its cut and its first-frame prompt. If the prompts end in [look line], put your look line there, word for word. Then draw each panel once, with your sheets attached, and check every pair against the three rules.
+
+    I'm storyboarding {which scene} of my {length and genre} film, {its title}, and I want to plan it before I draw a single frame. Here's the scene from my notes, word for word:
+
+    {THE SCENE: its beats, word for word from your notes}
+
+    {What happens just before it, in a sentence or two}
+
+    CAST
+    {NAME: each description, word for word from your notes}
+
+    PLACE
+    {The place, word for word from your notes}
+
+    LOOK LINE
+    {Your look line, word for word}
+
+    Plan it in two parts.
+
+    1. An overhead plan, in words: {where everyone and everything is, and which way they move}, and which side of the action the camera stays on.
+
+    2. A panel list of about ten panels. For each panel:
+    - the shot: its size and angle;
+    - who or what is in it, and which way they face or move on screen;
+    - the cut into the next panel, from this list: CUT, FADE IN, FADE OUT, DISSOLVE, WIPE, MATCH CUT, JUMP CUT, L-CUT, J-CUT, CROSS ZOOM;
+    - a sound note wherever sound crosses a cut;
+    - the panel's first frame as an image prompt: name the place in it, put each cast description in square brackets after the name, and end with my look line, word for word.
+
+    Follow three rules. Keep the camera on one side of the action, so everything keeps its direction across the cuts, and show any turn on screen. Open the place wide, and name it in every panel. Give every cut what it needs: a match cut a shape that carries across, a jump cut the same framing, a J-cut or an L-cut its sound. {Any rule of your own film's, such as: Keep the mimic half-seen.}
+
+   Ours, word for word:
+
+    I'm storyboarding the last scene of my 90-second horror film, Point Last Seen, and I want to plan it before I draw a single frame. Here's the scene from my notes, word for word:
+
+    SCENE (beats 5 to 8)
+    5. The voice calls again, closer. Now it says his name: "Daniel."
+    6. His beam finds a trunk that's too thin and too tall. Long fingers curl around the tree beside it, and a pale head tilts toward him.
+    7. The turn: he runs back to the line and counts the headlamps. Eleven. There were ten.
+    8. The eleventh headlamp turns toward him. Black.
+
+    Before this, the search line has been sweeping through the birches, the voice has called "Help… over here…" from off to the left, Daniel has broken from the line toward it, and the radio has said the hiker is safe at base.
+
+    CAST
+    DANIEL: an East Asian man in his thirties with a short beard, a red rescue jacket with silver reflective bands, a headlamp, and a radio on a shoulder strap.
+    THE SEARCH LINE: ten volunteers in red and orange jackets, each with a headlamp.
+    THE MIMIC: about three metres tall and far too thin, pale grey skin marked like birch bark, long fingers like peeling bark, and a smooth, pale head whose face is never seen clearly. It stands among the birches and passes for one.
+
+    PLACE
+    A dense birch forest at night, in rain and mist, with a helicopter searchlight overhead.
+
+    LOOK LINE
+    Horror film still shot at night on a modern digital cinema camera: real darkness, the only light from headlamps, torches and a distant helicopter searchlight; cold rain and mist catching the beams; white birch trunks glowing in the light against black; deep blacks that keep detail, restrained desaturated colour with a cold blue cast, natural sensor grain. Perceptual realism, nothing glossy or rendered, no HDR, no glow. No text, letters, numbers, logos or watermarks anywhere. 16:9.
+
+    Plan it in two parts.
+
+    1. An overhead plan, in words: where the search line is and which way it moves, where the voice and the mimic are, where Daniel goes, and which side of the action the camera stays on.
+
+    2. A panel list of about ten panels. For each panel:
+    - the shot: its size and angle;
+    - who or what is in it, and which way they face or move on screen;
+    - the cut into the next panel, from this list: CUT, FADE IN, FADE OUT, DISSOLVE, WIPE, MATCH CUT, JUMP CUT, L-CUT, J-CUT, CROSS ZOOM;
+    - a sound note wherever sound crosses a cut;
+    - the panel's first frame as an image prompt: name the place in it, put each cast description in square brackets after the name, and end with my look line, word for word.
+
+    Follow three rules. Keep the camera on one side of the action, so everything keeps its direction across the cuts, and show any turn on screen. Open the place wide, and name it in every panel. Give every cut what it needs: a match cut a shape that carries across, a jump cut the same framing, a J-cut or an L-cut its sound. Keep the mimic half-seen.
+
+
+2. A JUMP-CUT FRAME, MADE FROM THE FRAME BEFORE IT
+   Send the first frame of the pair back to your picture model with this, instead of a new prompt: a jump cut needs the same framing, and a new prompt won't keep it. Then check the two frames side by side. If a number matters (eleven lamps), write it in the board's note: picture models don't count well.
+
+    Keep this picture exactly as it is: the same framing, {everyone and everything in it, in the same places}. Change only one thing: {the one change, where it is in the frame}. Do not move, resize or redraw anything else. No text anywhere.
+
+   Ours, word for word (sent with our panel 9):
+
+    Keep this picture exactly as it is: the same framing, the same man in the red rescue jacket at the left in the same pose, the same search line, the same trees, rain, mist and light. Change only one thing: at the far right end of the search line, add one more headlamp, slightly higher than the others and almost still, so the line has eleven lamps. Do not move, resize or redraw anything else. No text anywhere.

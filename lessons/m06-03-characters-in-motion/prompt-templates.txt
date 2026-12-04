@@ -1,0 +1,67 @@
+PROMPT TEMPLATES
+Learn AI Filmmaking, lesson 6.3: Characters in motion
+
+Every prompt this lesson shows, in the order it shows them, ready to copy. Replace each {blank in curly brackets} with your own film's details and leave the rest word for word. Under each is ours, for Seventh in Line.
+
+
+1. A CHARACTER SHEET (picture model; lesson 3.5 shows this in full)
+
+    Character sheet of one {person}, {name}, for a {genre} film: {the anchors: face, hair, skin, build}. {Costume and props}. Four views side by side on a plain warm grey background, full figure, the same person in each: front, three-quarter left, left profile, and back. Below them, a row of three close-ups: {close-ups}. Even soft studio light, photoreal film costume reference, real skin texture and real fabric, nothing glossy or rendered. No text, labels, letters, numbers or logos anywhere.
+
+   Ours, Wren, word for word (with a crop of her from our pitch still attached):
+
+    Character sheet of one young woman, Princess Wren, for a fantasy film: a woman in her early twenties with very pale freckled skin, a dense mass of long copper-red curls, light hazel eyes, a small straight nose. She wears a plain undyed linen beekeeper's smock with rolled sleeves, and holds a round glass jar of golden honey with a wooden honey spoon; a broad straw beekeeper's hat with a white mesh veil hangs from a cord at her back. Four views side by side on a plain warm grey background, full figure, the same person in each: front, three-quarter left, left profile, and back. Below them, a row of three close-ups: her face from the front, her face in profile, and the honey jar with its spoon. Even soft studio light, photoreal film costume reference, real skin texture and real fabric, nothing glossy or rendered. No text, labels, letters, numbers or logos anywhere.
+
+
+2. A CAST LINE-UP: ONE COLOUR EACH
+
+    Costume line-up sheet of {number} {who} for a {genre} film, standing side by side, full figure, facing the camera, on a plain warm grey background, evenly spaced with a gap between each. Left to right, each dressed head to toe in one colour only: {1. name, look, colour; 2. ...}. Each colour appears on one person only. {Light and style}. No text, labels, letters, numbers or logos anywhere.
+
+   Ours, word for word:
+
+    Costume line-up sheet of six royal heirs for a fantasy film, standing side by side, full figure, facing the camera, on a plain warm grey background, evenly spaced with a gap between each. Left to right, each dressed head to toe in one colour only: 1. Prince Aldous, a dark-haired bearded man in his forties, in crimson velvet; 2. Lady Isolde, a blonde woman with braided hair, in emerald velvet; 3. Prince Gareth, a young man with short brown curls, in sapphire blue velvet; 4. Lady Mirabel, an older red-haired woman, in gold brocade; 5. Prince Osric, a pale thin man with slicked black hair, in black velvet; 6. Lady Fenna, a young dark-haired woman with a fringe, in violet velvet. Each colour appears on one person only. Even soft studio light, photoreal film costume reference, real skin and real fabric, nothing glossy or rendered. No text, labels, letters, numbers or logos anywhere.
+
+
+3. MOTION FROM A FIRST FRAME (holds the scene)
+   Video model: the still as the first frame, and the action.
+
+    {who} {does one thing}. {What stays as it is}. Static locked-off camera. {One line of style}, no text, no logos.
+
+   Ours, take 1 (Seedance 2.5, 5 s, 150 credits), word for word. The garden held; her face drifted as she turned:
+
+    Wren turns from three-quarter view to look straight at the camera, then lifts the honey jar a little and smiles. Her hair, smock and hat stay as they are; the hives and the wall behind stay still. Static locked-off camera. Bees drift in the warm light. Fantasy epic film, photoreal, no text, no logos.
+
+
+4. MOTION FROM A REFERENCE (holds the face)
+   Video model: the sheet as a reference picture, no first frame. Now the words must set the scene.
+
+    In {the place, the light}, {name}, the {person} in the reference, {starts how}, then {does one thing}. {Framing}, static locked-off camera. {One line of style}, no text, no logos.
+
+   Ours, take 2 (Seedance 2.5, 5 s, 150 credits), word for word. Her face held; the garden was the model's own:
+
+    In a walled castle garden beside white wooden beehives at golden late afternoon, Princess Wren, the woman in the reference, stands in three-quarter view facing right holding a honey jar, then turns to look straight at the camera, lifts the jar a little and smiles. Medium close-up, static locked-off camera. Bees drift in the warm light. Fantasy epic film, photoreal, no text, no logos.
+
+
+5. BOTH: A FIRST FRAME AND A REFERENCE
+   Only on a model that takes both (ours: Kling 4; Seedance 2.5 takes one or the other). Name the reference in the prompt.
+
+    {The action, as in 3}. {name} is the {person} in image 2: keep {their} face exactly. {What stays as it is}. Static locked-off camera. {Style}, no text, no logos.
+
+   Ours, take 3 (Kling 4, 5 s, 60 credits), word for word. The garden held; the face didn't: at a neutral front-facing frame it had take 1's brow and nose. The first frame won:
+
+    Wren turns from three-quarter view to look straight at the camera, then lifts the honey jar a little and smiles. She is the woman in image 2: keep her face exactly. Her hair, smock and hat stay as they are; the hives and the wall behind stay still. Static locked-off camera. Bees drift in the warm light. Fantasy epic film, photoreal, no text, no logos.
+
+
+6. A CROWD FROM A FIRST FRAME: A SMALL ACTION
+
+    All {number} {one small shared action}. Each keeps their own seat, face and colour; nobody swaps places. Static locked-off camera. {Style}, no text, no logos.
+
+   Ours, word for word (Seedance 2.5, 5 s, 150 credits). All seven held:
+
+    All seven raise their golden goblets together and drink. Each keeps their own seat, face and colour; nobody swaps places. Static locked-off camera. Candles flicker. Fantasy epic film, photoreal, no text, no logos.
+
+
+7. A NEW ANGLE FROM REFERENCES (carries people, not the set)
+   Ours, word for word (Seedance 2.5, the line-up and Wren's sheet as references, 150 credits). The three held; the room, the honey jar and the frame's edge didn't. Better: make the new angle's first frame as a still first, with the sheets attached, then animate it (3 or 5).
+
+    A closer shot across a candlelit feast table in a stone great hall: three people seated side by side, left to right: the young man with short brown curls in sapphire blue velvet from the first reference, Princess Wren from the second reference in her linen smock with a honey jar, and the older red-haired woman in gold brocade from the first reference. They raise their golden goblets together and drink. Each keeps their own face, hair and colour. Static locked-off camera. Candles flicker. Fantasy epic film, photoreal, no text, no logos.

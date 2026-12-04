@@ -1,0 +1,39 @@
+PROMPT TEMPLATES
+Learn AI Filmmaking, lesson 9.7: Repairing shots without regenerating
+
+Every edit instruction this lesson shows, in order, ready to copy. Replace each {blank in curly brackets} with your own shot's details. Under each is ours, for Seventh in Line's take E. We sent them to Runway's Aleph video editor (edit_video), which shows a keyframe preview before you pay for the video.
+
+
+1. THE EDIT: CHANGE ONE THING, KEEP THE REST
+    {Action verb: replace / remove / change / add} {the thing that's wrong} {with what it should be}, and {any second change}. Keep everything else as it is: {the motion}, {the people}, {the camera}.
+
+   Ours, word for word:
+
+    Replace the white tablecloth with the red one from the start of the shot, and put the feast back on it: the food, goblets and candles stay on the table to the last frame. Keep everything else as it is: the chandelier's fall, the smoke, the heirs and the camera.
+
+   What came back (keyframe preview 1): the cloth red and the feast back, but the chandelier gone.
+
+
+2. NAME WHAT TO KEEP
+    Change only {the part to change}: {the change}. Keep {the thing it changed by mistake} exactly as it is, and keep {the people}, {the atmosphere} and the camera.
+
+   Ours, word for word:
+
+    Change only the tablecloth and the tabletop: make the white tablecloth red, as at the start of the shot, with the feast on it (food, goblets and candles). Keep the iron chandelier hanging on its chains in front of the table exactly as it is, and keep the heirs, the smoke and the camera.
+
+   What came back (preview 2): the chandelier kept, but its candles lit again.
+
+
+3. ONE MORE LINE FOR THE DETAIL IT GOT WRONG
+    {Message 2, word for word}, {with the detail it got wrong, stated as it should be}.
+
+   Ours, word for word:
+
+    Change only the tablecloth and the tabletop: make the white tablecloth red, as at the start of the shot, with the feast on it (food, goblets and candles). Keep the iron chandelier hanging on its chains in front of the table exactly as it is, with its candles still out, and keep the heirs, the smoke and the camera.
+
+   What came back (preview 3): right. Then we submitted the video edit (about 141 credits for 5 s; 200 with the three previews).
+
+
+4. THE STUTTER (no prompt: two steps)
+    1. Frame interpolation to 120 fps (Runway Enhance Frame Rate, 1 credit per 2 seconds).
+    2. Pick 24 frames a second at even steps along the camera's measured path (build/retime.py in the course files).

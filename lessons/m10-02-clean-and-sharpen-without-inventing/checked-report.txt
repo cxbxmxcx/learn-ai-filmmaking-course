@@ -1,0 +1,25 @@
+THE ASSISTANT'S UPSCALE REPORT, CHECKED ON THE FRAMES
+Learn AI Filmmaking, lesson 10.2: Clean and sharpen without inventing
+
+No Quarter, the Module 4 re-cut, rendered in Resolve Studio three ways (Super Scale off; 2x Enhanced at sharpness 0.5; at 1.0; noise
+reduction 0). The assistant's renders and ours are identical (difference 0.0). Each line of its reply (in the lesson, word for word), with
+what we found. HOLDS = it's there. IN PART = partly. NOT SETTLED = we couldn't confirm it. MISSED = it's there and the report doesn't say so.
+
+Super Scale off is a faithful stretch         HOLDS (shrunk back to 720p against the take, S2 f108: mean 1.07 levels, 99th percentile 5)
+Sharpness 0.5 is honest; edges tighten        IN PART (edges tighten: sharpness S2 5.8 to 11.9; but on every shot 0.5 sits a little
+                                              further from the take than the plain stretch, most on S3, where faint rigging comes
+                                              back darker: 99th percentile 8.3 plain, 12.9 at 0.5)
+f258: cross-hatch on cheek and neck at 1.0    HOLDS on the jaw and neck (the cheek is in deep shadow; x3 loupe)
+f258: the lash line doubles at 1.0            HOLDS, and the lips are outlined twice too
+f100: wormy brush strokes on her skin at 1.0  HOLDS (faint at 1:1)
+f100: woven grain on her blouse at 1.0        HOLDS
+f216: rope twist more regular at 1.0          NOT SETTLED (plausible; we can't tell regular from real at this size)
+f216: halos against the sky                   HOLDS (our measure, the rope crop x 960-1340, y 300-553, 99th percentile above the sky:
+                                              6 plain, 9 at 0.5, 27 at 1.0; its scanline numbers differ, the direction is the same)
+f168: rigging thickens; faded lines return    IN PART (darker, more continuous lines at 1.0; "blobs" is strong)
+22-56% more fine-detail energy at 1.0         NOT SETTLED (its measure; ours: round trip 1.36 / 10 against 1.07 / 5)
+"girl's backlit profile"                      WRONG word: Ama is a young woman (the film's bible: early twenties)
+(no line)                                     MISSED: no upscale fixes the flag. S4/S6's blob is still a blob, only sharper (f239).
+
+Kept: sharpness 0.5, noise reduction 0, on five shots; S3 keeps the plain stretch; no sharpening after (renders/upscale/nq-clean.mov). Super Scale needs Resolve Studio (the manual, ch. 11); the book
+says it's in the free version. In the free version, keep the standard resize.

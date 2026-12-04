@@ -1,0 +1,44 @@
+WHY CHANGE CREATES FOCUS: MAKE THE MOMENT THE BIGGEST CHANGE
+Learn AI Filmmaking, lesson 7.4. Example film: Burnout.
+
+THE IDEA
+- The eye goes to change: something that moves, a light that flares, a new shot. The book (chapter 6): our eyes and brains focus on
+  things that move or change. So change is the editor's pointer.
+- A cut is the biggest change there is: the whole picture is new, and the eye has to find something. Eye-trace is where the eye is at
+  the end of one shot and where it has to go in the next. If the next thing is where the eye already is, the cut feels smooth.
+  Walter Murch compares a good cut to a blink, where one thought ends.
+- Mad Max: Fury Road (editor Margaret Sixel, the Oscar for film editing) has about 2,700 shots, cut very fast, and keeps the action in
+  the centre of the frame, so the eye never has to hunt.
+- Inserts point too (the book's Figure 6.9), but an insert on every line becomes a pattern and stops pointing. There's always a balance.
+
+THE COMMON MISTAKE
+- Change that doesn't serve the story: too much of it, an eye sent corner to corner on every cut, or a change you didn't choose (a
+  light at the edge of the frame). AI footage is full of changes you never asked for.
+
+1. PICK THE MOMENT NOBODY MAY MISS
+- Ours: the gun leaving Vic's hand, straight after the clamp (7.3's turn).
+
+2. MAP IT
+- Make a change map of that part of your cut (change-map/README.txt). Watch the map and the picture at half speed.
+- Ours: the cut lights the whole frame; the gun leaves 0.13 s later, small and dark against the sky, a speck by half a second; then
+  the biggest change is a pink light at the bottom of the frame, one the script never asked for, held about a second.
+
+3. ASK A FRESH CHAT TO READ IT, THEN CHECK THE PICTURE YOURSELF
+- Template 1, with the map's numbers.
+- Ours said the eye ends low and to the right (right), guessed that was the gun falling, and said to scrub the clip to confirm. We did:
+  the gun goes up, and the low change is the light. Its trim would have started the shot after the gun had gone.
+
+4. RECUT IT
+- No new take. Ask the assistant in Resolve for a second timeline (template 2): make the moment bigger, and take away what competes.
+- Ours: shot 4 punched in to 140% with its top edge kept (Pan 0, Tilt -144), ended at 8.5 s, and cut straight to Vic's empty hand.
+  1.458 s shorter, no cut added.
+
+5. CHECK THE NEW CUT
+- Its numbers against the project, clip by clip. Its change map: is the moment now the biggest change? The eye's path across the next
+  cut: as shot, ours left on the light, low, and had to climb to his hand; recut, it leaves on the gun, high, where his raised hand is.
+
+YOU'RE DONE WHEN
+- The moment that matters is the one thing everybody sees.
+
+NEXT
+- 7.5: the Kuleshov effect.

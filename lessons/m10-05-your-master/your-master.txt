@@ -1,0 +1,41 @@
+CHECKPOINT: YOUR MASTER
+Learn AI Filmmaking, lesson 10.5
+
+WHAT YOU POST
+- One graded master of your film, with its sound.
+- Cleaned (lesson 10.2), matched and graded from your grade notes (10.3), built and checked (10.4).
+
+CHECK IT ONCE MORE, ON YOUR OWN MEASURES
+- Every cut: the same patch (a sky, a wall, a sea) agrees either side. Ours: within 0.025 blue over red.
+- Skin: near the skin-tone line on the vectorscope, in every shot it's in, and not grey.
+- The blacks: where they should be. Ours: the fog stays fog (15 of 255), not black.
+- Play it through once, start to finish, with its sound.
+
+KEEP EVERY VERSION
+- The clean master, every step of the grade, every reference render, numbered, never overwritten.
+- With each one: the message that made it, word for word, and the measure that judged it.
+
+EXPORT ONCE, AT FULL QUALITY
+- With its sound. Ours: ProRes 422 HQ, 15 s, the film's own sound (nq-master-graded.mov).
+- Make any viewing copy for posting from this master, never the other way round.
+
+POST WITH THREE LINES
+1. What it is.
+2. Where to look: a time, and what happens there.
+3. One question you want answered.
+   Ours: "No Quarter, graded: one cold blue dawn across six AI shots. Watch her face against the cold sky at 3 s, and again at
+   10 s. Does her skin read as her, or as a correction?"
+
+SORT THE ANSWERS THREE WAYS
+- Fix now, in the grade. (Ours: S5's skin keeps less of its colour than S2's, 6.4 against 8.6; a tighter matte edge.)
+- Keep, for a reason: say the reason. (Ours: the flag and the spyglass that change, sorted in 10.1; the film finished as it is.)
+- Next: telling viewers how it was made, Module 11.
+Then answer another learner's question about their master.
+
+YOUR FILM: STEPS
+[ ] Check the master on your own measures: every cut, skin, blacks; play it through.
+[ ] Keep every version, with the message that made it and the measure that judged it.
+[ ] Export once at full quality, with its sound.
+[ ] Post it with three lines: what, where to look, one question.
+[ ] Sort the answers: fix now, keep for a reason, next.
+[ ] Answer another learner's question about their master.

@@ -1,0 +1,138 @@
+PROMPT TEMPLATES
+Learn AI Filmmaking, lesson 7.4: Why change creates focus
+
+Every prompt this lesson shows, in the order it shows them, ready to copy. Replace each {blank in curly brackets} with your own film's details and leave the rest word for word. Under each is ours, for Burnout.
+
+
+1. READ MY CHANGE MAP (your AI assistant, a fresh chat)
+   Make the change map first (change-map/README.txt). Then check what the chat says against the picture yourself: ours guessed the
+   low change was the gun falling, and it was a light.
+
+    This is a scene from my short film, {title}, {what kind of film, in a few words}. I'm editing it.
+
+    {The scene, pasted from your script, word for word: the action lines and the dialogue.}
+
+    {The part you're checking, as it's cut now: each shot's start and end in seconds, and what's in the frame. Name where things sit: what fills the left, what's above, what's at the bottom.}
+
+    I measured where the picture changes most from one frame to the next (a change map). Each line is a time, where the biggest change is in the frame, and how much the whole frame changed on average (within a shot it's usually {2 to 4, or your own}):
+
+    time | biggest change | whole-frame change
+    {The change map's lines, pasted as changemap.py prints them, turned into "% from left, % from top".}
+
+    Where will the audience's eye be during {the shot with the moment, and its times}? Is that what matters in this scene? And using only these shots, how would you cut it so the eye is on what matters? A few sentences for each.
+
+   Ours, word for word (the reply is in burnout-change-map-chat.txt):
+
+    This is a scene from my short film, Burnout, a car chase at night in the rain. I'm editing it.
+
+    INT. CAR - NIGHT
+
+    Rosa's eyes flick to the mirror, police lights flashing in it.
+
+    Rain blows in through Vic's half-open window.
+
+    Vic draws a gun and aims it at Rosa.
+
+                        VIC
+              Pull over. I'm taking the car.
+
+    Rosa glances at the gun, then looks back at the road.
+
+                        ROSA
+              You can have it when it stops.
+
+    Rosa clamps Vic's gun hand against the dashboard with her right hand.
+
+    Rosa steers with her left hand alone.
+
+    Vic wrenches against her grip, teeth gritted.
+
+    The gun flies out of Vic's window.
+
+    Vic stares at his empty hand.
+
+    The model made the end of the scene as one take, already cut into shots. This is that part, as the model cut it:
+    0.00-0.88 s: the clamp. Rosa's hand pins Vic's gun hand.
+    0.88-2.38 s: her other hand alone on the wheel.
+    2.38-3.42 s: Vic wrenches against her grip.
+    3.42-5.54 s: outside the car, at Vic's window. The taxi's door fills the lower left, his arm comes out of the window, the night sky and city lights are above, street lights at the bottom.
+    5.54-7.63 s: Vic stares at his empty hand.
+
+    I measured where the picture changes most from one frame to the next (a change map). Each line is a time, where the biggest change is in the frame, and how much the whole frame changed on average (within a shot it's usually 2 to 4):
+
+    time | biggest change | whole-frame change
+     3.33 s |  19% from left,  53% from top |  23.5
+     3.42 s |   0% from left,  38% from top |  31.2
+     3.50 s |  44% from left,  57% from top |   3.1
+     3.58 s |  49% from left,  52% from top |   3.2
+     3.67 s |  48% from left,  56% from top |   3.0
+     3.75 s |  44% from left,  61% from top |   3.4
+     3.83 s |  41% from left,  57% from top |   3.2
+     3.92 s |  67% from left,  11% from top |   2.2
+     4.00 s |  40% from left,  57% from top |   2.5
+     4.08 s |  42% from left,  99% from top |   2.4
+     4.17 s |  71% from left,  27% from top |   2.1
+     4.25 s |  40% from left,  57% from top |   2.0
+     4.33 s |  39% from left,  58% from top |   2.2
+     4.42 s |  39% from left,  58% from top |   2.0
+     4.50 s |  76% from left,  77% from top |   2.7
+     4.58 s |  78% from left,  86% from top |   2.6
+     4.67 s |  78% from left,  89% from top |   2.1
+     4.75 s |  78% from left,  88% from top |   2.0
+     4.83 s |  78% from left,  92% from top |   2.0
+     4.92 s |  78% from left,  93% from top |   2.0
+     5.00 s |  78% from left,  98% from top |   2.0
+     5.08 s |  78% from left,  99% from top |   1.9
+     5.17 s |  78% from left,  99% from top |   1.9
+     5.25 s |  78% from left,  99% from top |   2.1
+     5.33 s |  88% from left,   0% from top |   1.8
+     5.42 s |  10% from left,  43% from top |   1.8
+     5.50 s |  16% from left,   0% from top |   1.8
+     5.54 s |  99% from left,  94% from top |  33.2
+     5.58 s |   4% from left,  92% from top |   2.2
+     5.67 s |  31% from left,  53% from top |   1.5
+
+    Where will the audience's eye be during the window shot, from 3.42 s to 5.54 s? Is that what matters in this scene? And using only these shots, how would you cut it so the eye is on what matters? A few sentences for each.
+
+
+2. MAKE THE MOMENT THE BIGGEST CHANGE (the assistant in Resolve, after 4.2's standing instruction)
+
+    I'm cutting one moment of my short film, {title}, in DaVinci Resolve: {what happens, in a sentence}. That's the moment nobody may miss, and in the cut as it stands it's easy to miss. I want to cut it two ways and compare them.
+
+    {Either: Please make a new project called "{name}" ({width}x{height}, {fps} fps) and import this clip into its Media Pool: {the clip's full path}. Or: In the project "{name}", use the clip {clip name}.}
+
+    {Describe the shots you use: each one's start and end in seconds and what happens in it. For the shot with the moment, say when it happens, and what else changes in that shot: something that moves, flares or lights up.}
+
+    Build two timelines from it, picture on V1 and its own sound under it on A1.
+
+    Timeline "As shot": the clip from {start} to {end} s, from 0 s on the timeline.
+
+    Timeline "{a name}": the same, with {one or two} changes, so that {the moment} is the biggest change on screen:
+    1. {Make the moment bigger: for example, punch in on shot {n}: zoom it to {120-150}%, keeping {which edge} of the picture where it is, so we lose {what}, not {what the moment needs}.}
+    2. {Take away what competes: for example, end shot {n} at {time} s, and cut straight to shot {n+1}. That drops {the thing that competes}.}
+
+    Then render both timelines as H.264 MP4 files, {width}x{height}, with sound, into {folder}, named {name-1}.mp4 and {name-2}.mp4. Tell me every clip on every track of both timelines, with its start and end in seconds, {any zoom and position you asked for}, and how much shorter the new cut is.
+
+   Ours, word for word (the standing instruction and the reply are in burnout-resolve-note.txt):
+
+    I'm cutting one moment of my short film, Burnout, in DaVinci Resolve: Rosa pins Vic's gun hand, he wrenches against her grip, and the gun flies out of his window. That's the moment nobody may miss, and in the cut as it stands it's easy to miss. I want to cut it two ways and compare them.
+
+    Please make a new project called "Burnout Gun" (1280x720, 24 fps) and import this clip into its Media Pool:
+    - G:\My Drive\Courses\Learn_AI_Filmmaking\videos\m06-07-several-shots-in-one-prompt\assets\clips\m2-s1-seedance25.mp4
+
+    It's one generation with seven shots and its own sound. We use the last five:
+    1. 4.417 to 5.292 s: Rosa's right hand clamps Vic's gun hand to the dashboard.
+    2. 5.292 to 6.792 s: Rosa steers with her left hand alone.
+    3. 6.792 to 7.833 s: Vic, close, wrenches against her grip.
+    4. 7.833 to 9.958 s: outside, at Vic's window. The gun leaves his hand at about 8.0 s and flies up into the rain; by 8.5 s it's a speck. From about 8.9 s a pink light flares at the bottom of the frame.
+    5. 9.958 to 12.042 s: Vic stares at his empty hand.
+
+    Build two timelines from it, picture on V1 and its own sound under it on A1.
+
+    Timeline "As shot": the clip from 4.417 to 12.042 s, from 0 s on the timeline.
+
+    Timeline "Cut for the gun": the same, with two changes, so that the gun leaving is the biggest change on screen:
+    1. Punch in on shot 4: zoom it to 140%, keeping the top edge of the picture where it is, so we lose the bottom of the door, not the sky the gun flies into.
+    2. End shot 4 at 8.5 s and cut straight to shot 5. That drops the empty hold and the pink flare.
+
+    Then render both timelines as H.264 MP4 files, 1280x720, with sound, into G:\My Drive\Courses\Learn_AI_Filmmaking\videos\m07-02-cutting-for-attention\renders, named as-shot.mp4 and cut-for-the-gun.mp4. Tell me every clip on every track of both timelines, with its start and end in seconds, the zoom and position you gave shot 4, and how much shorter the new cut is.

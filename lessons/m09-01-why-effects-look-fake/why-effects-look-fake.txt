@@ -1,0 +1,36 @@
+WHY EFFECTS LOOK FAKE
+Learn AI Filmmaking, lesson 9.1. Example film: Seventh in Line (the chandelier). Book: AI Filmmaking, chapter 11, "The Anatomy of Special Effects" and "The prompting balance".
+
+
+THE IDEA
+An effect looks fake when it doesn't belong to its shot. The thing itself is only part of it. The rest is how the world answers it:
+  - LIGHT: the light it throws on everything around it;
+  - AIR: the smoke and dust it pushes into the air;
+  - WEIGHT: the arc and speed of what falls or flies;
+  - SURFACES: what it does to the surfaces it hits;
+  - CAMERA: the camera's response (a jolt, a shake, blur).
+Your eye checks weight and light before it checks detail.
+
+
+THE PROMPTING BALANCE (book, Figure 11.3)
+  - Too vague: the model improvises. You get the effect, but not where or how you wanted it.
+  - Over-specified in the wrong way: the effects words fight the shot. This is about what the words describe, not how many there are. Our over-specified prompt was 55 words; our framed one was 93.
+  - The sweet spot: frame the effect inside the scene, in words a video model knows.
+  - The common mistake: naming the effect and not the scene.
+
+
+TWO FILMS (claims from the sources below; no footage is shown in the lesson, only our own sketches)
+  - Jurassic Park (1993). In the rain, ILM put its computer-made T. rex into plates where the rain was already falling. They filmed more rain and splash elements against black and layered them in, and a shader ran rain down its skin. Source: Before & After, "When you need to comp a CG creature into practical rain plates" (2020), quoting CG supervisor Alex Seiden.
+  - The Mummy Returns (2001). The Scorpion King, a computer-made creature on Dwayne Johnson's likeness, by ILM. VFX supervisor John Berton Jr. said the team had only a few days of reference of the actor. Up close it reads as "cartoony and plastic-like", without fine skin texture. Sources: NoFilmSchool (2022); ScreenRant (2021).
+
+
+YOUR FILM · STEPS
+  [ ] Pick one effect your film needs, or one you've already made.
+  [ ] If it exists, play it at its own speed, then frame by frame through the effect.
+  [ ] Name what's missing: light, air, weight, surfaces, camera.
+  [ ] Write the framed prompt (template 3): where, place, light, air, who reacts, camera.
+  [ ] Check the take against what's in the frame, not what you asked for.
+  [ ] Keep the take. 9.2 adds the pillars to it, one at a time.
+
+
+NEXT: 9.2, the pillars of a believable effect.

@@ -1,0 +1,46 @@
+CUTS AND TRANSITIONS IN THE TIMELINE: THE SESSION
+Learn AI Filmmaking, lesson 4.3. Example film: Liability.
+
+14 November 2026. Our message and the reply, word for word. The assistant was a fresh Claude Sonnet agent in Claude Code with DaVinci Resolve Studio 21.1.1's MCP connected, working in the project "Cuts and Transitions". We read its timeline back from Resolve after: every number in its reply is true, and it matches our own L-cut frame for frame.
+
+======================================================================
+OUR STANDING INSTRUCTION (SENT FIRST)
+
+You are a filmmaker's assistant working in Claude Code, with DaVinci Resolve Studio (running, version 21.1.1) connected through its MCP server. Load its tools with ToolSearch (query "+davinci-resolve") and use them to do what the person asks. Work only inside Resolve, in the project they name: do not open, change or delete any other project, and in that project change only what they ask for. When you finish, reply to the person in plain words: what you did, anything you couldn't do and why, and the numbers they asked for.
+
+======================================================================
+MESSAGE 1
+
+WE SENT
+
+In the Resolve project "Cuts and Transitions", duplicate the timeline "Liability straight" and name the copy "Liability L-cut". Work only on the copy.
+
+What's on it now (24 fps): two clips, each with its picture on V1 and its sound on A1, linked. Okafor from 0 to 3.08 s, then the faceplate from 3.08 to 5.96 s. Her "Good morning" starts at 1.7 s.
+
+1. Make the cut from Okafor to the faceplate an L-cut: move the picture cut 1.17 s earlier, to 1.92 s, and leave the sound cut at 3.08 s. Keep each clip's picture in sync with its own sound, and keep the timeline 5.96 s long.
+2. Fade the faceplate out to black over its last second, picture and sound.
+3. Tell me where every clip starts and ends on every track, in seconds, and which seconds of its source each one uses.
+
+CAME BACK
+
+Done in "Cuts and Transitions". The new timeline "Liability L-cut" is a duplicate of "Liability straight", and I worked only on the copy. The original is untouched. Resolve had a different project open ("No Quarter Re-cut"), so I switched to yours. I changed nothing in the other project.
+
+**What I did**
+- **L-cut:** The picture cut from Okafor to the faceplate is now at 1.92 s. The sound cut stays at 3.08 s. Each picture matches its own sound: the faceplate picture now starts from the very start of its source, so at 3.08 s it shows the same source moment as the faceplate sound. The timeline is still 5.96 s long (143 frames).
+- **Fade:** The faceplate fades out to black over its last second, 4.96 to 5.96 s. I set a 24-frame fade-out on both the picture and the sound.
+- **How I made the L-cut:** Resolve's scripting can't trim clips. So on the copy I deleted the four clips and placed them again with the new in and out points. Picture and sound are re-linked in pairs, and the clip names are unchanged.
+
+**Where every clip sits on the timeline, and which seconds of its source it uses** (24 fps, rounded to 2 decimals)
+
+| Track | Clip | Timeline start to end | Source used |
+|---|---|---|---|
+| V1 | Okafor | 0.00 to 1.92 s | 0.50 to 2.42 s |
+| V1 | Faceplate | 1.92 to 5.96 s | 0.00 to 4.04 s |
+| A1 | Okafor | 0.00 to 3.08 s | 0.50 to 3.58 s |
+| A1 | Faceplate | 3.08 to 5.96 s | 1.17 to 4.04 s |
+
+- **Sound over picture:** From 1.92 to 3.08 s the picture is already on the faceplate while Okafor's sound is still playing. That 1.17 s stretch is the L-cut. Her "Good morning" (1.7 s on the timeline) now starts about 0.2 s before the picture cuts away.
+- **Faceplate source:** The faceplate source is 97 frames (4.04 s). The picture now uses all of it, from its first frame to its last.
+- **Timeline frame numbers:** The timeline starts at 01:00:00:00, so every timeline position above is counted from there. For example, the picture cut is at frame 46.
+
+I didn't play the result back, so I haven't watched or listened to the cut or the fade. I checked the clip positions, source points, fades and links by reading them back from Resolve.

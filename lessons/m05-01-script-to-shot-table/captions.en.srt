@@ -1,0 +1,631 @@
+1
+00:00:00,600 --> 00:00:04,985
+Burnout is this lesson's example
+film: a ninety-second car chase.
+
+2
+00:00:05,029 --> 00:00:07,300
+We take each step on Burnout first,
+
+3
+00:00:07,480 --> 00:00:10,497
+then you take the same
+step on your own film.
+
+4
+00:00:10,632 --> 00:00:12,192
+So far, it's a script.
+
+5
+00:00:12,233 --> 00:00:14,126
+The script says what happens.
+
+6
+00:00:14,167 --> 00:00:16,132
+It doesn't say where the camera is,
+
+7
+00:00:16,193 --> 00:00:20,069
+how long each shot lasts,
+or what the film will cost.
+
+8
+00:00:20,111 --> 00:00:21,950
+A shot table does.
+
+9
+00:00:22,088 --> 00:00:25,438
+Forty-six shots. Ninety-one seconds.
+
+10
+00:00:25,481 --> 00:00:28,415
+Two thousand seven hundred
+and sixty credits.
+
+11
+00:00:28,580 --> 00:00:31,709
+All on paper,
+before we pay for one of them.
+
+12
+00:00:40,740 --> 00:00:45,057
+Module 3 ended on three stills,
+with gaps between them.
+
+13
+00:00:45,184 --> 00:00:47,475
+This one fills the gaps on paper first:
+
+14
+00:00:47,519 --> 00:00:51,414
+a shot table, then boards,
+then an animatic.
+
+15
+00:00:53,639 --> 00:00:58,764
+A shot table has one row for every shot,
+and each row holds five things.
+
+16
+00:00:58,806 --> 00:01:00,984
+The script line it covers.
+
+17
+00:01:01,026 --> 00:01:05,078
+The first frame: what the camera
+sees as the shot starts.
+
+18
+00:01:05,122 --> 00:01:08,351
+The action: the one thing that happens.
+
+19
+00:01:08,396 --> 00:01:10,265
+The cut to the next shot.
+
+20
+00:01:10,305 --> 00:01:12,410
+And how many seconds it runs.
+
+21
+00:01:15,160 --> 00:01:19,230
+Four of your five prompt
+parts live in the first frame:
+
+22
+00:01:19,275 --> 00:01:23,259
+camera, subject, setting and look.
+
+23
+00:01:23,771 --> 00:01:25,687
+The action gets a column of its own,
+
+24
+00:01:25,727 --> 00:01:27,820
+because the frame goes to a picture model,
+
+25
+00:01:27,860 --> 00:01:30,300
+and the action goes to a video model.
+
+26
+00:01:30,771 --> 00:01:32,681
+This is row six of ours.
+
+27
+00:01:32,724 --> 00:01:35,309
+We pasted its first frame
+into a picture model,
+
+28
+00:01:35,349 --> 00:01:38,170
+word for word, and this came back.
+
+29
+00:01:39,080 --> 00:01:43,360
+Then we gave a video model that picture,
+and the action, word for word.
+
+30
+00:01:43,400 --> 00:01:46,249
+Watch the car wait two
+seconds before it goes.
+
+31
+00:01:46,291 --> 00:01:48,837
+The row asks for two and a half seconds.
+
+32
+00:01:48,884 --> 00:01:51,463
+A clip is five, so there's room to cut.
+
+33
+00:01:51,568 --> 00:01:54,227
+That clip cost us sixty credits.
+
+34
+00:01:57,141 --> 00:01:59,533
+You won't write forty-six rows by hand.
+
+35
+00:01:59,573 --> 00:02:01,944
+Your chat will, from one prompt.
+
+36
+00:02:02,063 --> 00:02:04,514
+Start with the simplest
+prompt, from the book.
+
+37
+00:02:04,555 --> 00:02:08,712
+We pasted our script,
+and under it, the book's request:
+
+38
+00:02:08,753 --> 00:02:11,970
+make a table of visual
+descriptions for each shot.
+
+39
+00:02:12,280 --> 00:02:13,856
+Here's what came back.
+
+40
+00:02:14,012 --> 00:02:18,938
+Thirty-eight rows, each with a place,
+a shot size and about ten words.
+
+41
+00:02:19,485 --> 00:02:21,883
+Now test a row the way it will be used.
+
+42
+00:02:21,926 --> 00:02:24,202
+A picture model reads one row at a time,
+
+43
+00:02:24,245 --> 00:02:27,734
+so we pasted one row
+in, exactly as written.
+
+44
+00:02:27,775 --> 00:02:32,589
+Row thirty-six: Rosa puts both hands
+back on the wheel and breathes out.
+
+45
+00:02:32,631 --> 00:02:34,090
+This came back.
+
+46
+00:02:35,000 --> 00:02:38,334
+The model has never heard
+of Rosa, so it made her up.
+
+47
+00:02:40,479 --> 00:02:42,600
+Rows six and nine did the same.
+
+48
+00:02:42,643 --> 00:02:44,780
+A grey car, by day.
+
+49
+00:02:44,820 --> 00:02:47,547
+And Rosa, in two different jackets.
+
+50
+00:02:47,724 --> 00:02:51,250
+Whatever a row leaves out,
+the picture model makes up.
+
+51
+00:02:54,140 --> 00:02:57,440
+So the prompt has to carry
+what a row leaves out.
+
+52
+00:02:57,480 --> 00:03:01,719
+The book's full prompt does,
+and we keep it as blocks you fill in.
+
+53
+00:03:01,782 --> 00:03:03,124
+Here's ours.
+
+54
+00:03:03,243 --> 00:03:06,571
+A role: you are a storyboard creator.
+
+55
+00:03:06,611 --> 00:03:07,917
+Our script.
+
+56
+00:03:08,052 --> 00:03:12,588
+Then cast: each character,
+with a description in square brackets.
+
+57
+00:03:13,128 --> 00:03:16,706
+Look: your style words and your look line.
+
+58
+00:03:16,947 --> 00:03:19,699
+Decisions: empty, for now.
+
+59
+00:03:19,746 --> 00:03:23,027
+Feel: the mood, the tone and the pace.
+
+60
+00:03:23,249 --> 00:03:26,767
+The task names the columns,
+and what goes in each.
+
+61
+00:03:26,989 --> 00:03:31,134
+And the rules: only what's
+in the script, one action per shot,
+
+62
+00:03:31,174 --> 00:03:33,289
+and repeat the brackets in every row,
+
+63
+00:03:33,331 --> 00:03:36,550
+because a picture model
+reads each row on its own.
+
+64
+00:03:36,820 --> 00:03:41,016
+It's in your resources as a template,
+with blanks for your film.
+
+65
+00:03:43,904 --> 00:03:47,634
+Before it writes the table,
+ask your chat one thing.
+
+66
+00:03:47,674 --> 00:03:51,900
+Above the prompt, we typed:
+list the things you would have to make up.
+
+67
+00:03:51,940 --> 00:03:55,250
+Give them as questions,
+and don't suggest answers.
+
+68
+00:03:55,800 --> 00:03:57,362
+Here's what came back.
+
+69
+00:03:57,408 --> 00:03:58,981
+Six questions.
+
+70
+00:03:59,317 --> 00:04:01,776
+Which side of the car does Rosa sit on?
+
+71
+00:04:03,298 --> 00:04:06,091
+Which way does the car
+travel across the frame?
+
+72
+00:04:07,226 --> 00:04:10,439
+What do the bag, the gun
+and the police cars look like?
+
+73
+00:04:10,977 --> 00:04:12,429
+We'd never said.
+
+74
+00:04:12,474 --> 00:04:15,290
+So we answered, in the prompt.
+
+75
+00:04:15,540 --> 00:04:19,001
+We put the props in the cast,
+each with its own brackets.
+
+76
+00:04:19,430 --> 00:04:21,727
+The rest went under decisions.
+
+77
+00:04:22,375 --> 00:04:26,517
+Now the answers live in the prompt,
+and not in one chat's memory.
+
+78
+00:04:29,398 --> 00:04:33,479
+Then we pasted the whole prompt into
+a new chat, and it wrote the table.
+
+79
+00:04:33,522 --> 00:04:35,110
+Forty-five rows.
+
+80
+00:04:35,560 --> 00:04:38,949
+Here's its row
+for the moment Rosa breathes out.
+
+81
+00:04:39,494 --> 00:04:43,863
+Rosa, then her brackets,
+word for word from the cast.
+
+82
+00:04:43,906 --> 00:04:45,654
+The car, with its own.
+
+83
+00:04:45,698 --> 00:04:47,790
+And the look line, on the end.
+
+84
+00:04:48,220 --> 00:04:52,150
+We pasted that row into the picture
+model, exactly as written.
+
+85
+00:04:52,640 --> 00:04:56,652
+Now it's night, and Rosa has the scar,
+the leather jacket and the gloves.
+
+86
+00:04:58,833 --> 00:05:00,786
+One of our answers shows up too.
+
+87
+00:05:00,828 --> 00:05:04,863
+Decisions said left to right,
+and row six's action says it.
+
+88
+00:05:04,906 --> 00:05:06,440
+So does the clip.
+
+89
+00:05:08,143 --> 00:05:11,371
+But here's row nine,
+with the same brackets.
+
+90
+00:05:11,488 --> 00:05:13,709
+Its gloves have fingers.
+
+91
+00:05:13,751 --> 00:05:17,759
+These have none, and she's
+wearing earrings nobody asked for.
+
+92
+00:05:18,083 --> 00:05:20,444
+It still isn't one face.
+
+93
+00:05:20,563 --> 00:05:23,044
+That takes a character sheet, next lesson.
+
+94
+00:05:25,976 --> 00:05:27,898
+Now check it, three ways.
+
+95
+00:05:27,942 --> 00:05:32,152
+One: every script line has a row,
+and every row has a script line.
+
+96
+00:05:32,192 --> 00:05:35,514
+Ours did: forty lines, all covered.
+
+97
+00:05:37,859 --> 00:05:39,796
+Two: one action per row.
+
+98
+00:05:39,836 --> 00:05:41,793
+Don't read forty-five rows for that.
+
+99
+00:05:41,847 --> 00:05:43,110
+Ask.
+
+100
+00:05:43,160 --> 00:05:47,663
+We typed: check your table against
+one rule, one action per shot.
+
+101
+00:05:47,703 --> 00:05:51,517
+List every row that breaks it,
+and don't fix anything yet.
+
+102
+00:05:51,830 --> 00:05:53,521
+Here's what came back.
+
+103
+00:05:53,567 --> 00:05:57,268
+Seven rows, and five more
+it called borderline.
+
+104
+00:05:59,307 --> 00:06:03,142
+Row twenty-seven: the car
+slams down, then drives on.
+
+105
+00:06:03,209 --> 00:06:06,020
+And the chat says it added
+that second action itself.
+
+106
+00:06:06,060 --> 00:06:07,981
+The script never says it.
+
+107
+00:06:08,555 --> 00:06:10,746
+So we typed our decisions back.
+
+108
+00:06:10,787 --> 00:06:12,294
+Take out what you added.
+
+109
+00:06:12,341 --> 00:06:13,950
+Split one row in two.
+
+110
+00:06:13,993 --> 00:06:17,811
+Keep three, because a move
+and its result can share a shot.
+
+111
+00:06:18,096 --> 00:06:21,222
+It sent back only the rows
+that changed, and the new count.
+
+112
+00:06:21,267 --> 00:06:22,993
+Forty-six rows.
+
+113
+00:06:23,329 --> 00:06:24,712
+The chat finds them.
+
+114
+00:06:24,752 --> 00:06:26,155
+You decide.
+
+115
+00:06:28,814 --> 00:06:30,537
+Three: add it up.
+
+116
+00:06:30,579 --> 00:06:32,633
+Ninety-one seconds on screen.
+
+117
+00:06:32,676 --> 00:06:35,978
+And every row is one clip,
+at sixty credits:
+
+118
+00:06:36,020 --> 00:06:40,345
+two thousand seven hundred
+and sixty, for one take of each.
+
+119
+00:06:43,271 --> 00:06:44,730
+One warning.
+
+120
+00:06:44,770 --> 00:06:48,881
+We pasted the same prompt, word
+for word, into another new chat.
+
+121
+00:06:48,921 --> 00:06:50,902
+Forty-four rows this time.
+
+122
+00:06:52,538 --> 00:06:54,469
+Here's row nine from each.
+
+123
+00:06:54,584 --> 00:06:57,281
+The first table put
+the camera on her eyes.
+
+124
+00:06:57,322 --> 00:06:59,491
+The second put it on the mirror.
+
+125
+00:06:59,591 --> 00:07:02,550
+Same words in, different shots out.
+
+126
+00:07:03,269 --> 00:07:07,436
+Then we changed one line:
+the pace, from fast to slow.
+
+127
+00:07:07,488 --> 00:07:11,176
+Forty-three rows,
+and still ninety-one seconds.
+
+128
+00:07:12,722 --> 00:07:14,626
+So every run is a new table.
+
+129
+00:07:14,667 --> 00:07:18,418
+Once you have one you like, keep it,
+and change rows in that chat.
+
+130
+00:07:20,693 --> 00:07:22,907
+And the row count comes from your script:
+
+131
+00:07:22,958 --> 00:07:25,697
+a little over one row for every line.
+
+132
+00:07:25,737 --> 00:07:28,212
+For a cheaper film, cut lines.
+
+133
+00:07:28,697 --> 00:07:30,863
+Keep the prompt beside the table.
+
+134
+00:07:30,903 --> 00:07:32,764
+When a scene changes, the cast,
+
+135
+00:07:32,812 --> 00:07:37,305
+the look and the decisions are already
+written, the same words every time.
+
+136
+00:07:40,191 --> 00:07:44,192
+You're done when your whole film
+is one table: every line covered,
+
+137
+00:07:44,245 --> 00:07:48,522
+one action a row, and the seconds
+and the credits added up.
+
+138
+00:07:49,012 --> 00:07:52,712
+Every prompt in this lesson is
+in your resources as a template,
+
+139
+00:07:52,752 --> 00:07:54,604
+and so is our table.
+
+140
+00:07:55,250 --> 00:07:58,000
+Then look down your table
+for the rows that worry you.
+
+141
+00:07:58,040 --> 00:08:01,200
+Ours has a car flying
+between two car parks.
+
+142
+00:08:01,760 --> 00:08:04,182
+Next: the storyboard.

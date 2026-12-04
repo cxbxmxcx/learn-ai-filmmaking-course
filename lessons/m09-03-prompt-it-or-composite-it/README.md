@@ -1,0 +1,12 @@
+# 9.3 Prompt it, or composite it?
+
+Lesson 9.3 of **Learn AI Filmmaking**, Module 9: Effects.
+
+- **Video:** released Sun 7 Feb 2027 on https://www.youtube.com/@bearded-ai-guy
+- **All lessons:** [the course files](../../README.md) · [course page](https://micheal-lanham.com/courses/learn-ai-filmmaking/)
+
+## Files
+
+- [`prompt-or-composite.txt`](prompt-or-composite.txt)
+- [`prompt-templates.txt`](prompt-templates.txt): the prompts used in the lesson, as templates to fill in
+- [`captions.en.srt`](captions.en.srt): the lesson's English captions

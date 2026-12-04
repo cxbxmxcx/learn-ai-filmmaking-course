@@ -1,0 +1,104 @@
+PROMPT TEMPLATES
+Learn AI Filmmaking, lesson 6.7: Several shots in one prompt
+
+Every prompt this lesson shows, in the order it shows them, ready to copy. Replace each {blank in curly brackets} with your own film's details and leave the rest word for word. Under each is ours, for Burnout.
+
+
+1. THE ASK: YOUR ROWS INTO SEVERAL-SHOT PROMPTS (your AI assistant, a fresh chat)
+   Paste your rows from your shot table: row number, seconds in the cut, and one action with its camera move.
+
+    I'm re-shooting {a stretch / some runs} of my short film, {title}, {what it is, in a few words}. I shot it one storyboard row at a time, and the shots don't match each other: {what breaks between shots, from your dailies}. Most rows are only {seconds} seconds, shorter than the video model's {minimum}-second minimum, so I paid for a lot of footage I cut.
+
+    This time I want each run made as one generation: several shots in one prompt, with the model making the cuts. I'll attach {number} reference images to every generation, in this order: {a character sheet for each character, and one for each important prop or vehicle}. The model calls them @image1, @image2 and @image3, in the order they're attached.
+
+    The characters:
+    - {Name}: {who they are and what they wear, in one line}.
+    - {Name}: {...}.
+    - {The prop or vehicle}: {...}.
+
+    The look of every shot: {your film's look, in one line}.
+
+    Here are the {number} runs: row, seconds in the cut, and the action.
+
+    Run 1, {where it happens}:
+    {row} | {seconds} | {one action}. {The camera move}.
+    {...}
+
+    Write me one video prompt for each run. Start each with a short header that names the characters and which reference image is which. Then give a timeline: one line per row, with its time range, the camera framing, and the action, and mark each cut. Keep one action per shot, and keep the timings close to my seconds. Round each run up to a whole number of seconds, and tell me the total for each.
+
+   Ours, word for word (the whole reply is in burnout-several-shot-prompts.txt):
+
+    I'm re-shooting three runs of my short film, Burnout, a car chase at night in the rain. I shot it one storyboard row at a time, and the shots don't match each other: the passenger, Vic, looks like a different man in some rows, and the car changes colour and grows extra doors. Most rows are only 1.5 seconds, shorter than the video model's 4-second minimum, so I paid for a lot of footage I cut.
+
+    This time I want each run made as one generation: several shots in one prompt, with the model making the cuts. I'll attach three reference images to every generation, in this order: a character sheet for Vic, one for Rosa, and one for the car. The model calls them @image1, @image2 and @image3, in the order they're attached.
+
+    The characters:
+    - Vic: a big man in his fifties in a rumpled dark suit, with grey stubble and a gold signet ring.
+    - Rosa: a Latina woman in her thirties with short dark hair, a scar through her left eyebrow, a scuffed brown leather jacket and black driving gloves.
+    - The hatchback: a battered orange 1980s three-door hatchback with a dented bonnet, round headlights and black bumpers.
+
+    The look of every shot: photoreal action film, at night in the rain, low-key hard light from magenta and teal neon and orange sodium street lamps mirrored in the wet road.
+
+    Here are the three runs: row, seconds in the cut, and the action.
+
+    Run 1, inside the car:
+    9 | 1.5 | Rosa's eyes flick up toward the rear-view mirror. The camera holds still.
+    10 | 1.5 | Blue and red police lights flash in the mirror and fill it. The camera holds still.
+    11 | 1.5 | Rain blows in through the half-open window and spatters Vic's shoulder and face. The camera holds still.
+    12 | 1.5 | Vic draws the gun [a small black pistol] from inside his jacket. The camera holds still.
+    13 | 1.5 | Vic raises the gun and aims it at Rosa. The camera pushes in slowly.
+    14 | 3 | Vic says "Pull over. I'm taking the car." The camera holds still.
+    15 | 1.5 | Rosa's eyes drop to the gun. The camera holds still.
+
+    Run 2, inside the car:
+    16 | 1.5 | Rosa looks back up at the road through the rain-streaked windscreen. The camera holds still.
+    17 | 2.5 | Rosa says "You can have it when it stops." The camera pushes in slowly.
+    18 | 1.5 | Rosa's right hand snaps across and clamps Vic's gun hand against the dashboard. The camera holds still.
+    19 | 1.5 | Rosa steers the wheel through a turn with her left hand alone. The camera holds still.
+    20 | 1.5 | Vic wrenches his arm against the grip, teeth gritted. The camera shakes slightly.
+    21 | 1.5 | The gun flies out of the window into the rain. The camera holds still.
+    22 | 2 | Vic stares at his empty hand. The camera pushes in slowly.
+
+    Run 3, outside:
+    23 | 2.5 | The two police motorbikes close in behind the hatchback, all travelling from the left of the frame to the right. The camera tracks right.
+    24 | 2.5 | The hatchback climbs the ramp from left to right, tyres squealing. The camera tilts up and pans right with it.
+    25 | 1.5 | The hatchback launches off the edge of the top level, travelling from the left of the frame to the right. The camera holds still.
+    26 | 2.5 | The hatchback flies across the gap from left to right with rain streaking past. The camera pans right, following it.
+    27 | 1.5 | The hatchback slams onto the concrete roof, sparks flying from its black bumper. The camera holds still.
+    28 | 2 | The two police motorbikes brake hard and stop at the edge of the gap at the right of the frame. The camera holds still.
+    29 | 2.5 | The hatchback slows as it reaches the corner beside the rubbish bags, travelling from left to right. The camera holds still.
+
+    Write me one video prompt for each run. Start each with a short header that names the characters and which reference image is which. Then give a timeline: one line per row, with its time range, the camera framing, and the action, and mark each cut. Keep one action per shot, and keep the timings close to my seconds. Round each run up to a whole number of seconds, and tell me the total for each.
+
+
+2. THE SEVERAL-SHOT PROMPT (your video model, with the reference images attached in order)
+   One per run. Use the best model you can (a run costs more to redo than a shot): ours is Seedance 2.5. Keep the run inside its longest clip, and test one run on a
+   model before you send it the rest.
+
+    {Your film's look}. {Where the whole run happens}. @image1 is {Name}, {their part and where they sit in frame}: {who they are and what they wear}. @image2 is {Name}: {...}. @image3 is {...}. Keep {the faces / the car} consistent in every shot.
+
+    Timeline, {number of cuts} hard cuts:
+    - {0.0}-{1.5}s | {Framing} on {Name}. {One action}. Camera {holds still / pushes in slowly / ...}.
+    CUT
+    {1.5}-{3.0} s | {Framing}. {One action}. Camera {...}.
+    CUT
+    {...}
+
+   Ours, run 1 (Seedance 2.5, 720p, 12 seconds, 360 credits):
+
+    Photoreal action film, night, rain. Low-key hard light from magenta and teal neon and orange sodium street lamps mirrored in the wet road. Inside the orange hatchback. @image1 is Vic, the passenger on the right of frame: a big man in his fifties, rumpled dark suit, grey stubble, gold signet ring. @image2 is Rosa, the driver on the left of frame: a Latina woman in her thirties, short dark hair, scar through her left eyebrow, scuffed brown leather jacket, black driving gloves. @image3 is the car, a battered orange 1980s three-door hatchback. Keep both faces and the interior consistent in every shot. Vic's pistol is small and black. Vic's window is half open.
+
+    Timeline, 6 hard cuts:
+    - 0.0-1.5s | Close-up on Rosa's eyes. Her eyes flick up toward the rear-view mirror. Camera holds still.
+    - CUT
+    - 1.5-3.0s | Close-up on the rear-view mirror. Blue and red police lights flash and fill it. Camera holds still.
+    - CUT
+    - 3.0-4.5s | Medium close-up on Vic. Rain blows through the half-open window and spatters his shoulder and face. Camera holds still.
+    - CUT
+    - 4.5-6.0s | Medium shot of Vic. He draws the small black pistol from inside his jacket. Camera holds still.
+    - CUT
+    - 6.0-7.5s | Medium close-up on Vic. He raises the pistol and aims it at Rosa. Camera pushes in slowly.
+    - CUT
+    - 7.5-10.5s | Close-up on Vic. He says: "Pull over. I'm taking the car." Camera holds still.
+    - CUT
+    - 10.5-12.0s | Close-up on Rosa's eyes. They drop to the gun. Camera holds still.

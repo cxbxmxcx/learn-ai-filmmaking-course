@@ -1,0 +1,436 @@
+1
+00:00:00,800 --> 00:00:04,340
+Point Last Seen is this
+lesson's example film.
+
+2
+00:00:04,380 --> 00:00:06,500
+A voice calls from the trees.
+
+3
+00:00:06,540 --> 00:00:10,310
+Here it is dry, in the middle,
+as close as a narrator.
+
+4
+00:00:11,278 --> 00:00:14,058
+VOICE (DRY, CENTRED): Help... over here...
+
+5
+00:00:15,040 --> 00:00:16,320
+Where is it?
+
+6
+00:00:16,360 --> 00:00:18,660
+It sounds as if it's inside his head.
+
+7
+00:00:18,700 --> 00:00:21,590
+Here are the same seconds
+as the film plays them.
+
+8
+00:00:22,570 --> 00:00:25,350
+VOICE (FAR OFF, LEFT):
+Help... over here...
+
+9
+00:00:26,760 --> 00:00:28,680
+Now it's out there, off to the left,
+
+10
+00:00:28,720 --> 00:00:32,059
+far away in the trees, somewhere
+the camera isn't looking.
+
+11
+00:00:32,099 --> 00:00:33,580
+That's sound you can't see.
+
+12
+00:00:33,620 --> 00:00:37,290
+We'll learn what it does on our
+film, then you use it on yours.
+
+13
+00:00:40,960 --> 00:00:43,220
+A frame has edges.
+
+14
+00:00:43,260 --> 00:00:44,340
+Sound doesn't.
+
+15
+00:00:44,380 --> 00:00:48,500
+A sound whose source is outside
+the frame is off-screen sound.
+
+16
+00:00:48,540 --> 00:00:51,200
+Its partner is point of audition,
+
+17
+00:00:51,240 --> 00:00:55,860
+a term from the film writer Michel
+Chion: whose ears we're hearing with.
+
+18
+00:00:55,900 --> 00:00:58,600
+So how does a film put a sound somewhere?
+
+19
+00:00:58,640 --> 00:01:02,002
+Listen to one voice move
+away, a step at a time.
+
+20
+00:01:02,242 --> 00:01:04,742
+VOICE (NEAR, DRY): Help... over here...
+
+21
+00:01:05,042 --> 00:01:07,542
+VOICE (QUIETER): Help... over here...
+
+22
+00:01:07,842 --> 00:01:10,342
+VOICE (DULLER): Help... over here...
+
+23
+00:01:10,642 --> 00:01:13,142
+VOICE (IN THE FOREST'S
+ECHO): Help... over here...
+
+24
+00:01:13,442 --> 00:01:16,442
+VOICE (OFF TO THE LEFT):
+Help... over here...
+
+25
+00:01:17,340 --> 00:01:20,970
+First, level: far sounds are quieter.
+
+26
+00:01:21,060 --> 00:01:24,620
+Then tone: they lose
+their highs and go dull.
+
+27
+00:01:24,660 --> 00:01:28,350
+Then room: they carry
+more of the space's echo.
+
+28
+00:01:28,400 --> 00:01:31,910
+And left or right: one
+speaker plays it louder.
+
+29
+00:01:31,980 --> 00:01:34,390
+Our mix uses all four.
+
+30
+00:01:36,780 --> 00:01:38,300
+Why does it work?
+
+31
+00:01:38,340 --> 00:01:40,580
+We can't see the source, so we imagine it,
+
+32
+00:01:40,620 --> 00:01:43,400
+and what we imagine is
+worse than any shot.
+
+33
+00:01:43,440 --> 00:01:45,940
+The world gets bigger than the frame.
+
+34
+00:01:45,980 --> 00:01:49,260
+And point of audition puts
+us in a character's place:
+
+35
+00:01:49,300 --> 00:01:52,220
+we hear what they hear,
+from where they stand.
+
+36
+00:01:52,260 --> 00:01:54,460
+An AI film has one more reason.
+
+37
+00:01:54,500 --> 00:01:56,600
+A sound costs a credit or two.
+
+38
+00:01:56,640 --> 00:02:01,030
+A shot of the thing costs far more,
+and the model may get it wrong.
+
+39
+00:02:03,400 --> 00:02:05,040
+Two films.
+
+40
+00:02:05,080 --> 00:02:08,760
+In The Blair Witch Project, the
+worst nights happen outside a tent.
+
+41
+00:02:08,800 --> 00:02:11,940
+We hear sticks snapping and
+children's voices in the dark,
+
+42
+00:02:11,980 --> 00:02:13,900
+and the witch is never shown.
+
+43
+00:02:13,940 --> 00:02:17,920
+On set, the crew played those
+voices outside the actors' tent.
+
+44
+00:02:17,960 --> 00:02:22,460
+In Saving Private Ryan, on Omaha Beach,
+a blast hits near Captain Miller,
+
+45
+00:02:22,500 --> 00:02:24,840
+and the battle drops to a muffled ring.
+
+46
+00:02:24,880 --> 00:02:26,520
+We hear it through his ears.
+
+47
+00:02:26,560 --> 00:02:29,290
+Gary Rydstrom designed the film's sound.
+
+48
+00:02:31,600 --> 00:02:33,470
+The common mistakes.
+
+49
+00:02:33,640 --> 00:02:36,880
+Showing what a sound could
+carry: generating the monster,
+
+50
+00:02:36,920 --> 00:02:39,300
+when a noise in the dark would do more.
+
+51
+00:02:39,340 --> 00:02:41,540
+Putting every sound
+close and in the middle,
+
+52
+00:02:41,580 --> 00:02:44,043
+so nothing is anywhere, like our demo.
+
+53
+00:02:44,183 --> 00:02:46,783
+VOICE (DRY, CENTRED): Help... over here...
+
+54
+00:02:47,120 --> 00:02:49,520
+Our own film did it: in an early mix,
+
+55
+00:02:49,560 --> 00:02:52,320
+his steps sounded as if
+they were inside his head.
+
+56
+00:02:52,360 --> 00:02:55,620
+And an unseen sound nobody reacts to.
+
+57
+00:02:55,660 --> 00:02:58,790
+If the character doesn't
+hear it, we don't believe it.
+
+58
+00:03:01,120 --> 00:03:04,460
+Here's ours, as a map
+from above: the camera,
+
+59
+00:03:04,500 --> 00:03:08,240
+the edges of the frame, and
+where the mix puts each sound.
+
+60
+00:03:08,280 --> 00:03:10,380
+First, shots one to three.
+
+61
+00:03:10,420 --> 00:03:11,570
+Listen.
+
+62
+00:03:11,808 --> 00:03:13,908
+[the search line's steps; rain]
+
+63
+00:03:14,008 --> 00:03:15,608
+[a twig snaps, off to the left]
+
+64
+00:03:15,708 --> 00:03:16,608
+[his breath]
+
+65
+00:03:17,740 --> 00:03:20,000
+A twig snapped off the left of the frame,
+
+66
+00:03:20,040 --> 00:03:22,140
+10 m out, and he turned toward it.
+
+67
+00:03:22,180 --> 00:03:25,740
+We mirrored that shot in the edit,
+so he looks where the sound is.
+
+68
+00:03:25,780 --> 00:03:27,020
+Now shots eight and nine.
+
+69
+00:03:27,060 --> 00:03:28,150
+Listen.
+
+70
+00:03:29,028 --> 00:03:31,508
+VOICE (FAR OFF, LEFT):
+Help... over here...
+
+71
+00:03:31,608 --> 00:03:34,008
+[a low drone; a creak]
+
+72
+00:03:34,078 --> 00:03:35,108
+VOICE (NEARER): Daniel.
+
+73
+00:03:36,400 --> 00:03:38,600
+The voice called from 14 m,
+
+74
+00:03:38,640 --> 00:03:42,060
+off the left of the frame,
+dull and full of forest.
+
+75
+00:03:42,100 --> 00:03:44,960
+Then his name came from
+6 m, inside the frame,
+
+76
+00:03:45,000 --> 00:03:47,350
+where the shape stands in the trees.
+
+77
+00:03:47,440 --> 00:03:51,420
+The voice is coming closer,
+and only the sound tells us.
+
+78
+00:03:51,460 --> 00:03:55,260
+Under it, the music's low drone
+is the one sound he can't hear.
+
+79
+00:03:55,300 --> 00:03:56,800
+Only we can.
+
+80
+00:03:56,840 --> 00:03:57,740
+Now the count.
+
+81
+00:03:57,780 --> 00:03:59,010
+Listen.
+
+82
+00:03:59,308 --> 00:04:03,108
+[his breath, close; the
+search line, far off]
+
+83
+00:04:04,240 --> 00:04:09,040
+His breath is close, and the
+search line is about 50 m away.
+
+84
+00:04:09,080 --> 00:04:11,170
+We're hearing with his ears.
+
+85
+00:04:13,520 --> 00:04:15,440
+And the creature itself?
+
+86
+00:04:15,480 --> 00:04:16,770
+Listen.
+
+87
+00:04:17,033 --> 00:04:19,233
+[a creak]
+
+88
+00:04:19,333 --> 00:04:20,733
+[another creak]
+
+89
+00:04:21,879 --> 00:04:23,960
+Its creaks came from inside the frame,
+
+90
+00:04:24,000 --> 00:04:27,440
+7 m out, then 5, as it leans toward him.
+
+91
+00:04:27,480 --> 00:04:30,500
+It's on screen for about
+14 seconds, in pieces.
+
+92
+00:04:30,540 --> 00:04:32,710
+The rest, we hear.
+
+93
+00:04:34,860 --> 00:04:38,950
+The map and the questions to
+ask are in your resources.
+
+94
+00:04:40,880 --> 00:04:42,100
+Now yours.
+
+95
+00:04:42,140 --> 00:04:44,180
+Take the sound shot list from 8.1,
+
+96
+00:04:44,220 --> 00:04:47,020
+and add two things to
+each sound: where it is,
+
+97
+00:04:47,060 --> 00:04:52,420
+on screen or off, left or right,
+near or far, and whose ears we're in.
+
+98
+00:04:52,460 --> 00:04:56,520
+Then find one thing you were going
+to show, and try hearing it instead.
+
+99
+00:04:56,560 --> 00:05:00,070
+Next: 8.3, sound across the cut.

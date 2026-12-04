@@ -1,0 +1,489 @@
+1
+00:00:00,800 --> 00:00:03,393
+Four shots from one of our example films.
+
+2
+00:00:03,434 --> 00:00:05,997
+They look expensive, and they were.
+
+3
+00:00:06,112 --> 00:00:08,410
+Now, tell me what this film is about.
+
+4
+00:00:09,540 --> 00:00:10,601
+You can't.
+
+5
+00:00:10,648 --> 00:00:13,328
+That's the problem we ended Module one on.
+
+6
+00:00:13,370 --> 00:00:15,206
+So here's one sentence.
+
+7
+00:00:15,304 --> 00:00:16,840
+A rented security android,
+
+8
+00:00:16,880 --> 00:00:20,240
+whose contract values the drilling
+rig above the scientists it guards,
+
+9
+00:00:20,280 --> 00:00:24,028
+has one dust storm to decide
+what it's actually for.
+
+10
+00:00:24,568 --> 00:00:26,066
+Same four shots.
+
+11
+00:00:26,109 --> 00:00:29,250
+Now you know who to watch,
+and what could go wrong.
+
+12
+00:00:29,500 --> 00:00:31,833
+That sentence is called a logline.
+
+13
+00:00:31,874 --> 00:00:34,289
+In this lesson,
+you'll learn its five parts,
+
+14
+00:00:34,341 --> 00:00:37,730
+test one with an AI assistant,
+and write your own.
+
+15
+00:00:39,840 --> 00:00:43,584
+A logline is one sentence
+that says who your film is about,
+
+16
+00:00:43,627 --> 00:00:46,203
+what they want, and what's in the way.
+
+17
+00:00:46,435 --> 00:00:48,270
+Writers use it to sell a film.
+
+18
+00:00:48,312 --> 00:00:50,037
+You'll use it to make one.
+
+19
+00:00:50,081 --> 00:00:52,568
+It's the cheapest test you'll ever run.
+
+20
+00:00:52,610 --> 00:00:55,555
+Those four shots cost nearly
+seven hundred credits.
+
+21
+00:00:55,599 --> 00:00:59,630
+That sentence costs nothing,
+and if it's wrong, you change a word.
+
+22
+00:01:00,060 --> 00:01:02,012
+It keeps working after that, too.
+
+23
+00:01:02,056 --> 00:01:04,886
+Every time you plan a shot,
+you can ask one question.
+
+24
+00:01:04,926 --> 00:01:07,016
+Does this serve the sentence?
+
+25
+00:01:07,060 --> 00:01:09,854
+If it doesn't, you just saved the credits.
+
+26
+00:01:11,979 --> 00:01:16,851
+A good logline has five parts,
+and we'll find each one in our sentence.
+
+27
+00:01:16,968 --> 00:01:19,093
+First, the protagonist.
+
+28
+00:01:19,134 --> 00:01:22,660
+That's who the story follows,
+with one detail about who they are.
+
+29
+00:01:22,700 --> 00:01:23,843
+Not a robot.
+
+30
+00:01:23,886 --> 00:01:26,629
+A rented security android.
+
+31
+00:01:26,669 --> 00:01:29,175
+The word rented does a lot of work.
+
+32
+00:01:29,219 --> 00:01:33,595
+Someone owns it, someone's paying by
+the hour, and it can be sent back.
+
+33
+00:01:34,852 --> 00:01:36,640
+Second, the goal.
+
+34
+00:01:36,680 --> 00:01:39,247
+That's what they have
+to do before the story ends.
+
+35
+00:01:39,293 --> 00:01:41,974
+Ours has to decide what it's actually for.
+
+36
+00:01:42,014 --> 00:01:43,009
+In a film this short,
+
+37
+00:01:43,049 --> 00:01:45,920
+the goal has to be something
+the viewer can see happen.
+
+38
+00:01:45,960 --> 00:01:48,066
+Here, we'll see it choose.
+
+39
+00:01:50,181 --> 00:01:52,920
+Third, the inciting incident.
+
+40
+00:01:52,960 --> 00:01:55,058
+That's the event that starts the story.
+
+41
+00:01:55,098 --> 00:01:57,229
+Before it, every day is the same.
+
+42
+00:01:57,274 --> 00:01:59,740
+After it, nobody can go back.
+
+43
+00:01:59,780 --> 00:02:02,092
+Here, it's one dust storm.
+
+44
+00:02:02,132 --> 00:02:04,120
+And the word one matters.
+
+45
+00:02:04,163 --> 00:02:06,470
+It tells you there's only one chance.
+
+46
+00:02:06,914 --> 00:02:08,833
+Fourth, the conflict.
+
+47
+00:02:08,874 --> 00:02:10,427
+That's what stands in the way.
+
+48
+00:02:10,467 --> 00:02:14,210
+It can be a person,
+a force, or a situation.
+
+49
+00:02:14,250 --> 00:02:15,632
+Ours isn't a villain.
+
+50
+00:02:15,674 --> 00:02:17,303
+It's a line in a contract,
+
+51
+00:02:17,346 --> 00:02:20,727
+which values the drilling rig
+above the scientists it guards.
+
+52
+00:02:20,769 --> 00:02:23,793
+When the storm hits, it can't save both.
+
+53
+00:02:25,865 --> 00:02:27,518
+Fifth, the hook.
+
+54
+00:02:27,562 --> 00:02:31,123
+That's the odd detail that
+makes someone say, tell me more.
+
+55
+00:02:31,166 --> 00:02:33,440
+Plenty of films have a robot in a storm.
+
+56
+00:02:33,480 --> 00:02:36,401
+This one has a bodyguard
+with a price list.
+
+57
+00:02:36,737 --> 00:02:38,046
+Hooks are short.
+
+58
+00:02:38,086 --> 00:02:40,914
+A getaway driver who can't stop the car.
+
+59
+00:02:41,100 --> 00:02:43,100
+A missing hiker, calling from the woods,
+
+60
+00:02:43,140 --> 00:02:45,876
+minutes after the radio
+says he's been found.
+
+61
+00:02:45,984 --> 00:02:48,714
+That's the part people
+repeat to their friends.
+
+62
+00:02:50,879 --> 00:02:53,705
+Now let's test the line
+we wrote in Module one.
+
+63
+00:02:53,745 --> 00:02:58,330
+A lookout sees a sail in the fog,
+and it's flying the black flag.
+
+64
+00:02:58,660 --> 00:03:01,372
+We gave it to an AI assistant
+with one instruction.
+
+65
+00:03:01,414 --> 00:03:02,951
+For each of the five parts,
+
+66
+00:03:03,003 --> 00:03:06,000
+quote the words that do the job,
+or write missing.
+
+67
+00:03:06,040 --> 00:03:07,544
+Don't rewrite it.
+
+68
+00:03:09,609 --> 00:03:10,900
+Here's what came back.
+
+69
+00:03:10,940 --> 00:03:12,782
+Protagonist, a lookout.
+
+70
+00:03:12,822 --> 00:03:14,572
+Present, but thin.
+
+71
+00:03:14,613 --> 00:03:17,705
+Inciting incident, sees a sail in the fog.
+
+72
+00:03:17,745 --> 00:03:20,280
+Hook, it's flying the black flag.
+
+73
+00:03:20,320 --> 00:03:24,001
+Goal, missing. Conflict, missing.
+
+74
+00:03:24,296 --> 00:03:25,511
+Then it said this.
+
+75
+00:03:25,666 --> 00:03:29,125
+It reads as a strong opening
+image rather than a story.
+
+76
+00:03:30,862 --> 00:03:32,492
+That's our film, exactly.
+
+77
+00:03:32,532 --> 00:03:36,112
+The two missing parts are the ones
+that turn a picture into a story.
+
+78
+00:03:36,154 --> 00:03:39,344
+Somebody wants something,
+and something's in the way.
+
+79
+00:03:41,408 --> 00:03:43,737
+Here's the logline for the full film.
+
+80
+00:03:43,864 --> 00:03:45,475
+When pirates burn her ship,
+
+81
+00:03:45,519 --> 00:03:47,700
+a young sailor ends up
+adrift in a longboat
+
+82
+00:03:47,740 --> 00:03:49,240
+with one of the pirates who did it,
+
+83
+00:03:49,280 --> 00:03:51,683
+and neither can reach land alone.
+
+84
+00:03:52,430 --> 00:03:53,833
+Now she has a goal.
+
+85
+00:03:53,878 --> 00:03:55,683
+Reach land.
+
+86
+00:03:55,816 --> 00:03:58,657
+She has a conflict, the man beside her.
+
+87
+00:03:58,772 --> 00:04:01,294
+And the hook is that she needs him.
+
+88
+00:04:03,359 --> 00:04:06,150
+Three mistakes come up again and again.
+
+89
+00:04:06,280 --> 00:04:08,580
+The first is a theme instead of a story.
+
+90
+00:04:08,620 --> 00:04:11,704
+A film about loneliness doesn't
+tell me what anyone does.
+
+91
+00:04:12,030 --> 00:04:14,055
+The second is a list of events.
+
+92
+00:04:14,099 --> 00:04:17,659
+This happens, then that happens,
+and nobody wants anything.
+
+93
+00:04:18,063 --> 00:04:20,564
+The third is the one AI makes easy.
+
+94
+00:04:20,606 --> 00:04:24,846
+A sentence so full of adjectives
+that there's no room left for a person.
+
+95
+00:04:26,901 --> 00:04:28,449
+Now write yours.
+
+96
+00:04:28,498 --> 00:04:31,754
+Start from the film goal you
+wrote when you set up your studio.
+
+97
+00:04:31,795 --> 00:04:33,922
+Then fill in this shape.
+
+98
+00:04:33,965 --> 00:04:37,336
+When something happens,
+a specific person must do something,
+
+99
+00:04:37,380 --> 00:04:39,663
+but something stands in the way.
+
+100
+00:04:39,768 --> 00:04:43,015
+Then find the one odd detail
+that makes it yours.
+
+101
+00:04:43,059 --> 00:04:45,560
+It'll be clumsy the first time,
+and that's fine.
+
+102
+00:04:45,600 --> 00:04:48,252
+Give it to your assistant
+with the same instruction,
+
+103
+00:04:48,292 --> 00:04:50,480
+and fix whatever comes back missing.
+
+104
+00:04:50,520 --> 00:04:51,958
+Do the fixing yourself.
+
+105
+00:04:52,002 --> 00:04:53,431
+It's your film.
+
+106
+00:04:53,471 --> 00:04:56,250
+The instruction is
+in this lesson's resources.
+
+107
+00:04:59,280 --> 00:05:03,338
+Every prompt in this lesson is
+in your resources, as a template.
+
+108
+00:05:03,544 --> 00:05:08,390
+Copy it, fill in the blanks for your film,
+and check it against ours.
+
+109
+00:05:11,280 --> 00:05:13,870
+You're done when your
+logline is one sentence,
+
+110
+00:05:13,922 --> 00:05:18,031
+all five parts are there,
+and you can say it in one breath.
+
+111
+00:05:18,467 --> 00:05:20,419
+Save it in your script folder.
+
+112
+00:05:20,957 --> 00:05:25,190
+Next, you'll turn that sentence
+into a plan for a one-minute film.

@@ -1,0 +1,47 @@
+THE TRAVELER (2026): THE RELEASE PACKAGE (Learn AI Filmmaking, lesson 11.3, 3 Dec 2026)
+The remake of The Traveler (2024), premiered in lesson 11.3. Packaged as lesson 11.2 teaches; disclosed as lesson 11.1 teaches.
+Platform rules change: check each page on the day you post (lesson 11.2's platform-checklist.txt).
+
+1. LOGLINE
+A young man picks up a stranger's pocket watch. Every touch throws him through time, and every jump costs him years.
+
+2. YOUTUBE TITLE (100 characters at most)
+The Traveler — a short AI time-travel film, remade
+
+3. YOUTUBE DESCRIPTION (each paragraph is one line, ready to paste)
+A young man picks up a stranger's pocket watch. Every touch throws him through time, and every jump costs him years.
+
+The Traveler is the example film from Learn AI Filmmaking: a remake of a short first made in 2024, rebuilt with every module of the course.
+
+How this film was made: The Traveler's picture, voice and most of its sound were generated with AI. The story is ours, from the 2024 film. The shot list, the boards, the takes, the cut, the mix, the score and the finish were made with an AI assistant from our notes, and every version was reviewed by us. Picture: Seedance 2.5 (through fal.ai), from storyboard frames made with Nano Banana Pro. The narrator: a voice designed in ElevenLabs. Sound effects: ElevenLabs, with some synthesised. The score: synthesised in code. Grade, upscale and the ember composite: DaVinci Resolve Studio. The traveler, the old man and every world are invented.
+
+Credits
+Written and directed by Micheal Lanham. A remake of his film The Traveler (2024).
+Made with Seedance 2.5, Nano Banana Pro, ElevenLabs, DaVinci Resolve Studio and Claude Code.
+
+#shortfilm #aifilm #timetravel
+
+4. THE POSTER (ON YOUTUBE, THE THUMBNAIL)
+the-traveler-thumbnail.jpg, 1280x720: the traveler running from the T-rex with the watch held up; the castle, the pirate ship and
+the Moon behind broken glass; THE TRAVELER across the bottom left, clear of the corner where YouTube shows the running time.
+Made with codex-image from four of the film's own frames (references), then checked at YouTube's small size.
+
+5. THE TEASER (vertical, 23 s)
+the-traveler-teaser-9x16.mp4, 1080x1920: "Don't pick it up" > the flare > the T-rex chase > the T-rex from above > the ember bridge >
+the cascade > the Moon > "Enjoy the walk, kid" > THE TRAVELER. The film's own sound under each piece; every line whole.
+Held back for the film: the old man meeting his younger self.
+
+6. THE FILES (all made from one master)
+| File | For | Spec (measured) |
+| the-traveler-master.mov | the archive | ProRes 422 HQ 2560x1440, 24 fps, 72.67 s (film, then a 5 s end card), 24-bit PCM |
+| the-traveler-1440p.mp4 | YouTube | H.264 High, 2560x1440, 24 fps, AAC 320k, faststart, -14.3 LUFS |
+| the-traveler-1080p.mp4 | the course pages | H.264 High, 1920x1080, 24 fps, AAC 256k, faststart |
+| the-traveler.en.srt | YouTube | 27 captions, from the narration's word timings |
+| the-traveler-thumbnail.jpg | YouTube | 1280x720 |
+| the-traveler-teaser-9x16.mp4 | YouTube Shorts | 1080x1920, 24 fps, 23.0 s, -13.0 LUFS |
+
+7. AT UPLOAD
+- YouTube Studio > Attributes > AI use: Yes (the film and the Short): it generates realistic scenes that didn't happen.
+- Subtitles > Upload file: the-traveler.en.srt.
+- The thumbnail: Thumbnail > Upload file.
+- The Short: upload the teaser; in its description, link the film.

@@ -1,0 +1,54 @@
+LESSON 8.1 · WHY SOUND MATTERS
+Learn AI Filmmaking · Module 8 (Sound)
+
+This file is a copy of the ideas, the template and the checklist from the video, so you can work from it. The teaching is in the video.
+
+THE THREE PILLARS, AND SILENCE
+- Dialogue: every voice. Lines, a radio, a voice-over.
+- Effects: everything else heard in the world.
+    Foley: sounds made to match the picture (steps, breath, a jacket).
+    Ambience: the place (rain, the forest, a crowd).
+    Hard effects: single sounds (a click, a door, static).
+- Music: the score.
+- Silence: the fourth tool. It makes the next sound land.
+Diegetic sounds are heard in the world (Daniel hears the rain). Non-diegetic sounds are heard only by the audience (he can't hear the score).
+
+THE COMMON MISTAKES
+1. Leaving sound until last.
+2. Leaving out a sound the picture promises (a door with no creak).
+3. Keeping the sound the video model made just as it came. Ours: Kling 4 always makes audio with the picture, and it had music in it nobody asked for. We kept each take's sound as the base, took the music out, and mixed our own sounds in with it (lesson 8.3).
+4. Playing every layer at full, all the time: nothing stands out, and the music buries the lines.
+
+THE SOUND SHOT LIST · TEMPLATE (add these columns to your shot table)
+    Shot | Seconds | What we see | Dialogue (D/N) | Effects (D/N) | Music (D/N) | Silence?
+    [1]  | [0-4]   | [...]       | [...]          | [...]         | [...]       | [...]
+  D = diegetic, N = non-diegetic.
+
+THE MESSAGE TO A FRESH CHAT · TEMPLATE
+    I'm making a short [GENRE] film, [TITLE], and the picture is locked. It's silent so far. Help me plan its sound before I make any.
+    Logline: [LOGLINE]
+    The film, [LENGTH] seconds, shot by shot:
+    1. ([START]-[END] s) [WHAT WE SEE]
+    2. ...
+    The words, wherever you think they belong: [EACH LINE, AND WHO SAYS IT].
+    For each shot, tell me in a short table:
+    - Dialogue: any voice we hear.
+    - Effects: what we hear in the world.
+    - Music: what the score does, if anything.
+    - For each sound, whether it's diegetic (the character could hear it) or non-diegetic (only the audience hears it).
+    - Where silence would work better than any sound.
+    Then, in a few lines: which single sound does the most work in this film, and why.
+  Describe every sound the picture shows (rain, a helicopter) in every shot it's in: the plan only knows what the message says.
+
+THE LISTEN CHECKLIST
+1. Watch your rough cut with the sound off. Write what each shot should sound like: dialogue, effects, music, and where silence would work.
+2. Ask a chat for its plan (template above). Keep what serves the story.
+3. Listen with your eyes closed. Can you tell where you are, and what to feel?
+4. Check for a missing sound the picture promises. (Ours: our message first mentioned the rain in shot 6, so the plan started it there; the picture shows it from shot 2.)
+5. Check that no layer buries another, above all the music under a line.
+6. Check the mix on headphones and on laptop speakers: low sounds vanish on small speakers.
+
+OURS ON POINT LAST SEEN
+- The film: films/point-last-seen/film/ (the locked picture, 60 s, 18 Kling 4 takes; its cut plan, takes and notes).
+- The chat: videos/m08-01-why-sound-matters/assets/chat/sent-film-1.txt and reply-film-1.txt, word for word; our steer: steer-film-1.md.
+- The sounds and what each cost: assets/sound/sounds.json. The mix uses 24 of them (231 credits), over each take's own sound with its music taken out. The mix: build/mix_film_v10.py (lesson 8.6 shows how it was built).

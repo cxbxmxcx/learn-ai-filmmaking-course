@@ -1,0 +1,27 @@
+THE PILLARS OF A BELIEVABLE EFFECT
+Learn AI Filmmaking, lesson 9.2
+
+From the book, AI Filmmaking, chapter 11: ten things the world does around a real effect, in five pairs. In quotes, words a video model knows (the book's prompt tokens).
+
+1 · CAUSE, EFFECT, AFTERMATH   Something sets it off, it peaks, something is left.   "visible trigger", "lingering smoke and debris settling"
+2 · LIGHT                      The effect is a light source: warm fire, cold lightning.   "effect illuminates surroundings", "warm firelight on faces"
+3 · SHADOWS AND DEPTH          Smoke has volume; debris passes in front and behind.   "soft contact shadows", "foreground debris occlusion"
+4 · SCALE                      Something known beside it: a person, a doorway.   "human silhouette for scale", "foreground reference objects"
+5 · PHYSICS                    Gravity; heavy things fall and stay down.   "debris arcs with gravity", "particles decelerate with drag"
+6 · PARTICLES                  Every size at once, each on its own path.   "multi-scale debris cloud", "dust bloom then settle"
+7 · ATMOSPHERE                 Smoke and dust make the air visible and catch light.   "volumetric god-rays through haze", "atmospheric dust catches light"
+8 · CAMERA                     A real camera reacts: shake, flare, blur.   "handheld micro-shake on impact", "motion blur on fast debris"
+9 · SURFACES                   Marks left behind: scorch, water, cracks, dust.   "fresh scorch marks", "dust coating settles on surfaces"
+10 · SOUND, IN SYNC            A sharp crack, a body, a tail, timed to the picture.   "tight transient then bassy body with long reverb tail"
+
+THE MISTAKE
+Treating the ten as a checklist to cram into every prompt. The book: "a toolkit, not a checklist".
+A big effect in a full scene may need all ten; a candle going out needs two or three. Choose.
+
+YOUR FILM · STEPS
+[ ] Take the effect you framed in 9.1, and its first frame.
+[ ] Choose the pillars it needs most; tick them above.
+[ ] Write it as a timeline: 0-1 s the cause, 1-2 s the effect, then the aftermath.
+[ ] Put each chosen pillar's words where it happens in the timeline.
+[ ] Read every noun against your first frame: colours, objects, people.
+[ ] Generate one take; check it frame by frame; fix one thing at a time.

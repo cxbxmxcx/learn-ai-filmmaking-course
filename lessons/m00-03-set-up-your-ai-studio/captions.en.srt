@@ -1,0 +1,392 @@
+1
+00:00:00,280 --> 00:00:02,000
+For one of our example films,
+
+2
+00:00:02,050 --> 00:00:05,719
+I budgeted one hundred and eighty
+credits for the first two shots.
+
+3
+00:00:05,762 --> 00:00:08,090
+The bill came to two hundred and seventy.
+
+4
+00:00:08,228 --> 00:00:10,080
+Same shots, half as much again,
+
+5
+00:00:10,120 --> 00:00:12,917
+because the price I'd read
+wasn't the price I paid.
+
+6
+00:00:13,052 --> 00:00:16,984
+So before you generate anything,
+you're going to set up four things.
+
+7
+00:00:17,027 --> 00:00:22,594
+An AI assistant, a generation account,
+an editor, and a cost sheet.
+
+8
+00:00:22,635 --> 00:00:25,320
+Then you'll write one
+sentence about your film.
+
+9
+00:00:25,360 --> 00:00:27,793
+None of this costs anything today.
+
+10
+00:00:32,019 --> 00:00:34,128
+Start with the AI assistant.
+
+11
+00:00:34,170 --> 00:00:36,340
+It's the tool you'll talk to most.
+
+12
+00:00:36,380 --> 00:00:38,217
+It helps you write your script,
+
+13
+00:00:38,261 --> 00:00:42,007
+turns your shot ideas into prompts,
+and checks your math.
+
+14
+00:00:43,387 --> 00:00:46,880
+Claude and ChatGPT both work,
+and both have a free plan,
+
+15
+00:00:46,920 --> 00:00:49,281
+so use whichever you already know.
+
+16
+00:00:49,452 --> 00:00:51,872
+Make an account, then give it a test.
+
+17
+00:00:51,917 --> 00:00:54,918
+Ask it for three ideas
+for a one-minute film.
+
+18
+00:00:55,798 --> 00:00:59,045
+When you get three ideas back,
+this step is done.
+
+19
+00:00:59,309 --> 00:01:02,070
+You can pay for more later
+if you hit the limits.
+
+20
+00:01:02,208 --> 00:01:05,289
+Later in the course,
+we connect an assistant to the editor,
+
+21
+00:01:05,329 --> 00:01:07,939
+and we'll cover what
+that needs when we get there.
+
+22
+00:01:10,017 --> 00:01:12,207
+Next, a generation account.
+
+23
+00:01:12,249 --> 00:01:14,526
+That's where your images
+and video get made.
+
+24
+00:01:14,566 --> 00:01:18,474
+This course uses Runway, because
+one account gives you many models,
+
+25
+00:01:18,522 --> 00:01:21,348
+so you can change models
+without changing accounts.
+
+26
+00:01:21,390 --> 00:01:23,849
+These are November 2026 prices,
+
+27
+00:01:23,889 --> 00:01:26,954
+and the current ones are
+on the Tool Desk page.
+
+28
+00:01:26,998 --> 00:01:31,005
+The free plan gives you one hundred
+and twenty-five credits, once.
+
+29
+00:01:31,048 --> 00:01:34,238
+That's enough to try the tools,
+but not enough for a film.
+
+30
+00:01:34,282 --> 00:01:36,760
+The Standard plan is
+fifteen dollars a month
+
+31
+00:01:36,800 --> 00:01:39,082
+for six hundred and twenty-five credits.
+
+32
+00:01:39,125 --> 00:01:41,024
+That's the one to start on.
+
+33
+00:01:41,096 --> 00:01:42,130
+Two warnings.
+
+34
+00:01:42,172 --> 00:01:44,257
+Those monthly credits don't roll over,
+
+35
+00:01:44,301 --> 00:01:47,073
+so don't subscribe until
+you're ready to shoot.
+
+36
+00:01:47,447 --> 00:01:50,390
+And the page may show
+the yearly price first.
+
+37
+00:01:50,435 --> 00:01:53,926
+Switch it to monthly,
+so you aren't committing to a year.
+
+38
+00:01:56,021 --> 00:01:57,825
+Here's what your first film needs.
+
+39
+00:01:57,868 --> 00:02:01,592
+Three shots, five seconds each,
+at twelve credits a second.
+
+40
+00:02:01,640 --> 00:02:03,894
+That's one hundred and eighty credits.
+
+41
+00:02:03,938 --> 00:02:07,609
+Retake every shot once,
+and it's three hundred and sixty.
+
+42
+00:02:07,649 --> 00:02:09,250
+Make a free account today.
+
+43
+00:02:09,292 --> 00:02:12,637
+You'll subscribe when you
+reach lesson one point two.
+
+44
+00:02:14,684 --> 00:02:16,269
+Third, the editor.
+
+45
+00:02:16,309 --> 00:02:19,328
+DaVinci Resolve is free
+to download from Blackmagic Design,
+
+46
+00:02:19,370 --> 00:02:23,160
+and the free version edits up
+to Ultra HD at sixty frames a second.
+
+47
+00:02:23,200 --> 00:02:25,429
+That's more than this course needs.
+
+48
+00:02:25,471 --> 00:02:28,155
+There's also a paid version,
+Resolve Studio,
+
+49
+00:02:28,199 --> 00:02:32,520
+which lists at two hundred
+and ninety-five dollars, once.
+
+50
+00:02:32,563 --> 00:02:36,300
+We'll demonstrate what its AI tools
+can do, and you can decide then.
+
+51
+00:02:36,340 --> 00:02:38,213
+You don't need it to start.
+
+52
+00:02:38,411 --> 00:02:41,972
+Check the system requirements on
+Blackmagic's site before you download.
+
+53
+00:02:42,014 --> 00:02:46,238
+Then install it, open it,
+and create an empty project.
+
+54
+00:02:46,331 --> 00:02:49,794
+When you can see the empty
+timeline, this step is done.
+
+55
+00:02:51,859 --> 00:02:53,008
+Now the cost sheet.
+
+56
+00:02:53,050 --> 00:02:55,093
+It's in this lesson's resources.
+
+57
+00:02:55,134 --> 00:02:59,212
+There's one row for each shot: its name,
+the model, the length in seconds,
+
+58
+00:02:59,256 --> 00:03:02,426
+the credits per second,
+and how many takes you plan.
+
+59
+00:03:02,468 --> 00:03:05,060
+The sheet works out the credits
+and the dollars,
+
+60
+00:03:05,100 --> 00:03:08,674
+then adds twenty-five percent
+as a reserve for retakes.
+
+61
+00:03:08,715 --> 00:03:10,092
+Here's your first film.
+
+62
+00:03:10,137 --> 00:03:12,087
+Three shots, sixty credits each.
+
+63
+00:03:12,133 --> 00:03:15,339
+One hundred and eighty planned,
+plus forty-five in reserve.
+
+64
+00:03:15,379 --> 00:03:17,632
+That's two hundred
+and twenty-five credits,
+
+65
+00:03:17,680 --> 00:03:21,184
+about five dollars and forty
+cents on the Standard plan.
+
+66
+00:03:21,256 --> 00:03:25,045
+After each generation, type
+in what you were actually charged.
+
+67
+00:03:25,088 --> 00:03:27,688
+That's the column that would
+have caught my mistake.
+
+68
+00:03:29,774 --> 00:03:33,553
+Then make one folder for your film,
+with a subfolder for each stage:
+
+69
+00:03:33,607 --> 00:03:39,550
+script, references, boards,
+takes, edit, sound and master.
+
+70
+00:03:39,620 --> 00:03:41,957
+Save every prompt beside the take it made.
+
+71
+00:03:42,001 --> 00:03:45,839
+Those records show the work you did,
+and that matters for copyright.
+
+72
+00:03:47,957 --> 00:03:50,395
+One rule before you generate anything.
+
+73
+00:03:50,435 --> 00:03:54,761
+Don't use a real person's face or voice
+without their written permission.
+
+74
+00:03:55,056 --> 00:03:56,769
+Invent your people.
+
+75
+00:03:56,811 --> 00:04:00,507
+And when you release your film,
+say that it was made with AI.
+
+76
+00:04:00,549 --> 00:04:03,210
+We'll cover the details in module eleven.
+
+77
+00:04:05,320 --> 00:04:07,532
+Last step: your film goal.
+
+78
+00:04:07,574 --> 00:04:09,074
+Write one sentence.
+
+79
+00:04:09,118 --> 00:04:12,586
+What kind of film is it,
+who's it about, and what do they want?
+
+80
+00:04:12,920 --> 00:04:14,259
+Here's one of ours.
+
+81
+00:04:14,302 --> 00:04:16,979
+A rented security android
+has one dust storm
+
+82
+00:04:17,019 --> 00:04:19,760
+to decide what it's actually for.
+
+83
+00:04:19,800 --> 00:04:21,648
+Yours doesn't have to be good yet.
+
+84
+00:04:21,690 --> 00:04:23,765
+You'll rewrite it in module two.
+
+85
+00:04:23,808 --> 00:04:25,697
+Post it in the community.
+
+86
+00:04:25,812 --> 00:04:28,430
+Next, you'll make your first film.

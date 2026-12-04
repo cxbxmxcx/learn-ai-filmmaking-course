@@ -1,0 +1,466 @@
+1
+00:00:00,600 --> 00:00:02,578
+We typed one line into an image model:
+
+2
+00:00:02,618 --> 00:00:06,761
+it's raining cats and dogs,
+on the deck of a pirate ship.
+
+3
+00:00:06,809 --> 00:00:08,237
+And it did.
+
+4
+00:00:09,180 --> 00:00:10,673
+Now look at what else is here.
+
+5
+00:00:10,713 --> 00:00:13,316
+A captain. A crew.
+
+6
+00:00:13,360 --> 00:00:14,634
+Lanterns.
+
+7
+00:00:14,675 --> 00:00:16,485
+We asked for none of them.
+
+8
+00:00:16,648 --> 00:00:19,318
+What you say, a model takes literally.
+
+9
+00:00:19,358 --> 00:00:21,228
+What you leave out, it makes up.
+
+10
+00:00:21,269 --> 00:00:24,192
+This lesson gives you a prompt
+that leaves less out:
+
+11
+00:00:24,240 --> 00:00:26,690
+five parts, and three rules.
+
+12
+00:00:31,980 --> 00:00:35,100
+You've been writing most
+of it since your first film.
+
+13
+00:00:35,140 --> 00:00:36,843
+Here's our first prompt.
+
+14
+00:00:36,976 --> 00:00:40,622
+Wide shot, slow push
+in: that's the camera.
+
+15
+00:00:40,709 --> 00:00:44,330
+A single patched grey sail: the subject.
+
+16
+00:00:44,420 --> 00:00:47,609
+Emerging from thick fog: the action.
+
+17
+00:00:47,693 --> 00:00:51,270
+On a flat calm sea at dawn: the setting.
+
+18
+00:00:51,360 --> 00:00:54,315
+Cold blue dawn light: the look.
+
+19
+00:00:55,032 --> 00:00:58,965
+Camera, subject, action, setting, look.
+
+20
+00:00:59,649 --> 00:01:02,959
+The shape comes from Google's guide
+to prompting its video model.
+
+21
+00:01:02,999 --> 00:01:04,830
+We've shortened the names.
+
+22
+00:01:06,980 --> 00:01:09,069
+Here's what each part buys you.
+
+23
+00:01:09,111 --> 00:01:14,472
+One prompt for our film, built a part
+at a time, with no reference pictures.
+
+24
+00:01:14,514 --> 00:01:16,051
+Words only.
+
+25
+00:01:16,110 --> 00:01:20,962
+Camera only: a wide shot,
+at a low angle, from a child's seat.
+
+26
+00:01:21,029 --> 00:01:25,545
+We got the seat, and the model made
+up the rest: an empty classroom.
+
+27
+00:01:26,209 --> 00:01:30,468
+Add the subject: a round green
+dinosaur, as big as a bus.
+
+28
+00:01:30,510 --> 00:01:31,680
+There he is.
+
+29
+00:01:31,720 --> 00:01:34,330
+He's outside, and it drew a bus.
+
+30
+00:01:35,488 --> 00:01:39,509
+Add the action: his head has just
+burst up through the ceiling.
+
+31
+00:01:39,551 --> 00:01:42,530
+Now he's indoors, in an empty room.
+
+32
+00:01:44,620 --> 00:01:48,690
+Add the setting: the class,
+the teacher, a half-eaten globe.
+
+33
+00:01:48,735 --> 00:01:50,036
+All there.
+
+34
+00:01:50,084 --> 00:01:53,747
+But it looks like computer animation,
+and our film is clay.
+
+35
+00:01:54,475 --> 00:01:57,788
+Add the look: clay, and our look line.
+
+36
+00:01:57,828 --> 00:01:59,325
+That's our film.
+
+37
+00:02:00,235 --> 00:02:03,742
+Every part you write is a decision
+you take back from the model.
+
+38
+00:02:06,136 --> 00:02:08,298
+Now three rules from the book.
+
+39
+00:02:08,341 --> 00:02:11,901
+Rule one: write only what the camera sees.
+
+40
+00:02:12,310 --> 00:02:15,996
+We asked for a close-up of the teacher,
+and told it the story too:
+
+41
+00:02:16,040 --> 00:02:21,114
+her pupil, his dinosaur,
+the homework, ten children watching.
+
+42
+00:02:21,155 --> 00:02:23,387
+It drew every one of them.
+
+43
+00:02:23,667 --> 00:02:25,523
+That is not a close-up.
+
+44
+00:02:26,676 --> 00:02:29,613
+Here's the close-up again,
+with only what's in the frame:
+
+45
+00:02:29,653 --> 00:02:33,671
+her face, her glasses,
+the blackboard behind her.
+
+46
+00:02:34,734 --> 00:02:37,493
+If you mention it, expect to see it.
+
+47
+00:02:39,565 --> 00:02:44,945
+Rule two: the same details,
+in the same words, every time.
+
+48
+00:02:45,148 --> 00:02:47,515
+The model has never met Pickles.
+
+49
+00:02:47,559 --> 00:02:49,967
+Every prompt starts from nothing.
+
+50
+00:02:50,227 --> 00:02:54,924
+Here are three shots that only say:
+Pickles, a pet dinosaur.
+
+51
+00:02:55,016 --> 00:02:57,137
+Three different dinosaurs.
+
+52
+00:02:58,258 --> 00:03:01,899
+Here are the same three shots
+with one description pasted into each:
+
+53
+00:03:01,946 --> 00:03:07,672
+round, green, five yellow spots
+along his spine, huge white eyes.
+
+54
+00:03:07,993 --> 00:03:10,768
+Much closer, from words alone.
+
+55
+00:03:12,767 --> 00:03:14,589
+But look at the close-up.
+
+56
+00:03:14,629 --> 00:03:17,084
+The description listed
+his toes and his tail,
+
+57
+00:03:17,130 --> 00:03:21,549
+and the model fitted his whole body
+into the frame, toes and tail included.
+
+58
+00:03:21,589 --> 00:03:23,098
+Both times.
+
+59
+00:03:23,817 --> 00:03:27,739
+We took those words out,
+and both times we got his face.
+
+60
+00:03:28,459 --> 00:03:33,299
+Rule one still applies:
+paste the details this shot can see.
+
+61
+00:03:35,651 --> 00:03:38,570
+Rule three: don't rely on luck.
+
+62
+00:03:38,880 --> 00:03:41,960
+Here's a line of our script,
+pasted in as a prompt.
+
+63
+00:03:42,000 --> 00:03:43,793
+Pickles eats the homework pile.
+
+64
+00:03:43,834 --> 00:03:46,559
+Pop: he's the size of a horse.
+
+65
+00:03:47,071 --> 00:03:49,976
+Three takes. Three dogs.
+
+66
+00:03:51,298 --> 00:03:54,509
+The line never says dinosaur,
+so the model guessed,
+
+67
+00:03:54,550 --> 00:03:56,950
+and it guessed the same way every time.
+
+68
+00:03:57,260 --> 00:03:59,410
+A fourth take won't fix that.
+
+69
+00:03:59,700 --> 00:04:02,545
+A retake is fine when
+a shot is nearly there.
+
+70
+00:04:02,585 --> 00:04:06,226
+When takes keep coming back
+wrong, change the prompt.
+
+71
+00:04:08,641 --> 00:04:12,105
+So we went back to our chat,
+with a new kind of question.
+
+72
+00:04:12,145 --> 00:04:16,629
+If we pasted this line as it is,
+what would the model have to make up?
+
+73
+00:04:18,866 --> 00:04:20,782
+It went through the five parts.
+
+74
+00:04:20,825 --> 00:04:22,746
+Camera: everything.
+
+75
+00:04:22,789 --> 00:04:25,226
+Subject: almost everything.
+
+76
+00:04:25,266 --> 00:04:27,839
+Action: the order and the moment.
+
+77
+00:04:27,883 --> 00:04:29,933
+Setting: the whole room.
+
+78
+00:04:29,974 --> 00:04:33,150
+Look: the style, light and mood.
+
+79
+00:04:33,560 --> 00:04:38,441
+Then it listed what one still can't show:
+the eating, the pop, the sliding.
+
+80
+00:04:40,610 --> 00:04:43,140
+We answered in our own words: one moment,
+
+81
+00:04:43,180 --> 00:04:46,282
+one framing,
+and a description of each character.
+
+82
+00:04:46,983 --> 00:04:49,540
+It wrote the prompt
+in five labelled parts,
+
+83
+00:04:49,583 --> 00:04:53,280
+with our descriptions in the subject,
+almost word for word.
+
+84
+00:04:54,977 --> 00:04:57,886
+Three takes. One shot.
+
+85
+00:04:59,127 --> 00:05:00,473
+Look closely, though.
+
+86
+00:05:00,514 --> 00:05:03,910
+He has a long neck,
+and our Pickles doesn't.
+
+87
+00:05:03,980 --> 00:05:05,711
+Words got us this far.
+
+88
+00:05:05,751 --> 00:05:09,449
+The character sheet does the rest,
+in the next lesson.
+
+89
+00:05:12,068 --> 00:05:13,313
+Now yours.
+
+90
+00:05:13,354 --> 00:05:15,103
+Take your three shots.
+
+91
+00:05:15,146 --> 00:05:17,938
+For each one,
+paste the script line into your chat,
+
+92
+00:05:17,978 --> 00:05:22,479
+and ask what a model would have to make
+up, and what one picture can't show.
+
+93
+00:05:22,579 --> 00:05:24,241
+Answer its list.
+
+94
+00:05:24,318 --> 00:05:26,718
+Have it write the prompt
+in five labelled parts,
+
+95
+00:05:26,890 --> 00:05:30,481
+with your look line last,
+and no text at the end.
+
+96
+00:05:30,664 --> 00:05:33,785
+Use the same words for the same
+character in all three.
+
+97
+00:05:33,825 --> 00:05:36,156
+Then generate each prompt twice.
+
+98
+00:05:36,201 --> 00:05:39,012
+If the two takes disagree
+about something that matters,
+
+99
+00:05:39,060 --> 00:05:41,170
+write it into the prompt.
+
+100
+00:05:41,280 --> 00:05:43,634
+Our request is in the resources.
+
+101
+00:05:46,359 --> 00:05:51,150
+Every prompt in this lesson is
+in your resources, as a template.
+
+102
+00:05:51,320 --> 00:05:56,273
+Copy it, fill in the blanks for your film,
+and check it against ours.
+
+103
+00:05:59,105 --> 00:06:02,555
+You're done when you have
+three prompts in five parts,
+
+104
+00:06:02,599 --> 00:06:05,260
+and two takes of each that agree.
+
+105
+00:06:05,751 --> 00:06:10,050
+Next, the character sheet:
+one face, from shot to shot.

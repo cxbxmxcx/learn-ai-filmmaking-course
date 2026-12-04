@@ -1,0 +1,104 @@
+PROMPT TEMPLATES
+Learn AI Filmmaking, lesson 6.5: Shooting the example film
+
+Every prompt this lesson shows, in the order it shows them, ready to copy. Replace each {blank in curly brackets} with your own film's details and leave the rest word for word. Under each is ours, for Burnout.
+
+
+1. THE WHOLE TABLE, PRICED (your AI assistant)
+   Check today's rates first, on your video model's own price page. Paste every row of your table: row, seconds, action line.
+
+    I'm about to shoot my short film, {title}: {what it is, in a few words}. My storyboard has {number} rows, and every row already has a finished first frame. I'll turn each row into an image-to-video clip on {where you generate} at {resolution}, with the row's action line as the prompt.
+
+    Here is the table: row, seconds in the cut, and the action.
+
+    {row} | {seconds} | {action line}
+    {one line per row}
+
+    I pay for every second the model generates, including the parts I trim off. Rates per second at {resolution}: {model 1}, {rate} credits (clips {shortest} to {longest} seconds); {model 2}, {rate} credits ({shortest} to {longest} seconds); {and so on}. My limit is {your limit} credits a film.
+
+    Give me:
+    1. A table: row, seconds kept, seconds to generate (with at least half a second to trim at each end), model, and credits for one take. Use the cheapest model each row can stand.
+    2. The total for one take of every row, and the total with a 25% reserve for retakes.
+    3. The three hardest rows to test first, and which models to test them on.
+    4. If it's over my limit, what you'd cut.
+
+   Ours, word for word. Its sums were right (1,872 for one take). Its model choice (Gen-4.5 on every silent row) failed the test: see template 2.
+
+    I'm about to shoot my short film, Burnout: a 91-second car chase at night in the rain, photoreal. My storyboard has 46 rows, and every row already has a finished first frame. I'll turn each row into an image-to-video clip on Runway at 720p, with the row's action line as the prompt.
+
+    Here is the table: row, seconds in the cut, and the action.
+
+    1 | 3 | Rain pours onto the wet alley. The camera holds still.
+    2 | 2 | Vic runs out of the doorway toward the right of the frame carrying the bag. The camera tracks right with him.
+    3 | 1.5 | Vic [a big man in his fifties in a rumpled dark suit, with grey stubble and a gold signet ring] dives into the passenger seat on the right, carrying the bag [a black canvas holdall]. The camera holds still.
+    4 | 1.5 | Vic throws the bag back over the seat toward the camera and it lands on the back seat. The camera holds still.
+    5 | 1.5 | Rosa's boot stamps down hard on the accelerator. The camera holds still.
+    6 | 2.5 | The hatchback slides sideways out of the alley mouth, travelling from the left of the frame to the right, throwing up spray. The camera pans right with it.
+    7 | 2.5 | The two police cars swing in behind the hatchback, travelling from the left of the frame to the right with their lights flashing. The camera pans right.
+    8 | 2 | The hatchback weaves through the gap between the two trucks, travelling from the left of the frame to the right. The camera tracks right with it.
+    9 | 1.5 | Rosa's eyes flick up toward the rear-view mirror. The camera holds still.
+    10 | 1.5 | Blue and red police lights flash in the mirror and fill it. The camera holds still.
+    11 | 1.5 | Rain blows in through the half-open window and spatters Vic's shoulder and face. The camera holds still.
+    12 | 1.5 | Vic draws the gun [a small black pistol] from inside his jacket. The camera holds still.
+    13 | 1.5 | Vic raises the gun and aims it at Rosa. The camera pushes in slowly.
+    14 | 3 | Vic says "Pull over. I'm taking the car." The camera holds still.
+    15 | 1.5 | Rosa's eyes drop to the gun. The camera holds still.
+    16 | 1.5 | Rosa looks back up at the road through the rain-streaked windscreen. The camera holds still.
+    17 | 2.5 | Rosa says "You can have it when it stops." The camera pushes in slowly.
+    18 | 1.5 | Rosa's right hand snaps across and clamps Vic's gun hand against the dashboard. The camera holds still.
+    19 | 1.5 | Rosa steers the wheel through a turn with her left hand alone. The camera holds still.
+    20 | 1.5 | Vic wrenches his arm against the grip, teeth gritted. The camera shakes slightly.
+    21 | 1.5 | The gun flies out of the window into the rain. The camera holds still.
+    22 | 2 | Vic stares at his empty hand. The camera pushes in slowly.
+    23 | 2.5 | The two police motorbikes close in behind the hatchback, all travelling from the left of the frame to the right. The camera tracks right.
+    24 | 2.5 | The hatchback climbs the ramp from left to right, tyres squealing. The camera tilts up and pans right with it.
+    25 | 1.5 | The hatchback launches off the edge of the top level, travelling from the left of the frame to the right. The camera holds still.
+    26 | 2.5 | The hatchback flies across the gap from left to right with rain streaking past. The camera pans right, following it.
+    27 | 1.5 | The hatchback slams onto the concrete roof, sparks flying from its black bumper. The camera holds still.
+    28 | 2 | The two police motorbikes brake hard and stop at the edge of the gap at the right of the frame. The camera holds still.
+    29 | 2.5 | The hatchback slows as it reaches the corner beside the rubbish bags, travelling from left to right. The camera holds still.
+    30 | 1.5 | Rosa reaches across and pulls Vic's door open. The camera holds still.
+    31 | 1.5 | Rosa shoves Vic out of the open door with both hands. The camera holds still.
+    32 | 2 | Vic [a big man in his fifties in a rumpled dark suit, with grey stubble and a gold signet ring] lands in the rubbish bags and they burst up around him. The camera holds still.
+    33 | 2.5 | The open door swings shut as the hatchback drives away from left to right, out of the frame. The camera holds still.
+    34 | 2.5 | The ramp of the ferry begins to lift, with its lights flashing. The camera holds still.
+    35 | 2.5 | The hatchback speeds up the rising ramp from left to right. The camera pans right with it.
+    36 | 1.5 | The hatchback lands on the deck, travelling from left to right. The camera holds still.
+    37 | 1.5 | The ramp closes behind the hatchback. The camera holds still.
+    38 | 2.5 | The blue and red lights shrink to specks on the dock. The camera holds still.
+    39 | 3 | The hatchback rolls from left to right across the empty deck and comes to a stop. The camera tracks right, slowing with it.
+    40 | 1.5 | Rosa's hand turns the key. The camera holds still.
+    41 | 1.5 | The needles fall and the dashboard lights go dark. The camera holds still.
+    42 | 2.5 | Raindrops tap on the glass. The camera holds still.
+    43 | 1.5 | Rosa puts both gloved hands back on the wheel. The camera holds still.
+    44 | 2.5 | Rosa breathes out and her shoulders drop. The camera pushes in slowly.
+    45 | 2.5 | The bag sits untouched. The camera holds still.
+    46 | 3 | Rain drips off the dented bonnet. The camera holds still.
+
+    I pay for every second the model generates, including the parts I trim off. Rates per second at 720p: Gen-4.5, 12 credits (clips 2 to 10 seconds, no sound); Kling 4, 12 credits (3 to 30 seconds, always makes sound); Seedance 2.5 Flash, 20 credits (4 to 30 seconds); Seedance 2.5, 30 credits (4 to 30 seconds). My limit is 1,000 credits a film.
+
+    Give me:
+    1. A table: row, seconds kept, seconds to generate (with at least half a second to trim at each end), model, and credits for one take. Use the cheapest model each row can stand.
+    2. The total for one take of every row, and the total with a 25% reserve for retakes.
+    3. The three hardest rows to test first, and which models to test them on.
+    4. If it's over my limit, what you'd cut.
+
+
+2. EVERY SHOT: THE ROW'S ACTION LINE
+   The first frame is the row's board frame. The prompt is the row's action line, word for word, and nothing else. Test your hardest rows this way first, cheapest model first, and move up only when a take fails.
+
+    {the row's action line: who does what, which way, and what the camera does}
+
+   Ours, row 17 (Kling 4, 4 s, 720p, 48 credits; a keeper: Scribe heard her line word for word):
+
+    Rosa says "You can have it when it stops." The camera pushes in slowly.
+
+
+3. A RETAKE: ONE CHANGE
+   Write down why the take failed, then change one thing: the model, the prompt, or the first frame. If two takes fail the same way, change the frame, or leave the row to the edit.
+
+    {the row's action line, with the one thing that failed spelled out: whose hand, which side, which door, which way}
+
+   Ours, row 30's retake (Seedance 2.5 Flash, 80 credits). It failed the same way as take 1: the board frame shows no door, so we left the row to the edit.
+
+    Rosa leans across Vic, grabs the handle of his door on the right with her right hand and shoves the door open into the rain. The camera holds still.

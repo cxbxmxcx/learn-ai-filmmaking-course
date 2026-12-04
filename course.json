@@ -1,0 +1,1237 @@
+{
+ "title": "Learn AI Filmmaking",
+ "modules": [
+  {
+   "module": 0,
+   "name": "Start Here",
+   "you_make": "Your film goal"
+  },
+  {
+   "module": 1,
+   "name": "Your First Film in an Hour",
+   "you_make": "A 15-20 second micro-film"
+  },
+  {
+   "module": 2,
+   "name": "Story",
+   "you_make": "A logline and a one-page script"
+  },
+  {
+   "module": 3,
+   "name": "Shot Design",
+   "you_make": "A look book and a character sheet"
+  },
+  {
+   "module": 4,
+   "name": "Editing in Resolve",
+   "you_make": "Your first film, re-cut"
+  },
+  {
+   "module": 5,
+   "name": "Boards",
+   "you_make": "An animatic: the film exists"
+  },
+  {
+   "module": 6,
+   "name": "Shoot",
+   "you_make": "Dailies, a cost log and one re-shot sequence"
+  },
+  {
+   "module": 7,
+   "name": "Editing",
+   "you_make": "A rough cut"
+  },
+  {
+   "module": 8,
+   "name": "Sound",
+   "you_make": "The First Cut Screening: your film plays with sound"
+  },
+  {
+   "module": 9,
+   "name": "Effects",
+   "you_make": "Your effects shots: one prompted, one composited"
+  },
+  {
+   "module": 10,
+   "name": "Finishing and Colour",
+   "you_make": "A graded master"
+  },
+  {
+   "module": 11,
+   "name": "Screen",
+   "you_make": "The Premiere"
+  }
+ ],
+ "links": {
+  "course_page": "https://micheal-lanham.com/courses/learn-ai-filmmaking/",
+  "book": "https://micheal-lanham.com/books/learn-ai-filmmaking/",
+  "channel": "https://www.youtube.com/@bearded-ai-guy",
+  "playlist": null,
+  "trailer": null,
+  "seven_films": "https://cxbxmxcx.github.io/learn-ai-filmmaking/",
+  "seven_films_repo": "https://github.com/cxbxmxcx/learn-ai-filmmaking"
+ },
+ "lessons": [
+  {
+   "lesson": "0.1",
+   "module": 0,
+   "title": "Welcome to the course",
+   "release": "2026-12-06",
+   "folder": "m00-01-welcome-to-the-course",
+   "youtube": null,
+   "length": "4:57",
+   "files": [
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "0.3",
+   "module": 0,
+   "title": "Set up your AI studio",
+   "release": "2026-12-07",
+   "folder": "m00-03-set-up-your-ai-studio",
+   "youtube": null,
+   "length": "4:31",
+   "files": [
+    "film-cost-sheet.xlsx",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "1.0",
+   "module": 1,
+   "title": "Intro: Your first film in an hour",
+   "release": "2026-12-08",
+   "folder": "m01-00-intro-your-first-film-in-an-hour",
+   "youtube": null,
+   "length": "2:30",
+   "files": [
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "1.1",
+   "module": 1,
+   "title": "Idea to three shots",
+   "release": "2026-12-09",
+   "folder": "m01-01-idea-to-three-shots",
+   "youtube": null,
+   "length": "4:13",
+   "files": [
+    "prompt-templates.txt",
+    "three-shot-prompts.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "1.2",
+   "module": 1,
+   "title": "Generate three shots",
+   "release": "2026-12-10",
+   "folder": "m01-02-generate-three-shots",
+   "youtube": null,
+   "length": "3:47",
+   "files": [
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "1.3",
+   "module": 1,
+   "title": "Cut it to music",
+   "release": "2026-12-11",
+   "folder": "m01-03-cut-it-to-music",
+   "youtube": null,
+   "length": "6:18",
+   "files": [
+    "prompt-templates.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "1.4",
+   "module": 1,
+   "title": "Post your first film",
+   "release": "2026-12-12",
+   "folder": "m01-04-post-your-first-film",
+   "youtube": null,
+   "length": "1:58",
+   "files": [
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "2.0",
+   "module": 2,
+   "title": "Intro: Story",
+   "release": "2026-12-13",
+   "folder": "m02-00-intro-story",
+   "youtube": null,
+   "length": "2:32",
+   "files": [
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "2.1",
+   "module": 2,
+   "title": "Writing a logline",
+   "release": "2026-12-14",
+   "folder": "m02-01-writing-a-logline",
+   "youtube": null,
+   "length": "5:28",
+   "files": [
+    "logline-check.txt",
+    "prompt-templates.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "2.2",
+   "module": 2,
+   "title": "Structure for a one-minute film",
+   "release": "2026-12-15",
+   "folder": "m02-02-structure-for-a-one-minute-film",
+   "youtube": null,
+   "length": "4:42",
+   "files": [
+    "beat-sheet.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "2.3",
+   "module": 2,
+   "title": "Writing with AI",
+   "release": "2026-12-16",
+   "folder": "m02-03-writing-with-ai",
+   "youtube": null,
+   "length": "7:33",
+   "files": [
+    "prompt-templates.txt",
+    "script-partner-before-rework.txt",
+    "script-partner.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "2.4",
+   "module": 2,
+   "title": "Writing the example film",
+   "release": "2026-12-17",
+   "folder": "m02-04-writing-the-example-film",
+   "youtube": null,
+   "length": "6:42",
+   "files": [
+    "liability-one-page-script-before-rework.txt",
+    "liability-one-page-script.txt",
+    "prompt-templates.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "2.5",
+   "module": 2,
+   "title": "Your script",
+   "release": "2026-12-18",
+   "folder": "m02-05-your-script",
+   "youtube": null,
+   "length": "2:05",
+   "files": [
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "3.0",
+   "module": 3,
+   "title": "Intro: Shot design",
+   "release": "2026-12-19",
+   "folder": "m03-00-intro-shot-design",
+   "youtube": null,
+   "length": "2:30",
+   "files": [
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "3.1",
+   "module": 3,
+   "title": "Film language for prompts",
+   "release": "2026-12-20",
+   "folder": "m03-01-film-language-for-prompts",
+   "youtube": null,
+   "length": "7:21",
+   "files": [
+    "film-language-sheet.txt",
+    "prompt-templates.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "3.2",
+   "module": 3,
+   "title": "Moving the camera",
+   "release": "2026-12-21",
+   "folder": "m03-02-moving-the-camera",
+   "youtube": null,
+   "length": "4:36",
+   "files": [
+    "camera-moves-sheet.txt",
+    "prompt-templates.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "3.3",
+   "module": 3,
+   "title": "Lighting",
+   "release": "2026-12-22",
+   "folder": "m03-03-lighting",
+   "youtube": null,
+   "length": "4:45",
+   "files": [
+    "lighting-sheet.txt",
+    "prompt-templates.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "3.4",
+   "module": 3,
+   "title": "The five-part shot prompt",
+   "release": "2026-12-23",
+   "folder": "m03-04-the-five-part-shot-prompt",
+   "youtube": null,
+   "length": "6:13",
+   "files": [
+    "five-part-prompt-sheet.txt",
+    "prompt-templates.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "3.5",
+   "module": 3,
+   "title": "Character sheet",
+   "release": "2026-12-24",
+   "folder": "m03-05-character-sheet",
+   "youtube": null,
+   "length": "7:36",
+   "files": [
+    "character-sheet-steps.txt",
+    "prompt-templates.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "3.6",
+   "module": 3,
+   "title": "Your look book",
+   "release": "2026-12-25",
+   "folder": "m03-06-your-look-book",
+   "youtube": null,
+   "length": "3:08",
+   "files": [
+    "look-book-steps.txt",
+    "prompt-templates.txt",
+    "show-and-tell-look-book.png",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "4.0",
+   "module": 4,
+   "title": "Intro: Editing in Resolve",
+   "release": "2026-12-26",
+   "folder": "m04-00-intro-editing-in-resolve",
+   "youtube": null,
+   "length": "2:28",
+   "files": [
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "4.1",
+   "module": 4,
+   "title": "Resolve's edit page",
+   "release": "2026-12-27",
+   "folder": "m04-01-resolves-edit-page",
+   "youtube": null,
+   "length": "6:17",
+   "files": [
+    "edit-page-keys.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "4.2",
+   "module": 4,
+   "title": "Editing with an AI assistant in Resolve",
+   "release": "2026-12-28",
+   "folder": "m04-02-editing-with-an-ai-assistant-in-resolve",
+   "youtube": null,
+   "length": "5:19",
+   "files": [
+    "prompt-templates.txt",
+    "session-resolve.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "4.3",
+   "module": 4,
+   "title": "Cuts and transitions in the timeline",
+   "release": "2026-12-29",
+   "folder": "m04-03-cuts-and-transitions-in-the-timeline",
+   "youtube": null,
+   "length": "7:31",
+   "files": [
+    "cuts-and-transitions.txt",
+    "prompt-templates.txt",
+    "session-resolve.txt",
+    "practice-clips/liability-faceplate.mp4",
+    "practice-clips/liability-okafor.mp4",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "4.4",
+   "module": 4,
+   "title": "Layering simple sound",
+   "release": "2026-12-30",
+   "folder": "m04-04-layering-simple-sound",
+   "youtube": null,
+   "length": "7:25",
+   "files": [
+    "layering-sound.txt",
+    "prompt-templates.txt",
+    "session-resolve.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "4.5",
+   "module": 4,
+   "title": "Re-cut your first film",
+   "release": "2026-12-31",
+   "folder": "m04-05-re-cut-your-first-film",
+   "youtube": null,
+   "length": "3:25",
+   "files": [
+    "prompt-templates.txt",
+    "recut-steps.txt",
+    "session-resolve.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "5.0",
+   "module": 5,
+   "title": "Intro: Boards",
+   "release": "2027-01-01",
+   "folder": "m05-00-intro-boards",
+   "youtube": null,
+   "length": "2:32",
+   "files": [
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "5.1",
+   "module": 5,
+   "title": "Script to shot table",
+   "release": "2027-01-02",
+   "folder": "m05-01-script-to-shot-table",
+   "youtube": null,
+   "length": "8:07",
+   "files": [
+    "burnout-shot-table.xlsx",
+    "prompt-templates.txt",
+    "shot-table-steps.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "5.2",
+   "module": 5,
+   "title": "The storyboard",
+   "release": "2027-01-03",
+   "folder": "m05-02-the-storyboard",
+   "youtube": null,
+   "length": "6:04",
+   "files": [
+    "burnout-storyboard.pdf",
+    "prompt-templates.txt",
+    "reading-the-board.txt",
+    "session-board.txt",
+    "sheets/sheet-car.png",
+    "sheets/sheet-rosa.png",
+    "sheets/sheet-vic.png",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "5.3",
+   "module": 5,
+   "title": "Storyboard craft",
+   "release": "2027-01-04",
+   "folder": "m05-03-storyboard-craft",
+   "youtube": null,
+   "length": "5:36",
+   "files": [
+    "board-craft-sheet.txt",
+    "prompt-templates.txt",
+    "session-plan.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "5.4",
+   "module": 5,
+   "title": "Handling difficult shots",
+   "release": "2027-01-05",
+   "folder": "m05-04-handling-difficult-shots",
+   "youtube": null,
+   "length": "5:23",
+   "files": [
+    "fix-column.txt",
+    "prompt-templates.txt",
+    "session-fixes.txt",
+    "blender/burnout-greybox-jump.py",
+    "blender/burnout-stage-row31.py",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "5.5",
+   "module": 5,
+   "title": "The animatic",
+   "release": "2027-01-06",
+   "folder": "m05-05-the-animatic",
+   "youtube": null,
+   "length": "7:23",
+   "files": [
+    "burnout-table-v2.csv",
+    "prompt-templates.txt",
+    "session-animatic.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "6.0",
+   "module": 6,
+   "title": "Intro: Shoot",
+   "release": "2027-01-07",
+   "folder": "m06-00-intro-shoot",
+   "youtube": null,
+   "length": null,
+   "files": []
+  },
+  {
+   "lesson": "6.1",
+   "module": 6,
+   "title": "From frame to motion",
+   "release": "2027-01-08",
+   "folder": "m06-01-from-frame-to-motion",
+   "youtube": null,
+   "length": "5:43",
+   "files": [
+    "frame-to-motion.txt",
+    "prompt-templates.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "6.2",
+   "module": 6,
+   "title": "Directing the take",
+   "release": "2027-01-09",
+   "folder": "m06-02-directing-the-take",
+   "youtube": null,
+   "length": "5:18",
+   "files": [
+    "directing-the-take.txt",
+    "prompt-templates.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "6.3",
+   "module": 6,
+   "title": "Characters in motion",
+   "release": "2027-01-10",
+   "folder": "m06-03-characters-in-motion",
+   "youtube": null,
+   "length": "4:31",
+   "files": [
+    "characters-in-motion.txt",
+    "prompt-templates.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "6.4",
+   "module": 6,
+   "title": "Budgeting a shoot",
+   "release": "2027-01-11",
+   "folder": "m06-04-budgeting-a-shoot",
+   "youtube": null,
+   "length": "4:17",
+   "files": [
+    "budgeting-a-shoot.txt",
+    "prompt-templates.txt",
+    "show-and-tell-cost-sheet.xlsx",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "6.5",
+   "module": 6,
+   "title": "Shooting the example film",
+   "release": "2027-01-12",
+   "folder": "m06-05-shooting-the-example-film",
+   "youtube": null,
+   "length": "7:24",
+   "files": [
+    "burnout-budget-chat.txt",
+    "burnout-cost-sheet.xlsx",
+    "burnout-take-log.csv",
+    "prompt-templates.txt",
+    "shooting-the-example-film.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "6.6",
+   "module": 6,
+   "title": "Your dailies",
+   "release": "2027-01-13",
+   "folder": "m06-06-your-dailies",
+   "youtube": null,
+   "length": "2:51",
+   "files": [
+    "burnout-dailies-reply.txt",
+    "burnout-dailies-sheet.png",
+    "burnout-fix-list.txt",
+    "prompt-templates.txt",
+    "your-dailies.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "6.7",
+   "module": 6,
+   "title": "Several shots in one prompt",
+   "release": "2027-01-14",
+   "folder": "m06-07-several-shots-in-one-prompt",
+   "youtube": null,
+   "length": "6:52",
+   "files": [
+    "burnout-reshoot-cost.txt",
+    "burnout-several-shot-prompts.txt",
+    "prompt-templates.txt",
+    "several-shots.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "6.8",
+   "module": 6,
+   "title": "Dialogue and sound in the shot",
+   "release": "2027-01-15",
+   "folder": "m06-08-dialogue-and-sound-in-the-shot",
+   "youtube": null,
+   "length": "4:37",
+   "files": [
+    "burnout-dialogue-chat.txt",
+    "burnout-dialogue-takes.txt",
+    "dialogue-in-the-shot.txt",
+    "prompt-templates.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "7.1",
+   "module": 7,
+   "title": "Editing is where the film is made",
+   "release": "2027-01-16",
+   "folder": "m07-01-editing-is-where-the-film-is-made",
+   "youtube": null,
+   "length": "6:29",
+   "files": [
+    "burnout-fixes-priced-chat.txt",
+    "editing-is-where-the-film-is-made.txt",
+    "prompt-templates.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "7.2",
+   "module": 7,
+   "title": "Whose scene is it?",
+   "release": "2027-01-17",
+   "folder": "m07-02-whose-scene-is-it",
+   "youtube": null,
+   "length": "5:28",
+   "files": [
+    "burnout-resolve-note.txt",
+    "burnout-whose-scene-chat.txt",
+    "prompt-templates.txt",
+    "whose-scene-is-it.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "7.3",
+   "module": 7,
+   "title": "The lean-forward moment",
+   "release": "2027-01-18",
+   "folder": "m07-03-the-lean-forward-moment",
+   "youtube": null,
+   "length": "6:41",
+   "files": [
+    "burnout-change-chat.txt",
+    "burnout-resolve-note.txt",
+    "prompt-templates.txt",
+    "the-lean-forward-moment.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "7.4",
+   "module": 7,
+   "title": "Why change creates focus",
+   "release": "2027-01-19",
+   "folder": "m07-04-why-change-creates-focus",
+   "youtube": null,
+   "length": "6:17",
+   "files": [
+    "burnout-change-map-chat.txt",
+    "burnout-resolve-note.txt",
+    "prompt-templates.txt",
+    "why-change-creates-focus.txt",
+    "change-map/README.txt",
+    "change-map/changemap.py",
+    "change-map/changevid.py",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "7.5",
+   "module": 7,
+   "title": "The Kuleshov effect",
+   "release": "2027-01-20",
+   "folder": "m07-05-the-kuleshov-effect",
+   "youtube": null,
+   "length": "5:48",
+   "files": [
+    "the-kuleshov-effect.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "7.6",
+   "module": 7,
+   "title": "Cutting on action and continuity",
+   "release": "2027-01-21",
+   "folder": "m07-06-cutting-on-action-and-continuity",
+   "youtube": null,
+   "length": "8:03",
+   "files": [
+    "cutting-on-action-and-continuity.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "7.7",
+   "module": 7,
+   "title": "Rhythm and pacing",
+   "release": "2027-01-22",
+   "folder": "m07-07-rhythm-and-pacing",
+   "youtube": null,
+   "length": "7:30",
+   "files": [
+    "rhythm-and-pacing.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "7.8",
+   "module": 7,
+   "title": "Cross-cutting and montage",
+   "release": "2027-01-23",
+   "folder": "m07-08-cross-cutting-and-montage",
+   "youtube": null,
+   "length": "5:43",
+   "files": [
+    "cross-cutting-and-montage.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "7.9",
+   "module": 7,
+   "title": "Cutting the example film",
+   "release": "2027-01-24",
+   "folder": "m07-09-cutting-the-example-film",
+   "youtube": null,
+   "length": "12:04",
+   "files": [
+    "cutting-the-example-film.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "7.10",
+   "module": 7,
+   "title": "Your rough cut",
+   "release": "2027-01-25",
+   "folder": "m07-10-your-rough-cut",
+   "youtube": null,
+   "length": "2:13",
+   "files": [
+    "your-rough-cut.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "8.0",
+   "module": 8,
+   "title": "Intro: Sound",
+   "release": "2027-01-26",
+   "folder": "m08-00-intro-sound",
+   "youtube": null,
+   "length": "2:19",
+   "files": [
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "8.1",
+   "module": 8,
+   "title": "Why sound matters",
+   "release": "2027-01-27",
+   "folder": "m08-01-why-sound-matters",
+   "youtube": null,
+   "length": "7:20",
+   "files": [
+    "why-sound-matters.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "8.2",
+   "module": 8,
+   "title": "Sound you can't see",
+   "release": "2027-01-28",
+   "folder": "m08-02-sound-you-cant-see",
+   "youtube": null,
+   "length": "5:03",
+   "files": [
+    "sound-you-cant-see.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "8.3",
+   "module": 8,
+   "title": "Sound across the cut",
+   "release": "2027-01-29",
+   "folder": "m08-03-sound-across-the-cut",
+   "youtube": null,
+   "length": "4:45",
+   "files": [
+    "sound-across-the-cut.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "8.4",
+   "module": 8,
+   "title": "Music's job",
+   "release": "2027-01-30",
+   "folder": "m08-04-musics-job",
+   "youtube": null,
+   "length": "4:38",
+   "files": [
+    "musics-job.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "8.5",
+   "module": 8,
+   "title": "Voice, effects and music",
+   "release": "2027-01-31",
+   "folder": "m08-05-voice-effects-and-music",
+   "youtube": null,
+   "length": "8:07",
+   "files": [
+    "voice-effects-and-music.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "8.6",
+   "module": 8,
+   "title": "Mixing: layers, levels and space",
+   "release": "2027-02-01",
+   "folder": "m08-06-mixing-layers-levels-and-space",
+   "youtube": null,
+   "length": "5:18",
+   "files": [
+    "mixing.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "8.7",
+   "module": 8,
+   "title": "Sound for the example film",
+   "release": "2027-02-02",
+   "folder": "m08-07-sound-for-the-example-film",
+   "youtube": null,
+   "length": "5:42",
+   "files": [
+    "prompt-templates.txt",
+    "sound-for-the-film.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "8.8",
+   "module": 8,
+   "title": "First Cut Screening",
+   "release": "2027-02-03",
+   "folder": "m08-08-first-cut-screening",
+   "youtube": null,
+   "length": "3:27",
+   "files": [
+    "first-cut-screening.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "9.0",
+   "module": 9,
+   "title": "Intro: Effects",
+   "release": "2027-02-04",
+   "folder": "m09-00-intro-effects",
+   "youtube": null,
+   "length": "2:19",
+   "files": [
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "9.1",
+   "module": 9,
+   "title": "Why effects look fake",
+   "release": "2027-02-05",
+   "folder": "m09-01-why-effects-look-fake",
+   "youtube": null,
+   "length": "5:58",
+   "files": [
+    "prompt-templates.txt",
+    "why-effects-look-fake.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "9.2",
+   "module": 9,
+   "title": "The pillars of a believable effect",
+   "release": "2027-02-06",
+   "folder": "m09-02-the-pillars-of-a-believable-effect",
+   "youtube": null,
+   "length": "6:39",
+   "files": [
+    "prompt-templates-v1.txt",
+    "prompt-templates.txt",
+    "the-pillars.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "9.3",
+   "module": 9,
+   "title": "Prompt it, or composite it?",
+   "release": "2027-02-07",
+   "folder": "m09-03-prompt-it-or-composite-it",
+   "youtube": null,
+   "length": "5:19",
+   "files": [
+    "prompt-or-composite.txt",
+    "prompt-templates.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "9.4",
+   "module": 9,
+   "title": "Layers, mattes and merges",
+   "release": "2027-02-08",
+   "folder": "m09-04-layers-mattes-and-merges",
+   "youtube": null,
+   "length": "8:11",
+   "files": [
+    "layers-mattes-merges.txt",
+    "prompt-templates.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "9.5",
+   "module": 9,
+   "title": "Making a layer sit in the shot",
+   "release": "2027-02-09",
+   "folder": "m09-05-making-a-layer-sit-in-the-shot",
+   "youtube": null,
+   "length": "7:08",
+   "files": [
+    "making-a-layer-sit.txt",
+    "prompt-templates.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "9.6",
+   "module": 9,
+   "title": "Lab: Fusion in Resolve with your assistant",
+   "release": "2027-02-10",
+   "folder": "m09-06-lab-fusion-in-resolve-with-your-assistant",
+   "youtube": null,
+   "length": "7:09",
+   "files": [
+    "fusion-lab.txt",
+    "prompt-templates.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "9.7",
+   "module": 9,
+   "title": "Repairing shots without regenerating",
+   "release": "2027-02-11",
+   "folder": "m09-07-repairing-shots-without-regenerating",
+   "youtube": null,
+   "length": "5:26",
+   "files": [
+    "prompt-templates.txt",
+    "repairing-shots.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "9.8",
+   "module": 9,
+   "title": "Build: a prompted effects shot",
+   "release": "2027-02-12",
+   "folder": "m09-08-build-a-prompted-effects-shot",
+   "youtube": null,
+   "length": "4:08",
+   "files": [
+    "prompt-templates.txt",
+    "prompted-effects-shot.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "9.9",
+   "module": 9,
+   "title": "Build: compositing the example film",
+   "release": "2027-02-13",
+   "folder": "m09-09-build-compositing-the-example-film",
+   "youtube": null,
+   "length": "5:16",
+   "files": [
+    "compositing-the-example-film.txt",
+    "prompt-templates.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "9.10",
+   "module": 9,
+   "title": "Your effects shots",
+   "release": "2027-02-14",
+   "folder": "m09-10-your-effects-shots",
+   "youtube": null,
+   "length": "2:20",
+   "files": [
+    "prompt-templates.txt",
+    "your-effects-shots.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "10.0",
+   "module": 10,
+   "title": "Intro: Finishing and Colour",
+   "release": "2027-02-15",
+   "folder": "m10-00-intro-finishing-and-colour",
+   "youtube": null,
+   "length": "2:11",
+   "files": [
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "10.1",
+   "module": 10,
+   "title": "Why AI footage looks like AI",
+   "release": "2027-02-16",
+   "folder": "m10-01-why-ai-footage-looks-like-ai",
+   "youtube": null,
+   "length": "4:27",
+   "files": [
+    "checked-log.txt",
+    "finishing-log.txt",
+    "prompt-templates.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "10.2",
+   "module": 10,
+   "title": "Clean and sharpen without inventing",
+   "release": "2027-02-17",
+   "folder": "m10-02-clean-and-sharpen-without-inventing",
+   "youtube": null,
+   "length": "3:42",
+   "files": [
+    "checked-report.txt",
+    "prompt-templates.txt",
+    "upscale-checklist.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "10.3",
+   "module": 10,
+   "title": "Colour grading",
+   "release": "2027-02-18",
+   "folder": "m10-03-colour-grading",
+   "youtube": null,
+   "length": "4:50",
+   "files": [
+    "grade-notes.txt",
+    "matching-checklist.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "10.4",
+   "module": 10,
+   "title": "Grading with an AI assistant in Resolve",
+   "release": "2027-02-19",
+   "folder": "m10-04-grading-with-an-ai-assistant-in-resolve",
+   "youtube": null,
+   "length": "5:49",
+   "files": [
+    "grade-by-hand-free-resolve.txt",
+    "grade-message-template.txt",
+    "grade-notes.txt",
+    "messages-and-replies.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "10.5",
+   "module": 10,
+   "title": "Your master",
+   "release": "2027-02-20",
+   "folder": "m10-05-your-master",
+   "youtube": null,
+   "length": "2:48",
+   "files": [
+    "your-master.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "11.0",
+   "module": 11,
+   "title": "Intro: Screen",
+   "release": "2027-02-21",
+   "folder": "m11-00-intro-screen",
+   "youtube": null,
+   "length": "2:13",
+   "files": [
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "11.1",
+   "module": 11,
+   "title": "Disclosure and rights",
+   "release": "2027-02-22",
+   "folder": "m11-01-disclosure-and-rights",
+   "youtube": null,
+   "length": "7:02",
+   "files": [
+    "disclosure-and-rights-template.txt",
+    "no-quarter-disclosure-and-rights-log.txt",
+    "our-check-of-the-reply.md",
+    "our-message-to-the-assistant.txt",
+    "sources-disclosure-and-rights.md",
+    "the-assistants-reply.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "11.2",
+   "module": 11,
+   "title": "Package your film",
+   "release": "2027-02-23",
+   "folder": "m11-02-package-your-film",
+   "youtube": null,
+   "length": "4:56",
+   "files": [
+    "messages-and-replies.txt",
+    "no-quarter-release-package.txt",
+    "package-message-template.txt",
+    "platform-checklist.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "11.3",
+   "module": 11,
+   "title": "Premiere",
+   "release": "2027-02-24",
+   "folder": "m11-03-premiere",
+   "youtube": null,
+   "length": "5:16",
+   "files": [
+    "the-traveler-release-package.txt",
+    "your-premiere.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "11.4",
+   "module": 11,
+   "title": "First film and final film compared",
+   "release": "2027-02-25",
+   "folder": "m11-04-first-film-and-final-film-compared",
+   "youtube": null,
+   "length": "4:28",
+   "files": [
+    "compare-your-films-v1.txt",
+    "compare-your-films.txt",
+    "captions.en.srt"
+   ]
+  },
+  {
+   "lesson": "0.2",
+   "module": 0,
+   "title": "What each film will teach you",
+   "release": "2027-02-26",
+   "folder": "m00-02-what-each-film-will-teach-you",
+   "youtube": null,
+   "length": null,
+   "files": []
+  }
+ ]
+}

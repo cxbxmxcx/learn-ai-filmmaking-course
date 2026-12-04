@@ -1,0 +1,116 @@
+PROMPT TEMPLATES
+Learn AI Filmmaking, lesson 7.3: The lean-forward moment
+
+Every prompt this lesson shows, in the order it shows them, ready to copy. Replace each {blank in curly brackets} with your own film's details and leave the rest word for word. Under each is ours, for Burnout.
+
+
+1. HOW DO THEY CHANGE, AND WHERE? WHEN SHOULD WE SEE IT? (your AI assistant, a fresh chat)
+
+    This is a scene from my short film, {title}, {what kind of film, in a few words}. I'm about to edit it.
+
+    {The scene, pasted from your script, word for word: the action lines and the dialogue.}
+
+    It's {Name}'s scene. How does {Name} change during it, and where exactly does that change happen: which line or action? Answer in two or three sentences.
+
+    Then {the reveal: the thing the audience learns}. I can show {it} at the very start, in the middle as written, or hold it back until {the moment it matters to Name}. In a sentence or two each, what does each choice do to the audience? Which would you pick, and why?
+
+   Ours, word for word (the reply is in burnout-change-chat.txt):
+
+    This is a scene from my short film, Burnout, a car chase at night in the rain. I'm about to edit it.
+
+    INT. CAR - NIGHT
+
+    Rosa's eyes flick to the mirror, police lights flashing in it.
+
+    Rain blows in through Vic's half-open window.
+
+    Vic draws a gun and aims it at Rosa.
+
+                        VIC
+              Pull over. I'm taking the car.
+
+    Rosa glances at the gun, then looks back at the road.
+
+                        ROSA
+              You can have it when it stops.
+
+    Rosa clamps Vic's gun hand against the dashboard with her right hand.
+
+    Rosa steers with her left hand alone.
+
+    Vic wrenches against her grip, teeth gritted.
+
+    The gun flies out of Vic's window.
+
+    Vic stares at his empty hand.
+
+    It's Rosa's scene. How does Rosa change during it, and where exactly does that change happen: which line or action? Answer in two or three sentences.
+
+    Then the gun. I can show Vic drawing it at the very start, in the middle as written, or hold it back until Rosa's eyes drop to it. In a sentence or two each, what does each choice do to the audience? Which would you pick, and why?
+
+
+2. CUT THE REVEAL THREE WAYS (the assistant in Resolve, after 4.2's standing instruction)
+   Keep everything else the same, so the only difference is when the audience sees it.
+
+    I'm cutting one scene of my short film, {title}, in DaVinci Resolve: {what happens, in a sentence}. I want to cut it three ways, changing only when the audience first sees {the reveal}, and compare them.
+
+    {Either: Please make a new project called "{name}" ({width}x{height}, {fps} fps) and import these clips into its Media Pool: {each clip's full path}. Or: In the project "{name}", use the clips {clip names}.}
+
+    {Describe each clip: each shot, with its start and end in seconds, and what happens in it. Mark the shots that show the reveal.}
+
+    {If any shots were made from the wrong side: "{Clip}'s shots {numbers} were made from the wrong side. Wherever you use them, flip them left to right."}
+
+    Build three timelines, picture on V1 and each piece's own sound under it on A1, pieces in a row from 0 s:
+
+    "{Reveal} early": {the reveal's shots first, then the rest in order}.
+
+    "{Reveal} in the middle": {the scene as written}.
+
+    "{Reveal} late": {the scene without the reveal's early shots, so the audience first sees it at {the moment}}.
+
+    Then render all three as H.264 MP4 files, {width}x{height}, with sound, into {folder}, named {name-1}.mp4, {name-2}.mp4 and {name-3}.mp4. Tell me every clip on every track of each timeline, with its start and end in seconds, which pieces you flipped, and, in each timeline, the second at which {the reveal} is first on screen and the second at which {the lean-forward moment} happens.
+
+   Ours, word for word (the standing instruction and the replies are in burnout-resolve-note.txt):
+
+    I'm cutting one scene of my short film, Burnout, in DaVinci Resolve: Vic pulls a gun on Rosa in the car, she answers him, and she clamps his gun hand to the dashboard. I want to cut it three ways, changing only when the audience first sees the gun, and compare them.
+
+    Please make a new project called "Burnout Lean Forward" (1280x720, 24 fps) and import these two clips into its Media Pool:
+    - G:\My Drive\Courses\Learn_AI_Filmmaking\videos\m06-07-several-shots-in-one-prompt\assets\clips\m1-s1-seedance25.mp4 (run 1)
+    - G:\My Drive\Courses\Learn_AI_Filmmaking\videos\m06-07-several-shots-in-one-prompt\assets\clips\m2-s1-seedance25.mp4 (run 2)
+
+    Each is one generation with several shots and its own sound.
+    Run 1:
+    1. 0 to 2.083 s: Rosa's eyes flick to the mirror.
+    2. 2.083 to 3.667 s: the mirror, police lights.
+    3. 3.667 to 5.083 s: Vic, rain through his window.
+    4. 5.083 to 6.375 s: Vic draws the gun.
+    5. 6.375 to 7.875 s: from behind, the gun aimed at Rosa.
+    6. 7.875 to 10.292 s: Vic, close, says "Pull over. I'm taking the car." No gun in frame.
+    7. 10.292 to 12.0 s: Rosa's eyes drop; the gun is in the foreground.
+    Run 2:
+    1. 0 to 1.792 s: behind Rosa, she looks back at the road.
+    2. 1.792 to 4.417 s: Rosa says "You can have it when it stops."
+    3. 4.417 to 5.292 s: she clamps Vic's gun hand to the dashboard.
+    4. 5.292 to 6.792 s: she steers with her left hand alone.
+
+    Run 1's shots 3, 4, 6 and 7 were made from the wrong side, with Vic on the left. Wherever you use them, flip them left to right.
+
+    Build three timelines, picture on V1 and each piece's own sound under it on A1, pieces in a row from 0 s:
+
+    "Gun early": run 1 shots 4 and 5 (5.083 to 7.875 s), then run 1 shots 1 to 3 (0 to 5.083 s), then run 1 shots 6 and 7 (7.875 to 12.0 s), then run 2 from 0 to 6.792 s.
+
+    "Gun in the middle": run 1 from 0 to 12.0 s, then run 2 from 0 to 6.792 s.
+
+    "Gun late": run 1 shots 1 to 3 (0 to 5.083 s), then run 1 shots 6 and 7 (7.875 to 12.0 s), then run 2 from 0 to 6.792 s. Leave out the draw and the aim.
+
+    Then render all three as H.264 MP4 files, 1280x720, with sound, into G:\My Drive\Courses\Learn_AI_Filmmaking\videos\m07-03-the-lean-forward-moment\renders, named gun-early.mp4, gun-middle.mp4 and gun-late.mp4. Tell me every clip on every track of each timeline, with its start and end in seconds, which pieces you flipped, and, in each timeline, the second at which the gun is first on screen and the second at which Rosa clamps his hand.
+
+
+3. CHECK ITS RENDERS, THEN SEND IT BACK (the assistant in Resolve)
+   Step through each render frame by frame at every join before you trust it.
+
+    Thanks. I checked the {number} renders frame by frame, and {what's wrong, with the times}. Please {the fix}, with the same source times as before, and render {them} again, replacing the files. Then tell me {the numbers you'll check}.
+
+   Ours, word for word:
+
+    Thanks. I checked the three renders frame by frame, and there's a black frame at every join between pieces, with a gap in the sound under it: in "Gun early" at 1.25, 2.75, 6.417, 7.833 and 11.958 s. Each piece on the timeline seems to end one frame before the next one starts. Please close those gaps in all three timelines so every piece runs right up to the next, with the same source times as before, and render all three again, replacing the files. Then tell me each timeline's length.

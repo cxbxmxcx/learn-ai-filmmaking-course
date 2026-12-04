@@ -1,0 +1,26 @@
+PROMPT TEMPLATES
+Learn AI Filmmaking, lesson 3.3: Lighting
+
+Every prompt this lesson shows, in the order it shows them, ready to copy. Replace each {blank in curly brackets} with your own film's details and leave the rest word for word. Under each template is ours, for Show and Tell, so you can see one filled in.
+
+The terms, what came back for us, and the whole conversation are in lighting-sheet.txt, beside this file.
+
+
+1. THREE LIGHTING LOOKS
+   In the same chat as lessons 3.1 and 3.2. In a new chat, start with a sentence or two about your film.
+
+    Now the light, for the whole film. It's {your genre} and it should feel {three words for how it should feel}. Give me three lighting looks for the film, as different from each other as you can make them. For each one, say in standard film lighting terms how bright it is (high-key or low-key), how hard or soft the light is, where it comes from and what colour it is, and say in one sentence what it makes the audience feel. Don't pick one.
+
+   Ours, word for word:
+
+    Now the light, for the whole film. It's a kids' comedy and it should feel funny, warm and safe, even when the dinosaur is the size of a bus. Give me three lighting looks for the film, as different from each other as you can make them. For each one, say in standard film lighting terms how bright it is (high-key or low-key), how hard or soft the light is, where it comes from and what colour it is, and say in one sentence what it makes the audience feel. Don't pick one.
+
+
+2. THE LOOK LINE
+   In the same chat. You choose; say why, and what you'd change.
+
+    Number {N}, because {your reason}. But change {what}: {the change}. Write it as one look line I can put at the end of every image prompt in the film, and nothing else.
+
+   Ours, word for word:
+
+    Number 1, because a comedy has to be easy to see: bright, soft and even. But change the source: warm daylight from the classroom windows, not fluorescent panels. Write it as one look line I can put at the end of every image prompt in the film, and nothing else.

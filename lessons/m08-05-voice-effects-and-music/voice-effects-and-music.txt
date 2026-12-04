@@ -1,0 +1,53 @@
+LESSON 8.5 · VOICE, EFFECTS AND MUSIC
+Learn AI Filmmaking · Module 8 (Sound)
+
+This file is a copy of the prompts, templates and checklists from the video, so you can work from them. The teaching is in the video.
+
+TWO ROUTES FOR YOUR FILM'S VOICES
+- Route 1, sound made with the video: the video model makes the voices and the world with the picture, in sync (lesson 6.8). It only makes what you ask for, so say what you want to hear, and what you don't.
+- Route 2, a simple voice-over: no mouth on screen, so nothing to sync. Any voice will do, and a rewrite costs one credit.
+- Either way, you can make your own effects and music to go with it. Our film used both routes.
+
+THE SOUND SENTENCE · TEMPLATE (route 1: add it to the end of a video prompt)
+    Sound: [THE SOUNDS YOU WANT, NEAREST FIRST]. No music, no score, no [ANYTHING ELSE YOU DON'T WANT].
+  Ours (A3, Kling 4): Sound: only steady rain on leaves and wet ferns close by, and a man's slow, held breathing just behind the camera. No music, no score, no drones, no voices.
+
+A VOICE LINE · TEMPLATE (text to speech, e.g. Eleven v4 in Runway: Tool > Audio)
+    Voice: [AGE], [ACCENT], [MANNER] (cast it like an actor)
+    Text:  [DELIVERY TAG] [THE WORDS, EXACTLY] [pause] [MORE WORDS]
+  Everything you type is spoken. Put how it's said in square brackets: [whispers], [pause], [laughs], [quietly].
+  Ours: Elliot (middle-aged, American, anxious): [whispers] Help... [pause] over here...
+  Ours: Tom (middle-aged, British, authoritative): All teams, the subject is at base. He's safe. Stand down.
+  Keep voice tracks mono. A radio or a phone is done after, in the mix (ours: 350-3,200 Hz, squeezed).
+
+A SOUND EFFECT · TEMPLATE (text to sound effects, e.g. Text to SFX in Runway, 1 credit a second, up to 30 s)
+    [THE SOURCE] [THE ACTION] on [THE MATERIAL], [HOW OFTEN OR HOW LONG], [DISTANCE AND SPACE], no [WHAT TO LEAVE OUT].
+  Event sounds (a step, a click): short, one moment. Beds (rain, a forest): as long as the shot, with loop on.
+  Make one sound per prompt, so you can place it and turn it up or down on its own.
+  Ours, first try: Slow cautious footsteps on wet leaves and twigs in a forest, a rain jacket rustling with each step, close.
+  Ours, second try: Slow single footsteps of one person in hiking boots on wet leaf litter, moss and small twigs on a forest floor, about one step per second with clear silence between steps, close and dry recording, no rain, no wind, no music, no voices.
+
+A MUSIC CUE · TEMPLATE (text to music, e.g. Lyria 3 Clip in Runway, 4 credits for about 30 s; keep it under 200 characters)
+    [GENRE AND MOOD], instrumental, no vocals: [THE INSTRUMENTS], [HOW IT MOVES]. No [WHAT TO LEAVE OUT].
+  Ours: Dark horror film score, instrumental, no vocals: a very low sub-bass drone, barely audible, slowly swelling, with a faint cold metallic shimmer above it. No melody, no drums.
+  Never name an artist or a song.
+
+CONSENT FOR REAL VOICES · CHECKLIST
+[ ] A stock voice from the tool's library? Fine to use.
+[ ] A clone of your own voice? Fine. Some tools check it's you first.
+[ ] Anyone else's voice? Only with their written permission, for this film, saying what it will be used for.
+[ ] A famous voice, or anyone who hasn't said yes? Don't.
+[ ] Say so in your credits: which voices were made with AI, and whose they are.
+Laws differ by place, and they're changing. Tennessee's ELVIS Act (in force 1 July 2024) protects a person's voice, real or simulated. The US NO FAKES Act cleared a Senate committee in June 2026; it was not law as of November 2026.
+
+YOUR MUSIC RECORD · ONE LINE PER TRACK
+    File | Tool and model | Plan | Date | Prompt, word for word | Where it's used
+  Read your plan's terms before you publish. Runway says what you make is yours to use, on any plan (its help centre, Usage rights). The US Copyright Office (January 2025) says prompts alone don't make you the author: you can use the track, but you may not be able to stop someone copying it. Lyria 3 tracks carry a SynthID watermark.
+
+LISTEN, BEFORE YOU MIX
+[ ] Play each sound alone, on headphones and on laptop speakers.
+[ ] Is it only the sound you asked for? (no music, rain or voices you didn't ask for)
+[ ] Does each line say exactly your words? (a transcript helps)
+[ ] Is it long enough for the shot?
+
+Our records: Point Last Seen's 29 sounds and their prompts, word for word, are in the course's sounds.json (lesson 8.1's assets).

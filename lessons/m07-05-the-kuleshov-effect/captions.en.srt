@@ -1,0 +1,446 @@
+1
+00:00:00,800 --> 00:00:04,240
+Liability is this lesson's example film.
+
+2
+00:00:04,280 --> 00:00:06,540
+This is its security android.
+
+3
+00:00:06,580 --> 00:00:09,320
+Its whole face is a sealed black plate.
+
+4
+00:00:09,360 --> 00:00:10,940
+No eyes. No mouth.
+
+5
+00:00:10,980 --> 00:00:12,360
+Nothing that can act.
+
+6
+00:00:12,400 --> 00:00:14,450
+Now watch what one cut does.
+
+7
+00:00:17,792 --> 00:00:19,192
+OKAFOR: Good morning.
+
+8
+00:00:21,020 --> 00:00:22,140
+It's glad to see her.
+
+9
+00:00:22,180 --> 00:00:23,260
+You can feel it.
+
+10
+00:00:23,300 --> 00:00:26,150
+But nothing in this shot
+can show a feeling.
+
+11
+00:00:26,220 --> 00:00:28,160
+So where is the feeling coming from?
+
+12
+00:00:28,200 --> 00:00:30,750
+Liability first, then yours.
+
+13
+00:00:35,440 --> 00:00:36,700
+An experiment.
+
+14
+00:00:36,740 --> 00:00:40,980
+The same faceplate shot, cut against
+three different shots from Liability.
+
+15
+00:00:41,020 --> 00:00:43,620
+Before I say anything,
+name what the android feels.
+
+16
+00:00:43,660 --> 00:00:44,970
+The first.
+
+17
+00:00:52,080 --> 00:00:52,860
+Warmth.
+
+18
+00:00:52,900 --> 00:00:54,800
+A greeting, returned.
+
+19
+00:00:54,840 --> 00:00:56,190
+The second.
+
+20
+00:01:04,560 --> 00:01:05,500
+Dread.
+
+21
+00:01:05,540 --> 00:01:07,020
+It sees what's coming.
+
+22
+00:01:07,060 --> 00:01:08,510
+The last one.
+
+23
+00:01:16,860 --> 00:01:18,560
+Shock. Loss.
+
+24
+00:01:18,600 --> 00:01:20,140
+Something just fell.
+
+25
+00:01:20,180 --> 00:01:21,260
+Three readings.
+
+26
+00:01:21,300 --> 00:01:25,780
+The sound under every pair was the same
+bed, and the face couldn't act.
+
+27
+00:01:25,820 --> 00:01:29,550
+The only thing that changed was
+the neighbour: the shot next door.
+
+28
+00:01:31,700 --> 00:01:36,740
+You might suspect a trick:
+three face shots, each a little different.
+
+29
+00:01:36,780 --> 00:01:38,830
+So check it with arithmetic.
+
+30
+00:01:38,940 --> 00:01:42,740
+Subtract the faceplate frames
+from each other, pixel by pixel.
+
+31
+00:01:42,780 --> 00:01:46,460
+Anywhere two frames differ,
+the difference shows up as light.
+
+32
+00:01:46,500 --> 00:01:48,180
+Black. Zero.
+
+33
+00:01:48,220 --> 00:01:50,620
+The same file, three times over.
+
+34
+00:01:50,660 --> 00:01:55,020
+Nothing in the shot changed,
+and your reading changed three times.
+
+35
+00:01:55,060 --> 00:01:56,160
+The shot shows.
+
+36
+00:01:56,200 --> 00:01:57,810
+The cut means.
+
+37
+00:02:00,520 --> 00:02:05,170
+This is the Kuleshov effect,
+one of the oldest experiments in film.
+
+38
+00:02:05,240 --> 00:02:06,300
+Around a century ago,
+
+39
+00:02:06,340 --> 00:02:09,500
+the Soviet filmmaker
+Lev Kuleshov took an old
+
+40
+00:02:09,540 --> 00:02:11,460
+close-up of the actor Ivan Mozzhukhin,
+
+41
+00:02:11,500 --> 00:02:14,880
+a face giving nothing away,
+and cut it, the story goes,
+
+42
+00:02:14,920 --> 00:02:18,470
+against a bowl of soup, a coffin, a woman.
+
+43
+00:02:18,520 --> 00:02:20,520
+Viewers, it's said, praised the acting.
+
+44
+00:02:20,560 --> 00:02:22,220
+Same face every time.
+
+45
+00:02:22,260 --> 00:02:23,500
+The footage is lost,
+
+46
+00:02:23,540 --> 00:02:26,700
+and when researchers rebuilt
+the experiment in 1992,
+
+47
+00:02:26,740 --> 00:02:29,470
+the effect mostly failed to appear.
+
+48
+00:02:29,600 --> 00:02:33,740
+Later studies found it again:
+real, but gentler than the legend.
+
+49
+00:02:33,780 --> 00:02:35,500
+Your book has its own version.
+
+50
+00:02:35,540 --> 00:02:38,920
+One face, against puppies,
+a feast, a comedy fall.
+
+51
+00:02:38,960 --> 00:02:41,830
+Sympathy, hunger, happiness.
+
+52
+00:02:44,560 --> 00:02:47,800
+Norman Hollyn taught it
+as the rule of threes.
+
+53
+00:02:47,840 --> 00:02:50,340
+Not the rule of thirds, which is framing.
+
+54
+00:02:50,380 --> 00:02:52,040
+No shot stands alone.
+
+55
+00:02:52,080 --> 00:02:56,750
+Its meaning depends on the shot before,
+and it changes the shot after.
+
+56
+00:02:56,860 --> 00:02:58,870
+The book gives the pattern.
+
+57
+00:02:58,940 --> 00:03:00,740
+Shot A: the face.
+
+58
+00:03:00,780 --> 00:03:02,980
+Shot B: what it sees.
+
+59
+00:03:03,020 --> 00:03:06,800
+Shot C: back to the face,
+which resolves the feeling.
+
+60
+00:03:06,840 --> 00:03:07,990
+Watch.
+
+61
+00:03:15,780 --> 00:03:19,040
+Now the face is afraid,
+and it's the same face as shot A.
+
+62
+00:03:19,080 --> 00:03:22,090
+And with three shots,
+order starts to matter.
+
+63
+00:03:30,820 --> 00:03:33,390
+A warm morning, then the storm.
+
+64
+00:03:34,900 --> 00:03:36,980
+Now the same three, reversed.
+
+65
+00:03:37,020 --> 00:03:40,410
+Before they play,
+decide what you expect to feel.
+
+66
+00:03:51,120 --> 00:03:54,580
+Threat, then relief:
+she's still there, waving.
+
+67
+00:03:54,620 --> 00:03:55,800
+Not one new frame.
+
+68
+00:03:55,840 --> 00:03:57,200
+Not one new prompt.
+
+69
+00:03:57,240 --> 00:03:59,970
+A different order told a different story.
+
+70
+00:04:02,080 --> 00:04:06,120
+Shot C is a reaction shot:
+a cut to someone's response.
+
+71
+00:04:06,160 --> 00:04:08,060
+It's the Kuleshov effect at work.
+
+72
+00:04:08,100 --> 00:04:10,800
+The event matters less than
+what it means to someone,
+
+73
+00:04:10,840 --> 00:04:13,270
+and the reaction is the meaning.
+
+74
+00:04:13,380 --> 00:04:14,720
+For an AI filmmaker,
+
+75
+00:04:14,760 --> 00:04:17,640
+reaction shots are among
+the easiest shots to get right:
+
+76
+00:04:17,680 --> 00:04:21,500
+one face, no action,
+nothing to keep continuous.
+
+77
+00:04:21,540 --> 00:04:22,760
+Ours took one take.
+
+78
+00:04:22,800 --> 00:04:26,110
+And one good reaction
+can carry a whole scene.
+
+79
+00:04:28,280 --> 00:04:31,960
+The common mistake is trying
+to prompt the feeling into the face.
+
+80
+00:04:32,000 --> 00:04:36,600
+A shot doesn't land, so you generate
+it again: subtle grief, take nine.
+
+81
+00:04:36,640 --> 00:04:39,120
+Or you show the event
+and skip the reaction,
+
+82
+00:04:39,160 --> 00:04:41,800
+and the audience never
+learns what it meant.
+
+83
+00:04:41,840 --> 00:04:45,570
+The faceplate can't act at all,
+and it played three feelings.
+
+84
+00:04:47,680 --> 00:04:51,330
+That faceplate cost 180 credits.
+
+85
+00:04:51,420 --> 00:04:55,300
+Three takes, one for each feeling,
+would have cost 540,
+
+86
+00:04:55,340 --> 00:04:57,760
+and a sealed plate can't play any of them.
+
+87
+00:04:57,800 --> 00:05:00,940
+The model that made it never
+knew what shot came next.
+
+88
+00:05:00,980 --> 00:05:03,550
+The cut did the acting, for nothing.
+
+89
+00:05:06,320 --> 00:05:08,200
+That's the Kuleshov effect.
+
+90
+00:05:08,240 --> 00:05:10,080
+The neighbour changes the reading.
+
+91
+00:05:10,120 --> 00:05:13,940
+Three shots: the face,
+what it sees, the face again.
+
+92
+00:05:13,980 --> 00:05:16,140
+The cut performs the emotion.
+
+93
+00:05:16,180 --> 00:05:17,760
+The assistant does the cutting.
+
+94
+00:05:17,800 --> 00:05:19,690
+The feeling is yours.
+
+95
+00:05:22,400 --> 00:05:23,920
+Now yours.
+
+96
+00:05:23,960 --> 00:05:26,580
+Take one quiet reaction
+shot from your film.
+
+97
+00:05:26,620 --> 00:05:28,660
+Cut it against three different shots,
+
+98
+00:05:28,700 --> 00:05:31,280
+or have the assistant in Resolve cut them.
+
+99
+00:05:31,320 --> 00:05:34,880
+Show each pair to someone,
+and ask what the face feels.
+
+100
+00:05:34,920 --> 00:05:40,400
+Then cut one A, B, C: the face,
+what it sees, the face again.
+
+101
+00:05:40,440 --> 00:05:42,960
+You're done when the same
+shot reads three ways.
+
+102
+00:05:43,000 --> 00:05:45,290
+Next: cutting on action.

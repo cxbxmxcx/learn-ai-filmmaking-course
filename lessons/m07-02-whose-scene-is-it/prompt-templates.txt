@@ -1,0 +1,88 @@
+PROMPT TEMPLATES
+Learn AI Filmmaking, lesson 7.2: Whose scene is it?
+
+Every prompt this lesson shows, in the order it shows them, ready to copy. Replace each {blank in curly brackets} with your own film's details and leave the rest word for word. Under each is ours, for Burnout.
+
+
+1. WHOSE SCENE IS IT? (your AI assistant, a fresh chat)
+
+    This is a scene from my short film, {title}, {what kind of film, in a few words}. I'm about to edit it.
+
+    {The scene, pasted from your script, word for word: the action lines and the dialogue.}
+
+    Whose scene is it: {Name}'s or {Name}'s? Tell me in two or three sentences why. Then tell me what that means for the cut: when each line is spoken, whose face should we be watching, and why?
+
+   Ours, word for word (the reply is in burnout-whose-scene-chat.txt):
+
+    This is a scene from my short film, Burnout, a car chase at night in the rain. I'm about to edit it.
+
+    INT. CAR - NIGHT
+
+    Rosa's eyes flick to the mirror, police lights flashing in it.
+
+    Rain blows in through Vic's half-open window.
+
+    Vic draws a gun and aims it at Rosa.
+
+                        VIC
+              Pull over. I'm taking the car.
+
+    Rosa glances at the gun, then looks back at the road.
+
+                        ROSA
+              You can have it when it stops.
+
+    Rosa clamps Vic's gun hand against the dashboard with her right hand.
+
+    Rosa steers with her left hand alone.
+
+    Vic wrenches against her grip, teeth gritted.
+
+    The gun flies out of Vic's window.
+
+    Vic stares at his empty hand.
+
+    Whose scene is it: Vic's or Rosa's? Tell me in two or three sentences why. Then tell me what that means for the cut: when each line is spoken, whose face should we be watching, and why?
+
+
+2. CUT AROUND THE LISTENER (the assistant in Resolve, after 4.2's standing instruction)
+   Pick the cut-away point just after the speaker's first words, so we see who is talking, then watch the listener.
+
+    I'm cutting one moment of my short film, {title}, in DaVinci Resolve: {what happens, in a sentence}. I want to cut it two ways and compare them.
+
+    {Either: Please make a new project called "{name}" ({width}x{height}, {fps} fps) and import this clip into its Media Pool: {the clip's full path}. Or: In the project "{name}", use the clip {clip name}.}
+
+    {Describe the clip: each shot, with its start and end in seconds, and who says what in it.}
+
+    Build two timelines from it, picture on V1 and each shot's own sound under it on A1.
+
+    Timeline "{the speaker's name, or "As shot"}": the clip as it is, {start} to {end} s, from 0 s on the timeline.
+
+    Timeline "Around {the listener's name}": we hear {Name}'s line, but we watch {Name} while {he/she/they} says most of it.
+    1. On V1, in a row from 0 s: the clip from {start} to {the cut-away point} s ({Name} says "{the first words}"), then {the listener's shot and the rest} ({start} to {end} s). Each piece has its own sound under it on A1.
+    2. Put the rest of {Name}'s line on A2 as sound only: the clip's sound from {the cut-away point} to {the end of the speaker's shot} s, starting at {the cut-away point} s on the timeline, so {his/her/their} line runs on unbroken over {the listener's shot}.
+
+    Then render both timelines as H.264 MP4 files, {width}x{height}, with sound, into {folder}, named {name-1}.mp4 and {name-2}.mp4. Tell me every clip on every track of both timelines, with its start and end in seconds, and, in each timeline, whose face is on screen when {Name} says "{a word near the end of the line}".
+
+   Ours, word for word (the standing instruction and the reply are in burnout-resolve-note.txt):
+
+    I'm cutting one moment of my short film, Burnout, in DaVinci Resolve: Vic pulls a gun on Rosa and says his line, and she answers. I want to cut it two ways and compare them.
+
+    Please make a new project called "Burnout Exchange" (1280x720, 24 fps) and import this clip into its Media Pool:
+    - G:\My Drive\Courses\Learn_AI_Filmmaking\videos\m06-08-dialogue-and-sound-in-the-shot\assets\clips\e2-s1-seedance25.mp4
+
+    It's one generation with four shots and its own sound:
+    1. 0 to 2.792 s: from the back seat, Vic in profile says "Pull over. I'm taking the car."
+    2. 2.792 to 4.375 s: Rosa, close, her eyes drop to the gun.
+    3. 4.375 to 5.875 s: through the windscreen, both of them.
+    4. 5.875 to 9.0 s: Rosa says "You can have it when it stops."
+
+    Build two timelines from it, picture on V1 and each shot's own sound under it on A1.
+
+    Timeline "On the speaker": the clip as the model cut it, 0 to 9.0 s, from 0 s on the timeline.
+
+    Timeline "Around Rosa": we hear Vic's line, but we watch Rosa while he says most of it.
+    1. On V1, in a row from 0 s: the clip from 0 to 1.375 s (Vic says "Pull over"), then shots 2, 3 and 4 (2.792 to 9.0 s). Each piece has its own sound under it on A1.
+    2. Put the rest of Vic's line on A2 as sound only: the clip's sound from 1.375 to 2.792 s, starting at 1.375 s on the timeline, so his line runs on unbroken over Rosa's eyes.
+
+    Then render both timelines as H.264 MP4 files, 1280x720, with sound, into G:\My Drive\Courses\Learn_AI_Filmmaking\videos\m07-01-the-editing-mindset\renders, named on-the-speaker.mp4 and around-rosa.mp4. Tell me every clip on every track of both timelines, with its start and end in seconds, and, in each timeline, whose face is on screen when Vic says "car".

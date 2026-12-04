@@ -1,0 +1,49 @@
+PROMPT TEMPLATES
+Learn AI Filmmaking, lesson 4.5: Re-cut your first film
+
+Every prompt this lesson shows, in the order it shows them, ready to copy. Replace each {blank in curly brackets} with your own film's details and leave the rest word for word. Under each is ours, for No Quarter, so you can see one filled in.
+
+
+1. A SOUND THAT BELONGS TO ONE SHOT
+   Only if you need one: your sound from lesson 4.4 will do. In Runway's Audio tab, choose sound effects, paste this, and ask for a second or two more than you need.
+
+    {the sound}, {how it's made}, {where it is}: {what you hear, and how it ends}. {How near or far it sounds}. No music, no voices.
+
+   Ours, word for word (5 seconds asked, 5 credits):
+
+    A ship's bell rung twice, slowly, far away across the water in thick fog at sea: two clear strokes about a second apart, each ringing out and fading into the fog. Distant and muffled, with a long tail. No music, no voices, no waves.
+
+   What came back: one stroke, not two, ringing out over about 4 seconds. Quiet: we turned it up 12 dB in Resolve.
+
+
+2. A J-CUT OR AN L-CUT (to your assistant)
+   For your assistant with DaVinci Resolve Studio connected (lesson 4.2). First the standing instruction, then this. Then read back what it did, look at the tracks, and listen.
+
+   0. The standing instruction, with the line we added after lesson 4.4. Ours, word for word:
+
+      You are a filmmaker's assistant working in Claude Code, with DaVinci Resolve Studio (running, version 21.1.1) connected through its MCP server. Load its tools with ToolSearch (query "+davinci-resolve") and use them to do what the person asks. Work only inside Resolve, in the project they name: do not open, change or delete any other project, and in that project change only what they ask for. Don't use the mouse or the keyboard, and don't take screenshots. If something can't be done through Resolve's scripting, tell me, and I'll do it by hand. When you finish, reply to the person in plain words: what you did, anything you couldn't do and why, and the numbers they asked for.
+
+   The message:
+
+    In the Resolve project "{the project}", duplicate the timeline "{the timeline}" and name the copy "{the new name}". Work only on the copy.
+
+    What's on it now ({frame rate}, {length} long): the picture on V1, with the cut from {the shot before} to {the shot the sound belongs to} at {seconds}. {Each audio track, its name and its clip.} The clip "{your sound}" is in the media pool, not on the timeline yet.
+
+    1. Add an audio track just below {the music's track} and name it {the sound's name}.
+    2. Put the first {seconds} of "{your sound}" on it, starting at {seconds}, {how long} before the cut to {its shot}. That's a J-cut: we hear {it} before we see it.
+       (For an L-cut instead: starting at {seconds}, so it runs on {how long} past the cut to {the next shot}.)
+    3. Set {your sound} to {its level} dB and fade it out over its last {seconds}. Change nothing else.
+    4. Tell me every audio track's name and, for each clip on it, where it starts and ends in seconds, its level and its fades.
+
+   Ours, word for word:
+
+    In the Resolve project "Re-cut First Film", duplicate the timeline "No Quarter v3" and name the copy "No Quarter v4 assistant". Work only on the copy.
+
+    What's on it now (24 fps, 15 s long): the picture on V1, with the cut from Ama at the spyglass to the ship at 6 s. On A1, named MUSIC, the clip "music"; on A2, named VOICE, the clip "shout"; on A3, named SEA, the clip "sea". The clip "bell" is in the media pool, not on the timeline yet.
+
+    1. Add an audio track just below MUSIC and name it BELL.
+    2. Put the first 3.5 seconds of "bell" on it, starting at 4.75 s, 1.25 s before the cut to the ship. That's a J-cut: we hear the ship before we see it.
+    3. Set the bell to +12 dB and fade it out over its last half second. Change nothing else.
+    4. Tell me every audio track's name and, for each clip on it, where it starts and ends in seconds, its level and its fades.
+
+   What happened: it made the J-cut we asked for (the bell at 4.75 to 8.25 s, +12 dB, a 0.5 s fade out), and its render sounds the same as ours. It put the bell on the bottom track, A4, out of view, and said Resolve's scripting can only add a track at the bottom. It never tried: Resolve 21 can insert one where you say (our build put it at A2). Check what it says it can't do, too. Its whole reply is in session-resolve.txt.

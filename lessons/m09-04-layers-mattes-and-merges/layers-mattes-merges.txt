@@ -1,0 +1,42 @@
+LAYERS, MATTES AND MERGES
+Learn AI Filmmaking, lesson 9.4
+
+THE PARTS
+- Plate: the shot without the effect, at the bottom of the stack.
+- Element: the effect on its own, above it.
+- Matte (alpha): a second picture that travels with the layer. White = solid, black = gone, grey = partly see-through. A clip from a video model has no matte: every pixel is solid.
+- Merge: joins a layer to the one below. Order matters: the top one covers the one below.
+
+MERGES
+- Over (Normal): uses the matte. For anything solid.
+- Screen: adds the element's light and never darkens, so black drops out. For light: fire, sparks, lightning, glow.
+- Add: adds the light outright; stronger than Screen, and the brightest parts can reach white.
+- On anything solid, Screen and Add make a ghost: dark parts add almost nothing.
+
+WHERE THE MATTE COMES FROM
+- Made on black, for light: no matte needed; Screen or Add.
+- Brightness key (Luma Keyer): bright stays, dark goes. Set it tight to the element (ours: Low 0.10, High 0.25), or the dim parts stay see-through (9.3's Low 0.08, High 1.0).
+- AI background removal: a real matte for one solid thing (a person, a creature, a ship); name one thing at a time (ours: "the beekeeper" worked; "the beekeeper and the stone battlements" kept the whole frame). On many small things it can cut out the whole group as one blob, gaps and all (ours kept the black between the bees).
+- Green and a keyer: the green bleeds into the element (thin parts, edges), and the key has to pull it back out. Then check the matte: ours was a grey veil where the screen was, until the key was tightened. The book's rule (ch. 8): prompt white, not green.
+
+IN DAVINCI RESOLVE
+- Edit page: put the plate on V1 and the element on V2. Select the top clip; in the Inspector, under Composite, set Composite Mode: Normal (Over), Screen or Add.
+- Fusion page: a Merge node joins a background (below) and a foreground (on top). Its Inspector has Apply Mode (Normal, Screen and others) and Operator (Over).
+- Keyers on the Fusion page: Luma Keyer (Low and High: below Low is gone, above High is solid, in between partly see-through); Ultra Keyer and Delta Keyer for green (on the Ultra Keyer, Background Color picks the green; the Matte page's Threshold Low and High clear a grey veil).
+- Look at the matte: switch the Fusion viewer to its alpha channel. White is kept, black is gone, grey is see-through.
+- An AI cut-out arrives with its own matte: put it on a track above; no keyer needed.
+- To have an assistant build this for you (through Resolve's scripting), you need DaVinci Resolve Studio: since 21.1, Python scripting is Studio only. In the free version, the same nodes, by hand.
+
+A FILM THAT MADE A MATTE FOR EVERY FRAME
+The Thief of Bagdad (1940): Lawrence Butler and his team used a blue-screen travelling matte; the film won the Academy Award for Special Effects (Butler, photographic; Jack Whitney, sound; 13th Academy Awards). Sources: Wikipedia, "The Thief of Bagdad (1940 film)" and "Lawrence W. Butler"; TCM.
+
+THE COMMON MISTAKE
+Reaching for Screen because the black disappears, on something that isn't light. And judging a composite without looking at its matte.
+
+YOUR FILM · STEPS
+[ ] Name your element: light, one solid thing, or many small things?
+[ ] Light: make it on black (9.3's template 3), then Screen or Add it.
+[ ] One solid thing: make it on white or black, cut it out with AI background removal, Over.
+[ ] Many small things: make it on black, and key it by brightness, tight (template 2).
+[ ] Ask for the matte as a picture (template 5), and look at it.
+[ ] Not on green unless you must; then check the colour after the key.

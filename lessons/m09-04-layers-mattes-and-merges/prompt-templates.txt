@@ -1,0 +1,146 @@
+PROMPT TEMPLATES
+Learn AI Filmmaking, lesson 9.4: Layers, mattes and merges
+
+Every prompt and message this lesson shows, in the order it shows them, ready to copy. Replace each {blank in curly brackets} with your own film's details and leave the rest word for word. Under each is ours, for Seventh in Line.
+
+The plate and the swarm on black are 9.3's takes. The swarm on green went to Seedance 2.5 on Runway, 5 s, 720p, 16:9, silent, 150 credits. The AI cut-out is Runway's video background removal (about 1 credit a second; ours cost 6). The messages went to a fresh assistant in Claude Code with the Resolve MCP (the standing instruction from 4.2: work only in the project named; no mouse, keyboard or screenshots).
+
+
+1. THE MESSAGE: SEVERAL MERGES AT ONCE
+   Ask for each merge by name, so you can compare them side by side.
+
+    In Resolve, make a new project called "{project name}". Bring in these {number} clips:
+
+    {path to your plate} ({what it is})
+    {path to your element} ({what it is, and on what})
+    {path to a cut-out, if you made one} ({how it was cut out; it has transparency})
+
+    Make {number} versions of {the element} over {the plate}, each rendered as an MP4, {width x height}, into the same folder:
+    - {name}: {the element} laid over {the plate} as it is, with nothing done to the {background}.
+    - {name}: the same two, but with {the plate} on top and {the element} underneath.
+    - {name}: {the element} over {the plate}, with the {Screen / Add} blend mode.
+    - {name}: the cut-out {element} laid over {the plate}.
+
+    Tell me how you set each one. Then switch Resolve back to the project "{your working project}".
+
+   Ours, word for word (paths as sent):
+
+    In Resolve, make a new project called "SIL Mattes". Bring in these three clips:
+    
+    G:\My Drive\Courses\Learn_AI_Filmmaking\videos\m09-04-layers-mattes-merges\assets\clips\take-plate.mp4 (the army, no swarm)
+    G:\My Drive\Courses\Learn_AI_Filmmaking\videos\m09-04-layers-mattes-merges\assets\clips\take-element.mp4 (a swarm of bees on black)
+    G:\My Drive\Courses\Learn_AI_Filmmaking\videos\m09-04-layers-mattes-merges\assets\clips\element-ai-matte.webm (the same swarm, cut out by AI background removal; it has transparency)
+    
+    Make four versions of the swarm over the army, each rendered as an MP4, 1280x720, into the same folder:
+    - merge-1-plain: the swarm on black laid over the army as it is, with nothing done to the black.
+    - merge-2-swapped: the same two, but with the army on top and the swarm underneath.
+    - merge-3-screen: the swarm on black over the army, with the Screen blend mode.
+    - merge-4-ai: the cut-out swarm laid over the army.
+    
+    Tell me how you set each one. Then switch Resolve back to the project "Point Last Seen Sound".
+
+   And one more, with Add:
+
+    Thanks. One more: the swarm on black over the army with the Add blend mode, rendered as merge-7-add in the same folder. Switch back to "Point Last Seen Sound" when you're done.
+
+   What came back: plain, the black covers the army; swapped, the army hides the swarm; Screen, pale bees with the wall showing through; Add, brighter and paler still; the AI cut-out, a dark cloud (it treated the swarm as one object and kept the black between the bees: at least a third of its matte is black).
+
+
+2. THE MESSAGE: KEY IT BY BRIGHTNESS, TIGHT, AND SHOW ME THE MATTE
+   For many small things on black (a swarm, debris, sparks you want solid). Always ask for the matte as a picture.
+
+    In {the version that failed} {what went wrong}. Instead, use {the element} on black and key it by brightness, set tight to {the element}, so the black goes and {the element} stays solid. Render it as {name}, in the same folder.
+
+    Then render {number} mattes on their own, white where {the element} is kept and black where it's gone: {name} for your key, and {name} for {a key you want to compare}. Tell me the settings you used, and switch back to "{your working project}" when you're done.
+
+   Ours, word for word:
+
+    In merge-4 the swarm comes in as a dark cloud: the cut-out kept the black between the bees along with the bees. Instead, use the swarm on black and key it by brightness, set tight to the bees, so the black goes and the bees stay solid. Render it as merge-5-key, in the same folder.
+    
+    Then render two mattes on their own, white where the swarm is kept and black where it's gone: matte-5-key for your key, and matte-wide for a Luma Keyer at Low 0.08, High 1.0. Tell me the settings you used, and switch back to "Point Last Seen Sound" when you're done.
+
+   What came back: a Luma Keyer at Low 0.10, High 0.25 (it tried High 1.0 first and saw the bees go grey). Across the bee bodies, the old key's matte is about a sixth solid (median 17 %), the new one nearly solid (median 93 %).
+
+
+3. THE ELEMENT ON GREEN (TO SEE WHY NOT)
+   9.3's element prompt, with only the background sentence changed.
+
+    {The effect, its size and look}, {where it enters the frame and where it goes}, {its shape}. Isolated on a flat, evenly lit chroma-key green background: nothing else in the frame, no ground, no sky, no shadows. Locked-off camera, real-time speed.
+
+   Ours, word for word:
+
+    A dense swarm of golden honeybees, seen from a distance, pours in from the upper right of the frame and streams down to the lower left like a living cloud, thick at its head and thinning into scattered bees at its edges. Isolated on a flat, evenly lit chroma-key green background: nothing else in the frame, no ground, no sky, no shadows. Locked-off camera, real-time speed.
+    
+
+   9.3's, on black, for comparison:
+
+    A dense swarm of golden honeybees, seen from a distance, pours in from the upper right of the frame and streams down to the lower left like a living cloud, thick at its head and thinning into scattered bees at its edges. Isolated on a pure black background: nothing else in the frame, no ground, no sky, no light except on the bees. Locked-off camera, real-time speed.
+    
+
+
+4. THE MESSAGE: KEY THE GREEN, AND MEASURE WHAT'S LEFT
+    Here is {the element}, made on green this time:
+
+    {path}
+
+    Key out the green with a keyer made for green screens, and lay {the element} over {the plate}. Render it as {name}, in the same folder. Then measure, from your render, whether any green is left on {the element}, at its edges or through {its thin parts}, and tell me what you find. Switch back to "{your working project}" when you're done.
+
+   Ours, word for word:
+
+    Here is a new swarm, made on green this time:
+    
+    G:\My Drive\Courses\Learn_AI_Filmmaking\videos\m09-04-layers-mattes-merges\assets\clips\take-element-green.mp4
+    
+    Key out the green with a keyer made for green screens, and lay the swarm over the army. Render it as merge-6-green, in the same folder. Then measure, from your render, whether any green is left on the bees, at their edges or through their wings, and tell me what you find. Switch back to "Point Last Seen Sound" when you're done.
+
+   Resolve crashed twice rendering the Delta Keyer comp. It was restarted each time; then we sent:
+
+    Resolve crashed, and it has been restarted; it's open on an untitled project. Please try merge-6-green again in "SIL Mattes": check whether your timeline survived, and rebuild it if not. Then render it, measure whether any green is left on the bees, and switch back to "Point Last Seen Sound" when you're done.
+
+    Resolve crashed again at the render, both times with the Delta Keyer comp, and it has been restarted. Leave the Delta Keyer out: key the green with the Ultra Keyer instead, then render merge-6-green, measure whether any green is left on the bees, at their edges or through their wings, and switch back to "Point Last Seen Sound" when you're done.
+
+   What came back: no green left on the bees. In the raw take up to a fifth of the bee pixels lean green (through the wings, at the edges): the green bled in, and the keyer pulled it back out. But its matte was grey where the screen was (about a tenth solid): a veil that darkened the whole army by about a tenth. It checked the colour and never looked at the matte.
+
+
+5. THE MESSAGE: SHOW ME THE MATTE, AND FIX IT
+   Send this after every key.
+
+    Before we go on: show me {name}'s matte as a picture, white where {the element} is kept and black where it's gone, rendered as {name} in the same folder. Where {the background} was, it should be pure black. If it isn't, fix the key so it is, render the fixed version as {name} and its matte as {name}, and tell me what you changed and how you checked it. Switch back to "{your working project}" when you're done.
+
+   Ours, word for word:
+
+    Before we go on: show me merge-6-green's matte as a picture, white where the swarm is kept and black where it's gone, rendered as matte-6-green in the same folder. Where the screen was green, it should be pure black. If it isn't, fix the key so it is, render the fixed version as merge-6b-green and its matte as matte-6b-green, and tell me what you changed and how you checked it. Switch back to "Point Last Seen Sound" when you're done.
+
+   What came back: the matte was dark grey where the screen was; it set the Ultra Keyer's matte thresholds to Low 0.25, High 0.85. The screen went black in the matte, and the army came back to full brightness. The book's rule (ch. 8): prompt white, not green.
+
+
+6. THE MESSAGE: THE TWO RIGHT CASES
+   Light, Screened with no matte; and one solid thing, cut out by AI background removal and laid on top.
+
+    1. Light. In Fusion, with no generation, make {the light} on black: {its look and size}, {where it goes in the frame}. Screen it over {the plate}. Render the light on its own as {name}, and the result as {name}.
+
+    2. One solid thing. Here is {the thing}, cut out of {the plate} by AI background removal (it has transparency):
+
+    {path}
+
+    Lay it on top of {the composite's} layers, so {the element} passes behind {the thing}. Render it as {name}.
+
+    Tell me how you set each one, and switch back to "{your working project}" when you're done.
+
+   Ours, word for word:
+
+    Thanks, that's the fix. Two more, both in "SIL Mattes":
+    
+    1. Light. In Fusion, with no generation, make a warm firelight glow on black: a soft orange glow that flickers a little, about the size of the brazier fire at the lower left of the army (around x 315, y 500 in the 1280x720 frame). Screen it over the army so that fire burns brighter. Render the glow on its own as glow-on-black, and the result as merge-8-glow.
+    
+    2. One solid thing. Here is the beekeeper, cut out of the army plate by AI background removal (it has transparency):
+    
+    G:\My Drive\Courses\Learn_AI_Filmmaking\videos\m09-04-layers-mattes-merges\assets\clips\keeper-ai-matte.webm
+    
+    Lay it on top of merge-5-key's layers, so the swarm passes behind the beekeeper instead of in front of him. Render it as merge-9-keeper.
+    
+    Tell me how you set each one, and switch back to "Point Last Seen Sound" when you're done.
+
+   The cut-out (Runway, remove video background, 6 credits each): our first try, subject "the beekeeper and the stone battlements in the foreground on the right", kept the whole frame; the second, "the beekeeper", gave one clean figure. One thing at a time.
+
+   What came back: the glow Screened over the army, the fire brighter (wider than the fire itself); the beekeeper on top, the swarm passing behind him. In Resolve's render a dark edge appeared around him that isn't in the cut-out (laid over with ffmpeg, it's clean). Edges are lesson 9.5.

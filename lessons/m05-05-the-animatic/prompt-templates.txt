@@ -1,0 +1,101 @@
+PROMPT TEMPLATES
+Learn AI Filmmaking, lesson 5.5: The animatic
+
+Every message this lesson shows, in the order you use them, ready to copy. Replace each {blank in curly brackets} with your own film's details and leave the rest word for word. Under each is ours, for Burnout, so you can see it filled in.
+
+Messages 1, 2 and 4 go to your assistant with DaVinci Resolve connected (Resolve Studio's MCP); message 3 goes to a plain chat. Our whole session, in and out, is in session-animatic.txt, and our final table is burnout-table-v2.csv, both beside this file.
+
+
+1. BUILD THE TIMELINE FROM THE TABLE
+   No assistant connected? Set each still's length by hand, from the table; the check is the same. Then check its numbers against your table: the number of clips, and the total length. If it can't do something one way, it may find another (ours wrote a timeline file from the table); check the result either way.
+
+    I'm cutting the animatic for my {length and genre} film, {its title}, in DaVinci Resolve. Everything is in one folder: {the folder}. It has one picture per shot, {how the pictures are named}, and {your table's file}, which gives each shot's row, seconds and cut.
+
+    Please build it:
+    1. A new project called "{the project's name}", 1920 by 1080 at 24 frames a second.
+    2. A timeline called "{the timeline's name}" with the {number} pictures in row order, each held for exactly its seconds from the table.
+    3. Where the cut column says FADE IN, fade up from black over the first second; where it says FADE OUT, fade down to black over the last second. Every other cut is a straight cut for now.
+    4. Then tell me the timeline's total length and how many clips are on it, so I can check them against the table.
+
+   Ours, word for word:
+
+    I'm cutting the animatic for my 90-second action film, Burnout, in DaVinci Resolve. Everything is in one folder: G:\My Drive\Courses\Learn_AI_Filmmaking\videos\m04-05-the-animatic\assets\frames. It has one picture per shot, row-01.png to row-46.png, and table.csv, which gives each shot's row, seconds and cut.
+
+    Please build it:
+    1. A new project called "Burnout animatic", 1920 by 1080 at 24 frames a second.
+    2. A timeline called "Animatic v1" with the 46 pictures in row order, each held for exactly its seconds from the table.
+    3. Where the cut column says FADE IN, fade up from black over the first second; where it says FADE OUT, fade down to black over the last second. Every other cut is a straight cut for now.
+    4. Then tell me the timeline's total length and how many clips are on it, so I can check them against the table.
+
+
+2. A TEMP MUSIC PROMPT
+   Send it in a fresh chat. Make the hard stop in your timeline, not in the generator.
+
+    I'm cutting an animatic for my {length and genre} film, {its title}, and I need one temp music track to time it against. The animatic runs {its length} seconds.
+
+    The film in one line: {your logline}
+
+    The look: {your look line, word for word}
+
+    The key moments, in seconds:
+    {seconds}: {what happens}
+    {One line for each moment the music should answer.}
+
+    Write me one prompt for a music generator: the instruments, the tempo, and what the music does at those moments. {Where it must stop, if it must.} One paragraph, no lyrics.
+
+   Ours, word for word:
+
+    I'm cutting an animatic for my 90-second action film, Burnout, and I need one temp music track to time it against. The animatic runs 91 seconds.
+
+    The film in one line: Rosa, a getaway driver, outruns the police through a rainy city at night with an armed passenger, Vic, jumps a gap between two car parks, dumps Vic in a heap of rubbish bags, and makes a closing ferry.
+
+    The look: Photoreal action film still, shot at night in the rain on a modern digital cinema camera, with natural sensor grain, motion blur and spray. Lighting: low-key and hard with high contrast and deep blacks, from magenta and teal neon and orange sodium street lamps mirrored in the wet road.
+
+    The key moments, in seconds:
+    0: rain and an alarm bell, before anyone moves.
+    9.5: the car slides out of the alley and the chase starts.
+    45: the car launches off the top of the car park.
+    49: it lands on the next roof.
+    58: Vic is dumped in the bags.
+    67.5: the car lands on the ferry's deck.
+    79: the engine dies, and everything goes silent except the rain.
+    88 to 91: fade out.
+
+    Write me one prompt for a music generator: the instruments, the tempo, and what the music does at those moments. It must stop dead at 79 seconds. One paragraph, no lyrics.
+
+
+3. ADD THE TEMP SOUND, AND RENDER
+   Temp means stand-in: a phone recording of you reading the lines works. Listen to the music against the picture before you place it: it won't hit your marks. If you lower the music under the lines, ask for a short fade at each end of every dip.
+
+    Now the temp sound. The files are in {the folder}.
+    1. {the voice file} is {who}'s line. Put it on audio track 1 at the start of row {number}.
+    {One line for each spoken line; for a J-cut, say how early it starts.}
+    {N}. {the music file} is a temp score. Put it on audio track 2 from {where it starts}. {Where it goes wrong, and where to end it.}
+    {N+1}. Then render the whole timeline as an H.264 MP4, 1920 by 1080, to {the file}, and tell me where each sound landed, in seconds.
+
+   Ours, word for word:
+
+    That matches the table: 46 clips, 91 seconds. Thank you.
+
+    Now the temp sound. The files are in G:\My Drive\Courses\Learn_AI_Filmmaking\videos\m04-05-the-animatic\assets.
+    1. temp-voice\VIC.mp3 is Vic's line. Put it on audio track 1 at the start of row 14.
+    2. temp-voice\ROSA.mp3 is Rosa's line, in row 17. Row 16's cut is a J-cut, so start her line half a second before row 17 begins.
+    3. temp-music\music.mp3 is a temp score. Put it on audio track 2 from the very start. It goes quiet at about 67 seconds and comes back at about 74; end it at 73 seconds, so nothing plays after the quiet.
+    4. Then render the whole timeline as an H.264 MP4, 1920 by 1080, to G:\My Drive\Courses\Learn_AI_Filmmaking\videos\m04-05-the-animatic\renders\animatic-v1.mp4, and tell me where each sound landed, in seconds.
+
+
+4. AFTER ONE WATCH
+   Watch it once, straight through, without stopping. Change the table first: it stays the master. Then send this.
+
+    I've watched it through once, without stopping. {How many} changes:
+    1. {What lurched, and why.} I've changed row {number} to {seconds} seconds in {your table's file}. Make row {number} {seconds} seconds long and move everything after it along, sound included.
+    {One line for each change.}
+    Then render it as {the new file} next to {the old one}, and tell me its new length and {what you need to check}.
+
+   Ours, word for word:
+
+    I've watched it through once, without stopping. Three changes:
+    1. Vic's line fills all of row 14, so Rosa's glance cuts in on his last word. I've changed row 14 to 3 seconds in table.csv. Make row 14 three seconds long and move everything after it along, sound included.
+    2. The music drowns the lines. Lower it by 10 dB under each line, from half a second before it to half a second after.
+    3. The music goes quiet at about 67 seconds, while the car lands on the ferry, so the engine dying has nothing to cut. Start the music where the chase starts, at row 6, and keep the same 73 seconds of it.
+    Then render it as animatic-v2.mp4 next to v1, and tell me its new length and where the music now starts and ends.

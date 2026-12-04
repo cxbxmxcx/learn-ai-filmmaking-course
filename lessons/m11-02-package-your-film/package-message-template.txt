@@ -1,0 +1,56 @@
+PACKAGE YOUR FILM: MESSAGE TEMPLATES (Learn AI Filmmaking, lesson 11.2)
+Fill the [brackets]. Send message 1, check the reply against platform-checklist.txt and your film, then send message 2 with your changes.
+
+------------------------------------------------------------
+MESSAGE 1: THE DRAFT
+------------------------------------------------------------
+My short film [TITLE] is finished, and I'm about to post it. Draft its release package.
+
+The film: [PATH TO YOUR MASTER] ([LENGTH], [WIDTH x HEIGHT], [FRAME RATE] fps).
+Its story bible: [PATH]
+Its disclosure and credit line: [PATH TO YOUR LESSON 11.1 LOG]
+Its lines of dialogue: [PATH, OR PASTE THEM]
+
+Give me:
+1. A logline.
+2. The YouTube title and description, with the disclosure.
+3. The poster, which on YouTube is the thumbnail: which frame, what text, and why.
+4. A teaser cut for the vertical feeds: the frames to use, in order, and how long it runs.
+5. The platform versions: every file I need for [THE PLATFORMS YOU'LL USE], each one's spec, and how to reframe the film for vertical.
+6. Your sources for every spec, with links.
+
+Watch the film first: look at its frames. Check the platforms' current pages yourself; don't rely on memory. Don't build anything yet,
+and don't post or sign in anywhere.
+
+------------------------------------------------------------
+WHAT TO CHECK IN ITS REPLY
+------------------------------------------------------------
+- The logline: does it sell this film, not the longer story in your bible? Is someone wanting something, with something at stake?
+- The thumbnail: is the text where it says, or on top of something? Shrink it to about 168 px wide and look.
+- The teaser: does it hold something back, or is it the whole film reordered?
+- Every number: open the page it cites. "A floor", "plays fine", "uploads fine": is that on the page, or a guess?
+- What's missing: captions? The end credit on the film itself?
+
+------------------------------------------------------------
+MESSAGE 2: THE BUILD
+------------------------------------------------------------
+Thanks. We checked your package; here's what we changed, then please build it.
+
+Changes:
+[ONE LINE PER CHANGE, WITH THE REASON]
+
+Build these, in DaVinci Resolve [Studio] (project "[PROJECT]"), into [OUTPUT FOLDER]:
+[ONE LINE PER FILE: NAME, WHAT IT IS, ITS SPEC]
+
+Make a new timeline for each piece; leave the project's other timelines alone. After each file, check it (its spec, and frames from it)
+and tell me what you measured. If Resolve won't let you do something, tell me, and tell me what you did instead.
+
+Rules: work only through Resolve's scripting and command-line tools. Don't click or type in my Resolve window, don't take screenshots,
+and don't run Smart Reframe, tracking or any analysis by script. If Resolve shows a dialog, stop and tell me; don't try to close it.
+Don't delete or overwrite anything that's already there.
+
+------------------------------------------------------------
+THEN
+------------------------------------------------------------
+Measure the files yourself (a player's media info, or ffprobe). Look at every vertical shot at its start, middle and end.
+Look at the thumbnail and the teaser's card at phone size. Send back what fails, and ask for new versions, keeping the old ones.

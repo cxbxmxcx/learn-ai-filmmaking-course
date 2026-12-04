@@ -1,0 +1,159 @@
+LIABILITY: THE ONE-PAGE SCRIPT, AND HOW WE GOT THERE
+Lesson 2.4, Learn AI Filmmaking
+
+The requests to copy are in the file from lesson 2.3, script-partner.txt.
+
+
+THE ORDER
+1. Write your first pass with no assistant.
+2. Ask for options where you're stuck.
+3. Give the reader your draft and the five questions.
+4. Decide what each no means. Fix the real ones yourself.
+5. Cut shots on paper until they fit.
+6. Ask for format. Check that no words changed. Add your scene headings.
+7. Read it out loud with a timer.
+
+You're done when your script fits on one page, every question has an answer you chose, and it reads in under a minute.
+
+
+THE PAGE
+
+EXT. RIDGE - MORNING
+
+Morning on the ridge. Dr. Okafor waves at the android.
+
+                    OKAFOR
+          Good morning.
+
+Its faceplate turns to her.
+
+                    ANDROID (V.O.)
+          I'm rented by the hour. She says good
+          morning to me every day. I have not
+          worked out why.
+
+EXT. RIDGE - STORM
+
+A wall of dust comes over the ridge.
+
+Okafor runs back for a sample case.
+
+EXT. CANYON EDGE - STORM
+
+The drilling rig tilts toward the canyon.
+
+Okafor slides after it.
+
+                    ANDROID (V.O.)
+          My contract values the rig at nine
+          hundred thousand credits. It values
+          Dr. Okafor at forty-one thousand.
+
+Its faceplate reflects them both, the rig in one half and Okafor in the other.
+
+                    ANDROID (V.O.)
+          I'm going back for Dr. Okafor. I won't
+          be explaining this.
+
+The rig falls into the canyon.
+
+The android's hand closes on her wrist.
+
+INT. CRAWLER - LATER
+
+Inside the crawler, everything is covered in dust. The orange stripes on its shoulders are gone.
+
+                    OKAFOR
+          Good morning.
+
+Its faceplate turns to her.
+
+                    ANDROID (V.O.)
+          The company will bill me for the rig.
+          I've decided I can afford it.
+
+
+HOW IT GOT THERE
+
+OUR FIRST PASS, WITH NO ASSISTANT
+
+SET-UP (10 seconds)
+Morning on the ridge. Dr. Okafor waves at the android.
+OKAFOR: Good morning.
+Its faceplate turns to her.
+ANDROID (V.O.): I'm rented by the hour. She says good morning to me every day. I have not worked out why.
+
+INCITING INCIDENT (10 seconds)
+A wall of dust comes over the ridge. The scientists run for the crawler. Okafor runs back for a sample case.
+
+CONFLICT (20 seconds)
+The ground gives way. The drilling rig tilts toward the canyon. Okafor slides after it.
+ANDROID (V.O.): My contract values the rig at nine hundred thousand credits. It values Dr. Okafor at forty-one thousand.
+The android looks at the rig. It looks at her.
+
+TURN (10 seconds)
+ANDROID (V.O.): I'm going back for Dr. Okafor. I won't be explaining this.
+The rig falls into the canyon. The android's hand closes on her wrist.
+
+FINAL IMAGE (10 seconds)
+Inside the crawler, everything is covered in dust.
+OKAFOR: Good morning.
+The faceplate turns to her.
+ANDROID (V.O.): The company will bill me for the rig. I've decided I can afford it.
+
+
+WHAT THE ASSISTANT SAID
+Claude Sonnet, 9 November 2026, unedited. Each was a fresh session with no other context. Yours will be worded differently.
+
+THE OPTIONS WE ASKED FOR:
+Give me ten options for the moment just before the android decides. It has a blank faceplate and can't show feeling, so the decision has to be something a camera can see. Give me the ten options only. Don't pick one.
+
+1. The android's head snaps between the two things: the rig tilting on the lip of the canyon, then Okafor sliding past. Each snap is faster than the last, then it stops dead, facing her.
+
+2. A contract readout flickers across its chest or forearm panel: "PROTECT ASSET: DRILLING RIG." The text glitches and stutters while her hand claws into the dust in the background.
+
+3. Its feet are planted on the rig's anchor line, one hand gripping the rig's frame as ordered. Slow close-up on the fingers. They begin to uncurl, one joint at a time.
+
+4. Okafor, sliding, looks straight at it and says "Good morning" through her teeth, half-joke and half-plea. The android's head tilts a few degrees, the first move it has ever made in answer to the phrase.
+
+5. Its faceplate reflects both disasters, the rig in one half and Okafor in the other. The reflection of the rig shrinks as the camera pushes in on the half with her.
+
+6. Everything around it moves except the android. Dust streams past, cables whip, the rig groans. It holds absolutely still for a beat too long. Then one servo whines and the arm lifts.
+
+7. A hard cut to its point of view: a targeting reticle locks on the rig, then drifts off it and settles on Okafor's outstretched glove.
+
+8. Its chest status light, a steady amber until now, flips to a different colour and pulses fast, as if two commands were fighting. It goes dark just as the arm shoots out.
+
+9. The android takes one step toward the rig, the contract-obedient step. Its foot comes down on her dropped sample case, which she went back for. It looks down at the case, then at her, and the weight shifts onto the other foot.
+
+10. It lets go of the rig's tether without being told to. The slack rope slides through the frame of its hand, and we hold on the empty palm for a moment before the palm turns toward her.
+
+
+THE READER'S ANSWER ON OUR FIRST PASS:
+
+1. Mine: NO.
+All five beats are present and in order. The scientists, the crawler, the canyon and the contract all come from your logline and beats. One thing is new: the closing V.O. adds a company and a consequence that none of your beats mention. "The company will bill me for the rig. I've decided I can afford it." Your final image is only that she says good morning in the crawler, covered in dust. "I'm rented by the hour" is a small extra detail, but it isn't a story event.
+
+2. Seen: YES.
+Every action line can be filmed, for example "Its faceplate turns to her." and "The android's hand closes on her wrist." The inner thoughts are all spoken as V.O., so a microphone can record them: "I have not worked out why." and "I've decided I can afford it." Nothing sits in an action line that only the writer could know.
+
+3. One action: NO.
+Several blocks stack more than one action into a single shot.
+- "A wall of dust comes over the ridge. The scientists run for the crawler. Okafor runs back for a sample case." is three actions.
+- "The ground gives way. The drilling rig tilts toward the canyon. Okafor slides after it." is three actions.
+- "The rig falls into the canyon. The android's hand closes on her wrist." is two actions in one 10-second block.
+- "The android looks at the rig. It looks at her." is two looks, so two shots.
+- "Dr. Okafor waves at the android. OKAFOR: Good morning. Its faceplate turns to her." is a wave, a line and a turn.
+The long V.O. line "My contract values the rig at nine hundred thousand credits. It values Dr. Okafor at forty-one thousand." also won't fit inside five seconds of one shot.
+
+4. Fits: NO.
+The timings add up to 60 seconds: 10 + 10 + 20 + 10 + 10. The shot count does not. Counting each distinct action as a shot gives about 14, or 15 with "Morning on the ridge." as an establishing shot. That is more than 12.
+- Set-up: wave and faceplate turn, 2 shots.
+- Inciting incident: dust, scientists running, Okafor running back, 3 shots.
+- Conflict: ground gives way, rig tilts, Okafor slides, look at rig, look at her, 5 shots.
+- Turn: rig falls, hand closes, 2 shots.
+- Final image: crawler interior, faceplate turn, 2 shots.
+The Set-up and Final image blocks also pack a V.O. line, a spoken line and a turn into 10 seconds each, which is tight.
+
+5. Fresh: YES.
+"My contract values the rig at nine hundred thousand credits. It values Dr. Okafor at forty-one thousand." This puts the choice in plain numbers, which another rescue film wouldn't do. The repeated "Good morning" and the closing "I've decided I can afford it." are also specific to this film.

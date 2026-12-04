@@ -1,0 +1,342 @@
+1
+00:00:00,980 --> 00:00:04,340
+Seventh in Line is this
+lesson's example film.
+
+2
+00:00:04,380 --> 00:00:09,000
+Two takes of the same shot, from the same
+first frame, on the same model.
+
+3
+00:00:09,040 --> 00:00:12,680
+On the left,
+the swarm is a smooth amber haze,
+
+4
+00:00:12,720 --> 00:00:14,720
+and the army barely reacts.
+
+5
+00:00:14,760 --> 00:00:18,560
+On the right, you can see the bees,
+and the front ranks run.
+
+6
+00:00:18,600 --> 00:00:20,640
+The left prompt had about two pillars.
+
+7
+00:00:20,680 --> 00:00:23,430
+The right one had all ten.
+
+8
+00:00:23,900 --> 00:00:25,580
+This lesson is a build.
+
+9
+00:00:25,620 --> 00:00:28,580
+We take the film's effects shot
+from a brief to a finished take,
+
+10
+00:00:28,620 --> 00:00:29,880
+one step at a time.
+
+11
+00:00:29,920 --> 00:00:33,240
+Step A, then a look at what missed,
+then Step B.
+
+12
+00:00:33,280 --> 00:00:35,020
+Then what a prompt still couldn't do.
+
+13
+00:00:35,060 --> 00:00:36,530
+Then yours.
+
+14
+00:00:40,060 --> 00:00:42,100
+The brief comes from the film's bible.
+
+15
+00:00:42,140 --> 00:00:46,940
+Beat 6: the swarm pours over the wall,
+and the army runs.
+
+16
+00:00:46,980 --> 00:00:49,480
+This is the first frame
+every take starts from:
+
+17
+00:00:49,520 --> 00:00:51,136
+the army in the misty valley,
+
+18
+00:00:51,176 --> 00:00:53,700
+and the beekeeper
+on the battlements at right.
+
+19
+00:00:53,740 --> 00:00:58,020
+And this is where we started,
+in lesson 9.3: take P.
+
+20
+00:00:58,060 --> 00:00:59,440
+Three lines of prompt.
+
+21
+00:00:59,480 --> 00:01:02,060
+Timing and motion, and little else.
+
+22
+00:01:02,100 --> 00:01:04,490
+It reads as a haze.
+
+23
+00:01:06,440 --> 00:01:08,960
+Step A adds the first five pillars.
+
+24
+00:01:09,000 --> 00:01:13,200
+Cause first: she raises one arm,
+and a few scout bees rise.
+
+25
+00:01:13,240 --> 00:01:16,600
+Light:
+each wing catches a spark of pale gold.
+
+26
+00:01:16,640 --> 00:01:20,480
+Shadow and occlusion:
+the swarm passes behind the near tower.
+
+27
+00:01:20,520 --> 00:01:24,240
+Scale: big bees near the camera,
+a cloud far away.
+
+28
+00:01:24,280 --> 00:01:27,750
+And physics:
+it flows down like a heavy liquid.
+
+29
+00:01:28,400 --> 00:01:31,780
+Watch it. Her arm goes up,
+and the scouts come first.
+
+30
+00:01:31,820 --> 00:01:34,100
+Then separate bees, big near the camera.
+
+31
+00:01:34,140 --> 00:01:35,920
+Cause and scale, landed.
+
+32
+00:01:35,960 --> 00:01:37,520
+But look at the colour.
+
+33
+00:01:37,560 --> 00:01:40,100
+It's dark grey-brown, not gold.
+
+34
+00:01:40,140 --> 00:01:45,240
+Measured, the swarm's saturation fell
+from 0.5 in take P to 0.12.
+
+35
+00:01:45,280 --> 00:01:47,120
+And look at the tower on the right.
+
+36
+00:01:47,160 --> 00:01:49,920
+The swarm crosses in front of it,
+not behind.
+
+37
+00:01:49,960 --> 00:01:53,110
+It ends as a dark blob over the army.
+
+38
+00:01:55,060 --> 00:01:58,020
+The book's rule
+is to iterate on weaknesses.
+
+39
+00:01:58,060 --> 00:02:01,000
+Keep what landed, and rewrite what missed.
+
+40
+00:02:01,040 --> 00:02:02,500
+So why did it go dark?
+
+41
+00:02:02,540 --> 00:02:04,460
+Our best guess is our own words.
+
+42
+00:02:04,500 --> 00:02:08,540
+The same prompt asked for pale gold,
+and for a dark cloud.
+
+43
+00:02:08,580 --> 00:02:11,820
+Two pillars pulled against each other,
+and dark won.
+
+44
+00:02:11,860 --> 00:02:14,620
+So in Step B, gold is named outright,
+
+45
+00:02:14,660 --> 00:02:17,200
+honey gold, and the word dark is gone.
+
+46
+00:02:17,240 --> 00:02:20,320
+The tower is stated as standing
+in front of the swarm.
+
+47
+00:02:20,360 --> 00:02:23,290
+And the swarm is never a solid mass.
+
+48
+00:02:25,240 --> 00:02:27,880
+Step B also adds the last five pillars.
+
+49
+00:02:27,920 --> 00:02:29,980
+The mist swirls and parts.
+
+50
+00:02:30,020 --> 00:02:32,240
+Dust kicks up where the soldiers run.
+
+51
+00:02:32,280 --> 00:02:34,260
+Bees settle on fallen shields.
+
+52
+00:02:34,300 --> 00:02:35,780
+The camera stays locked off.
+
+53
+00:02:35,820 --> 00:02:41,140
+And sound: a hum that swells to a roar
+as the swarm comes over the wall.
+
+54
+00:02:41,180 --> 00:02:43,150
+Here it is. Listen.
+
+55
+00:02:48,760 --> 00:02:53,080
+The gold is back: saturation 0.47.
+
+56
+00:02:53,120 --> 00:02:55,580
+The front ranks run, and a banner drops.
+
+57
+00:02:55,620 --> 00:02:58,560
+Their motion is about
+one and a half times what it was in A.
+
+58
+00:02:58,600 --> 00:03:01,860
+And the sound peaks just as
+the swarm crosses the wall,
+
+59
+00:03:01,900 --> 00:03:03,420
+then fades into the valley.
+
+60
+00:03:03,460 --> 00:03:04,720
+That's eight of the ten.
+
+61
+00:03:04,760 --> 00:03:08,150
+Bees settling on shields are
+too small to see at this size.
+
+62
+00:03:10,100 --> 00:03:11,620
+But watch the tower again.
+
+63
+00:03:11,660 --> 00:03:13,740
+The swarm still crosses in front of it.
+
+64
+00:03:13,780 --> 00:03:17,720
+We told the model twice,
+in two different ways, and it didn't hold.
+
+65
+00:03:17,760 --> 00:03:19,660
+That's the moment to stop prompting.
+
+66
+00:03:19,700 --> 00:03:23,600
+Putting a layer behind something
+is exactly what a holdout matte does,
+
+67
+00:03:23,640 --> 00:03:25,400
+as in lesson 9.5.
+
+68
+00:03:25,440 --> 00:03:27,100
+And it's what we build next.
+
+69
+00:03:27,140 --> 00:03:30,720
+This take cost 300 credits, in two steps.
+
+70
+00:03:30,760 --> 00:03:34,430
+Another 300 buys two more tries,
+not a promise.
+
+71
+00:03:36,620 --> 00:03:41,350
+Every prompt in this lesson
+is in your resources, as a template.
+
+72
+00:03:41,560 --> 00:03:46,330
+Copy it, fill in the blanks for your film,
+and check it against ours.
+
+73
+00:03:47,880 --> 00:03:48,880
+Now yours.
+
+74
+00:03:48,920 --> 00:03:52,300
+Take one effects beat from your film,
+and one first frame.
+
+75
+00:03:52,340 --> 00:03:56,300
+Write the pillars in two steps,
+and judge each take against the list.
+
+76
+00:03:56,340 --> 00:04:01,120
+Keep what lands, rewrite what misses,
+and stop when the words stop working.
+
+77
+00:04:01,160 --> 00:04:05,590
+Next: the same swarm,
+built from layers, in Fusion.

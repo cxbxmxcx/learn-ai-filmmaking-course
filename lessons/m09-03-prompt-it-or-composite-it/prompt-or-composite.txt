@@ -1,0 +1,28 @@
+PROMPT IT, OR COMPOSITE IT?
+Learn AI Filmmaking, lesson 9.3
+
+PROMPT IT (one generation makes everything)
+- One take is good enough, and you won't need to change it.
+- The effect has to touch the world (light on faces, things it knocks over): the model lights and blends it for you.
+- A change costs a new take (150 credits at 720p, 5 s, on Seedance 2.5), and everything in it changes.
+
+COMPOSITE IT (a plate and an element, layered)
+- Control: where it sits, how big it is and when it arrives are settings.
+- Consistency: the plate stays the same while you change the effect.
+- Retakes: redo only the part that's wrong.
+- Cost: a change in the composite costs no credits.
+- The price: making the layer sit in the shot (lessons 9.4 and 9.5).
+
+A FILM THAT BUILT ITS EFFECT FROM LAYERS
+The Birds (1963): Hitchcock brought in Ub Iwerks from Disney. The actors were filmed in front of a screen lit by sodium lamps, and the birds were filmed separately; the two were combined. Live trained birds, mechanical birds, and cardboard cut-outs for long shots. Sources: motionpictures.org (2013, "On the 50th Anniversary of The Birds"); Wikipedia, "Sodium vapor process".
+
+THE COMMON MISTAKE
+Choosing by habit: prompting an effect you know you'll need to change, and paying for take after take; or compositing what one take would have done. And a plate not made for its composite.
+
+YOUR FILM · STEPS
+[ ] Pick your film's effect, and ask: will I need to move it, resize it or re-time it?
+[ ] If one take will do, prompt it (template 1) and check it frame by frame.
+[ ] If not, make a plate for it (template 2): the world reacts, the space stays empty.
+[ ] Make the element on black (template 3), moving the way it will in the plate.
+[ ] Ask your assistant in Resolve to layer them (template 4), then change it (template 5).
+[ ] Note what still doesn't sit: edges, light, scale, depth. That's 9.4 and 9.5.

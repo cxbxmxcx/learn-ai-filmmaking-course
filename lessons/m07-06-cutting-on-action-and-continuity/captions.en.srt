@@ -1,0 +1,668 @@
+1
+00:00:00,780 --> 00:00:03,500
+Burnout is this lesson's example film.
+
+2
+00:00:03,540 --> 00:00:04,680
+Rosa's driving.
+
+3
+00:00:04,720 --> 00:00:06,420
+Vic's beside her, with a gun.
+
+4
+00:00:06,460 --> 00:00:08,960
+Two shots, from one generation.
+
+5
+00:00:09,000 --> 00:00:10,770
+Watch where Vic looks.
+
+6
+00:00:12,532 --> 00:00:14,512
+VIC: Pull over. I'm taking the car.
+
+7
+00:00:14,860 --> 00:00:16,750
+Away from her.
+
+8
+00:00:16,920 --> 00:00:18,600
+Out of his own window.
+
+9
+00:00:18,640 --> 00:00:20,640
+Nothing in either shot is wrong.
+
+10
+00:00:20,680 --> 00:00:25,410
+The break is in the cut,
+and so is the fix, for no credits.
+
+11
+00:00:25,480 --> 00:00:28,190
+Burnout first, then yours.
+
+12
+00:00:32,880 --> 00:00:38,300
+Every cut is a jump: a new place
+for the camera, sometimes a new moment.
+
+13
+00:00:38,340 --> 00:00:41,820
+After each one, the audience
+rebuilds the scene from a few clues.
+
+14
+00:00:41,860 --> 00:00:43,120
+Which way things move.
+
+15
+00:00:43,160 --> 00:00:44,340
+Where people look.
+
+16
+00:00:44,380 --> 00:00:46,050
+Who's on the left.
+
+17
+00:00:46,220 --> 00:00:49,300
+Continuity editing keeps those
+clues the same across the cut,
+
+18
+00:00:49,340 --> 00:00:51,620
+so the jump goes unnoticed.
+
+19
+00:00:51,660 --> 00:00:53,300
+That's the invisible cut.
+
+20
+00:00:53,340 --> 00:00:58,800
+Three tools do most of the work:
+match on action, eyelines, and the line.
+
+21
+00:00:58,840 --> 00:01:03,540
+A generator keeps no set and no
+camera position from shot to shot,
+
+22
+00:01:03,580 --> 00:01:07,740
+so it breaks all three, often,
+even inside one generation.
+
+23
+00:01:07,780 --> 00:01:10,860
+In lesson 5.3 you kept
+the line on the board.
+
+24
+00:01:10,900 --> 00:01:13,910
+This is what to do when
+the footage breaks it anyway.
+
+25
+00:01:16,620 --> 00:01:17,800
+Match on action.
+
+26
+00:01:17,840 --> 00:01:22,040
+Cut in the middle of a movement, and let
+the next shot pick the movement up.
+
+27
+00:01:22,080 --> 00:01:25,140
+It works because the eye follows movement.
+
+28
+00:01:25,180 --> 00:01:28,900
+While it's busy following,
+the join slips past.
+
+29
+00:01:28,940 --> 00:01:30,860
+Most of these cuts go unnoticed.
+
+30
+00:01:30,900 --> 00:01:33,600
+The most famous one is meant to be seen.
+
+31
+00:01:33,640 --> 00:01:38,140
+In 2001: A Space Odyssey,
+a bone is thrown into the air,
+
+32
+00:01:38,180 --> 00:01:41,680
+and mid-spin, the cut
+finds a craft in orbit.
+
+33
+00:01:41,720 --> 00:01:46,700
+The throw carries the eye across,
+so a jump in time feels like one movement.
+
+34
+00:01:46,740 --> 00:01:48,840
+The common mistake is cutting at rest:
+
+35
+00:01:48,880 --> 00:01:51,740
+before the move starts, or after it ends.
+
+36
+00:01:51,780 --> 00:01:54,160
+Then the cut is all there is to look at.
+
+37
+00:01:54,200 --> 00:01:57,060
+Ours: Rosa shoves Vic out of the car.
+
+38
+00:01:57,100 --> 00:01:59,080
+Two takes, from two prompts.
+
+39
+00:01:59,120 --> 00:02:01,070
+First, cut at rest.
+
+40
+00:02:07,620 --> 00:02:09,580
+Vic's gone. Rosa waits.
+
+41
+00:02:09,620 --> 00:02:11,200
+An empty street waits.
+
+42
+00:02:11,240 --> 00:02:12,820
+Then he falls.
+
+43
+00:02:12,860 --> 00:02:14,650
+Now, on the action.
+
+44
+00:02:22,150 --> 00:02:24,500
+We cut while he's still
+moving out of the door,
+
+45
+00:02:24,540 --> 00:02:27,360
+and the next shot starts
+with him in the air.
+
+46
+00:02:27,400 --> 00:02:31,790
+Here's the movement in both cuts,
+measured frame by frame by a script.
+
+47
+00:02:31,960 --> 00:02:35,340
+At rest, almost nothing
+moves around the cut.
+
+48
+00:02:35,380 --> 00:02:38,340
+On the action, the movement
+runs straight through it.
+
+49
+00:02:38,380 --> 00:02:40,800
+And see what it hides: in the second take,
+
+50
+00:02:40,840 --> 00:02:43,880
+he falls from the sky, not from the door.
+
+51
+00:02:43,920 --> 00:02:46,900
+Nobody notices, because the eye is on him.
+
+52
+00:02:46,940 --> 00:02:49,980
+Two takes that don't match,
+joined by one cut.
+
+53
+00:02:50,020 --> 00:02:51,650
+No retake.
+
+54
+00:02:54,300 --> 00:02:55,850
+Eyelines.
+
+55
+00:02:55,940 --> 00:02:57,080
+A look points.
+
+56
+00:02:57,120 --> 00:02:59,540
+The audience follows it
+off the edge of the frame,
+
+57
+00:02:59,580 --> 00:03:02,280
+and expects the next shot
+to show what's there.
+
+58
+00:03:02,320 --> 00:03:05,300
+Two people facing each other
+look opposite ways on screen:
+
+59
+00:03:05,340 --> 00:03:07,680
+one to the right, one to the left.
+
+60
+00:03:07,720 --> 00:03:09,360
+Rear Window is built on it.
+
+61
+00:03:09,400 --> 00:03:11,040
+A man at his window looks.
+
+62
+00:03:11,080 --> 00:03:12,720
+The cut shows what he sees.
+
+63
+00:03:12,760 --> 00:03:14,680
+The cut back shows what he makes of it.
+
+64
+00:03:14,720 --> 00:03:18,160
+The common mistake is two people talking,
+both looking the same way,
+
+65
+00:03:18,200 --> 00:03:20,540
+so they seem to talk
+to someone off screen.
+
+66
+00:03:20,580 --> 00:03:22,120
+Ours is the opening.
+
+67
+00:03:22,160 --> 00:03:24,800
+From the back seat, Rosa sits on the left.
+
+68
+00:03:24,840 --> 00:03:26,940
+In his close-up, Vic looks right.
+
+69
+00:03:26,980 --> 00:03:28,370
+Away from her.
+
+70
+00:03:31,100 --> 00:03:32,360
+Here's why.
+
+71
+00:03:32,400 --> 00:03:34,480
+The 180-degree line.
+
+72
+00:03:34,520 --> 00:03:38,940
+Draw a line through the two people,
+or along the way something's moving.
+
+73
+00:03:38,980 --> 00:03:42,920
+Keep the camera on one side,
+and left stays left:
+
+74
+00:03:42,960 --> 00:03:45,420
+Rosa on the left, the car heading right.
+
+75
+00:03:45,460 --> 00:03:48,380
+Cross the line, and everything swaps.
+
+76
+00:03:48,420 --> 00:03:51,340
+Film writers point to The Shining:
+in a hotel washroom,
+
+77
+00:03:51,380 --> 00:03:55,660
+the camera jumps to the other side
+of two men talking, and they swap sides.
+
+78
+00:03:55,700 --> 00:03:58,860
+They read it as the floor
+going out from under him:
+
+79
+00:03:58,900 --> 00:04:01,620
+a crossing chosen on purpose.
+
+80
+00:04:01,660 --> 00:04:02,860
+Ours wasn't.
+
+81
+00:04:02,900 --> 00:04:04,240
+Run one, from above.
+
+82
+00:04:04,280 --> 00:04:06,180
+Shot five is from the back seat.
+
+83
+00:04:06,220 --> 00:04:10,220
+Shots three, four, six
+and seven are from the windscreen.
+
+84
+00:04:10,260 --> 00:04:11,880
+The camera crossed the line.
+
+85
+00:04:11,920 --> 00:04:14,030
+Watch shots four and five.
+
+86
+00:04:17,400 --> 00:04:19,640
+Each shot is right on its own.
+
+87
+00:04:19,680 --> 00:04:22,900
+Cut together, Rosa and Vic swap seats.
+
+88
+00:04:22,940 --> 00:04:24,740
+It happens along a path too.
+
+89
+00:04:24,780 --> 00:04:27,960
+This is our first take of the car
+park chase, and its prompt.
+
+90
+00:04:28,000 --> 00:04:30,410
+It says left to right six times.
+
+91
+00:04:31,900 --> 00:04:34,490
+Four of its seven shots run the other way.
+
+92
+00:04:38,960 --> 00:04:40,640
+Three fixes, in the edit.
+
+93
+00:04:40,680 --> 00:04:42,400
+One: flip the shot.
+
+94
+00:04:42,440 --> 00:04:45,340
+It's free, but a flip mirrors everything.
+
+95
+00:04:45,380 --> 00:04:48,520
+Vic's ring changes hands,
+the gun changes sides,
+
+96
+00:04:48,560 --> 00:04:50,740
+and any writing reads backwards.
+
+97
+00:04:50,780 --> 00:04:52,630
+So check what flips.
+
+98
+00:04:52,760 --> 00:04:56,860
+Two: a neutral shot, right on
+the line, head-on or tail-on.
+
+99
+00:04:56,900 --> 00:04:59,860
+In the car park, shot five
+comes straight at the camera.
+
+100
+00:04:59,900 --> 00:05:03,110
+After it, a new direction reads as a turn.
+
+101
+00:05:03,220 --> 00:05:04,860
+Three: a cutaway.
+
+102
+00:05:04,900 --> 00:05:07,140
+A shot of something else, like the mirror,
+
+103
+00:05:07,180 --> 00:05:10,330
+gives the audience a moment
+to rebuild the room.
+
+104
+00:05:13,020 --> 00:05:15,580
+The assistant in Resolve made the cuts.
+
+105
+00:05:15,620 --> 00:05:17,870
+Here's our note, word for word.
+
+106
+00:05:19,440 --> 00:05:22,010
+Five timelines, from one message.
+
+107
+00:05:22,420 --> 00:05:23,930
+And its reply.
+
+108
+00:05:26,000 --> 00:05:29,480
+We checked every render against
+the source, frame by frame.
+
+109
+00:05:29,520 --> 00:05:32,980
+Every piece is where it said,
+and the flips are on the right shots.
+
+110
+00:05:33,020 --> 00:05:35,110
+Now run one again, flipped.
+
+111
+00:05:36,907 --> 00:05:38,887
+VIC: Pull over. I'm taking the car.
+
+112
+00:05:39,660 --> 00:05:40,700
+He looks at her.
+
+113
+00:05:40,740 --> 00:05:42,710
+Now the car park, flipped.
+
+114
+00:05:47,260 --> 00:05:49,410
+One way, all the way.
+
+115
+00:05:52,160 --> 00:05:55,640
+Sometimes you break continuity on purpose:
+
+116
+00:05:55,680 --> 00:05:58,980
+a break the audience feels,
+chosen for a reason.
+
+117
+00:05:59,020 --> 00:06:00,560
+The Shining's washroom is one.
+
+118
+00:06:00,600 --> 00:06:04,688
+A jump cut is another:
+it keeps the frame and cuts time out.
+
+119
+00:06:04,728 --> 00:06:07,388
+Breathless cut a car ride
+through Paris that way:
+
+120
+00:06:07,428 --> 00:06:11,228
+the back of her head, the same
+frame, the street jumping on.
+
+121
+00:06:11,268 --> 00:06:13,828
+By most accounts,
+it was decided in the cutting room.
+
+122
+00:06:13,868 --> 00:06:18,778
+Edward Dmytryk's rule: cut for proper
+values rather than for proper matches.
+
+123
+00:06:18,968 --> 00:06:22,838
+Emotion first,
+as Murch put it in lesson 7.1.
+
+124
+00:06:22,968 --> 00:06:26,288
+Ours: in our shot table, back in Module 5,
+
+125
+00:06:26,328 --> 00:06:29,508
+row 20's cut was marked jump cut.
+
+126
+00:06:29,548 --> 00:06:31,808
+Vic, straining against her grip.
+
+127
+00:06:31,848 --> 00:06:34,298
+Here it is, from that row's first take.
+
+128
+00:06:38,948 --> 00:06:42,448
+Four pieces of one take,
+with time cut out between them.
+
+129
+00:06:42,488 --> 00:06:45,918
+He jerks, as if the fight
+is shaking the film.
+
+130
+00:06:45,988 --> 00:06:49,128
+The common mistake is
+calling an accident a choice.
+
+131
+00:06:49,168 --> 00:06:51,648
+A break works when
+everything around it holds,
+
+132
+00:06:51,688 --> 00:06:54,318
+and it lands on a moment that matters.
+
+133
+00:06:57,028 --> 00:06:58,748
+What the edit saved.
+
+134
+00:06:58,788 --> 00:07:02,748
+The shove: two takes that
+don't match, joined by one cut.
+
+135
+00:07:02,788 --> 00:07:05,748
+Run one, the take in the film: four flips,
+
+136
+00:07:05,788 --> 00:07:09,368
+where shooting it again
+would cost 360 credits.
+
+137
+00:07:09,408 --> 00:07:14,308
+Run three's first take: four flips
+would have saved it too, against 300.
+
+138
+00:07:14,348 --> 00:07:18,848
+We re-shot that stretch in lesson
+6.7 anyway, on a better model.
+
+139
+00:07:18,888 --> 00:07:21,508
+The jump cut came from
+a take we already had.
+
+140
+00:07:21,548 --> 00:07:25,708
+Every fix was free, and each is
+a decision only the editor makes,
+
+141
+00:07:25,748 --> 00:07:28,418
+because only the editor
+sees the whole cut.
+
+142
+00:07:31,068 --> 00:07:32,518
+Now yours.
+
+143
+00:07:32,628 --> 00:07:34,968
+Play your rough cut,
+and stop at every cut.
+
+144
+00:07:35,008 --> 00:07:36,228
+Ask three things.
+
+145
+00:07:36,268 --> 00:07:38,568
+Does a movement carry across?
+
+146
+00:07:38,608 --> 00:07:41,108
+Does each look land
+where the other person is?
+
+147
+00:07:41,148 --> 00:07:42,968
+Does left stay left?
+
+148
+00:07:43,008 --> 00:07:45,468
+Mark each break, then choose: flip it,
+
+149
+00:07:45,508 --> 00:07:50,838
+put a neutral shot or a cutaway between,
+or keep it on purpose, and say why.
+
+150
+00:07:50,968 --> 00:07:53,548
+Send the fixes
+to the assistant as one note.
+
+151
+00:07:53,588 --> 00:07:57,238
+You're done when nobody watching
+notices a cut you didn't mean.
+
+152
+00:07:57,348 --> 00:08:00,138
+Next: rhythm and pacing.

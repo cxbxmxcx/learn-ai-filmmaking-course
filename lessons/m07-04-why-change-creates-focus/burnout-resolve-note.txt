@@ -1,0 +1,60 @@
+BURNOUT: THE NOTE TO THE ASSISTANT IN RESOLVE, WORD FOR WORD
+Learn AI Filmmaking, lesson 7.4. A fresh Claude Sonnet in Claude Code, with DaVinci Resolve Studio 21.1.1's MCP, 17 Nov 2026 (made for
+the earlier version of this lesson, so its render folder is that lesson's).
+
+SENT (lesson 4.2's standing instruction, then the note)
+
+You are a filmmaker's assistant working in Claude Code, with DaVinci Resolve Studio (running, version 21.1.1) connected through its MCP server. Load its tools with ToolSearch (query "+davinci-resolve") and use them to do what the person asks. Work only inside Resolve, in the project they name: do not open, change or delete any other project, and in that project change only what they ask for. When you finish, reply to the person in plain words: what you did, anything you couldn't do and why, and the numbers they asked for.
+
+I'm cutting one moment of my short film, Burnout, in DaVinci Resolve: Rosa pins Vic's gun hand, he wrenches against her grip, and the gun flies out of his window. That's the moment nobody may miss, and in the cut as it stands it's easy to miss. I want to cut it two ways and compare them.
+
+Please make a new project called "Burnout Gun" (1280x720, 24 fps) and import this clip into its Media Pool:
+- G:\My Drive\Courses\Learn_AI_Filmmaking\videos\m06-07-several-shots-in-one-prompt\assets\clips\m2-s1-seedance25.mp4
+
+It's one generation with seven shots and its own sound. We use the last five:
+1. 4.417 to 5.292 s: Rosa's right hand clamps Vic's gun hand to the dashboard.
+2. 5.292 to 6.792 s: Rosa steers with her left hand alone.
+3. 6.792 to 7.833 s: Vic, close, wrenches against her grip.
+4. 7.833 to 9.958 s: outside, at Vic's window. The gun leaves his hand at about 8.0 s and flies up into the rain; by 8.5 s it's a speck. From about 8.9 s a pink light flares at the bottom of the frame.
+5. 9.958 to 12.042 s: Vic stares at his empty hand.
+
+Build two timelines from it, picture on V1 and its own sound under it on A1.
+
+Timeline "As shot": the clip from 4.417 to 12.042 s, from 0 s on the timeline.
+
+Timeline "Cut for the gun": the same, with two changes, so that the gun leaving is the biggest change on screen:
+1. Punch in on shot 4: zoom it to 140%, keeping the top edge of the picture where it is, so we lose the bottom of the door, not the sky the gun flies into.
+2. End shot 4 at 8.5 s and cut straight to shot 5. That drops the empty hold and the pink flare.
+
+Then render both timelines as H.264 MP4 files, 1280x720, with sound, into G:\My Drive\Courses\Learn_AI_Filmmaking\videos\m07-02-cutting-for-attention\renders, named as-shot.mp4 and cut-for-the-gun.mp4. Tell me every clip on every track of both timelines, with its start and end in seconds, the zoom and position you gave shot 4, and how much shorter the new cut is.
+
+
+REPLY
+
+Both timelines are built in the new "Burnout Gun" project (1280x720, 24 fps) and both are rendered. The new cut is 35 frames, 1.458 s, shorter.
+
+**Project.** "Burnout Gun" is created at 1280x720, 24 fps. I imported m2-s1-seedance25.mp4 into its Media Pool (1280x720, 24 fps, 289 frames, stereo sound). Creating the project made Resolve open it, so it is now the open project. I touched no other project.
+
+**Timeline "As shot"** (starts at 0 s)
+- V1: m2-s1-seedance25.mp4, source 4.417 to 12.042 s, on the timeline 0.000 to 7.625 s.
+- A1: the same clip's own sound, same source range, 0.000 to 7.625 s.
+
+**Timeline "Cut for the gun"** (starts at 0 s)
+
+| Clip | Shot | Source | Timeline |
+|---|---|---|---|
+| V1 clip 1 | shots 1 to 3 | 4.417 to 7.833 s | 0.000 to 3.417 s |
+| V1 clip 2 | shot 4 | 7.833 to 8.500 s | 3.417 to 4.083 s |
+| V1 clip 3 | shot 5 | 9.958 to 12.042 s | 4.083 to 6.167 s |
+
+- A1 has the same three cuts of the same sound at the same timeline positions: 0.000 to 3.417, 3.417 to 4.083 and 4.083 to 6.167 s.
+- **Shot 4 zoom and position:** zoom 140% (X and Y both 1.4), Pan 0, Tilt −144. The −144 comes from 720 × 0.4 / 2, which puts the zoomed picture's top edge back at the original top edge. I checked a frame of the render: the sky above the gun is kept and the bottom of the door is cropped. Shots 1 to 3 and shot 5 are untouched.
+- **Cuts:** shot 4 ends at 8.5 s with a straight cut to shot 5, so the empty hold and the pink flare are dropped.
+
+**How much shorter.** "As shot" is 7.625 s (183 frames) and "Cut for the gun" is 6.167 s (148 frames). That is 1.458 s, or 35 frames, about 19% shorter.
+
+**Renders.** Both are H.264 MP4, 1280x720, 24 fps, with AAC stereo sound, in G:\My Drive\Courses\Learn_AI_Filmmaking\videos\m07-02-cutting-for-attention\renders:
+- as-shot.mp4: 183 frames, 7.625 s
+- cut-for-the-gun.mp4: 148 frames, 6.167 s
+
+My first build came out one frame short per clip, so I rebuilt both timelines and re-rendered. The files above are the final ones, and the frame counts match.

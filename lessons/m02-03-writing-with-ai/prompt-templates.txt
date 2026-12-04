@@ -1,0 +1,125 @@
+PROMPT TEMPLATES
+Learn AI Filmmaking, lesson 2.3: Writing with AI
+
+Every request this lesson teaches, in the order you use them, ready to copy. Replace each {blank in curly brackets} with your own film's details and leave the rest word for word. Where we have ours, it is under the template, so you can see one filled in.
+
+The five questions, what the assistant sent back to us, and the steps around these requests are in script-partner.txt, beside this file. Lesson 2.4 uses every one of these on a real film, and its resources have all of ours.
+
+
+1. THE BRIEF (step 1)
+   Send it first, in a new chat. If it has understood the film wrong, correct it before you go on.
+
+    I'm writing a one-minute short film, and I want you to be my writing partner. The ideas are mine. Here's what I have so far.
+
+    LOGLINE:
+    {your logline}
+
+    MY FIVE BEATS:
+    {your five beats}
+
+    LIMITS:
+    60 seconds and 12 shots at most. Each shot is one action that fits in five seconds. Only write what a camera can see or a microphone can hear. No words on screen, because video models get them wrong.
+
+    Don't write any script yet. In two sentences, tell me what you think this film is about, so I can check you've understood it.
+
+   Ours, for Liability, as an earlier brief: it has no partner sentence, and it ends "Write the script.", the start the lesson shows going wrong. Use the template's last line instead:
+
+    I'm writing a one-minute short film. Here's what I have so far.
+
+    LOGLINE:
+    A rented security android, whose contract values the drilling rig above the scientists it guards, has one dust storm to decide what it's actually for.
+
+    MY FIVE BEATS:
+    1. Set-up (10 seconds): Every morning, Dr. Okafor says good morning to the android. It has never worked out why.
+    2. Inciting incident (10 seconds): A dust storm comes over the ridge, and she goes back for a sample case.
+    3. Conflict (20 seconds): The ground gives way. The rig starts to fall, and she's sliding toward the canyon. Its contract says save the rig.
+    4. Turn (10 seconds): It lets the rig go, and catches her.
+    5. Final image (10 seconds): In the crawler, covered in dust, she says good morning. The company will bill it for the rig. It's decided it can afford that.
+
+    LIMITS:
+    60 seconds and 12 shots at most. Each shot is one action that fits in five seconds. Only write what a camera can see or a microphone can hear. No words on screen, because video models get them wrong.
+
+    Write the script.
+
+
+2. THE INTERVIEW (step 2)
+   In the same chat. Answer in your own words; messy is fine.
+
+    Now interview me. Ask me one question at a time about the things you'd otherwise have to guess, and wait for my answer before the next one. Don't suggest answers. Stop after eight questions.
+
+
+3. OPTIONS (step 3)
+   When you're stuck on a line or a moment.
+
+    I'm stuck on {the line or moment}. Give me ten ways, all things a camera can see. Make them as different from each other as you can. Don't pick one.
+
+   Ours, for Liability's last line:
+
+    Here are the five beats of my one-minute film.
+
+    1. Set-up: Every morning, Dr. Okafor says good morning to a rented security android. It has never worked out why.
+    2. Inciting incident: A dust storm comes over the ridge, and she goes back for a sample case.
+    3. Conflict: The ground gives way. The rig starts to fall, and she's sliding toward the canyon. Its contract says save the rig.
+    4. Turn: It lets the rig go, and catches her.
+    5. Final image: In the crawler, covered in dust, she says good morning. The company will bill it for the rig. It's decided it can afford that.
+
+    Give me ten options for the android's last line, in its own flat, deadpan voice. Give me the ten options only. Don't pick one.
+
+
+4. STEER (step 3)
+   Then say what you liked, and why. The reasons are what steer it.
+
+    Number {N} is close, because {your reason}. Number {M} is close too, because {your reason}. Give me ten more that {what you want}. Don't pick one.
+
+   Ours, after the ten came back:
+
+    All ten start with "Good morning", and that's her line, not its line. Number 4 is close, because it talks about money with a straight face. Number 9 is close too, because it has chosen to pay. Give me ten more that put those two together: what it costs, and that it has decided to pay. Don't use "good morning". Under twelve words each. Don't pick one.
+
+
+5. ONE BEAT AT A TIME (step 4)
+   Correct what's wrong, then ask for the next beat.
+
+    Now let's write it. Write beat 1 only, as plain sentences of what we see and hear. Use my words wherever I gave them, one action per shot. Then stop and wait for me.
+
+
+6. ALL FIVE BEATS AS ONE PAGE (step 4)
+   When you have all five beats.
+
+    Now put all five beats together as one page: just the action and the lines, with no shot numbers or seconds. Don't change any words.
+
+
+7. A FRESH READER (step 5, in a new chat)
+   It must have no memory of how the draft was made. A no is information; you still decide.
+
+    Here is my film's logline, my five beats, and a draft of my one-minute script.
+
+    LOGLINE:
+    {your logline}
+
+    MY FIVE BEATS:
+    {your five beats}
+
+    DRAFT:
+    {your draft}
+
+    Read the draft as a script reader and answer these five questions. For each one, write YES or NO, then quote the exact words that made you say so.
+
+    1. Mine: does the draft keep my five beats, with no new characters, places or story events I didn't ask for?
+    2. Seen: can a camera shoot or a microphone record every line, with no thoughts or feelings that only the writer knows?
+    3. One action: does each shot do one thing that fits in five seconds?
+    4. Fits: does it fit in 60 seconds and 12 shots?
+    5. Fresh: is there at least one moment I wouldn't find in another film like this?
+
+    Don't rewrite anything. Don't suggest new lines.
+
+
+8. THE READER'S NOTES, BACK TO YOUR FIRST CHAT (step 5)
+   Only the notes you agree with.
+
+    A fresh reader gave me notes, and I agree with these: {the notes}. Fix those. Don't change any other words.
+
+
+9. FORMAT (last)
+   Then read the page and check what it changed.
+
+    Put the whole page in standard script format, with a scene heading for each place. Don't change, add or remove any other words.

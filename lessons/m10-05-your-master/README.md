@@ -1,0 +1,11 @@
+# 10.5 Your master
+
+Lesson 10.5 of **Learn AI Filmmaking**, Module 10: Finishing and Colour.
+
+- **Video:** released Sat 20 Feb 2027 on https://www.youtube.com/@bearded-ai-guy
+- **All lessons:** [the course files](../../README.md) · [course page](https://micheal-lanham.com/courses/learn-ai-filmmaking/)
+
+## Files
+
+- [`your-master.txt`](your-master.txt)
+- [`captions.en.srt`](captions.en.srt): the lesson's English captions

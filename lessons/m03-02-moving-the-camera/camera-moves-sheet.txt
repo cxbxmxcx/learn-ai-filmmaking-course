@@ -1,0 +1,124 @@
+MOVING THE CAMERA
+Learn AI Filmmaking, lesson 3.2. Every move in the lesson, the sentence we wrote for each one, what came back, the request we typed, and the whole conversation.
+
+One move per shot, or none. A five-second shot has room for one. Choose a move for what it says to the audience, and write it into the prompt.
+
+IT STAYS
+
+  Static camera (your assistant may call it a static shot or a locked-off camera)
+    What it is: the camera does not move at all. Only the things in the frame move.
+    What it does: a still frame lets the audience look. It is the move you will use most.
+    Our prompts started: "Locked-off camera, no camera movement at all. ..." (every clip in lesson 3.1). In your first film, shot 3 said "Static camera."
+
+IT TURNS (the camera stays in one place)
+
+  Pan
+    What it is: the camera turns left or right.
+    What it does: looks along something, like a row of faces.
+    Our sentences: "Slow pan right. The camera stays in one place and turns to the right along the row of desks, passing more clay children, each one gasping with wide eyes at something off screen."
+    What came back: a steady pan. By the end, only one child from our start picture is left, at the left edge. The three children it ends on were designed by the model. We asked for "more clay children" and never said what they look like. One of them has his eyes shut, which we did not ask for.
+
+  Tilt
+    What it is: the camera turns up or down.
+    What it does: measures something tall.
+    Our sentence (the assistant wrote it): "The camera tilts up slowly from the frozen kids at their desks, rising up Pickles' huge body to end on his head and the patch of sky showing through the hole in the roof."
+    What came back: a slow tilt up that ends on his head and the sky. The model added a ceiling beam at the top of the frame.
+
+IT TRAVELS (the camera itself moves)
+
+  Push in (also called a dolly in)
+    What it is: the camera travels toward the subject.
+    What it says: this matters.
+    Our sentences: "Slow push in. The camera moves steadily forward toward the small green dinosaur peeking out of the red shoebox, until his face fills most of the frame."
+    What came back: a steady push in. It starts as a medium shot of Theo and ends as a close-up of Pickles.
+
+  Pull out (also called a dolly out, or a pull back)
+    What it is: the camera travels away from the subject.
+    What it says: look where we are.
+    Our sentences: "Slow pull out. The camera moves steadily backward, away from the boy and the red shoebox, revealing more and more of the classroom around him: rows of small wooden desks with clay children watching him."
+    What came back: the camera pulls back to the back of the classroom. The children it passes were designed by the model.
+
+  The push in and the pull out start on the same picture. Push in, and the shot is about the dinosaur. Pull out, and it is about a room full of people watching.
+
+  Tracking shot
+    What it is: the camera travels alongside someone who is moving.
+    What it says: we go with them.
+    Our sentences: "Tracking shot. The camera travels sideways to the right at the dinosaur's walking pace, keeping him in the same place in the frame as he walks across the playground; the fence, trees and hills slide past behind him."
+    What came back: the camera keeps pace with Pickles, and the fence, the goal and the trees slide past behind him.
+
+  A push in or a pull out is also a trip between two framings. Know the framing you start on and the framing you end on.
+
+IT LIFTS
+
+  Crane shot
+    What it is: the camera rises into the air, or comes down from it.
+    What it does: films often use one to close a scene.
+    Take 1: "Crane up. The camera rises straight up, slowly, and tilts down to keep the school in frame, until we look down on the red roof, the dinosaur's head sticking out of it and the cheering children in the playground. Stop-motion clay animation, slightly jerky, shot on twos. The dinosaur grins and the children wave. No other camera movement."
+    What came back: the camera rose a little and never looked down. The dinosaur turned his head toward us instead.
+    The retake: "Crane up. The camera rises straight up, slowly, higher and higher, above the treetops, and tilts down to keep the school in frame, until we look down from high above on the red roof, the dinosaur's head sticking out of it and the children in the playground far below. Stop-motion clay animation, slightly jerky, shot on twos. The dinosaur and the children stay where they are. No other camera movement."
+    What came back: the camera lifted past the tree and ended looking down on the roof. Theo still waves. Most of the children are gone from the playground by the end, and the model designed the ground around the school.
+    What changed, and nothing else: the retake says how high the camera goes ("higher and higher, above the treetops", "from high above", "far below"), and it tells everyone in the shot to stay where they are, where take 1 had the dinosaur grin and the children wave. The two changes together were enough. We can't say which of the two did more.
+    We made three crane takes, 180 credits. Before the retake in the lesson, we rewrote the whole prompt. That take also went up, but it changed five things at once, so it couldn't show what mattered. Change as little as you can between takes.
+
+MORE NAMES YOU WILL MEET
+We did not test these in this lesson.
+
+  Zoom: the lens magnifies the picture and the camera stays where it is. A push in moves the camera; a zoom does not.
+  Truck: the camera travels sideways. A tracking shot that moves sideways is a truck.
+  Arc, or orbit: the camera circles the subject.
+  Drone shot, or aerial shot: the camera is high in the air, and usually travelling.
+  Handheld: the camera is carried by a person, so the frame shakes a little. It feels close and urgent.
+  Whip pan: a pan so fast that the picture blurs.
+  Rack focus: the focus shifts from one thing to another. The camera does not move, but it goes in the same place in a prompt.
+
+YOUR TURN
+
+  1. Take your three shots from lesson 3.1.
+  2. For each one, choose one move, or keep the camera static. Write down what the move says.
+  3. If you are stuck, go back to your chat and use the request below.
+  4. Write the move into the prompt. You do not need to generate anything yet.
+
+  You are done when each of your three shots has one move, or the words "static camera", and a reason.
+
+THE REQUEST WE TYPED
+It is also in prompt-templates.txt, beside this file, as a template with blanks, with the message we sent next.
+We typed it into the same chat as lesson 3.1, so the assistant already knew the film, the line and the shot. Change the part in square brackets.
+
+  That prompt gave me the shot I wanted. Now the camera. It's a [five-second] shot, and it starts on that picture. Should the camera move? Give me three options, and make one of them no move at all. For each one, name the move in standard film terms and say in one sentence what it tells the audience. Don't pick one.
+
+WHAT TO DO WITH ITS ANSWER
+
+  Choose one yourself and say why. Say how the move should go and where it should end. Then ask for the one sentence you add to the video prompt. Our second message, in the conversation below, is an example.
+
+WHAT WE TESTED, AND WHAT WE DIDN'T
+
+  - Every clip is Kling 3.0 Pro, five seconds, made from a start picture, 60 credits. We made eleven: 660 credits. Two are not in the lesson: an earlier pull out that pulled back only a little, and the first rewrite of the crane shot.
+  - No camera words: we ran two prompts that describe only what happens in the shot. The camera stayed still both times. That is two tests on one model, each from a start picture. Another model may behave differently, which is one more reason to write "static camera". The landscape is the cleaner test. The other prompt says the dinosaur "stays exactly the same size and stays where he is", which may also help hold the frame.
+  - The crane shot took a retake. See above for what changed.
+  - The class is not the same class from shot to shot: the children in the pan, in the pull out and in the playground are different children. Keeping characters the same is lesson 3.5.
+  - "One move per shot" is our advice. We did not test two moves in one shot. It follows the rule from your first film: a five-second clip does one thing well.
+  - The assistant's third option says a tilt up is a camera that "pans vertically". A pan is sideways and a tilt is up or down. Its sentence for the prompt uses the right word.
+  - A second way to control a move is to give the model the last frame as well as the first. That is lesson 6.2.
+
+THE WHOLE CONVERSATION
+
+SHOULD THE CAMERA MOVE?
+The same conversation as lesson 3.1 (`../../m03-01-film-language-for-prompts/assets/session-shots.txt`), carried on with the same Claude Sonnet on 10 November 2026. Unedited. Its last turn there was the image prompt that begins "Wide full shot, low angle from a seated kid's point of view at desk height".
+
+YOU:
+That prompt gave me the shot I wanted. Now the camera. It's a five-second shot, and it starts on that picture. Should the camera move? Give me three options, and make one of them no move at all. For each one, name the move in standard film terms and say in one sentence what it tells the audience. Don't pick one.
+
+CLAUDE:
+Three camera options for the five-second shot, starting on the low-angle picture of Pickles' head through the roof.
+
+1. **Static shot (locked-off, no move).** The camera holds the frame for all five seconds, so the audience reads the absurd picture and the kids' frozen faces at their own pace, and the joke lands as deadpan.
+
+2. **Slow push-in (dolly in).** The camera creeps forward toward Pickles and the hole in the roof, which tells the audience to look at the impossible thing happening, and it adds a growing sense of awe and dread.
+
+3. **Tilt up (camera pans vertically from the desks to the roof).** The camera starts on the kids' frozen faces and rises up Pickles' body to his head poking through the roof, which makes the audience feel his size by travelling up it, as a kid would looking up.
+
+YOU:
+Number 3, the tilt up, because it finishes what the shot started: a kid looking up. Keep it slow, and end on his head and the sky through the hole. Write the one sentence I add to the video prompt for that move, and nothing else.
+
+CLAUDE:
+The camera tilts up slowly from the frozen kids at their desks, rising up Pickles' huge body to end on his head and the patch of sky showing through the hole in the roof.

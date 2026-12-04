@@ -1,0 +1,140 @@
+PROMPT TEMPLATES
+Learn AI Filmmaking, lesson 5.4: Handling difficult shots
+
+Every prompt this lesson shows, in the order you use them, ready to copy. Replace each {blank in curly brackets} with your own film's details and leave the rest word for word. Under each is ours, for Burnout (and one for Point Last Seen), so you can see it filled in.
+
+Our board's FIX column is in fix-column.txt, beside this file. The whole conversation, in and out, is in session-fixes.txt. The Blender scripts for our grey box and staging are in the blender folder.
+
+
+1. WHICH FIX?
+   Send it in a fresh chat, with your board's marked list. Then check its picks: a jump cut can't be altered, because a new drawing doesn't keep the framing; composite it, or edit the frame before (lesson 5.3).
+
+    I'm boarding my {length and genre} film, {its title}, from a shot table. Each row has a first frame written as a picture prompt, and an action cell that says what moves and which way. I drew one picture per row and read the board pair by pair. These frames fail:
+
+    {Row number} (reading {the pair you read it in}): {what's wrong, in a line or two}.
+    {One line for every marked frame or run of frames, from your board's notes.}
+
+    I don't want to just generate them again. For each one, pick the cheapest of these four fixes that will work, and say why in one line:
+    - Alter the shot: change the row's words (what's in the frame, where, which way) and draw it again.
+    - Stage it: pose real people or things in the shot's layout, photograph them, and have the picture model repaint the photo.
+    - Composite it: cut and paste pieces of pictures together, then blend them in with one edit.
+    - Grey-box it: build plain blocks in a 3D app, put a camera where the shot is, render it, and repaint the render.
+
+    Then tell me what most of these failures have in common.
+
+   Ours, word for word:
+
+    I'm boarding my 90-second action film, Burnout, from a shot table. Each row has a first frame written as a picture prompt, and an action cell that says what moves and which way. I drew one picture per row and read the board pair by pair. These frames fail:
+
+    Row 8 (reading 7 to 8): the car faces left. In rows 6 and 7 it travels left to right, and row 8's action says left to right.
+    Row 20 (20 to 21): the cut out of 20 is a jump cut, which keeps the framing. But Vic is on the right in 20 and on the left in 21, with the window on the other side.
+    Rows 25 to 27 (24 to 28): the car park doesn't keep its shape. 25: a deck over the open top level. 26: the far car park isn't a level down. 27: the landing is under a deck.
+    Row 28 (27 to 28): the motorbikes face left, towards the camera. Row 28's action has them braking at the edge on the right.
+    Rows 32 and 33 (29 to 32): the car arrives at the corner facing right and is parked facing left.
+    Row 36 (35 to 37): the car flies off the ferry towards the dock, facing left. In 35 and 37 it travels right, onto the ferry.
+    Row 38 (37 to 38): the camera is behind the car, looking through it, so the police lights are ahead of the car. The script puts them on the dock, behind.
+    Row 39 (37 to 39): the car faces left on the deck. Row 39's action says it rolls left to right.
+    Rows 41 to 45 (39 to 46): the ferry is gone. Through the car's windows there's a city street with traffic and neon signs. None of these rows names the ferry, and the look line says "street lamps mirrored in the wet road". Row 46 is back on the deck.
+
+    I don't want to just generate them again. For each one, pick the cheapest of these four fixes that will work, and say why in one line:
+    - Alter the shot: change the row's words (what's in the frame, where, which way) and draw it again.
+    - Stage it: pose real people or things in the shot's layout, photograph them, and have the picture model repaint the photo.
+    - Composite it: cut and paste pieces of pictures together, then blend them in with one edit.
+    - Grey-box it: build plain blocks in a 3D app, put a camera where the shot is, render it, and repaint the render.
+
+    Then tell me what most of these failures have in common.
+
+
+2. ALTER THE ROWS
+   The cheapest fix. Send it in the same chat. Then draw each new row once, with the same sheets attached, and read its pair again.
+
+    Now write rows {the row numbers} your way. Keep the descriptions in square brackets word for word. {Where these rows are, if the rows don't say it.} Here are {the rows} as they are:
+
+    ROW {number}
+    First frame: {its first frame, word for word}
+    Action: {its action, word for word}
+
+    {The same for each row.}
+
+   Ours, word for word:
+
+    Now write rows 8 and 42 your way. Keep the descriptions in square brackets word for word. Rows 40 to 45 are inside the car, parked on the ferry [a small white car ferry with a steel ramp at its stern], where it stopped in row 39. Here are both rows as they are:
+
+    ROW 8
+    First frame: Low-angle wide tracking shot of a wet city street. The hatchback [a battered orange 1980s three-door hatchback with a dented bonnet, round headlights and black bumpers] is at the left of the frame, with two trucks [plain white box trucks] ahead of it, one in each lane, under neon signs and orange sodium lamps. Photoreal action film still, shot at night in the rain on a modern digital cinema camera, with natural sensor grain, motion blur and spray. Lighting: low-key and hard with high contrast and deep blacks, from magenta and teal neon and orange sodium street lamps mirrored in the wet road. No text anywhere.
+    Action: The hatchback weaves through the gap between the two trucks, travelling from the left of the frame to the right. The camera tracks right with it.
+
+    ROW 42
+    First frame: Close-up from inside the hatchback [a battered orange 1980s three-door hatchback with a dented bonnet, round headlights and black bumpers] of the windscreen, rain beads on the glass catching soft neon light. Photoreal action film still, shot at night in the rain on a modern digital cinema camera, with natural sensor grain, motion blur and spray. Lighting: low-key and hard with high contrast and deep blacks, from magenta and teal neon and orange sodium street lamps mirrored in the wet road. No text anywhere.
+    Action: Raindrops tap on the glass. The camera holds still.
+
+
+3. SHOW LESS, BY EDIT
+   Send the frame back to your picture model with this, instead of a new prompt. Then read the result against its beat: take out too much and it stops making sense (our panel 6's head ended up hanging in the air).
+
+    Keep this picture exactly as it is: the same framing, {everything that stays, in the same places}. Change only one thing: take out {what shows too much}, so {what's left, and what fills the space}. Do not move, resize or redraw anything else. No text anywhere.
+
+   Ours, word for word (sent with Point Last Seen's panel 5):
+
+    Keep this picture exactly as it is: the same framing, the same birch trunk at the left with the long pale fingers curled around its edge, the same trees, rain, mist, headlamp beam and helicopter light. Change only one thing: take out the pale head, body, arm and legs behind the trunk, so only the fingers show and the space behind the trunk is black and mist. Do not move, resize or redraw anything else. No text anywhere.
+
+
+4. ASK FOR A BLEND PROMPT
+   When a frame must stay exactly as it is (the first frame of a jump cut), cut the change out of another picture, paste it on in any image editor, then send this to your chat. Send the prompt it writes, with the pasted frame, to your picture model's edit.
+
+    Now the composite. I cut {the piece} out of {which frame's} picture, {flipped or scaled it, if you did}, and pasted it onto {the frame that must stay}, {where}. {What that frame shows.} It looks pasted: {everything that gives it away}.
+
+    Write the prompt I give the picture model with the pasted frame, so it blends {the piece} in and keeps everything else exactly as it is in {the frame that must stay}.
+
+   Ours, word for word:
+
+    Now the composite. I cut Vic's hand with the gun out of row 21's picture, flipped it so it points left, and pasted it onto row 20's frame, at the half-open window on the left. Row 20 is a close-up of Vic on the right of the frame, his left hand at his collar with the gold ring on it. It looks pasted: the hand floats with no arm behind it, its edge is soft and blotchy, and now there's a ring on both hands.
+
+    Write the prompt I give the picture model with the pasted frame, so it blends the hand in and keeps everything else exactly as it is in row 20.
+
+
+5. A GREY-BOX SCRIPT
+   When a place has to keep its shape across several rows. Run it in Blender's Scripting tab. If a camera or a box sits wrong, change its numbers in the table at the top of the script and run it again.
+
+    Now the grey box for {the place}. Write me a Blender script I can paste into the Scripting tab and run. It should build:
+    - {each block, with its height or level};
+    - a plain {colour} box for {the thing that moves}.
+
+    Add one camera for each row:
+    - row {number}: {the angle, and where the moving box sits in the frame};
+    - {one line for each row}.
+
+    Render each camera in plain grey, with {the box} {its colour}, to a PNG at 1672 by 941, into a folder I set at the top of the script. I'm on Blender {version}.
+
+   Ours, word for word:
+
+    Now the grey box for the jump. Write me a Blender script I can paste into the Scripting tab and run. It should build:
+    - the car park we take off from, with an open top deck;
+    - the car park we land on, one level lower, with an open roof;
+    - a gap between them;
+    - a plain orange box for the car.
+
+    Add one camera for each row:
+    - row 25: low angle up at the top edge, with the car just short of it at the left;
+    - row 26: side-on wide of the gap, with the car in the air at the left;
+    - row 27: low across the lower roof, with the car coming down at the left.
+
+    Render each camera in plain grey, with the car orange, to a PNG at 1672 by 941, into a folder I set at the top of the script. I'm on Blender 5.
+
+
+6. REPAINT A GREY FRAME
+   Use your image tool's edit on each grey render, with this prompt. Only the line after "In this frame" changes from row to row.
+
+    Repaint the attached grey-box render as a finished film frame. Keep the camera angle, the framing, {every shape that matters, listed}, and the {thing}'s position, size and angle exactly as they are in the render. Do not add {what the model kept adding}, and do not move or resize anything. The {colour} box is the {thing}: replace it with {its description, word for word}, in the same place, at the same size and angle. The grey surfaces become {what they're made of}, and {what must stay open} stays open.
+
+    In this frame: {what is happening in the row, in one line}
+
+    {your look line, word for word}
+
+   Ours, word for word, for row 26:
+
+    Repaint the attached grey-box render as a finished film frame. Keep the camera angle, the framing, every building, the gap between the buildings, the roof and deck edges, and the car's position, size and angle exactly as they are in the render. Do not add a roof, a ceiling or any extra building, and do not move or resize anything. The orange box is the car: replace it with a battered orange 1980s three-door hatchback with a dented bonnet, round headlights and black bumpers, in the same place, at the same size and angle. The grey surfaces become wet concrete and painted markings, and the open sky above stays open.
+
+    In this frame: The hatchback is in the air over the gap, with the far car park a level below.
+
+    Photoreal action film still, shot at night in the rain on a modern digital cinema camera, with natural sensor grain, motion blur and spray. Lighting: low-key and hard with high contrast and deep blacks, from magenta and teal neon and orange sodium street lamps mirrored in the wet road. No text anywhere.

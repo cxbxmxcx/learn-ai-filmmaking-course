@@ -1,0 +1,524 @@
+1
+00:00:00,800 --> 00:00:03,819
+Burnout is this lesson's example film.
+
+2
+00:00:03,859 --> 00:00:05,160
+The chase is over.
+
+3
+00:00:05,200 --> 00:00:06,960
+Rosa has made it onto the ferry.
+
+4
+00:00:07,000 --> 00:00:09,470
+Here's the ending, as we first cut it.
+
+5
+00:00:27,860 --> 00:00:30,340
+It ends at the speed the chase ran.
+
+6
+00:00:30,380 --> 00:00:32,059
+Every shot about two seconds.
+
+7
+00:00:32,099 --> 00:00:33,120
+The story stopped.
+
+8
+00:00:33,160 --> 00:00:34,740
+The cutting didn't.
+
+9
+00:00:34,780 --> 00:00:37,250
+Burnout first, then yours.
+
+10
+00:00:41,980 --> 00:00:43,960
+Pace is set by shot length.
+
+11
+00:00:44,000 --> 00:00:47,240
+Every cut hands the audience
+something new to read.
+
+12
+00:00:47,280 --> 00:00:51,650
+Short shots give them less time,
+so the film feels fast and urgent.
+
+13
+00:00:58,200 --> 00:01:01,370
+Long shots give them time
+to look, and to feel.
+
+14
+00:01:05,720 --> 00:01:09,460
+Rhythm is the pattern the lengths make:
+short, short, long.
+
+15
+00:01:09,500 --> 00:01:13,180
+Mad Max: Fury Road has about 2,700 shots,
+
+16
+00:01:13,220 --> 00:01:16,360
+about two point six
+seconds a shot, on average.
+
+17
+00:01:16,400 --> 00:01:19,380
+But its chase scenes cut
+far faster than that,
+
+18
+00:01:19,420 --> 00:01:22,420
+and the quiet stretches
+between them far slower.
+
+19
+00:01:22,460 --> 00:01:24,460
+The average hides the rhythm.
+
+20
+00:01:24,500 --> 00:01:27,560
+The common mistake is one
+tempo for the whole film.
+
+21
+00:01:27,600 --> 00:01:31,980
+Here's ours, measured: all 46
+shots of our string-out, by length.
+
+22
+00:01:32,020 --> 00:01:34,940
+The chase averages 1.9 seconds a shot.
+
+23
+00:01:34,980 --> 00:01:37,260
+The ending, 2.25.
+
+24
+00:01:37,300 --> 00:01:38,750
+One tempo.
+
+25
+00:01:41,420 --> 00:01:43,960
+Enter late, leave early.
+
+26
+00:01:44,000 --> 00:01:46,340
+Start every shot, and every scene,
+
+27
+00:01:46,380 --> 00:01:50,180
+as late as you can,
+and leave before it's finished.
+
+28
+00:01:50,220 --> 00:01:53,700
+The screenwriter William Goldman
+popularized it for scenes.
+
+29
+00:01:53,740 --> 00:01:58,140
+Film writers point to The Dark Knight:
+a magic trick at a gangsters' table,
+
+30
+00:01:58,180 --> 00:02:01,260
+and the shot cuts away
+the instant the trick lands.
+
+31
+00:02:01,300 --> 00:02:03,020
+It never shows the result.
+
+32
+00:02:03,060 --> 00:02:05,640
+It works because the audience runs ahead.
+
+33
+00:02:05,680 --> 00:02:09,440
+Once a shot has made its point,
+every extra frame is waiting.
+
+34
+00:02:09,480 --> 00:02:14,810
+Ours: row two's take, as generated,
+then as our string-out uses it.
+
+35
+00:02:21,860 --> 00:02:25,080
+Vic stood in the doorway
+for most of a second before he ran.
+
+36
+00:02:25,120 --> 00:02:28,780
+We entered as he moved,
+and left while he was still running.
+
+37
+00:02:28,820 --> 00:02:30,860
+The string-out did that all through:
+
+38
+00:02:30,900 --> 00:02:35,100
+its takes run 169
+seconds, and the cut keeps ninety.
+
+39
+00:02:35,140 --> 00:02:36,160
+About half.
+
+40
+00:02:36,200 --> 00:02:39,580
+The common mistake is keeping
+footage because you paid for it.
+
+41
+00:02:39,620 --> 00:02:41,060
+You bought the whole take.
+
+42
+00:02:41,100 --> 00:02:42,660
+You don't owe it screen time.
+
+43
+00:02:42,700 --> 00:02:47,020
+And remember: the edit can shorten
+a take, but never lengthen it.
+
+44
+00:02:47,060 --> 00:02:48,970
+That matters in a moment.
+
+45
+00:02:51,720 --> 00:02:56,140
+With music, every cut lands
+on the beat or off it.
+
+46
+00:02:56,180 --> 00:03:00,910
+On the beat, the picture locks to the
+music, and it feels driven and sure.
+
+47
+00:03:00,960 --> 00:03:03,600
+Against the beat,
+the cuts fall between the beats,
+
+48
+00:03:03,640 --> 00:03:05,920
+and it feels restless and pushed.
+
+49
+00:03:05,960 --> 00:03:07,520
+Both are choices.
+
+50
+00:03:07,560 --> 00:03:11,200
+Baby Driver cut its car chases
+to the songs in its driver's earbuds,
+
+51
+00:03:11,240 --> 00:03:12,440
+beat by beat,
+
+52
+00:03:12,480 --> 00:03:16,670
+starting from animatics cut
+to the music before anything was shot.
+
+53
+00:03:16,780 --> 00:03:19,520
+Ours is the car park chase, run three,
+
+54
+00:03:19,560 --> 00:03:22,260
+over the temp score from
+our animatic in Module 5.
+
+55
+00:03:22,300 --> 00:03:24,680
+It runs at 140 beats a minute,
+
+56
+00:03:24,720 --> 00:03:27,390
+and it drops out
+for a moment before a hit.
+
+57
+00:03:27,520 --> 00:03:29,890
+First, as the model made it.
+
+58
+00:03:41,620 --> 00:03:44,360
+The hit lands while the car
+is still in the air.
+
+59
+00:03:44,400 --> 00:03:47,020
+The landing comes a second
+later, on nothing.
+
+60
+00:03:47,060 --> 00:03:48,530
+Now on the beat.
+
+61
+00:03:59,240 --> 00:04:02,540
+Every cut on a beat,
+and the wheels touch down on the hit.
+
+62
+00:04:02,580 --> 00:04:05,740
+To get there, we only trimmed
+shots, never lengthened them.
+
+63
+00:04:05,780 --> 00:04:07,470
+Now against the beat.
+
+64
+00:04:17,839 --> 00:04:21,260
+The first three cuts land between
+the beats, and they come quicker.
+
+65
+00:04:21,300 --> 00:04:25,360
+It pushes, then the landing
+snaps back onto the hit.
+
+66
+00:04:25,400 --> 00:04:29,560
+The common mistake is cutting every
+shot on the beat, all film long.
+
+67
+00:04:29,600 --> 00:04:31,420
+It turns into a metronome.
+
+68
+00:04:31,460 --> 00:04:33,320
+And measure the beat on the drums.
+
+69
+00:04:33,360 --> 00:04:35,200
+Our first try was four frames off,
+
+70
+00:04:35,240 --> 00:04:38,710
+because we measured from
+a build-up, not the hit.
+
+71
+00:04:41,480 --> 00:04:44,920
+Holding a shot means letting
+it run past its information,
+
+72
+00:04:44,960 --> 00:04:47,340
+so the audience feels time pass.
+
+73
+00:04:47,380 --> 00:04:50,140
+After fast cutting, a hold is a release.
+
+74
+00:04:50,180 --> 00:04:52,540
+The audience breathes, or leans in.
+
+75
+00:04:52,580 --> 00:04:55,000
+Lawrence of Arabia lets
+a rider take nearly
+
+76
+00:04:55,040 --> 00:04:57,120
+two minutes to come out of a mirage.
+
+77
+00:04:57,160 --> 00:04:59,240
+The waiting is the scene.
+
+78
+00:04:59,280 --> 00:05:02,520
+The common mistake is holding a shot
+with nothing left to give.
+
+79
+00:05:02,560 --> 00:05:04,340
+That's dead air.
+
+80
+00:05:04,380 --> 00:05:09,080
+A hold works while something is
+still happening: a breath, the rain.
+
+81
+00:05:09,120 --> 00:05:11,590
+Here's Burnout's ending, held.
+
+82
+00:05:34,160 --> 00:05:36,780
+The rain on the glass runs
+almost its whole take.
+
+83
+00:05:36,820 --> 00:05:38,680
+She breathes all the way out.
+
+84
+00:05:38,720 --> 00:05:41,100
+The bonnet holds to its last frame.
+
+85
+00:05:41,140 --> 00:05:43,520
+The ending now runs four seconds longer,
+
+86
+00:05:43,560 --> 00:05:46,260
+and its shots average
+2.7 seconds,
+
+87
+00:05:46,300 --> 00:05:48,920
+against the chase's 1.9.
+
+88
+00:05:48,960 --> 00:05:50,420
+And here's the limit.
+
+89
+00:05:50,460 --> 00:05:55,360
+Our takes for the ending were four
+seconds, so no hold could run longer.
+
+90
+00:05:55,400 --> 00:05:58,090
+A hold is only as long as its take.
+
+91
+00:05:58,140 --> 00:06:02,390
+Know where you'll hold before you
+generate, and pay for those seconds there.
+
+92
+00:06:05,140 --> 00:06:07,880
+The assistant in Resolve made the cuts.
+
+93
+00:06:07,920 --> 00:06:10,310
+Here's our first note, word for word.
+
+94
+00:06:12,020 --> 00:06:13,630
+And its reply.
+
+95
+00:06:15,680 --> 00:06:18,460
+It moved the score twelve
+thousandths of a second,
+
+96
+00:06:18,500 --> 00:06:20,460
+onto a frame, and said so.
+
+97
+00:06:20,500 --> 00:06:24,330
+Then two more notes, after we
+found our own mistakes in the beat.
+
+98
+00:06:29,820 --> 00:06:32,060
+It rebuilt the car park cuts each time.
+
+99
+00:06:32,100 --> 00:06:33,460
+It didn't play its renders.
+
+100
+00:06:33,500 --> 00:06:34,240
+We did.
+
+101
+00:06:34,280 --> 00:06:36,140
+Every piece is frame-exact,
+
+102
+00:06:36,180 --> 00:06:39,330
+and the wheels touch down
+within a frame of the hit.
+
+103
+00:06:42,060 --> 00:06:44,010
+What the edit saved.
+
+104
+00:06:44,080 --> 00:06:47,620
+The beat cut needed no new take:
+we only trimmed.
+
+105
+00:06:47,660 --> 00:06:49,860
+The held ending used
+frames we already had,
+
+106
+00:06:49,900 --> 00:06:52,040
+the ones the first cut had trimmed off.
+
+107
+00:06:52,080 --> 00:06:54,340
+Every change was free.
+
+108
+00:06:54,380 --> 00:06:56,280
+And the rhythm is now a choice:
+
+109
+00:06:56,320 --> 00:07:00,270
+fast where the story runs,
+slow where it lands.
+
+110
+00:07:03,000 --> 00:07:04,530
+Now yours.
+
+111
+00:07:04,620 --> 00:07:08,240
+Chart your cut:
+every shot's length, in seconds.
+
+112
+00:07:08,280 --> 00:07:09,640
+Look for one tempo.
+
+113
+00:07:09,680 --> 00:07:11,720
+Trim every head and tail you can.
+
+114
+00:07:11,760 --> 00:07:15,420
+Pick one stretch with music,
+and put its cuts on the beat.
+
+115
+00:07:15,460 --> 00:07:17,880
+Pick one moment, and hold it.
+
+116
+00:07:17,920 --> 00:07:20,540
+Send the changes
+to the assistant as one note.
+
+117
+00:07:20,580 --> 00:07:24,340
+You're done when your ending runs at
+a different speed from your chase.
+
+118
+00:07:24,380 --> 00:07:27,190
+Next: cross-cutting and montage.

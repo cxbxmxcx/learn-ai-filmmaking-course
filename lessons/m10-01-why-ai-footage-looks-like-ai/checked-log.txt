@@ -1,0 +1,30 @@
+THE ASSISTANT'S LOG, CHECKED ON THE FRAMES
+Learn AI Filmmaking, lesson 10.1: Why AI footage looks like AI
+
+No Quarter, the Module 4 re-cut (15 s, 6 shots). Each line of the assistant's reply (in the lesson, word for word), with what we found
+when we opened the frames. HOLDS = it's there. WRONG = it isn't, or the cause is something else. NOT SETTLED = we couldn't confirm it.
+MISSED = it's there and the log doesn't say so.
+
+S1             clean                                         MISSED: the ship. One sail in S1 (our prompt asked for "a single
+                                                             patched grey sail"); three masts in S3. Drift between shots.
+S1             violet dawn, unlike the grey of the rest      HOLDS (the sky in the same corner of every shot: blue minus red 63 in
+                                                             S1, 26-41 in the rest)
+S2             exposure drifts down the whole shot           WRONG: the frame darkens (121 to 91) because the push-in fills it with her
+                                                             face and the spyglass. The sky in the top-right corner gets brighter
+                                                             (180 at f72, 213 at f143).
+S2             the spyglass never stays seated               WRONG: at f90, f108 and f143 the eyepiece is at her eye. One eye open is
+                                                             how a spyglass is used.
+S3             the storm sea is nearly frozen                NOT SETTLED (our measure, change in the bottom band: S3 4.5 a frame, S1
+                                                             3.6, S5 11.9; a far sea moves less in frame, and S3's prompt asked for fog,
+                                                             not a storm)
+S4             the flag dissolves                            HOLDS (a skull at f192; a blob with streamers by f239)
+S4             the stay lines change count                   NOT SETTLED (the camera moves; we couldn't count them)
+S4             the sky pumps, up to 7 levels                 NOT SETTLED (our corners step 1.4 at most)
+S5             the spyglass becomes a candlestick, then goes HOLDS (horizontal at f240, upright and brass at f249, gone from her hand
+                                                             by f270)
+S5             her blouse changes in the turn                HOLDS (an open collar at f240, ties at the neck by f273)
+S6             clean; a mismatched retake of S4              WRONG: S6 is the same take as S4 (shot 3, take 1: S4 is its frames 0-47,
+                                                             S6 its frames 84-119; the cutaway hides the rest). Its flag melts too.
+Cuts           every cut jumps 21-42                         HOLDS (our measure: -21, +42, +21, -40, +33). "Half of it S2's own drift"
+                                                             is the push-in, not a drift in the light.
+Keepers/retakes S2 to retake                                 WRONG (follows from the two S2 lines). Ours: S4/S6 and S5 are severe.

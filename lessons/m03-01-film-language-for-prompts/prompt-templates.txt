@@ -1,0 +1,42 @@
+PROMPT TEMPLATES
+Learn AI Filmmaking, lesson 3.1: Film language for prompts
+
+Every prompt this lesson shows, in the order it shows them, ready to copy. Replace each {blank in curly brackets} with your own film's details and leave the rest word for word. Under each template is ours, for Show and Tell, so you can see one filled in.
+
+The terms, what came back for us, and the whole conversation are in film-language-sheet.txt, beside this file.
+
+
+1. FIVE WAYS TO SHOOT ONE LINE
+   Start a new chat with it, or use the chat you wrote your script in.
+
+    I'm making {your film: length, style, genre}. The logline: {your logline}.
+
+    Here's one line from my script:
+
+    "{one line of your script}"
+
+    {Two sentences on who and what is in the scene.}
+
+    Give me five different ways to shoot that line as one shot. For each one, name the framing, the camera angle and whose point of view it is, in standard film terms, and say in one sentence what it makes the audience feel. Make them as different from each other as you can. Don't pick one.
+
+   Ours, word for word:
+
+    I'm making a one-minute clay stop-motion kids' comedy. The logline: a boy brings his pet dinosaur to show-and-tell, and it grows every time it eats something.
+
+    Here's one line from my script:
+
+    "Pickles eats the class globe. Pop: he's the size of a bus, and his head goes through the roof."
+
+    Pickles is a round green dinosaur with yellow spots. The class is ten clay kids and their teacher, Ms. Pemberton, in a small classroom.
+
+    Give me five different ways to shoot that line as one shot. For each one, name the framing, the camera angle and whose point of view it is, in standard film terms, and say in one sentence what it makes the audience feel. Make them as different from each other as you can. Don't pick one.
+
+
+2. STEER IT, THEN ASK FOR THE PROMPT
+   In the same chat. You choose; say why, and what you'd change.
+
+    Number {N}, because {your reason}. But {what's wrong with it}. Keep {what to keep}, and {the change}. Then write it as one image prompt that starts with the shot words.
+
+   Ours, word for word:
+
+    Number 2, because it puts the audience in a kid's seat, and this film is for kids. But a medium close-up is too tight: I want to see his head go through the ceiling. Keep the low angle and the kid's point of view, and make it wider. Then write it as one image prompt that starts with the shot words.

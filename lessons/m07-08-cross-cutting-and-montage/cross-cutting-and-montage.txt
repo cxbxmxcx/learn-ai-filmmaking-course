@@ -1,0 +1,41 @@
+LESSON 7.8 · CROSS-CUTTING AND MONTAGE
+Learn AI Filmmaking · Module 7 (Editing)
+
+This file is a copy of the steps and the note from the video, so you can work from it. The teaching is in the video.
+
+THE STEPS
+1. Find two things happening at once in your film: a deadline and someone racing it, or two people heading for the same place. Each needs its own shots.
+2. Cross-cut them. Cut back and forth, and make the pieces shorter as you go, so the race speeds up. Cut a long take into pieces if you need more of one line. Then let the two lines meet.
+3. Compress time. Leave out a middle the audience can fill in, and keep one thing that anchors them, something that changes each time you come back (a ramp rising, a clock, a light going down).
+4. Open your offcuts: the heads and tails your string-out trimmed. Pick a run of short pieces with a shape (a start, a build, an end), each one able to stand alone.
+5. Cut them to the beat of your music, a beat or two each. Put your biggest moment on the music's hit. Measure the hit on the drums, not by ear alone.
+6. Send the cuts to the assistant in Resolve as one note (template below). Say which piece lands on the hit. Then play its renders, and check the frames and the hit yourself.
+
+YOU'RE DONE WHEN
+Your film has a race it didn't have before.
+
+WHY IT'S CHEAP
+Shots in a montage stand alone, so they don't have to match each other, and continuity slips don't show. A cross-cut reuses shots you have. Both can cost zero credits.
+
+NOTE TO THE ASSISTANT · TEMPLATE
+(Paste it under your standing instruction from lesson 4.2. Fill in the brackets.)
+
+    I'm cutting [WHAT] of my film, [TITLE], in DaVinci Resolve. Please make a new project called "[PROJECT]" ([WIDTH]x[HEIGHT], [FPS] fps) and import these clips into its Media Pool:
+    - [FULL PATH TO CLIP] ([what it is; with or without sound])
+    - [FULL PATH TO MUSIC] (our temp score)
+    Build these timelines. Each starts at 0 s. Frame numbers count from 0, and an end frame is the first frame not used. Pictures on V1.
+    1. "[CROSS-CUT NAME]", with each clip's own sound on A1: [clip] frames [A] to [B] at timeline frames [C] to [D]; [next piece] ... (It cuts between [line one] and [line two], and they meet at [where].)
+    2. "[MONTAGE NAME]", with the score on A1 from music frame [N]: [clip] frames [A] to [B] at timeline frames [C] to [D]; ... (Every piece is [one/two] beats long, and the cut into [piece] falls on the score's hit, at timeline frame [F].)
+    Then render each timeline as an H.264 MP4 file, [WIDTH]x[HEIGHT], [FPS] fps, with sound, into [FOLDER], named [names].
+    Tell me every clip on every timeline with its source and timeline frames, where the score starts, and each timeline's length.
+
+Then check its work: it reports what it did, but it can't hear its renders.
+
+OUR NOTE, SHORTENED (BURNOUT, 19 NOV 2026)
+Sent to a fresh Claude Sonnet assistant with the Resolve MCP, under the standing instruction. The video shows it word for word. From one message it built three timelines: the ferry as our first cut had it, the ferry cross-cut (the ramp, one take in four pieces, against the car racing to it, then they meet on the ramp), and a montage of sixteen offcuts, two beats each, on our temp score. It said it couldn't hear the score, and it guessed the hit fell on a different piece from ours: our note said "the landing" without saying which piece. Name the piece and its frame. Then our editor found a mistake of ours: in our first cross-cut the car's pieces got longer, so the race didn't speed up, and its last car shot showed the ramp already raised. A second message had it recut both lines shorter each round, with a car shot (Rosa's eyes) that doesn't show the ramp. We checked every render against the sources frame by frame, and the hit on the render's own sound: the landing cut is within a frame of it.
+
+FILMS MENTIONED (described, not shown; the pictures in the video are our own sketches)
+- The Godfather (1972): the baptism is cross-cut with the killings it covers for, cutting back to the church between them.
+- Up (2009): a wordless sequence of about four minutes tells a whole marriage.
+- Rocky (1976): its training montage puts weeks of training into a few minutes. The film won the Oscar for Best Film Editing.
+- Eisenstein's "metric" montage cuts on fixed lengths, like bars of music.

@@ -1,0 +1,446 @@
+1
+00:00:00,400 --> 00:00:03,900
+[No Quarter: the sea, and music]
+
+2
+00:00:04,900 --> 00:00:08,400
+This is the cut from the first
+shot of No Quarter to the second.
+
+3
+00:00:08,440 --> 00:00:10,700
+Lavender, then grey.
+
+4
+00:00:10,740 --> 00:00:14,260
+Five of our six prompts asked
+for the same cold blue dawn.
+
+5
+00:00:14,300 --> 00:00:16,580
+Here are all six shots.
+
+6
+00:00:16,620 --> 00:00:18,980
+No Quarter is this lesson's example film.
+
+7
+00:00:19,020 --> 00:00:21,990
+We grade ours first, then you do yours.
+
+8
+00:00:22,420 --> 00:00:25,820
+This lesson: correction and grading,
+reading the scopes,
+
+9
+00:00:25,860 --> 00:00:28,650
+matching shots, and building a look.
+
+10
+00:00:29,960 --> 00:00:32,440
+Correction and grading are two jobs.
+
+11
+00:00:32,480 --> 00:00:34,940
+Correction asks:
+what should this look like?
+
+12
+00:00:34,980 --> 00:00:38,740
+It fixes exposure and colour,
+and it makes the shots agree.
+
+13
+00:00:38,780 --> 00:00:41,380
+Grading asks: how should it feel?
+
+14
+00:00:41,420 --> 00:00:44,260
+With AI footage,
+every shot was made on its own,
+
+15
+00:00:44,300 --> 00:00:48,900
+so grading has a second job:
+making six generations look like one film.
+
+16
+00:00:48,940 --> 00:00:49,940
+Do them in order.
+
+17
+00:00:49,980 --> 00:00:54,580
+Correct and match first, then put
+on the look, then check every cut again.
+
+18
+00:00:54,620 --> 00:00:57,380
+The book's diagram puts
+matching after the look.
+
+19
+00:00:57,420 --> 00:00:59,680
+Its own text says match first.
+
+20
+00:00:59,720 --> 00:01:01,330
+We match first.
+
+21
+00:01:03,080 --> 00:01:04,600
+Don't judge colour by eye.
+
+22
+00:01:04,640 --> 00:01:06,320
+Your screen, your room,
+
+23
+00:01:06,360 --> 00:01:09,210
+and how long you've been
+looking all change what you see.
+
+24
+00:01:09,250 --> 00:01:10,710
+Use the scopes.
+
+25
+00:01:10,880 --> 00:01:14,680
+This is Resolve's Color page,
+and this is the parade.
+
+26
+00:01:14,720 --> 00:01:16,520
+Left to right is the frame.
+
+27
+00:01:16,560 --> 00:01:18,200
+Height is brightness.
+
+28
+00:01:18,240 --> 00:01:21,730
+One trace for red,
+one for green, one for blue.
+
+29
+00:01:21,800 --> 00:01:22,920
+Here's S1.
+
+30
+00:01:22,960 --> 00:01:27,340
+Across the sky, blue rides well above red:
+that's the lavender.
+
+31
+00:01:27,380 --> 00:01:29,540
+And almost nothing reaches the floor.
+
+32
+00:01:29,580 --> 00:01:32,750
+Its darkest point is mist, not black.
+
+33
+00:01:32,900 --> 00:01:35,640
+Now S4, the flag against the sky.
+
+34
+00:01:35,680 --> 00:01:39,890
+The three traces climb together,
+blue a little above red.
+
+35
+00:01:41,560 --> 00:01:43,660
+Then compare like with like.
+
+36
+00:01:43,700 --> 00:01:47,320
+In lesson one we measured the jump
+in brightness at every cut.
+
+37
+00:01:47,360 --> 00:01:49,800
+The biggest is from her
+close-up to the ship.
+
+38
+00:01:49,840 --> 00:01:51,440
+That isn't a mismatch.
+
+39
+00:01:51,480 --> 00:01:53,980
+Her face and her dark
+clothes fill the frame.
+
+40
+00:01:54,020 --> 00:01:57,170
+Brighten her to fix it,
+and you've made her face wrong.
+
+41
+00:01:57,280 --> 00:01:59,690
+So measure the same thing at every cut.
+
+42
+00:01:59,760 --> 00:02:03,710
+We took the same corner of sky,
+and its blue over red.
+
+43
+00:02:03,780 --> 00:02:05,620
+Three cuts already agree.
+
+44
+00:02:05,660 --> 00:02:09,060
+Two jump: S1 to S2, lavender to grey,
+
+45
+00:02:09,100 --> 00:02:11,940
+and S3 to S4, grey to blue.
+
+46
+00:02:11,980 --> 00:02:15,750
+S3 is grey because its prompt
+asked for grey fog.
+
+47
+00:02:17,400 --> 00:02:18,680
+Now match.
+
+48
+00:02:18,720 --> 00:02:22,460
+Skin comes first:
+viewers notice skin before anything else.
+
+49
+00:02:22,500 --> 00:02:24,360
+Check it on the vectorscope.
+
+50
+00:02:24,400 --> 00:02:26,200
+The centre is no colour.
+
+51
+00:02:26,240 --> 00:02:28,780
+The further out, the stronger the colour.
+
+52
+00:02:28,820 --> 00:02:32,700
+The angle is which colour,
+and this line is where skin sits.
+
+53
+00:02:32,740 --> 00:02:37,660
+Her skin in S2 and in S5 sits
+near the line, in the same place.
+
+54
+00:02:37,700 --> 00:02:40,050
+It already matches, so we leave it.
+
+55
+00:02:40,940 --> 00:02:45,580
+Then pick a reference, and move
+the fewest shots the least distance.
+
+56
+00:02:45,620 --> 00:02:49,360
+S4, S5 and S6 already agree, so they stay.
+
+57
+00:02:49,400 --> 00:02:51,020
+S1 moves the most.
+
+58
+00:02:51,060 --> 00:02:53,540
+S2 and S3, a touch.
+
+59
+00:02:53,580 --> 00:02:56,420
+In the primaries,
+the gain takes blue down and red up,
+
+60
+00:02:56,460 --> 00:03:00,370
+and the lift brings the darks down,
+most of all in blue.
+
+61
+00:03:00,640 --> 00:03:02,120
+Watch the parade.
+
+62
+00:03:02,160 --> 00:03:04,350
+Blue settles towards red.
+
+63
+00:03:04,460 --> 00:03:06,860
+The mist comes down, but not to black.
+
+64
+00:03:06,900 --> 00:03:08,740
+Mist lifts the blacks.
+
+65
+00:03:08,780 --> 00:03:10,180
+That's its light.
+
+66
+00:03:10,220 --> 00:03:13,280
+One side effect: the horizon turns pinker.
+
+67
+00:03:13,320 --> 00:03:15,180
+That's a note for the next lesson.
+
+68
+00:03:15,220 --> 00:03:18,780
+Now every cut agrees,
+and the jumps in brightness stay,
+
+69
+00:03:18,820 --> 00:03:21,120
+because they're the shots themselves.
+
+70
+00:03:21,160 --> 00:03:23,200
+Matching isn't making shots identical.
+
+71
+00:03:23,240 --> 00:03:25,120
+It's making the cuts invisible.
+
+72
+00:03:25,160 --> 00:03:26,770
+Here's the cut again.
+
+73
+00:03:26,892 --> 00:03:30,192
+[No Quarter, matched: the sea, and music]
+
+74
+00:03:31,280 --> 00:03:32,400
+Then the look.
+
+75
+00:03:32,440 --> 00:03:34,240
+Start from the film's own words.
+
+76
+00:03:34,280 --> 00:03:36,840
+Our prompts call for a cold blue dawn.
+
+77
+00:03:36,880 --> 00:03:38,930
+Here's one shot, three ways.
+
+78
+00:03:39,120 --> 00:03:43,000
+Warm feels safe, and nothing about
+a black flag at dawn is safe.
+
+79
+00:03:43,040 --> 00:03:46,000
+Hard contrast feels violent,
+too early in the story.
+
+80
+00:03:46,040 --> 00:03:47,720
+Cold is ours.
+
+81
+00:03:47,760 --> 00:03:50,920
+One recipe, the same on every shot:
+a little less red,
+
+82
+00:03:50,960 --> 00:03:53,770
+a little more blue, less saturation.
+
+83
+00:03:53,840 --> 00:03:54,920
+Then check again.
+
+84
+00:03:54,960 --> 00:03:57,820
+On the vectorscope,
+her skin is pulled towards the centre.
+
+85
+00:03:57,860 --> 00:03:59,160
+It goes grey.
+
+86
+00:03:59,200 --> 00:04:01,540
+A look on the whole frame drains her skin.
+
+87
+00:04:01,580 --> 00:04:03,560
+And two cuts drift apart.
+
+88
+00:04:03,600 --> 00:04:07,260
+So her skin stays out of the look,
+and the cuts get one last match.
+
+89
+00:04:07,300 --> 00:04:09,600
+Those are the first notes
+for the next lesson.
+
+90
+00:04:09,640 --> 00:04:11,610
+Here's the cut, graded.
+
+91
+00:04:11,683 --> 00:04:14,983
+[No Quarter, graded: the sea, and music]
+
+92
+00:04:16,079 --> 00:04:18,100
+Our grade notes are in your resources,
+
+93
+00:04:18,140 --> 00:04:21,169
+filled in, with a checklist for matching.
+
+94
+00:04:22,660 --> 00:04:23,640
+Now yours.
+
+95
+00:04:23,680 --> 00:04:26,080
+Pick one thing that should match,
+like a sky,
+
+96
+00:04:26,120 --> 00:04:28,400
+and read it on the parade at every cut.
+
+97
+00:04:28,440 --> 00:04:31,740
+Where it sits in the frame
+is where it sits in each trace.
+
+98
+00:04:31,780 --> 00:04:34,520
+Is blue above red, and by how much?
+
+99
+00:04:34,560 --> 00:04:36,960
+Match the odd shots
+to the ones that agree.
+
+100
+00:04:37,000 --> 00:04:40,840
+Take the look from your own prompts,
+and check skin on the vectorscope.
+
+101
+00:04:40,880 --> 00:04:43,300
+Everything here works
+in Resolve's free version.
+
+102
+00:04:43,340 --> 00:04:46,930
+Next: an assistant builds
+this grade in Resolve.

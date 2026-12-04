@@ -1,0 +1,334 @@
+SCRIPT TO SHOT TABLE
+Learn AI Filmmaking, lesson 5.1. What a shot table is, the master prompt, what to ask before it writes, three checks, what our other runs showed, and our own prompt.
+
+Our table is beside this file: burnout-shot-table.xlsx (46 rows, with the seconds and the credits added up by formulas you can reuse).
+
+Every prompt in this lesson, as a template to fill in, is beside this file too: prompt-templates.txt.
+
+WHAT A SHOT TABLE IS
+
+  One row for every shot in your film. Each row holds five things.
+
+  1. Script line. The words of your script that this shot covers, copied from the script.
+  2. First frame. What the camera sees as the shot starts. Four of your five prompt parts live here: camera, subject, setting and look (lesson 3.4). It goes to a picture model, and becomes a board in lesson 5.2.
+  3. Action. The one thing that happens, and the camera move if there is one. It goes to a video model, in Module 6.
+  4. Cut. How this shot goes to the next one.
+  5. Seconds. How long the shot is on screen.
+
+THE MASTER PROMPT (fill in the parts in curly brackets)
+
+    You are a storyboard creator. You review film scripts and break them into the shots needed to film them.
+
+    SCRIPT
+    {paste your script here}
+
+    CAST
+    {each character or key object, as: NAME [description from your look book]}
+
+    LOOK
+    {your style words and your look line}
+
+    DECISIONS
+    {anything every shot depends on that the script doesn't say}
+
+    FEEL
+    Mood: {one or two words}
+    Tone: {one or two words}
+    Pace: {fast or slow, in a few words}
+
+    TASK
+    Make a table of every shot needed to film this script, in order. Use these columns:
+    - Shot: the shot number.
+    - Script line: the words of the script that this shot covers, copied from the script.
+    - First frame: only what the camera sees at the moment the shot starts. Begin with the framing and the camera angle. Each time a name from CAST appears, put its description after it in square brackets. End with the LOOK.
+    - Action: the one thing that happens during the shot, and the camera move if there is one, in film terms.
+    - Cut: how this shot goes to the next one. Choose from: CUT, FADE IN, FADE OUT, DISSOLVE, WIPE, MATCH CUT, JUMP CUT, L-CUT, J-CUT, CROSS ZOOM.
+    - Seconds: how long the shot is on screen.
+
+    REMEMBER
+    - Only what is in the script. Don't add anything, and don't leave anything out.
+    - One action per shot. If a script line holds two actions, make two shots.
+    - Describe only what a camera would see. No commentary.
+    - Repeat the description in brackets in every row a character appears in. Each row will be read on its own by a picture model that never sees the other rows.
+    - Pay attention to the mood, tone and pace when you choose the shots and the cuts.
+
+    Give me the table as a Markdown table, and nothing else.
+
+  Where it comes from. Most of it is the book's: the storyboard creator, the table of shots, "only what a camera would see", a description in brackets after each name and repeated in every row, the framing at the start and the look at the end of each description, the ten cuts, the mood, tone and pace, the action column, and "only what is in the script" (chapter 4, Prompts 4.2, 4.4 and 4.5; chapter 5, Prompt 5.1). Ours: the blocks, the Script line and Seconds columns, the DECISIONS block, and "one action per shot".
+
+HOW TO USE IT
+
+  1. Fill in SCRIPT, CAST, LOOK and FEEL from your script and your look book. Leave DECISIONS empty.
+  2. Ask first. Put this in front of the prompt, and send both:
+
+      Below is the prompt I'm going to use to turn my script into a shot table. Don't make the table yet. Read the prompt, the script and my notes, then list the things you would have to make up to write that table: things every shot depends on that nothing here tells you. Give them as questions, at most six, in one list. Don't suggest answers. I'll answer them and put the answers under DECISIONS.
+
+  3. Answer. A description of a thing goes under CAST, with its name. Everything else goes under DECISIONS.
+  4. Run the prompt. Everything the table needs is now in it, so any chat can run it.
+  5. Test one row the way it will be used: paste one row's First frame, on its own, into your picture model. Whatever the row leaves out, the model makes up. If the picture gets something wrong that your look book settles, find the row's words for it, and the block in the prompt they came from.
+  6. Check the table three ways (below).
+  7. Keep the table and the prompt together. From then on, change rows in that chat. Don't run the prompt again unless you want a new table.
+
+WHAT OUR CHAT ASKED (its reply, unedited)
+
+    I read the prompt, the script and your notes. Your notes say nothing on these six points, and every shot depends on them.
+
+    1. What aspect ratio is the finished film, and does every shot use it?
+    2. What is the target running time for the whole sequence, and what is the longest a single shot can run?
+    3. Which moment is the one comic beat, and is it played straight or with a reaction shot?
+    4. In which country and city does this take place, and which side of the road do the cars drive on? Which side of the hatchback does Rosa sit on?
+    5. Which way does the hatchback travel across the frame in the outside shots, and does that direction stay the same throughout or change at certain points?
+    6. What do the things the CAST section doesn't cover look like: the bag, the gun, the police cars and motorbikes (with the officers), the two trucks, the ferry and the car park?
+
+  Our answers are in our prompt at the end of this file, under CAST and DECISIONS. The three we'd never thought to say: which side Rosa sits on, which way the car crosses the frame, and what the bag, the gun and the police cars look like.
+
+WHAT A ROW CARRIES INTO A PICTURE
+
+  The row for the moment Rosa breathes out (row 43 of the 45 the chat wrote; row 44 of our table), First frame, as the chat wrote it:
+
+    Close-up of Rosa's [a Latina woman in her thirties with short dark hair, a scar through her left eyebrow, a scuffed brown leather jacket and black driving gloves] face at the wheel of the hatchback [a battered orange 1980s three-door hatchback with a dented bonnet, round headlights and black bumpers], her shoulders raised and her eyes on the windscreen. Photoreal action film still, shot at night in the rain on a modern digital cinema camera, with natural sensor grain, motion blur and spray. Lighting: low-key and hard with high contrast and deep blacks, from magenta and teal neon and orange sodium street lamps mirrored in the wet road. No text anywhere.
+
+  Rosa's description in brackets is CAST, word for word. So is the hatchback's. The look line on the end is LOOK, word for word. Pasted into GPT Image on its own, it gave Rosa at night with the scar, the brown leather jacket and black gloves.
+  What it still got wrong: her gloves have no fingers here and do have fingers in row 9's picture, and she wears small hoop earrings nobody asked for. One prompt doesn't make one face. That is the character sheet's job (lesson 5.2).
+
+  One of our answers, followed: DECISIONS says the hatchback travels from the left of the frame to the right in every outside shot. Row 6's Action says "travelling from the left of the frame to the right". The clip made from row 6 does it.
+
+THREE CHECKS
+
+  1. Every script line has a row, and every row has a script line.
+     Ours: 40 lines (38 action lines and 2 spoken lines), all covered, and no row without a line. Five lines became two rows each, which is how 40 lines made 45 rows.
+     This check does not read the Action column. The next one does.
+
+  2. One action per row. You can read every row yourself, or ask the chat to check its own table against that one rule. We typed:
+
+      Check your table against one rule: one action per shot. List every row whose Action column holds more than one action, with the row number and the two actions. Don't fix anything yet, and don't give me the table again.
+
+     It answered (unedited):
+
+      One-action-per-shot audit of my delivered table, by row number. I changed nothing.
+
+      Clear violations, where the Action column holds two distinct actions:
+      - Row 27: (1) the hatchback slams onto the concrete roof, sparks flying from its bumper; (2) it "drives on toward the right". The second action is not in the script, so I added it.
+      - Row 30: (1) Rosa reaches across; (2) she pulls Vic's door open. One script line with two actions, which I should have split into two shots.
+      - Row 32: (1) Vic lands in the rubbish bags; (2) the bags burst up around him.
+      - Row 33: (1) the open door swings shut; (2) the hatchback drives away from left to right out of the frame.
+      - Row 36: (1) the hatchback lands on the deck; (2) the ramp closes behind it.
+      - Row 37: (1) the blue and red lights shrink to specks on the dock; (2) the ferry pulls away. The ferry move is my addition.
+      - Row 41: (1) raindrops tap on the glass; (2) they run down it. The running down is my addition.
+
+      Borderline rows, where I merged an action and its immediate result or a second beat. A strict reading would split them:
+      - Row 13: Vic raises the gun, then aims it at Rosa.
+      - Row 38: the hatchback rolls across the deck, then comes to a stop.
+      - Row 40: the needles fall, then the dashboard lights go dark.
+      - Row 43: Rosa breathes out, then her shoulders drop.
+      - Row 28: the motorbikes brake hard, then stop at the edge.
+
+      Rows 9 and 10 are fine. Each holds one action, though the row 10 action ("flash in the mirror and fill it") is close to two beats.
+
+      Rows 30, 32, 33 and 36 hold two actions because the script line itself holds two, and I did not split them. Rows 27, 37 and 41 are cases where I added a second action the script does not state. Fixing these changes the shot count and the roughly 90-second total, so I will rebuild the numbering and timings when told to go ahead.
+
+     We decided:
+
+      Good. Here are my decisions.
+
+      Rows 27, 37 and 41: take out the action you added, so each row holds only what the script says.
+      Row 36: split it into two shots, the landing and then the ramp closing.
+      Rows 30, 32 and 33 stay as they are. Each one is a move and its result, and I want it in one shot.
+      Leave the borderline rows alone.
+
+      Give me only the rows that changed, as a Markdown table with the same six columns and their new shot numbers. Under the table, tell me the new number of rows and the new total of seconds. Don't give me the whole table again.
+
+     So: three additions out, one row split in two, three rows kept as they were. The chat finds them. You decide.
+     Its count afterwards: 46 rows (was 45) and 91 seconds (was 90.5). The extra 0.5 seconds comes from splitting old row 36 (2.5 s) into two 1.5 s shots. Rows 30, 32 and 33 and the borderline rows are unchanged.
+
+  3. Add it up.
+     46 rows. 91 seconds on screen.
+     Every row is one clip. We generate 5 seconds for every row, whatever its length on screen, so there is room to cut. A 5-second clip has cost us 60 credits all through this course (Gen-4.5 at 720p in Module 1, Kling 3.0 Pro at 1080p in Module 3, November 2026).
+     46 x 60 = 2,760 credits for one take of each. That is 230 seconds of footage for a 91-second film. Retakes come on top; budgets are lesson 6.4.
+     Check your own model's price and its shortest clip before you trust the number.
+
+WHAT ELSE WE RAN
+
+  The bare request. The script, then the last paragraph of the book's Prompt 4.1, and nothing about the cast or the look. 38 rows, about ten words each. Row 36 reads: "Rosa puts both hands back on the wheel and breathes out." A picture model reads one row at a time and has never heard of Rosa. Three of those rows as pictures gave a grey car by day, Rosa in a dark denim jacket, and Rosa in an olive jacket.
+
+  The same full prompt, in a new chat. 44 rows, 91.5 seconds, and some rows framed another way. Row 9 was an extreme close-up of Rosa's eyes in the first run, and an extreme close-up of the rear-view mirror, with her eyes at the left of the frame, in the second.
+
+  The full prompt with one line changed, in a new chat: "Pace: fast, with lots of movement and cuts" became "Pace: slow, with long holds and few cuts". 43 rows, 91 seconds.
+
+  What we take from the three runs:
+  - Every run is a new table. Once you have one you like, keep it, and change rows in its chat.
+  - The row count came from the script: 40 lines gave 43, 44 and 45 rows. The prompt also says "about 90 seconds" and "one action per shot", which leaves the pace line little room. For a cheaper film, cut lines from the script.
+
+ROW 6, ALL THE WAY
+
+  Script line: EXT. ALLEY - NIGHT. The hatchback slides sideways out of the alley mouth.
+  First frame: Wide low-angle shot from the street at the mouth of a narrow rain-soaked alley, with the hatchback [a battered orange 1980s three-door hatchback with a dented bonnet, round headlights and black bumpers] at the left of the frame just inside the alley, rain streaking through the lamplight. Photoreal action film still, shot at night in the rain on a modern digital cinema camera, with natural sensor grain, motion blur and spray. Lighting: low-key and hard with high contrast and deep blacks, from magenta and teal neon and orange sodium street lamps mirrored in the wet road. No text anywhere.
+  Action: The hatchback slides sideways out of the alley mouth, travelling from the left of the frame to the right, throwing up spray. The camera pans right with it.
+  Cut: CUT. Seconds: 2.5.
+
+  The first frame, word for word, made the picture (GPT Image, on the ChatGPT plan). The action, word for word, moved it (Kling 3.0 Pro, 5 seconds, 60 credits, first take).
+  What the clip did: the car waits about two seconds, then turns out of the alley and passes the camera from left to right with spray. It turns more than it slides. Nobody can be seen at the wheel: the row never says who is driving.
+
+OUR PROMPT, AS WE RAN IT
+
+    You are a storyboard creator. You review film scripts and break them into the shots needed to film them.
+
+    SCRIPT
+    FADE IN:
+
+    EXT. ALLEY - NIGHT
+
+    Rain pours onto a wet alley as an alarm bell rings.
+
+    Vic runs out of a doorway carrying a bag.
+
+    INT. CAR - NIGHT
+
+    Vic dives into the passenger seat of the orange hatchback.
+
+    Vic throws the bag onto the back seat.
+
+    Rosa's boot stamps the accelerator.
+
+    EXT. ALLEY - NIGHT
+
+    The hatchback slides sideways out of the alley mouth.
+
+    Two police cars swing in behind it, lights flashing.
+
+    EXT. CITY STREET - NIGHT
+
+    The hatchback weaves between two trucks.
+
+    INT. CAR - NIGHT
+
+    Rosa's eyes flick to the mirror, police lights flashing in it.
+
+    Rain blows in through Vic's half-open window.
+
+    Vic draws a gun and aims it at Rosa.
+
+                        VIC
+              Pull over. I'm taking the car.
+
+    Rosa glances at the gun, then looks back at the road.
+
+                        ROSA
+              You can have it when it stops.
+
+    Rosa clamps Vic's gun hand against the dashboard with her right hand.
+
+    Rosa steers with her left hand alone.
+
+    Vic wrenches against her grip, teeth gritted.
+
+    The gun flies out of Vic's window.
+
+    Vic stares at his empty hand.
+
+    EXT. CITY STREET - NIGHT
+
+    Two police motorbikes close in behind the hatchback, headlights blazing.
+
+    EXT. CAR PARK - NIGHT
+
+    The hatchback climbs the car park ramp, tyres squealing.
+
+    The hatchback launches off the edge of the top level.
+
+    The hatchback flies across the gap with rain streaking past.
+
+    The hatchback slams onto the roof of the next car park a level down, sparks flying from its bumper.
+
+    The two motorbikes brake at the edge of the gap.
+
+    EXT. NARROW CORNER - NIGHT
+
+    The hatchback slows at a tight corner beside a heap of rubbish bags.
+
+    INT. CAR - NIGHT
+
+    Rosa reaches across and pulls Vic's door open.
+
+    Rosa shoves Vic out of the car with both hands.
+
+    EXT. NARROW CORNER - NIGHT
+
+    Vic lands in the rubbish bags, which burst up around him.
+
+    The open door swings shut as the hatchback drives away.
+
+    EXT. HARBOUR - NIGHT
+
+    The ramp of a ferry begins to lift, lights flashing.
+
+    The hatchback speeds up the rising ramp.
+
+    The hatchback lands on the deck as the ramp closes behind it.
+
+    Police lights shrink to specks on the dock in the rear window.
+
+    EXT. FERRY DECK - NIGHT
+
+    The hatchback rolls to a stop on an empty deck.
+
+    INT. CAR - NIGHT
+
+    Rosa turns the key, and the engine dies.
+
+    Silence, with only rain tapping on the roof.
+
+    Rosa puts both hands back on the wheel and breathes out.
+
+    The bag sits on the back seat, untouched.
+
+    EXT. FERRY DECK - NIGHT
+
+    Rain drips off the dented orange bonnet.
+
+    FADE OUT.
+
+    CAST
+    ROSA [a Latina woman in her thirties with short dark hair, a scar through her left eyebrow, a scuffed brown leather jacket and black driving gloves]
+    VIC [a big man in his fifties in a rumpled dark suit, with grey stubble and a gold signet ring]
+    THE HATCHBACK [a battered orange 1980s three-door hatchback with a dented bonnet, round headlights and black bumpers]
+    THE BAG [a black canvas holdall]
+    THE GUN [a small black pistol]
+    POLICE CARS [dark blue saloon cars with blue and red roof lights]
+    POLICE MOTORBIKES [dark blue motorbikes, each with a rider in a black helmet and a yellow jacket]
+    TRUCKS [plain white box trucks]
+    THE FERRY [a small white car ferry with a steel ramp at its stern]
+    THE CAR PARK [an open concrete multi-storey car park]
+
+    LOOK
+    Photoreal action film still, shot at night in the rain on a modern digital cinema camera, with natural sensor grain, motion blur and spray. Lighting: low-key and hard with high contrast and deep blacks, from magenta and teal neon and orange sodium street lamps mirrored in the wet road. No text anywhere.
+
+    DECISIONS
+    - The film is 16:9, every shot.
+    - The whole film runs about 90 seconds. No shot is longer than 5 seconds.
+    - They drive on the right. THE HATCHBACK is left-hand drive: ROSA sits on the left and VIC on the right.
+    - In every outside shot THE HATCHBACK travels from the left of the frame to the right, and whoever is chasing it travels the same way.
+    - The comic beat is VIC landing in the rubbish bags. It is played straight, with no reaction shot.
+
+    FEEL
+    Mood: tense
+    Tone: dry, with one comic beat
+    Pace: fast, with lots of movement and cuts
+
+    TASK
+    Make a table of every shot needed to film this script, in order. Use these columns:
+    - Shot: the shot number.
+    - Script line: the words of the script that this shot covers, copied from the script.
+    - First frame: only what the camera sees at the moment the shot starts. Begin with the framing and the camera angle. Each time a name from CAST appears, put its description after it in square brackets. End with the LOOK.
+    - Action: the one thing that happens during the shot, and the camera move if there is one, in film terms.
+    - Cut: how this shot goes to the next one. Choose from: CUT, FADE IN, FADE OUT, DISSOLVE, WIPE, MATCH CUT, JUMP CUT, L-CUT, J-CUT, CROSS ZOOM.
+    - Seconds: how long the shot is on screen.
+
+    REMEMBER
+    - Only what is in the script. Don't add anything, and don't leave anything out.
+    - One action per shot. If a script line holds two actions, make two shots.
+    - Describe only what a camera would see. No commentary.
+    - Repeat the description in brackets in every row a character appears in. Each row will be read on its own by a picture model that never sees the other rows.
+    - Pay attention to the mood, tone and pace when you choose the shots and the cuts.
+
+    Give me the table as a Markdown table, and nothing else.

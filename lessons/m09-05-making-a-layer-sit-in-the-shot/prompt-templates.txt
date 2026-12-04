@@ -1,0 +1,74 @@
+PROMPT TEMPLATES
+Learn AI Filmmaking, lesson 9.5: Making a layer sit in the shot
+
+Every message this lesson shows, in the order it shows them, ready to copy. Replace each {blank in curly brackets} with your own film's details and leave the rest word for word. Under each is ours, for Seventh in Line. The messages went to a fresh assistant in Claude Code with the Resolve MCP (the standing instruction from 4.2: work only in the project named; no mouse, keyboard or screenshots). That needs DaVinci Resolve Studio.
+
+
+1. THE MESSAGE: BUILD IT, AND FIND THE EDGE
+    In Resolve, make a new project called "{project name}". Bring in these clips:
+
+    {path to your plate} ({what it is})
+    {path to your element} ({what it is})
+    {path to a cut-out} ({what it is; it has transparency})
+
+    Build the composite: {the plate} at the bottom, {the element} over it {keyed how}, and {the cut-out} on top so {the element} passes behind {it}. Render it as an MP4, {width x height}, into {folder}, named {name}.
+
+    Then look at your render. There is {the edge problem you see} around {the cut-out}. Find out why, fix it, and render the fixed version as {name}. Tell me the cause and what you changed. Switch Resolve back to the project "{your working project}" when you're done.
+
+   Ours, word for word:
+
+    In Resolve, make a new project called "SIL Sit". Bring in these three clips:
+    
+    G:\My Drive\Courses\Learn_AI_Filmmaking\videos\m09-05-making-a-layer-sit\assets\clips\take-plate.mp4 (the army, no swarm)
+    G:\My Drive\Courses\Learn_AI_Filmmaking\videos\m09-05-making-a-layer-sit\assets\clips\take-element.mp4 (a swarm of bees on black)
+    G:\My Drive\Courses\Learn_AI_Filmmaking\videos\m09-05-making-a-layer-sit\assets\clips\keeper-ai-matte.webm (the beekeeper, cut out by AI; it has transparency)
+    
+    Build the composite: the army at the bottom, the swarm over it keyed by brightness with a Luma Keyer at Low 0.10 and High 0.25, and the beekeeper on top so the swarm passes behind him. Render it as an MP4, 1280x720, into the same folder, named sit-0-start.
+    
+    Then look at your render. There is a dark edge around the beekeeper that isn't in the cut-out file itself. Find out why, fix it, and render the fixed version as sit-1-edge. Tell me the cause and what you changed. Switch Resolve back to the project "Point Last Seen Sound" when you're done.
+
+   What came back: the line was in Resolve's reading of the WebM, not the file; it choked the matte (Erode/Dilate, about 7 px), which leaked bees into his outline.
+
+
+2. THE MESSAGE: THE CLEANER EDGE FIX
+    Try the cleaner fix. You may use ffmpeg for this one step: convert keeper-ai-matte.webm to ProRes 4444 with its alpha, as keeper-ai-matte.mov in the clips folder. Bring that into "SIL Sit", put it on V3 in place of the WebM, with no Erode/Dilate, and render sit-1b-edge into the clips folder. Is the dark edge gone without shrinking him? Switch back to "Point Last Seen Sound" when you're done.
+
+   What came back: a ProRes 4444 copy; Resolve read it as Straight; no line, outline intact.
+
+
+3. THE MESSAGE: LIGHT, DEPTH AND GRAIN
+    Now make {the element} sit in {the plate's light}. Three things, each with a Fusion tool on {the element}, before it's merged:
+    - Light and colour: {describe the plate's light}, and {the element} is {how it differs}. Match {its} colour and brightness to the plate's light.
+    - Depth and haze: {far parts} should fade toward {the air: mist, smoke, haze}, like {something distant in the plate} does; near ones less.
+    - Grain and softness: match the plate's grain and its softness, so {the element} isn't sharper or cleaner than {the plate's subject}.
+    Render {name}. Tell me each tool and its settings. Then measure {the element's} average colour against {what's around it}, before and after, and the grain in a flat patch of {sky}.
+
+   Ours, word for word:
+
+    Now make the swarm sit in this dawn, on top of the fixed edge. Three things, each with a Fusion tool on the swarm, before it's merged:
+    - Light and colour: this is a cold, grey, misty morning, and the bees are bright gold. Match their colour and brightness to the plate's light.
+    - Depth and haze: bees far away should fade toward the mist, like the distant hills do; near ones less.
+    - Grain and softness: match the plate's grain and its slight softness, so the bees aren't sharper or cleaner than the army.
+    Render sit-2-look into the clips folder. Tell me each tool and its settings. Then measure the bees' average colour against the mist around them, before and after, and the grain in a flat patch of sky. Switch back to "Point Last Seen Sound" when you're done.
+
+   What came back: LightMatch, DepthHaze (a gradient mask), Blur, Film Grain. The bees went grey (saturation 0.54 to 0.10).
+
+
+4. THE MESSAGE: TOO FAR, MATCH TO SOMETHING REAL
+    That went too far: they're grey now, and these are golden bees. Look at the red banners in the plate: in this same light they keep their colour (saturation about 0.45). Match the light, don't drain the colour: keep the bees' saturation near the banners', bring their brightness and contrast into the plate's range (its darkest areas are about 22, its sky about 155), keep the haze on the far ones, and bring the grain down to the plate's. Render sit-2b-look into the clips folder, with the same measures. Switch back to "Point Last Seen Sound" when you're done.
+
+   What came back: saturation 1.2, a little less blue, gentler haze; the bees gold at 0.40, near the banners' 0.49.
+
+
+5. THE MESSAGE: A HOLDOUT FROM THE PLATE
+    One more. The swarm crosses in front of the tower on the right and the top of the wall; it should pass behind them. Without any AI, build a holdout matte from the plate itself (the sky and mist are brighter than the stone), so the bees only show where the plate is sky or mist, and the beekeeper stays on top. Render sit-3-holdout into the clips folder, and the holdout matte on its own as holdout-matte (white where bees may show, black where they're hidden). Tell me the tools and settings, and check one frame where the swarm crosses the tower. Switch back to "Point Last Seen Sound" when you're done.
+
+   What came back: a copy of the plate on a track above, keyed to keep only the dark stone (Luma Keyer, inverted, 0.25 to 0.35). The tower held the bees back, and so did the dark army.
+
+
+6. THE MESSAGE: LIMIT THE HOLDOUT
+    Good, and you're right about the side effect: the swarm should still come down over the army. Limit the holdout to the tower and the wall on the right: add a mask to StoneKey (a Polygon or Rectangle mask, drawn around the tower, the battlements and the wall in the lower right), so outside it nothing is held out. Render sit-3b-holdout and holdout-matte-b into the clips folder, and check one frame over the tower and one over the army.
+    
+    One rule for this and anything after: don't send any message or input to Resolve's windows, including closing a dialog. If a window blocks you, stop and tell me. Switch back to "Point Last Seen Sound" when you're done.
+
+   What came back: three Rectangle masks around the tower, the battlements and the rock; the bees behind the tower, and over the army again.

@@ -1,0 +1,47 @@
+PROMPT TEMPLATES
+Learn AI Filmmaking, lesson 9.8: Build: a prompted effects shot
+
+Every prompt this lesson shows, in order. Replace each {blank in curly brackets} with your film's details. Under each is ours, for Seventh in Line's swarm. All three were sent to Seedance 2.5 (image to video, 5 s, 720p) with the same first frame.
+
+
+0. THE BASELINE: TIMING AND MOTION ONLY (9.3's take P)
+    0–1s: Locked-off camera. {The scene as the first frame shows it}.
+    1–3s: {The effect arrives, and where from}.
+    3–5s: {What it does, and how the world reacts}. Real-time speed.
+
+   Ours, word for word:
+
+    0–1s: Locked-off camera. The army stands in the misty valley below the castle; on the battlements at right, the beekeeper in a veiled hat looks down.
+    1–3s: A huge golden swarm of bees pours over the castle wall from the right, a living cloud catching the grey dawn light, and streams down into the valley onto the army.
+    3–5s: The soldiers in the front ranks break and run to the left, dropping banners and spears, as the swarm spreads over them. Real-time speed.
+
+   What came back: a smooth amber haze; the army barely reacts.
+
+
+1. STEP A: PILLARS 1-5 (cause, light, shadow and occlusion, scale, physics)
+    0–1s: Locked-off camera. {The scene}; {the cause: who or what starts it}. {The first small sign of the effect}, {how the scene's light catches it}.
+    1–3s: {The effect arrives}: {what it is made of, in separate parts}, {how the light catches each part}. {What it passes behind}, and {its shadow on what}. Close to the camera, {large and sharp}; far away, {how it reads}.
+    3–5s: {How it moves: its weight, its shape as it falls or spreads}. {How the world reacts}. Real-time speed.
+
+   Ours, word for word:
+
+    0–1s: Locked-off camera. The army stands in the misty valley below the castle; on the battlements at right, the beekeeper in a veiled hat raises one arm. A few scout bees rise from behind the wall, glinting in the grey dawn light.
+    1–3s: A huge swarm of honeybees pours over the castle wall from the right: thousands of separate bees, each wing catching a spark of pale gold light. The swarm passes behind the near tower, and its dark shadow sweeps across the front ranks of the army. Close to the camera, single bees are large and sharp; far away they merge into a dark cloud.
+    3–5s: The swarm flows down into the valley like a heavy liquid, curling and folding as it falls, thick at its head and thinning at its edges. The soldiers in the front ranks break and run to the left, dropping banners and spears. Real-time speed.
+
+   What came back: cause and scale landed; the swarm went dark grey-brown (our "dark cloud" beat our "pale gold"), crossed in front of the tower, and ended as a blob.
+
+
+2. STEP B: ALL TEN, AND STEP A'S MISSES REWRITTEN
+    {Step A, with each miss rewritten: name the colour outright and remove any word that fights it; state what stands in front of what; say what the effect never becomes}
+    {Add: 6 particles, 7 atmosphere, 8 camera, 9 what it touches and leaves behind}
+    Audio: {the effect's sound, rising and falling with it; the world's reaction}.
+
+   Ours, word for word:
+
+    0–1s: Locked-off camera. The army stands in the misty valley below the castle; on the battlements at right, the beekeeper in a veiled hat raises one arm. A few scout bees rise from behind the wall, glinting gold in the grey dawn light.
+    1–3s: A huge swarm of honey-gold bees pours over the castle wall from the right: thousands of separate bees, their bodies and wings glowing warm gold against the grey sky. The near stone tower at the right edge stands in front of the swarm, so the bees stream behind it and reappear on its left. The swarm's soft shadow slides across the front ranks of the army. Close to the camera, single bees are large and sharp; far away they blur into a shimmering golden haze.
+    3–5s: The swarm flows down into the valley like a river of gold, curling and folding as it falls, loose and airy at its edges, never a solid mass. The mist swirls and parts in its wake. The soldiers in the front ranks break and run to the left, dropping banners and spears into the mud; dust kicks up where they run, and bees settle on fallen shields and helmets. The camera stays locked off. Real-time speed.
+    Audio: a low hum that swells to a roar as the swarm pours over the wall; shouts and the clatter of dropped spears; the hum fading into the valley.
+
+   What came back: 8 of 10 pillars; gold, the ranks run, dust and mist, sound peaking as it crosses the wall. Still in front of the tower: that's a job for a holdout matte (9.5) and the composite (9.9).

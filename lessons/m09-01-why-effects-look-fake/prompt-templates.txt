@@ -1,0 +1,44 @@
+PROMPT TEMPLATES
+Learn AI Filmmaking, lesson 9.1: Why effects look fake
+
+Every prompt this lesson shows, in the order it shows them, ready to copy. Replace each {blank in curly brackets} with your own film's details and leave the rest word for word. Under each is ours, for Seventh in Line.
+
+All three of ours went to the same video model with the same first frame: Seedance 2.5 on Runway, image to video, 5 s, 720p, 16:9, no audio, 150 credits each. The first frame was the great hall with the seven heirs.
+
+Prompts 1 and 2 are tests: run them once beside 3 to see the balance for yourself. Prompt 3 is the template to keep.
+
+
+1. TOO VAGUE (A TEST)
+   The effect named, and nothing else. The model decides where it happens, how big it is and who reacts.
+
+    A {thing} {does the effect}.
+
+   Ours, word for word:
+
+    A chandelier falls.
+
+   What came back: it came down onto the table, the heirs covered their faces (Wren too), and dust hazed the hall.
+
+
+2. OVER-SPECIFIED (A TEST)
+   A pile of effects words, and no scene. It isn't long; it describes the wrong things.
+
+    Hyper-realistic cinematic VFX, epic, award-winning visual effects: {the effect, made huge}, {every effects word you can think of, separated by commas}, 8K, Unreal Engine, ray tracing, dramatic.
+
+   Ours, word for word (55 words):
+
+    Hyper-realistic cinematic VFX, epic, award-winning visual effects: a massive ornate iron chandelier with dozens of candles plummets from the ceiling, explosion of sparks, particle debris, volumetric god rays, lens flares, shockwave, smoke plumes, fire, embers, shattering glass, dust storm, slow motion, motion blur, camera shake, 8K, Unreal Engine, ray tracing, physically accurate physics simulation, dramatic.
+
+   What came back: the camera left the heirs for the ceiling, the chandelier exploded in sparks on the table, and dust whited out the frame.
+
+
+3. THE EFFECT, FRAMED IN THE SCENE
+   Where it comes from (or what causes it), the place, the light and the air, who reacts (and who doesn't), and the camera, in words a video model knows (dust burst, candle smoke, flicker).
+
+    {The thing, with its weight and what it's made of}, {its state: lit, burning, full}, {the cause: what sets it off, from where} and {what it does} onto {the exact place in your frame}, {in front of / beside a character you can point to}. As it {moves}, {what happens to the light: flicker, flash, shadow}. It {lands / hits / bursts} with {weight}: {what it moves: the table, objects, dust, smoke}. {Who reacts, and how}; {who doesn't, if your story needs it}. {Camera: locked-off, handheld, a jolt on impact}, {speed: real-time or slow motion}.
+
+   Ours, word for word (93 words):
+
+    A heavy iron chandelier, its candles lit, drops from above the top of the frame and smashes onto the feast table in front of the prince in blue. As it falls, its candles gutter and the hall's candlelight flickers. It lands with real weight: the table jolts, goblets topple, grapes scatter, and a puff of dust and candle smoke rises from the impact. The heirs flinch and lean back; the red-haired young woman in the middle keeps her chin on her hand, unbothered. Locked-off camera with a small jolt on impact, real-time speed.
+
+   What came back: the scene was right. It landed on the table in front of the prince in blue, its candles went out and smoked, the heirs gasped, and Wren kept her chin on her hand. The physics weren't: at frame 33 it was on the table, seven frames later (frame 40) it was back up at the heirs' heads, and it landed again from about frame 52. The flicker and the goblets we asked for can't be seen. The pillars, in 9.2, are for that.

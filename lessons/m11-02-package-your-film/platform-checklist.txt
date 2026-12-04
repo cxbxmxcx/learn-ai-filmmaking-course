@@ -1,0 +1,45 @@
+PLATFORM CHECKLIST: PACKAGE YOUR FILM (Learn AI Filmmaking, lesson 11.2; every line read on the platform's own page, 1 Dec 2026)
+Pages change. Open each one on the day you post.
+
+YOUTUBE
+[ ] File: MP4, H.264, AAC-LC; upload at the frame rate you made it. 1080p at 24/25/30 fps: 8 Mbps recommended ("No bitrate limit is required").
+    support.google.com/youtube/answer/1722171
+[ ] Title up to 100 characters; description up to 5,000.  support.google.com/youtube/answer/57404
+[ ] Thumbnail: 16:9, JPG or PNG, recommended 3840 x 2160, at least 640 wide, under 50 MB. Needs a verified account.
+    Look at it small (about 168 px wide) before you upload.  support.google.com/youtube/answer/72431
+[ ] Captions: .srt is accepted.  support.google.com/youtube/answer/2734698
+[ ] AI use: Yes, in Attributes, for a realistic scene that didn't happen (lesson 11.1).  support.google.com/youtube/answer/14328491
+
+YOUTUBE SHORTS
+[ ] Square or vertical, up to 3 minutes.  support.google.com/youtube/answer/15424877
+[ ] Shorts thumbnail: 9:16, recommended 2160 x 3840, at least 640 high (Studio > Content > Shorts).  support.google.com/youtube/answer/72431
+[ ] Safe area: YouTube publishes no numbers; its Shorts ads page says the right-hand panel holds the like, comment and share buttons.
+
+INSTAGRAM REELS
+[ ] Aspect ratio between 1.91:1 and 9:16; "a minimum frame rate of 30 FPS" and at least 720 pixels.  help.instagram.com/1038071743007909
+[ ] Cover: 420 x 654; it can't be changed after upload.  (same page)
+[ ] "Keep the bottom 35% of your 9:16 creative free of text, logos, and other key elements."  Meta for Developers, Reels ads
+[ ] "Add AI label" on: "Meta requires you to label content you share that has photorealistic video or realistic-sounding audio that has
+    been digitally generated or altered, including with AI."  help.instagram.com/761121959519495
+
+TIKTOK
+[ ] 9:16, at least 540 x 960, .mp4 or .mov, up to 10 minutes, under 500 MB (TikTok's ad spec page, the only numbers TikTok publishes).
+    ads.tiktok.com/help/article/video-ads-specifications
+[ ] More options > "AI-generated content" on: "We also require creators to label all AI-generated content that contains realistic images,
+    audio, and video." The setting "won't affect the distribution of your video".  TikTok Help, About AI-generated content
+
+EVERY PLATFORM
+[ ] The logline has someone, what they want, and what's at stake, and sells only what's in this film.
+[ ] The thumbnail is a frame from the film, with few words, checked small.
+[ ] The teaser hooks, then holds something back; it ends on the title and "Made with AI".
+[ ] The vertical: every shot framed on its subject (frames checked at its start, middle and end); text in the top two-thirds.
+[ ] Captions: a file for the long version; the line burned in on the vertical, because feeds start muted.
+[ ] The end credit is on the film itself.
+
+THE VERTICAL BY HAND (DaVinci Resolve, free version)
+1. File > New Timeline; untick "Use Project Settings"; Format: 1080 x 1920; the film's frame rate.
+2. Put the shots you want on it. Inspector > Transform: Zoom up until the frame fills top to bottom (about 1.78 for a 1920x1080 shot).
+3. Position X: move the window onto the subject. Where the subject moves, set a keyframe at the start and one where it settles.
+4. Effects > Titles > Text+ for the caption; keep it in the top two-thirds, away from the right edge.
+5. Deliver: MP4, H.264, at the frame rate the platform asks for. Watch it on a phone.
+(Resolve Studio's Smart Reframe can do step 3 for you. Check its framing on every shot.)

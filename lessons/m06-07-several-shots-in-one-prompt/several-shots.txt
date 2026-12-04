@@ -1,0 +1,45 @@
+SEVERAL SHOTS IN ONE PROMPT
+Learn AI Filmmaking, lesson 6.7. Example film: Burnout.
+
+WHAT YOU NEED
+- Your fix list from lesson 6.6, your shot table, and your character sheets from lesson 5.2 (one for each character, and one for any
+  prop or vehicle that has to stay the same).
+
+1. PICK A STRETCH
+- Pick one run of short shots from your fix list: the same place, the same people, rows that broke between shots.
+- Keep the run inside the longest clip your model makes. Seedance 2.5 made us 15 seconds.
+- Use the best model you can. A run is a long clip, and redoing one costs the whole run. Our first try was on the cheaper Seedance 2.5
+  Flash: it broke direction in four shots of run 3, where Seedance 2.5 broke the seating in run 1; both breaks flip out in the edit.
+  What decided it was the picture: Seedance 2.5's shots look better, at 30 credits a second against Flash's 20.
+
+2. ATTACH THE REFERENCES, IN ORDER
+- Upload your character sheets with the generation, always in the same order. The model calls them @image1, @image2, @image3 by that
+  order; the prompt's header says which is who ("@image1 is Vic"), and the timeline can use the names.
+
+3. ASK YOUR ASSISTANT FOR THE PROMPT
+- A fresh chat. Paste template 1 from prompt-templates.txt with your rows filled in.
+- Check what comes back: a header that says which picture is who, the look said once, then one line per shot with its seconds, framing and one
+  action, and a CUT between each. Check the totals add up.
+
+4. TEST ONE RUN, THEN THE REST
+- Send one run to your model first. Not every model does this well: our Kling 4 test made the cuts but turned the night to grey daylight,
+  cut outside the car and put the gun in the wrong hand.
+- If a run drifts on a face or the car, make the whole run again rather than patching one shot.
+
+5. CHECK IT LIKE DAILIES
+- Put the new run in order beside your old takes and check every cut: faces, clothes, props, the car, and which way things move.
+- One prompt holds who is in the shots. It doesn't promise everything: in our run 1, shots 3, 4, 6 and 7 came from the other side,
+  so Vic and Rosa swap sides against shot 5 and the prompt. We flip those four shots in the edit. A flip mirrors everything: check
+  that a ring, a scar or any lettering doesn't give it away.
+
+6. LOG THE COST
+- Write the new run's cost beside what the same rows cost before (your take log from 6.5).
+
+YOU'RE DONE WHEN
+- You have one re-shot run, checked shot by shot, and its cost beside the old one.
+
+WHEN NOT TO USE IT
+- One hard shot that must be exact (a stunt, a precise move): a single shot from a start frame still gives you the most control.
+
+NEXT
+- Lesson 6.8: dialogue and sound in the shot.

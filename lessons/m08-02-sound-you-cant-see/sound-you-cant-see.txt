@@ -1,0 +1,39 @@
+LESSON 8.2 · SOUND YOU CAN'T SEE
+Learn AI Filmmaking · Module 8 (Sound)
+
+This file is a copy of the ideas, the map and the questions from the video, so you can work from them. The teaching is in the video.
+
+THE IDEAS
+- A frame has edges; sound doesn't. A sound whose source is outside the frame is off-screen sound.
+- Point of audition (Michel Chion's term): whose ears we're hearing with.
+- Three distance cues: level (far is quieter), tone (far is duller, the highs go), room (far carries more echo).
+  Left or right: which speaker plays it louder.
+
+WHY IT WORKS
+- The audience imagines what it can't see, and that is worse than any shot.
+- The world gets bigger than the frame.
+- Point of audition puts us in a character's place.
+- In an AI film, a sound costs a credit or two; a shot of the thing costs far more, and may go wrong.
+
+THE COMMON MISTAKES
+1. Showing what a sound could carry.
+2. Every sound close and in the middle, so nothing is anywhere ("in his head").
+3. An unseen sound nobody reacts to.
+
+THE SOUND SHOT LIST · ADD TWO COLUMNS
+    Shot | ... | Each sound: where? (on/off screen, left/right, near/far) | Whose ears? (a character's, or the audience's)
+    [1]  | ... | [twig: off left, 10 m]                                 | [Daniel's]
+
+QUESTIONS FOR EACH SCENE
+[ ] What does the audience need to know is there, without seeing it?
+[ ] Where is it: left or right of the frame, and how far?
+[ ] Who hears it, and do they react?
+[ ] Whose ears are we in? Does that change during the scene?
+[ ] Is there one shot you could replace with a sound?
+
+OURS · POINT LAST SEEN (from the film's mix, mix_film_v9.py)
+- Shot 2 (5.8 s): a twig snaps, off screen left, 10 m. He turns to it; the shot was mirrored in the edit so he looks where the sound is.
+- Shot 8 (27.0 s): "Help... over here...", off screen left, 14 m, dull and full of forest echo.
+- Shot 9 (32.1 s): "Daniel.", inside the frame, 6 m, where the shape stands. The voice comes closer.
+- Shot 16 (47.1 s): his breath at 0.7 m, the search line about 50 m away: we hear with his ears.
+- Shots 12-13 (37.6 s, 40.0 s): the creature's creaks at 7 m, then 5 m: it comes closer, and we never see it walk.

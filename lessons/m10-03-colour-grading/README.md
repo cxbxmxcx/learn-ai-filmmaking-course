@@ -1,0 +1,12 @@
+# 10.3 Colour grading
+
+Lesson 10.3 of **Learn AI Filmmaking**, Module 10: Finishing and Colour.
+
+- **Video:** released Thu 18 Feb 2027 on https://www.youtube.com/@bearded-ai-guy
+- **All lessons:** [the course files](../../README.md) · [course page](https://micheal-lanham.com/courses/learn-ai-filmmaking/)
+
+## Files
+
+- [`grade-notes.txt`](grade-notes.txt)
+- [`matching-checklist.txt`](matching-checklist.txt)
+- [`captions.en.srt`](captions.en.srt): the lesson's English captions

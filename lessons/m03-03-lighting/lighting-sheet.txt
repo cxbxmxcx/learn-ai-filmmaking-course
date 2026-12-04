@@ -1,0 +1,138 @@
+LIGHTING
+Learn AI Filmmaking, lesson 3.3. The lighting words in the lesson, what each one does, the words we used, the request we typed, and the whole conversation.
+
+One film, one look. Decide three things about the light, add its colour, write them as one sentence, and put that sentence at the end of every prompt.
+
+1. HOW BRIGHT
+
+  High-key
+    What it is: bright all over, with almost no shadow.
+    What it does: nothing can hide, so it feels safe. Comedies live here, and so does our film.
+    Our still's prompt said: "... warm soft daylight ..."
+
+  Low-key
+    What it is: most of the frame is dark, and one light picks out the subject.
+    What it does: anything could be in the dark. Thrillers live here.
+    Our edit prompt said: "Low-key lighting: the classroom is dark, lit by a single light from the upper left. Most of the frame falls into deep shadow ..."
+
+2. HOW HARD
+Look at the edge of the shadow.
+
+  Hard light
+    What it is: light from a small source, like the bare sun or a bare bulb. The shadow's edge is sharp.
+    What it does: the picture feels harsh.
+    Our edit prompt said: "Hard light: one small, direct light from the upper left, like bare noon sun or a bare bulb. ..."
+
+  Soft light
+    What it is: light from a big source, like a cloudy sky or a window. Shadows fade out gently.
+    What it does: the picture feels kind. Our film is soft.
+    Our edit prompt said: "Soft light: one big, diffused light from the upper left, like a large window on an overcast day. ..."
+
+3. WHERE FROM
+
+  From the front: the face is clear.
+  From the side: half of the subject is in shadow. It gives shape, and a secret.
+    Our edit prompt said: "Side light: a single light from the left side, at the height of the dinosaur's eyes. ..."
+  From behind (backlight): a silhouette, a shape with no face.
+    Our edit prompt said: "Backlight: all the light comes from behind the dinosaur ... He is a dark silhouette with a thin bright rim of light around his outline ..."
+  From below (underlighting): light almost never comes from below, so it looks wrong on purpose. Monsters and campfire stories.
+    Our edit prompt said: "... add one prop: a small yellow clay torch (a flashlight) lying on the desk just in front of the dinosaur, switched on and pointing up at his face. ..."
+
+  Practical
+    A light you can see in the shot: a lamp, a candle, a torch. It gives the light a reason. We wrote a torch into the prompt.
+
+AND ITS COLOUR
+
+  Warm, like late sun or a lamp. Cool, like dawn or moonlight.
+  Ours is warm daylight. In your first film it was "Cold blue dawn light".
+
+THE LOOK LINE
+
+  One sentence about light that goes at the end of every image prompt in the film. Ours, written by the assistant:
+
+  "Lighting: high-key and bright with low contrast, soft even warm daylight streaming in through the classroom windows with plenty of soft fill and no hard shadows."
+
+  How bright: "high-key and bright with low contrast". How hard: "soft even", "no hard shadows". Where from: "through the classroom windows". Colour: "warm daylight".
+
+MORE WORDS YOU WILL MEET
+From the book's table. We did not test these in this lesson.
+
+  Natural light: sunlight, or whatever light the place has, with nothing added.
+  Motivated light: light that seems to come from a source in the story, such as a window or a lamp, even when the source is out of shot.
+  Ambient light: the general light of the place.
+  Chiaroscuro: strong contrast between light and dark. A painter's word for a low-key look.
+  Rembrandt lighting: a light from the side and a little above, which leaves a small triangle of light on the shadowed cheek.
+  Silhouette: backlight with nothing from the front.
+  Top light: light from straight above, like a spotlight. It can feel lonely.
+  Rim light: a thin edge of light from behind that separates a figure from the background. The assistant calls it a "backlight rim".
+  Key and fill: the key is the main light, and the fill lifts the shadows. "Plenty of fill" means soft, with low contrast.
+
+YOUR TURN
+
+  1. Write three words for how your film should feel.
+  2. Give them to your assistant with the request below, and ask for three looks.
+  3. Choose one. Say why, and change what's wrong with it.
+  4. Ask for your look line.
+  5. Put it at the end of your three prompts from lessons 3.1 and 3.2, and make the three stills again.
+
+  You are done when you have one look line, and three stills that look like one film.
+
+THE REQUEST WE TYPED (change the parts in square brackets)
+It is also in prompt-templates.txt, beside this file, as a template with blanks, with the message we sent next.
+
+  Now the light, for the whole film. It's [a kids' comedy] and it should feel [funny, warm and safe, even when the dinosaur is the size of a bus]. Give me three lighting looks for the film, as different from each other as you can make them. For each one, say in standard film lighting terms how bright it is (high-key or low-key), how hard or soft the light is, where it comes from and what colour it is, and say in one sentence what it makes the audience feel. Don't pick one.
+
+  We typed it into the same chat as lessons 3.1 and 3.2, so the assistant already knew the film. In a new chat, start with a sentence or two about your film.
+
+WHAT TO DO WITH ITS ANSWER
+
+  Choose one yourself and say why. Say what you would change. Then ask for one look line for the end of every image prompt. Our second message, in the conversation below, is an example.
+
+WHAT WE TESTED, AND WHAT WE DIDN'T
+
+  - One picture, seven lights. The first picture was generated. The others are edits of it: each edit prompt asked for a change of light and nothing else, which is how the dinosaur, the desk and the framing stay the same. Your image tool's edit feature can do this too.
+  - The torch edit took three takes. The first two quietly re-hung the bunting higher on the wall. The third prompt said that nothing may move, and it held. Check an edit against the original before you trust it.
+  - Does the light hold when the shot moves? We made three five-second Kling 3.0 Pro clips from the bright, the dark and the torch-lit pictures, with one prompt that has no lighting words. Brightness at the start and at the end, on a scale of 0 to 255: 155 and 155, 31 and 31, 29 and 29. That is three short clips with a still camera and little movement, on one model. The book warns that longer clips, or clips with a lot of movement, can lose the first frame's look.
+  - One look line, three shots. In those three prompts the look line was the only sentence about light. For this test we took the words "warm soft daylight" out of the film's usual style words. The prompts also had a reference picture, for the characters, and that picture is lit in warm daylight, so the model had more than the sentence to go on.
+  - Three shots, three lights. The dark close-up and the golden medium shot were made with lighting lines of our own, with the same reference picture. The close-up followed the words. The medium shot took the low golden sun, but not the silhouette we asked for: the boy's face came back lit.
+  - The assistant's other two looks. We also made a still in each of its second and third looks. They came out too close to the first to tell apart at a glance, so they are not in the lesson. All three of its looks were bright and friendly, because that is what we asked for.
+  - A two-shot of Theo and the dinosaur was dropped from the test. The dinosaur came back off model three times: once with a long neck, twice with a long tail and too many spots. Keeping a character the same is lesson 3.5.
+  - In two of the three clips the dinosaur's tail looks longer by the end than at the start. In every picture of him in this lesson he has six yellow plates along his spine; the film's own notes say five.
+  - The assistant's second option calls sunlight through the windows "practical light". A practical is a light source you can see in the shot, like a lamp. Sunlight through a window is motivated light.
+  - Every still is GPT Image on a ChatGPT plan. The clips are Kling 3.0 Pro, 60 Runway credits each. We made four; one was remade after the torch picture changed.
+  - Changing the colour of a whole film after it is shot is called grading. It comes later in the course.
+
+THE WHOLE CONVERSATION
+
+THE LIGHT, FOR THE WHOLE FILM
+The same conversation as lessons 3.1 and 3.2 (`../../m03-01-film-language-for-prompts/assets/session-shots.txt`, then `../../m03-02-moving-the-camera/assets/session-camera.txt`), carried on with the same Claude Sonnet on 11 November 2026. Unedited. Its last turn there was the camera sentence that begins "The camera tilts up slowly from the frozen kids at their desks".
+
+YOU:
+Now the light, for the whole film. It's a kids' comedy and it should feel funny, warm and safe, even when the dinosaur is the size of a bus. Give me three lighting looks for the film, as different from each other as you can make them. For each one, say in standard film lighting terms how bright it is (high-key or low-key), how hard or soft the light is, where it comes from and what colour it is, and say in one sentence what it makes the audience feel. Don't pick one.
+
+CLAUDE:
+Three lighting looks for the whole film, each kept funny, warm and safe.
+
+1. **Bright cartoon classroom**
+   - Brightness: high-key, with low contrast and almost no deep shadow.
+   - Quality: soft and even, from big diffused sources with plenty of fill.
+   - Direction and colour: overhead and front, like fluorescent classroom panels plus a wide soft key, in a clean neutral to slightly warm white.
+   - Feel: everything is clear and cheerful, so nothing in the room can feel threatening, even a bus-size dinosaur.
+
+2. **Golden afternoon sun**
+   - Brightness: mid-key, leaning bright, with gentle contrast.
+   - Quality: soft-to-medium light, with soft-edged window light and a bounce fill that lifts the shadows.
+   - Direction and colour: a low sidelight through the classroom windows, with warm golden-orange practical light, as if from a late-afternoon sun, and a cooler soft fill from the opposite side.
+   - Feel: the room feels like a happy, cozy memory, so the chaos reads as a fun story being told rather than a danger.
+
+3. **Pastel storybook glow**
+   - Brightness: high-key, slightly dreamy, with lifted blacks.
+   - Quality: very soft, almost shadowless, with a gentle backlight rim around each clay figure.
+   - Direction and colour: a big soft top light and wrap-around fill, with colour-tinted pastel accents, such as pink and peach on one side and mint and sky blue on the other.
+   - Feel: the world feels like a toy box, so the audience relaxes and expects silliness, not scares.
+
+YOU:
+Number 1, because a comedy has to be easy to see: bright, soft and even. But change the source: warm daylight from the classroom windows, not fluorescent panels. Write it as one look line I can put at the end of every image prompt in the film, and nothing else.
+
+CLAUDE:
+Lighting: high-key and bright with low contrast, soft even warm daylight streaming in through the classroom windows with plenty of soft fill and no hard shadows.

@@ -1,0 +1,90 @@
+THE ASSISTANT'S PASS, WORD FOR WORD
+Learn AI Filmmaking, lesson 6.6. A fresh Claude Sonnet chat, 16 Nov 2026, with the four in-order sheets attached.
+
+SENT
+
+These are the dailies from my short film, Burnout: a 91-second car chase at night in the rain. Every row of my storyboard is now a generated clip, cut to its length and laid end to end in story order. The four pictures show three frames from each row, numbered 1 to 46.
+
+I've already judged each clip on its own, and nearly all of them passed. Now watch them in order, as one film. List every place where a shot doesn't match the shots around it: a character who changes, a car that changes, a direction that flips, anything that would jar if you cut them together. Give the row numbers, what changes, and which rows it doesn't match. Then sort them into what I can fix in the edit (trim, flip, cut away, reorder) and what would need a new shot.
+
+
+REPLY
+
+I looked at all 46 rows, three frames each, in order. Some calls below are firm and some are guesses from stills, and I've marked which.
+
+**What I can't judge from three frames per row:** motion, timing, and whether a change happens mid-clip or between clips. Direction calls especially need a check against the moving clips.
+
+## Mismatches, most jarring first
+
+**1. The passenger (man with the bag) changes face, hair and clothes**
+- Row 3: the last frame shows a round-faced man with a buzz cut, no beard, no tie and a lighter brown jacket. He doesn't match row 2 (curly dark hair, beard, black coat, tie) or row 4 (the same man, bearded, with the bag). His face is hidden by the bag until the final third of row 3.
+- Rows 20-21: slicked-back dark hair, a broad jowly face and little or no beard. That reads as a different man from row 14 (long curly hair, full beard), row 22 (grey beard) and rows 30-31.
+- Row 12: white-grey curly hair and a fleshier, older face than row 14 or row 2. Rows 18, 22, 31 and 33 are also silver-grey, while 2, 4, 14 and 20-21 are dark. The hair colour drifts through the whole film.
+- Row 11: fresh blood streaks and scratches on his forehead and cheek, and a rumpled leather jacket. No other row has the wounds, and rows 4 and 12-14 are clean. The wounds are only visible in frames 2 and 3, because frame 1 is blurred behind the glass.
+- The gold ring, tie and gun are consistent, so those help hold him together.
+
+**2. The car itself changes**
+- Headlights and body shape:
+  - Round headlights: rows 6, 24 (frame 1), 32, 33, 35, 36, 37, 39 and 46. This is the main car.
+  - Rectangular headlights and a squarer, newer-looking body: row 29, and row 23 (frames 1-2 read as a boxy four-door with a crushed hood, then frame 3 becomes a normal hatch).
+  - Row 24 also changes inside the clip, from a damaged round-light car in frame 1 to a cleaner hatch in frames 2-3.
+- Paint and condition:
+  - Rusty, dull brown-orange in 7, 8, 35, 36 and 39.
+  - Bright, clean orange in 6, 24-27, 29, 33, 37 and 46.
+- Damage:
+  - Crumpled hood in 23 and 24 (frame 1), then clean in 25-29 and 37.
+  - Dented again in 33 and 36.
+  - Heavily crumpled in 46, while the hood in 42 looks smooth.
+  - The damage doesn't build in a straight line.
+- Door count: rows 12 and 22 show what looks like rear doors, and row 29 may too. Rows 6 and 36 look like a 3-door. This is less certain.
+
+**3. Car interior**
+- Row 38: the back seat is brown velvet and bare. Row 45 has a beige plaid seat with the duffel bag on it. Row 22 is also plaid, so row 38 is the odd one out.
+- The steering wheel and dash change:
+  - Row 19: thin three-spoke wheel with an orange dash.
+  - Row 41: fat round wheel and black dash.
+  - Row 43: sport wheel with perforated spokes and different gauges.
+  - Row 18 is a fourth variant.
+
+**4. Screen direction (check against the clips)**
+- The chase mostly runs left to right: 7, 8, 24, 25, 35, 36 and 39.
+- Row 29 runs right to left. The car's front is on the left and the bags are behind it on the right. Row 32 matches it.
+- Row 33 looks like it flips. The car's front seems to face right, toward the man, in frames 2-3, when it should be driving away left as in 29 and 32.
+- Row 6 also swings from facing left in frames 1-2 to heading right in frame 3. That is probably just the car passing the camera.
+
+**5. Smaller ones**
+- Woman: she is consistent overall (short dark hair, brown leather jacket, black gloves), but her hair length drifts.
+  - Row 9 shows long wet curls over her forehead and reads younger.
+  - Rows 13, 15, 16, 17, 30 and 44 are slightly different lengths.
+  - Rows 16-17 have a scrape on her cheek that is gone in 30 and 44.
+  - Row 3 shows no gloves, while 15, 17, 40, 43 and 44 do.
+- Police: a navy and white sedan in row 7, white cars in rows 10 and 17. Row 28's riders switch from yellow to red jackets across frames.
+- Row 40: she turns the key after the car is already moving in 36-39.
+- Row 5: the boots and trousers are chunky and could be read as a man's. This is low confidence.
+
+## Fixable in the edit
+
+| Row | Fix |
+|---|---|
+| 3 | Trim the end so the new face never shows. Keep the bag-throw and the first beats. |
+| 11 | Trim to frame 1 only, or cut away before the wounds read. Alternatively, make a story choice and keep the wounds as an earlier injury. |
+| 23 | Trim to the back half, where it looks like the main car, or use it only as a quick cutaway. |
+| 24 | Trim the damaged first beat. |
+| 7, 8, 35, 36, 39 vs 6, 24-27, 29, 33, 37, 46 | Colour-match in the grade. Pull the bright rows toward the dull rust, or the reverse. This helps paint, not shape or rust. |
+| 33 (and 29, 32 if needed) | Flip the exterior shots so travel direction matches. Do not flip 6, because the "1" on the car would mirror. Interiors can't be flipped without moving the driver's side. |
+| 38 | Punch in or crop to the rear window so the bare seat is out of frame. |
+| 40 | Move it before 37 or 39, or after the car stops, as a restart. |
+| 9 | Crop tighter to the eyes, or cut it shorter, so the hair length isn't visible. |
+| 43 | Drop it, or hold it only briefly. Rows 41, 42 and 44 carry the same beat. |
+| 20-22 | Soften with cutaways to row 21 frame 3's hand or the ring. This only hides the problem. |
+
+## Needs a new shot
+
+1. Rows 20-21 (the man's rage close-ups). This is the least-forgiving mismatch. Regenerate with a row 14 frame as a reference image.
+2. Row 12, if you can't live with grey-haired versus dark-haired. The same fix applies, using a row 14 or row 2 frame as the reference.
+3. Row 23, if the sedan look runs all the way through the clip.
+4. Row 29, if the rectangular-headlight car is jarring beside the round-light cars. Regenerate with a car-reference frame such as row 37 or 39.
+5. Row 46, if you want the crumpled hood to match 36-42. Otherwise it only needs a trim or a grade.
+
+## Priority
+Fix row 3 by trimming first, then the 20-21 face problem, then row 23 and the car shape in 29. The rest are trims, a grade, and reordering row 40.

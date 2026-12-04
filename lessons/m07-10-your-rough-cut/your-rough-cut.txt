@@ -1,0 +1,40 @@
+LESSON 7.10 · CHECKPOINT: YOUR ROUGH CUT
+Learn AI Filmmaking · Module 7 (Editing)
+
+This file is a copy of the steps from the video, so you can work from it. Lesson 7.9's file (cutting-the-example-film.txt) has the loop, the checklist and the templates for the plan, the notes and the screening.
+
+THE CHECKPOINT
+1. Cut your whole film into a rough cut, start to finish, the way 7.9 did: a plan with a reason for every cut, one exact note to the assistant in Resolve, the whole film watched, the checklist asked of every cut, then note and recut.
+2. Keep every version (v1, v2, ...), every note you sent, and the list of reasons. When you come back to a cut, they tell you why it's there.
+3. Post it in the course community, with three short lines (template below).
+4. When the answers come in, sort them three ways (below).
+5. Answer another learner's question, with the checklist. Emotion first.
+6. Carry your notes that aren't cutting notes forward: sound notes to Module 8, colour notes to Module 10, script notes to your script.
+
+YOU'RE DONE WHEN
+Your film plays start to finish, you can say why every cut is there, and it's posted with three lines.
+
+THE POST · TEMPLATE (three short lines)
+    [TITLE], rough cut, version [N] ([LENGTH] s, [N] cuts).
+    Watch [THE MOMENT] at about [TIME], and [THE MOMENT] at about [TIME].
+    My question: [ONE QUESTION FOR WHOEVER WATCHES]?
+  Ask about the thing you're least sure of. Ours asks about the bag, because 7.9's test viewer read stills: a person tells us whether the script needs a line.
+  Ours:
+    Burnout, rough cut, version 4 (86 s, 47 cuts).
+    Watch the gun at about 0:19, and the race at about 0:50.
+    My question: by the end, do you know what's in the bag?
+
+SORTING THE ANSWERS
+- Cut now: a note the edit can fix today. Make the change, and keep the new version.
+- Keep, with a reason: something you chose on purpose. Say why (emotion first), and keep it.
+- Not an edit note: a note only sound, colour, a new line or a new shot can fix. Carry it forward.
+
+THE CHECKLIST, IN SHORT (for answering another learner)
+Murch: emotion 51 %, story 23 %, rhythm 10 %, the rest 16 %. When two pull against each other, the higher one wins.
+Dmytryk: a reason? unsure, cut long; in movement? fresh, not stale? start and end in motion? the feeling, not the match? substance before form?
+
+OURS ON BURNOUT
+- The four versions: videos/m07-09-cutting-the-example-film/renders/burnout-rough-cut-v1.mp4 to -v4.mp4.
+- The four notes: that lesson's assets/chat/sent-resolve-1.txt, -2.txt, -4.txt, -5.txt (and the replies beside them).
+- The list of reasons: that lesson's assets/cutplan.json ("cut" and "why" for every piece).
+- Our notes going forward to Module 8: sirens before row 7, the ship's horn at the ramp, duck the score under row 22 (assets/feedback-v2.md).

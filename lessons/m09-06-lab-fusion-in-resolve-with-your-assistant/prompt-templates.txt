@@ -1,0 +1,77 @@
+PROMPT TEMPLATES
+Learn AI Filmmaking, lesson 9.6: Lab: Fusion in Resolve with your assistant
+
+Every message this lesson shows, in the order it shows them, ready to copy. Replace each {blank in curly brackets} with your own film's details and leave the rest word for word. Under each is ours, for Seventh in Line. The messages went to a fresh assistant in Claude Code with the Resolve MCP. That needs DaVinci Resolve Studio (scripting is Studio-only since 21.1).
+
+
+0. THE STANDING INSTRUCTION (send once, first)
+    You are a filmmaker's assistant working in Claude Code, with DaVinci Resolve Studio (running, version 21.1.1) connected through its MCP server. Load its tools with ToolSearch (query "+davinci-resolve") and use them to do what the person asks. Work only inside Resolve, in the project they name: do not open, change or delete any other project, and in that project change only what they ask for. When you finish, reply to the person in plain words: what you did, anything you couldn't do and why, and the numbers they asked for.
+
+    Do not use the mouse or keyboard on any application, do not take screenshots, and do not send any message or input to Resolve's windows (not even to close a dialog); if a window blocks you, stop and say so. Never press a Tracker's or Magic Mask's Track buttons by script: in our tests that leaves Resolve stuck until a person clicks Stop. You may run ffmpeg/ffprobe from the shell to measure files you rendered.
+
+1. THE MESSAGE: BUILD THE LAYER
+    In a new Resolve project called "{project name}", put {path to your plate} on a timeline ({width x height}, {fps} fps) and open a Fusion composition on it.
+
+    I want {the layer you want} around {the thing in the plate}. At frame 0 {it} is at about x {x}, y {y} in the {width x height} frame (from the top left). Build it from Fusion's own tools, no generation: {the nodes you want}. Keep it {how it should look}.
+
+    Render all {n} frames as H.264 to the folder {folder}, named {name}. Then tell me the nodes in order from left to right, what each one does, and {the numbers you want}. Switch Resolve back to the project "{your working project}" when you're done.
+
+   Ours, word for word:
+
+    In a new Resolve project called "SIL Lab", put G:\My Drive\Courses\Learn_AI_Filmmaking\videos\m09-06-fusion-lab\assets\clips\take-plate.mp4 on a timeline (1280x720, 24 fps) and open a Fusion composition on it.
+
+    I want a warm glow around the torch in the iron sconce on the tower at the right. At frame 0 the flame is at about x 1197, y 115 in the 1280x720 frame (from the top left). Build it from Fusion's own tools, no generation: an orange Background shaped by a soft Ellipse mask about 60 px across, merged over the plate with a gentle screen-like look. Keep it subtle, like the torch is lighting the stone around it.
+
+    Render all 120 frames as H.264 to the folder G:\My Drive\Courses\Learn_AI_Filmmaking\videos\m09-06-fusion-lab\assets\clips, named lab-1-glow. Then tell me the nodes in order from left to right, what each one does, and the glow's centre and size in pixels. Switch Resolve back to the project "Point Last Seen Sound" when you're done.
+
+   What came back: five nodes and a "faint" glow. The render had no glow in it at all (5 levels against noise of 4.8).
+
+
+1b. THE MESSAGE: IT ISN'T THERE
+    I can't see {the layer} in {name}. I measured it: around {the place}, the render differs from the plate by about {n} levels (0-255), the same as the compression noise anywhere else in the frame. So it isn't there.
+
+    Find out why, in {project name}, and fix it. Then make it visible: {size and look}, strong enough to see at a glance but still believable. Render it again as {new name} ({n} frames, H.264, same folder), and tell me what was wrong, what you changed, and the new settings. Switch back to "{your working project}" when you're done.
+
+   Ours, word for word:
+
+    I can't see the glow in lab-1-glow. I measured it: around the torch, the render differs from the plate by about 5 levels (0-255), the same as the compression noise anywhere else in the frame. So it isn't there.
+
+    Find out why, in SIL Lab, and fix it. Then make it visible: a warm pool of light about 120 px across, centred on the flame, lighting the stone of the tower around it, strong enough to see at a glance but still believable. Render it again as lab-1b-glow (all 120 frames, H.264, same folder), and tell me what was wrong, what you changed, and the new settings. Switch back to "Point Last Seen Sound" when you're done.
+
+   What came back: the composition had gone; it rebuilt it (120 px ellipse, Screen, Blend 0.85). The glow showed, but slid off the torch as the tower drifted.
+
+
+2. THE MESSAGE: ADD A TRACKER (YOU PRESS TRACK)
+    Pin it with a tracker, in {project name}. Add a Tracker on {something rigid, with good contrast}, not {anything that changes shape}: at frame 0 it's at about x {x}, y {y} in the {width x height} frame. Make the pattern box about {w} by {h} px, and the search area wide enough for it to move about {distance} px {direction}. Then wire it so {the layer} follows the tracked point, with its offset kept so it stays {where it should sit}.
+
+    Don't press Track: I'll press it myself. Leave {project name} open on the Fusion page at frame 0 with the Tracker selected, and tell me which button to press. Don't switch projects this time.
+
+   Ours, word for word:
+
+    Good, the glow shows now. But watch the last second: the tower drifts about 32 px to the right and the glow stays where it was, so it slides off the torch.
+
+    Pin it with a tracker, in SIL Lab. Add a Tracker on the iron sconce, not the flame (a flame changes shape every frame, so it's a bad pattern): at frame 0 the sconce is at about x 1200, y 140 in the 1280x720 frame. Make the pattern box about 40 by 60 px, and the search area wide enough for the sconce to move about 35 px to the right. Then wire it so the glow follows the tracked point: the glow's position should follow the track, with its offset kept so it stays centred on the flame.
+
+    Don't press Track: I'll press it myself. Leave SIL Lab open on the Fusion page at frame 0 with the Tracker selected, and tell me which button to press. Don't switch projects this time.
+
+   What came back: a Tracker on the sconce (pattern 40 x 60 px, search 200 x 150 px), the ellipse's centre on the track by expression, and: press Track Forward. We pressed it; the path ran +32 px right, 7 up.
+
+
+3. THE MESSAGE: RENDER AND CHECK
+    I pressed Track Forward and it ran to the end. Render the pinned {layer} from {project name} as {name} ({n} frames, H.264, same folder). Then tell me how far the tracked point moved between frame 0 and frame {last}, in pixels, and check {the layer} stays on {the thing} in the last second. Switch back to "{your working project}" when you're done.
+
+   Ours, word for word:
+
+    I pressed Track Forward and it ran to the end. Render the pinned glow from SIL Lab as lab-2-tracked (all 120 frames, H.264, same folder). Then tell me how far the tracked point moved between frame 0 and frame 119, in pixels, and check the glow stays on the flame in the last second. Switch back to "Point Last Seen Sound" when you're done.
+
+   What came back: +31.8, -7.3 px. Our own measure: the glow moves +32 right, 7 up, with the sconce.
+
+
+4. THE MESSAGE: A TRANSFORM WITH A JOB
+    {Why it needs to move}. In {project name}, put a Transform node on {the layer}, between {it} and the Merge, and use it to {scale / move / rotate} {how much, and how}. Keep it centred on the tracked {point}. Render it as {name} ({n} frames, H.264, same folder), tell me the Transform's settings, and switch back to "{your working project}".
+
+   Ours, word for word:
+
+    It sticks now. One more: a real flame breathes. In SIL Lab, put a Transform node on the glow, between the glow and the Merge, and use it to scale the glow gently up and down, between about 0.95 and 1.05, a little unevenly like a flame. Keep it centred on the tracked flame. Render it as lab-3-final (all 120 frames, H.264, same folder), tell me the Transform's settings, and switch back to "Point Last Seen Sound".
+
+   What came back: FlameBreath, Size 1 + 0.03*sin(time*0.55) + 0.02*sin(time*1.7 + 1.3) (0.952-1.050), Pivot on the tracked flame.

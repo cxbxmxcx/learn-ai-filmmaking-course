@@ -1,0 +1,60 @@
+PROMPT TEMPLATES
+Learn AI Filmmaking, lesson 6.1: From frame to motion
+
+Every prompt this lesson shows, in the order it shows them, ready to copy. Replace each {blank in curly brackets} with your own film's details and leave the rest word for word. Under each is ours, for Liability, so you can see one filled in.
+
+
+1. THE ACTION PROMPT (image-to-video)
+   In Runway: Video, then Keyframe. Your row's still goes in First Video Frame; this goes in the box below. Set the length to your row's seconds (it opens at 10 s). The still already holds the picture, so don't describe it again.
+
+    {What moves, and how: one action}. {What must not move}. {The camera: static, or one move}. {One line of style}, no text, no logos.
+
+   Ours, the faceplate, word for word (Seedance 2.5, 4 s, lesson 1.1):
+
+    The security android stands perfectly still, facing the camera. Only fine ochre dust drifts slowly through the air and a faint heat shimmer moves over the distant rocks. Its black faceplate stays completely featureless and unchanged: no eyes, no lights, no marks appear on it, and the reflection on it stays still. No head movement, no gesture. Static locked-off camera. Cinematic grounded science-fiction drama, photorealistic, natural motion, large-format film look, no text, no logos.
+
+   Ours, the storm, word for word (the same prompt went to three models in this lesson):
+
+    The kilometre-high wall of ochre dust advances slowly toward the camera, huge and billowing, its leading edge rolling forward. Loose dust skims across the cracked foreground and over the vehicle tracks. The low sun stays dimmed behind the wall, and the empty plain stays empty. Static locked-off wide camera. Cinematic grounded science-fiction drama, photorealistic, natural motion, large-format film look, no text, no logos.
+
+
+2. WHAT NOT TO DO: TWO ACTIONS IN ONE CLIP
+   Ours, word for word, so you can see it fail (Seedance 2.5, 5 s, 150 credits):
+
+    The dark steel drilling rig, already tipping, completes its fall over the crumbling edge into the deep canyon. Then the camera pans right along the canyon edge and tilts up to the wall of dust filling the sky. Cinematic grounded science-fiction drama, photorealistic, real weight and real physics, large-format film look, no text, no logos.
+
+   What came back: it did both, each rushed. The fall took about 2.5 s, then the camera went down into the canyon, not up. If a row needs two actions, make it two rows: two clips, and a cut.
+
+
+3. TEST A MODEL BEFORE YOU PLAN AROUND IT
+   Send your hardest frame, with its action prompt, to the model you plan to use, before the rest of your shoot. If you're choosing between two, send the same frame and the same prompt to both and compare: what moved, what stayed, what it made up, what it cost.
+
+   Ours, word for word: Okafor's frame with lesson 1.1's prompt, sent to Seedance 2.5 (5 s, 150 credits), which we'd been told refuses photoreal faces. It didn't.
+
+    The geologist in the clear bubble helmet smiles warmly and waves once toward the camera, and her lips clearly form the words "Good morning" as she waves; she ends on the same warm smile. Ochre dust drifts in the hard morning light behind her, and the drilling rig stays still. Static camera at eye level. Photorealistic, natural motion, cinematic science-fiction drama, no text, no logos.
+
+
+4. HAVE A CHAT WRITE THE ACTION FROM THE ROW
+   In a fresh chat, attach the row's still and send this. Then send the prompt it writes as it came (not its header or notes), and check the clip against the row.
+
+    Here is one row of my shot table. Write the prompt for an image-to-video model. The row's still will be the first frame, so don't describe what's already in the picture. Say only: what moves (one action), what must stay still, the camera, and one line of style. Keep it under 70 words. End with: no text, no logos.
+
+    Row {number}. First frame: {what the still shows} (the still is attached). Action: {the one thing that happens}. Cut: {the cut}. Seconds: {the row's seconds}.
+
+   Ours, word for word. Our session couldn't take an attachment, so its last line gave the still as a file; in a chat app, attach the still instead and leave that line out:
+
+    Here is one row of my shot table. Write the prompt for an image-to-video model. The row's still will be the first frame, so don't describe what's already in the picture. Say only: what moves (one action), what must stay still, the camera, and one line of style. Keep it under 70 words. End with: no text, no logos.
+    
+    Row 2. First frame: the security android's faceplate, medium close-up, facing the camera (the still is attached). Action: the faceplate turns slowly to screen left, toward Dr. Okafor, and stops. Cut: CUT. Seconds: 4.
+    
+    [The attached still is this image file; open it with your Read tool: G:\My Drive\Courses\Learn_AI_Filmmaking\videos\m06-01-from-frame-to-motion\assets\frames\lk-01-faceplate-mcu.png . Read only that file. Reply with the prompt and nothing else is fine, or a short note plus the prompt.]
+
+   What came back, unedited (Claude Sonnet):
+
+    Prompt for Row 2 (about 55 words):
+    
+    The android's head turns slowly to screen left and stops, facing off-frame. Body, shoulders, armor and background stay perfectly still. Locked-off static camera, no push, no drift. Cinematic photoreal sci-fi, natural dust-haze light, steady speed, no morphing. No text, no logos.
+    
+    Note: the still shows the android with a black glossy faceplate in front of a dusty desert with a ringed planet behind. Dr. Okafor is off-frame, so the prompt only says "screen left" and "off-frame". I kept the camera locked so the turn is the only movement, which suits a 4-second CUT.
+
+   We sent its prompt to Seedance 2.5 as it came, with the row's still, for 4 s (120 credits). It started on the still and did one thing: the head turned, and stopped. Our cost log line: row 2, Seedance 2.5, 4 s, 120 credits, take 1, keep.

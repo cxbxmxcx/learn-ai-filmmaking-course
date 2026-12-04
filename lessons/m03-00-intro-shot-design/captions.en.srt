@@ -1,0 +1,188 @@
+1
+00:00:09,700 --> 00:00:13,074
+One line of a script:
+Theo opens the shoebox.
+
+2
+00:00:13,115 --> 00:00:14,655
+Three ways to shoot it.
+
+3
+00:00:14,695 --> 00:00:15,927
+The line didn't change.
+
+4
+00:00:15,969 --> 00:00:17,390
+The camera did.
+
+5
+00:00:17,430 --> 00:00:19,834
+Show and Tell is this
+module's example film.
+
+6
+00:00:19,879 --> 00:00:23,270
+We design its shots first,
+then you design yours.
+
+7
+00:00:28,020 --> 00:00:30,652
+Module 3 asks one question:
+
+8
+00:00:30,692 --> 00:00:34,793
+how do I describe the shot
+in my head, so the model shoots it?
+
+9
+00:00:34,991 --> 00:00:36,920
+A model can't see what you see.
+
+10
+00:00:36,960 --> 00:00:40,878
+It only has what you type,
+and it makes up what you leave out.
+
+11
+00:00:41,125 --> 00:00:43,864
+So this module gives you the words.
+
+12
+00:00:43,983 --> 00:00:48,100
+On the loop, it's the shoot,
+planned in words and stills,
+
+13
+00:00:48,140 --> 00:00:50,590
+before you pay for a single take.
+
+14
+00:00:53,160 --> 00:00:55,011
+There are six lessons.
+
+15
+00:00:55,056 --> 00:00:57,410
+The first three give
+you the camera's words:
+
+16
+00:00:57,452 --> 00:01:01,807
+how far and how high,
+how it moves, and how it's lit.
+
+17
+00:01:01,853 --> 00:01:05,469
+The fourth puts them into
+one prompt, in five parts.
+
+18
+00:01:05,511 --> 00:01:07,667
+The fifth builds a character sheet,
+
+19
+00:01:07,709 --> 00:01:10,600
+so your character looks
+the same in every shot.
+
+20
+00:01:10,640 --> 00:01:14,603
+And the sixth puts it all
+on one page: your look book.
+
+21
+00:01:17,282 --> 00:01:19,032
+Here's how the work splits.
+
+22
+00:01:19,076 --> 00:01:21,700
+Your assistant turns your
+decisions into a prompt,
+
+23
+00:01:21,740 --> 00:01:24,228
+and an image model makes the stills.
+
+24
+00:01:24,270 --> 00:01:27,383
+The chat can also tell you what
+a model would have to make up.
+
+25
+00:01:27,423 --> 00:01:31,273
+You make the decisions:
+how far, how high, whose eyes.
+
+26
+00:01:31,314 --> 00:01:36,260
+And you check every picture against
+your character, detail by detail.
+
+27
+00:01:36,300 --> 00:01:38,010
+The model draws what you say.
+
+28
+00:01:38,052 --> 00:01:39,870
+So you decide what to say.
+
+29
+00:01:42,620 --> 00:01:44,993
+What it costs: no video.
+
+30
+00:01:45,037 --> 00:01:47,806
+Every picture you make
+in this module is a still.
+
+31
+00:01:47,849 --> 00:01:50,670
+Ours came from an image
+model on a ChatGPT plan,
+
+32
+00:01:50,710 --> 00:01:53,428
+so they cost no Runway credits.
+
+33
+00:01:53,474 --> 00:01:57,010
+In your generation account,
+stills cost credits too.
+
+34
+00:01:57,060 --> 00:02:01,422
+We spent 1,200
+credits on 20 short clips,
+
+35
+00:02:01,468 --> 00:02:03,534
+to show you the shots in motion.
+
+36
+00:02:03,574 --> 00:02:06,143
+You'll pay for motion in Module 6.
+
+37
+00:02:08,802 --> 00:02:11,495
+At the end, you post your
+look book: your look,
+
+38
+00:02:11,539 --> 00:02:16,230
+your character sheet, and three
+shots, with three short lines.
+
+39
+00:02:16,360 --> 00:02:17,556
+Then keep it.
+
+40
+00:02:17,596 --> 00:02:20,718
+From here on, every shot has to match it.
+
+41
+00:02:23,204 --> 00:02:24,348
+That's Module 3.
+
+42
+00:02:24,390 --> 00:02:27,350
+Next: film language for prompts.

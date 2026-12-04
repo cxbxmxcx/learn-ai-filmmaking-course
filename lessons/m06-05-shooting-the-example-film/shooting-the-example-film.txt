@@ -1,0 +1,40 @@
+SHOOTING THE EXAMPLE FILM
+Learn AI Filmmaking, lesson 6.5. Example film: Burnout.
+
+WHAT YOU NEED
+- Your table and your fixed board (lesson 5.5), your cost sheet (lesson 0.3: film-cost-sheet.xlsx, now 120 rows) and your video model's price page.
+
+1. BUDGET FIRST
+- Give your assistant the whole table and the rates (template 1). Put its plan in the cost sheet and check its sums.
+- If it's over your limit, decide before you start: cut (stills for quiet rows, fewer seconds, cheaper models once tested), or pay for what the film needs. It's a choice about the film, not the sums.
+
+2. TEST BATCH
+- The three hardest rows, cheapest model first. Move up only when a take fails. Change the plan to what the test shows.
+
+3. SHOOT IN BATCHES
+- Every row: the board frame as the first frame, the action line word for word as the prompt (template 2), the seconds from the plan.
+- Log every take as it comes back: row, model, seconds, what you were charged, the task ID and the file.
+
+4. DAILIES, AFTER EACH BATCH
+- A strip of frames from every take, judged against its row: keeper, retake, or fix it in the edit (trim, crop in, cut on it).
+- Spoken lines: listen, or have them transcribed, and check the words.
+
+5. RETAKES, FROM THE RESERVE
+- Write the reason. Change one thing (template 3).
+- Check the first frame before you change the prompt. Two fails the same way: the frame is the cause. Make a new first frame for the row (lesson 5.4), or leave the row to the edit.
+
+6. THE COST LOG
+- Type each charge in the Actual column. Watch "Over (+) or under (-) plan" against the reserve.
+
+DONE WHEN
+- Every row has a take or a reason, and the sheet has your actuals.
+
+OURS (BURNOUT, 16 NOV 2026)
+- The assistant's plan: 46 rows, 156 s made, 1,872 credits for one take; 2,340 with the reserve; over our 1,000 limit. Its cut: 25 rows held as stills, 780. We paid for the film instead, because Module 7 cuts it, and bought credits.
+- Test batch: rows 26, 14 and 18, 7 takes, 416 credits. Gen-4.5 failed both rows it tried. Kling 4 kept Vic's line, nearly kept the jump, lost the hands. Seedance 2.5 Flash kept the hands; Seedance 2.5 kept the jump.
+- The plan after: quiet and car rows on Kling 4, hands and bodies on Seedance 2.5 Flash: 2,772 with the test; 3,465 with the reserve.
+- Shot: 52 takes, 2,932 credits, 160 over plan (two retakes), inside the reserve. Three rows fixed in the edit; row 35 kept on its retake; row 30 left to the edit.
+- The take log is burnout-take-log.csv; the sheet is burnout-cost-sheet.xlsx.
+
+WHEN SHOTS MUST MATCH
+- Shot one row at a time, Burnout's takes drift between rows: Vic's face, the car's paint and doors. Lesson 6.7 shows a better way for a run of shots like these: several shots in one prompt, with reference images, so the model makes the cuts and holds the faces and the car (the book, chapter 10). It is also cheaper when your rows are shorter than a model's minimum clip.

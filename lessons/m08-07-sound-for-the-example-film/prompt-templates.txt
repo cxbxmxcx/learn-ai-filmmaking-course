@@ -1,0 +1,85 @@
+PROMPT TEMPLATES
+Learn AI Filmmaking, lesson 8.7: Sound for the example film
+
+Every message this lesson shows, in the order it shows them, ready to copy. Replace each {blank in curly brackets} with your own film's details and leave the rest word for word. Under each is ours, for Point Last Seen.
+
+
+1. THE STANDING INSTRUCTION (your AI assistant with the DaVinci Resolve MCP, a fresh chat)
+   Sent once, before anything else. The last paragraph keeps it to scripting, so nothing happens on your screen that you didn't ask for.
+
+    You are a filmmaker's assistant working in Claude Code, with DaVinci Resolve Studio (running, version {your version}) connected through its MCP server. Load its tools with ToolSearch (query "+davinci-resolve") and use them to do what the person asks. Work only inside Resolve, in the project they name: do not open, change or delete any other project, and in that project change only what they ask for. When you finish, reply to the person in plain words: what you did, anything you couldn't do and why, and the numbers they asked for.
+
+    Do not use the mouse or keyboard on any application, and do not take screenshots. You may run ffmpeg/ffprobe from the shell to measure files you rendered.
+
+   Ours, word for word:
+
+    You are a filmmaker's assistant working in Claude Code, with DaVinci Resolve Studio (running, version 21.1.1) connected through its MCP server. Load its tools with ToolSearch (query "+davinci-resolve") and use them to do what the person asks. Work only inside Resolve, in the project they name: do not open, change or delete any other project, and in that project change only what they ask for. When you finish, reply to the person in plain words: what you did, anything you couldn't do and why, and the numbers they asked for.
+
+
+    Do not use the mouse or keyboard on any application, and do not take screenshots. You may run ffmpeg/ffprobe from the shell to measure files you rendered.
+
+
+2. BUILD IT AND MEASURE IT
+   Your sounds by layer, one track each, every level at 0 dB. Ask what it can't do: ours said Normalize couldn't be scripted, and it can.
+
+    In the project "{your project}", build the film's sound and tell me how loud it is.
+
+    1. Import these files, all in {folder}: {your silent picture} (the picture), and {your sound files, one per layer}.
+    2. Make a {24} fps timeline called "{name}". Put the picture on video track 1 from the start. Put each sound file on its own stereo audio track from the start, in this order, and name the tracks: {DIALOGUE, EFFECTS, ... one name per layer}. Leave every level at 0 dB.
+    3. Render the whole timeline as an H.264 MP4 with AAC audio, 48 kHz, to {folder}, named {name}-v1.
+    4. Measure that render's integrated loudness (LUFS) and true peak (dBTP) with ffmpeg's ebur128 filter, and tell me both.
+    5. Our target is -14 LUFS integrated with true peak no higher than -1 dBTP. Tell me how far Resolve's Normalize Audio Levels can take it toward that, and anything you can't do.
+
+   Ours, word for word (paths as sent):
+
+    In the project "Point Last Seen Sound", build the film's sound and tell me how loud it is.
+
+    1. Import these six files, all in G:\My Drive\Courses\Learn_AI_Filmmaking\videos\m08-01-why-sound-matters: renders\pls-film-silent.mp4 (the picture), and from assets\sound\stems-film-v10: speakers-dialogue.wav, speakers-effects.wav, speakers-base.wav, speakers-ambience.wav, speakers-music.wav.
+    2. Make a 24 fps timeline called "PLS Sound v1". Put the picture on video track 1 from the start. Put each sound file on its own stereo audio track from the start, in this order, and name the tracks: DIALOGUE, EFFECTS, TAKES (speakers-base), BEDS (speakers-ambience), MUSIC. Leave every level at 0 dB.
+    3. Render the whole timeline as an H.264 MP4 with AAC audio, 48 kHz, to G:\My Drive\Courses\Learn_AI_Filmmaking\videos\m08-07-sound-for-the-film\assets\resolve, named pls-sound-v1.
+    4. Measure that render's integrated loudness (LUFS) and true peak (dBTP) with ffmpeg's ebur128 filter, and tell me both.
+    5. Our target is -14 LUFS integrated with true peak no higher than -1 dBTP. Tell me how far Resolve's Normalize Audio Levels can take it toward that, and anything you can't do.
+
+
+3. RAISE IT UNDER THE LIMITER
+   Switch on the limiter on the main bus yourself first (Fairlight mixer, Bus 1, Dynamics). Ours didn't hold the export: every render still clipped. If yours clips too, send 4, then 5.
+
+    I've switched on the limiter on the main bus (Bus 1) by hand, threshold {-1.5} dB.
+
+    Now raise all {five} tracks by the same amount, so the balance between them doesn't change. Render the whole timeline again the same way, as {name}-v2 (then v3, v4 and so on if you need more tries), and measure each render with ffmpeg's ebur128 filter. Repeat until a render measures -14 LUFS integrated (within 0.5) with true peak no higher than -1 dBTP. Tell me every gain you set and every measurement. Don't change anything else.
+
+   Ours, word for word:
+
+    I've switched on the limiter on the main bus (Bus 1) by hand, threshold -1.5 dB.
+
+    Now raise all five tracks by the same amount, so the balance between them doesn't change. Render the whole timeline again the same way, as pls-sound-v2 (then v3, v4 and so on if you need more tries), and measure each render with ffmpeg's ebur128 filter. Repeat until a render measures -14 LUFS integrated (within 0.5) with true peak no higher than -1 dBTP. Tell me every gain you set and every measurement. Don't change anything else.
+
+
+4. WHERE DO THE PEAKS COME FROM?
+   An uncompressed render shows whether the overs are in Resolve's mix or only in the compressed file.
+
+    One more test so we know where the peaks come from. Set all {five} clips to {+12.0} dB, then render the timeline as audio only, uncompressed WAV (24-bit, 48 kHz), named {name}-pcm, to the same folder. Measure it with ebur128 (integrated loudness, true peak, and sample peak via astats or volumedetect). Compare with {name}.mp4 and tell me whether the peaks over {-1.5} are in the uncompressed mix, or only in the AAC file. Change nothing else.
+
+   Ours, word for word:
+
+    Thank you. One more test so we know where the peaks come from. Set all five clips to +12.0 dB, then render the timeline as audio only, uncompressed WAV (24-bit, 48 kHz), named pls-sound-v2-pcm, to the same folder. Measure it with ebur128 (integrated loudness, true peak, and sample peak via astats or volumedetect). Compare with pls-sound-v2.mp4 and tell me whether the peaks over -1.5 are in the uncompressed mix, or only in the AAC file. Change nothing else.
+
+
+5. LIMIT AFTER RESOLVE
+   The template puts the gain first and the limiter last. Ours asked for the limiter first; the assistant put the gain first, which is right: the limiter has to be the last stage, so nothing gets past it.
+
+    The limiter on Bus 1 isn't reaching the export, so we'll do the limiting after Resolve.
+
+    1. Set all {five} clips back to 0 dB, so nothing clips. Render the timeline as uncompressed WAV (24-bit, 48 kHz) named {name}-pcm, and as H.264 MP4 named {name}, each by its own job ID. Check the WAV peaks below 0 dBFS.
+    2. With ffmpeg, bring the WAV to -14 LUFS integrated with true peak no higher than -1 dBTP: the gain first, then a look-ahead peak limiter (alimiter) as the last stage. Measure the result with ebur128, and adjust until it's within 0.5 of -14 with true peak at or under -1 dBTP. Save it as {name}-final.wav.
+    3. Put that sound on the picture of {name}.mp4 without re-encoding the video (AAC 320 kbps, 48 kHz), as {name}-final.mp4, and measure that file too, since the AAC can add peaks.
+    4. Tell me every setting you used and every measurement, including how many dB the limiter took off the loudest moments.
+
+   Ours, word for word:
+
+    The limiter on Bus 1 isn't reaching the export, so we'll do the limiting after Resolve.
+
+    1. Set all five clips back to 0 dB, so nothing clips. Render the timeline as uncompressed WAV (24-bit, 48 kHz) named pls-sound-v10-pcm, and as H.264 MP4 named pls-sound-v10, each by its own job ID. Check the WAV peaks below 0 dBFS.
+    2. With ffmpeg, bring the WAV to -14 LUFS integrated with true peak no higher than -1 dBTP: a look-ahead peak limiter first (alimiter), then the gain that lands on -14 LUFS. Measure the result with ebur128, and adjust until it's within 0.5 of -14 with true peak at or under -1 dBTP. Save it as pls-sound-final.wav.
+    3. Put that sound on the picture of pls-sound-v10.mp4 without re-encoding the video (AAC 320 kbps, 48 kHz), as pls-sound-final.mp4, and measure that file too, since the AAC can add peaks.
+    4. Tell me every setting you used and every measurement, including how many dB the limiter took off the loudest moments.

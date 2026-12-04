@@ -1,0 +1,362 @@
+1
+00:00:00,400 --> 00:00:11,000
+[No Quarter: sea and music, then a bell]
+
+2
+00:00:11,140 --> 00:00:13,400
+AMA: Black flag! All hands!
+
+3
+00:00:14,400 --> 00:00:19,800
+That's No Quarter: cut, with its sound,
+and it still looks like AI.
+
+4
+00:00:19,840 --> 00:00:23,080
+Watch the brightness jump at the cut,
+from her to the ship.
+
+5
+00:00:23,120 --> 00:00:25,560
+No Quarter is this lesson's example film.
+
+6
+00:00:25,600 --> 00:00:29,170
+We find what gives ours away first,
+then you do yours.
+
+7
+00:00:29,600 --> 00:00:33,195
+This lesson:
+the six things that give AI footage away,
+
+8
+00:00:33,235 --> 00:00:34,260
+why they happen,
+
+9
+00:00:34,300 --> 00:00:38,610
+what an assistant finds in ours,
+and the order you fix them in.
+
+10
+00:00:40,480 --> 00:00:43,580
+The book sorts the giveaways
+into six kinds.
+
+11
+00:00:43,620 --> 00:00:47,360
+Flicker: brightness or colour
+that shifts from frame to frame.
+
+12
+00:00:47,400 --> 00:00:50,280
+Morphing: a shape that melts into another.
+
+13
+00:00:50,320 --> 00:00:53,020
+Softness: detail that blurs like paint.
+
+14
+00:00:53,060 --> 00:00:56,440
+Physics breaks:
+things moving as nothing real can.
+
+15
+00:00:56,480 --> 00:00:59,520
+Edge bleeding:
+colour leaking across a boundary.
+
+16
+00:00:59,560 --> 00:01:02,300
+And drift between shots: a face,
+
+17
+00:01:02,340 --> 00:01:06,160
+a costume or a colour that changes
+from one shot to the next.
+
+18
+00:01:06,200 --> 00:01:07,600
+Each has a severity.
+
+19
+00:01:07,640 --> 00:01:09,640
+Softness is minor: sharpen it.
+
+20
+00:01:09,680 --> 00:01:12,000
+Flicker and edges are moderate:
+often fixable.
+
+21
+00:01:12,040 --> 00:01:16,110
+Morphing, physics and drift are severe:
+often a new take.
+
+22
+00:01:18,020 --> 00:01:19,300
+Why does it happen?
+
+23
+00:01:19,340 --> 00:01:22,880
+A camera records one world,
+one frame after another.
+
+24
+00:01:22,920 --> 00:01:24,364
+A model makes each frame,
+
+25
+00:01:24,404 --> 00:01:27,080
+or each short run of frames,
+almost on its own.
+
+26
+00:01:27,120 --> 00:01:29,960
+So brightness,
+shape and detail can wander.
+
+27
+00:01:30,000 --> 00:01:32,340
+And every shot is a separate generation,
+
+28
+00:01:32,380 --> 00:01:35,920
+with its own exposure and its own colour,
+so the cuts jump.
+
+29
+00:01:35,960 --> 00:01:39,240
+Five of our six shots asked
+for the same cold blue dawn.
+
+30
+00:01:39,280 --> 00:01:40,890
+Look at the skies.
+
+31
+00:01:42,620 --> 00:01:46,860
+There's no lens and no sensor,
+so fine detail goes soft.
+
+32
+00:01:46,900 --> 00:01:50,460
+The common mistake is treating
+the generation as the finish line.
+
+33
+00:01:50,500 --> 00:01:53,110
+No film is released as its dailies.
+
+34
+00:01:55,020 --> 00:01:58,000
+So, step one: an honest look.
+
+35
+00:01:58,040 --> 00:02:01,880
+We asked a fresh assistant to watch
+every shot and log what gives it away,
+
+36
+00:02:01,920 --> 00:02:06,520
+with a kind, a severity and a fix,
+and to measure before it judged.
+
+37
+00:02:06,560 --> 00:02:09,120
+It came back with a log, shot by shot.
+
+38
+00:02:09,160 --> 00:02:11,210
+Now we check it on the frames.
+
+39
+00:02:11,820 --> 00:02:13,160
+Some of it holds.
+
+40
+00:02:13,200 --> 00:02:18,630
+In S4, the flag melts: the skull
+turns into a blob with streamers.
+
+41
+00:02:18,780 --> 00:02:22,340
+In S5, the spyglass turns
+into a brass candlestick,
+
+42
+00:02:22,380 --> 00:02:24,280
+then it's gone from her hand.
+
+43
+00:02:24,320 --> 00:02:26,430
+And every cut jumps.
+
+44
+00:02:26,480 --> 00:02:27,680
+Some of it is wrong.
+
+45
+00:02:27,720 --> 00:02:29,680
+It says the light drops in S2.
+
+46
+00:02:29,720 --> 00:02:33,920
+The sky gets brighter: it's the push-in,
+her face filling the frame.
+
+47
+00:02:33,960 --> 00:02:36,400
+And it calls S6 a clean retake.
+
+48
+00:02:36,440 --> 00:02:40,710
+S6 is the same take as S4,
+and its flag melts too.
+
+49
+00:02:41,300 --> 00:02:44,120
+And some it missed: the ship.
+
+50
+00:02:44,160 --> 00:02:46,800
+In S1 it has one sail,
+as our prompt asked.
+
+51
+00:02:46,840 --> 00:02:49,480
+In S3 it has three masts.
+
+52
+00:02:49,520 --> 00:02:51,890
+Every log needs your eyes.
+
+53
+00:02:54,980 --> 00:02:57,120
+Then sort it, in order.
+
+54
+00:02:57,160 --> 00:02:59,340
+The book's pipeline has six stages.
+
+55
+00:02:59,380 --> 00:03:00,960
+Assess and select.
+
+56
+00:03:01,000 --> 00:03:02,400
+Fix the artifacts.
+
+57
+00:03:02,440 --> 00:03:04,860
+Upscale. Grade. Sound.
+
+58
+00:03:04,900 --> 00:03:07,160
+Finish. Order matters.
+
+59
+00:03:07,200 --> 00:03:10,540
+Fix a flicker first,
+or every later step bakes it in.
+
+60
+00:03:10,580 --> 00:03:12,700
+Upscale while the picture is clean.
+
+61
+00:03:12,740 --> 00:03:14,840
+And grade last, on clean footage:
+
+62
+00:03:14,880 --> 00:03:17,780
+an upscale after the grade
+magnifies its banding.
+
+63
+00:03:17,820 --> 00:03:19,620
+Our sound came first, in Module 4.
+
+64
+00:03:19,660 --> 00:03:23,810
+The grade doesn't touch the sound,
+so for the picture, the order holds.
+
+65
+00:03:25,720 --> 00:03:27,320
+Here's ours, sorted.
+
+66
+00:03:27,360 --> 00:03:29,340
+Severe: the flag that melts,
+
+67
+00:03:29,380 --> 00:03:32,920
+the spyglass that vanishes,
+and the ship that changes.
+
+68
+00:03:32,960 --> 00:03:35,380
+A new take costs about 60 credits each,
+
+69
+00:03:35,420 --> 00:03:37,620
+and that call comes before any finishing.
+
+70
+00:03:37,660 --> 00:03:41,160
+To clean: all six shots were made at 720p,
+
+71
+00:03:41,200 --> 00:03:43,260
+and our cut stretches them to 1080.
+
+72
+00:03:43,300 --> 00:03:48,100
+That's 10.2: upscale them,
+and check what the upscaler invents.
+
+73
+00:03:48,140 --> 00:03:50,420
+To grade: the jumps at the cuts,
+
+74
+00:03:50,460 --> 00:03:53,660
+and one cold dawn for all six skies.
+
+75
+00:03:53,700 --> 00:03:56,230
+That's 10.3 and 10.4.
+
+76
+00:03:58,360 --> 00:04:03,450
+Every prompt in this lesson
+is in your resources, as a template.
+
+77
+00:04:03,680 --> 00:04:08,400
+Copy it, fill in the blanks for your film,
+and check it against ours.
+
+78
+00:04:08,440 --> 00:04:10,490
+The blank log is there too.
+
+79
+00:04:12,000 --> 00:04:13,140
+Now yours.
+
+80
+00:04:13,180 --> 00:04:16,760
+Ask your assistant for the log,
+then check every line on the frames.
+
+81
+00:04:16,800 --> 00:04:19,659
+Give each a severity and a stage.
+
+82
+00:04:19,699 --> 00:04:23,730
+Next: cleaning and sharpening,
+without inventing detail.

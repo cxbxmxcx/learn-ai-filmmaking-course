@@ -1,0 +1,711 @@
+1
+00:00:00,800 --> 00:00:03,460
+Burnout is this lesson's example film.
+
+2
+00:00:03,500 --> 00:00:07,520
+Six lessons, six fixes:
+the L-cut, the gun,
+
+3
+00:00:07,560 --> 00:00:11,650
+the punch-in, the shove,
+the beat, the race.
+
+4
+00:00:11,820 --> 00:00:13,980
+Each one was made
+in its own small project.
+
+5
+00:00:14,020 --> 00:00:18,870
+And this is still the film itself:
+every shot in order, never cut.
+
+6
+00:00:27,440 --> 00:00:29,800
+Today we cut it, start to finish.
+
+7
+00:00:29,840 --> 00:00:32,450
+Burnout first, then yours.
+
+8
+00:00:37,120 --> 00:00:39,340
+Editors don't cut a film once.
+
+9
+00:00:39,380 --> 00:00:40,760
+They work in a loop.
+
+10
+00:00:40,800 --> 00:00:43,290
+Our book gives it seven steps.
+
+11
+00:00:43,440 --> 00:00:46,120
+One: ask whose scene it is.
+
+12
+00:00:46,160 --> 00:00:49,080
+Two: find the lean-forward moments.
+
+13
+00:00:49,120 --> 00:00:50,960
+Three: qualify each cut.
+
+14
+00:00:51,000 --> 00:00:52,360
+Does it work?
+
+15
+00:00:52,400 --> 00:00:55,880
+Four: refine it, the cut,
+the shot, or the script.
+
+16
+00:00:55,920 --> 00:00:57,760
+Five: get feedback.
+
+17
+00:00:57,800 --> 00:00:59,700
+Six: iterate.
+
+18
+00:00:59,740 --> 00:01:02,240
+Seven: remember the rule of threes.
+
+19
+00:01:02,280 --> 00:01:06,080
+Change one shot, and you change
+the shots on either side.
+
+20
+00:01:06,120 --> 00:01:07,200
+Why a loop?
+
+21
+00:01:07,240 --> 00:01:09,200
+Because you can't judge a cut alone.
+
+22
+00:01:09,240 --> 00:01:11,600
+You judge it with the film
+playing around it.
+
+23
+00:01:11,640 --> 00:01:14,252
+The first pass is the assembly,
+then the rough cut,
+
+24
+00:01:14,292 --> 00:01:17,420
+then the fine cut, and each pass
+goes through the loop again.
+
+25
+00:01:17,460 --> 00:01:20,800
+The common mistake is polishing
+one scene until it's perfect,
+
+26
+00:01:20,840 --> 00:01:23,510
+before the whole film plays even once.
+
+27
+00:01:23,600 --> 00:01:26,900
+Edward Dmytryk, who edited
+films before he directed them,
+
+28
+00:01:26,940 --> 00:01:31,170
+put it in four words:
+substance first, then form.
+
+29
+00:01:33,940 --> 00:01:37,500
+Steps one and two, on Burnout.
+
+30
+00:01:37,540 --> 00:01:40,180
+We gave a fresh chat
+the film's 46 rows,
+
+31
+00:01:40,220 --> 00:01:44,180
+the take each one uses,
+and every fix decided so far.
+
+32
+00:01:44,220 --> 00:01:46,470
+Here's our message, word for word.
+
+33
+00:01:48,600 --> 00:01:51,320
+Its answer: the film belongs to Rosa.
+
+34
+00:01:51,360 --> 00:01:53,820
+She makes every choice
+that turns the story.
+
+35
+00:01:53,860 --> 00:01:57,520
+And it marked the moments we lean in for:
+her foot on the pedal, the gun,
+
+36
+00:01:57,560 --> 00:02:02,950
+her answer, the leap, the shove,
+the ramp, and the breath at the end.
+
+37
+00:02:05,720 --> 00:02:09,780
+Then the plan: every cut
+in the film, with a reason.
+
+38
+00:02:09,820 --> 00:02:13,500
+Dmytryk's first rule is never make
+a cut without a positive reason.
+
+39
+00:02:13,540 --> 00:02:17,040
+So every join gets one of
+the 10 cuts from lesson 4.3,
+
+40
+00:02:17,080 --> 00:02:19,180
+and a few words saying why.
+
+41
+00:02:19,220 --> 00:02:23,510
+A smash cut into the motorbikes,
+from a silent stare to their roar.
+
+42
+00:02:27,180 --> 00:02:31,670
+A J-cut near the end: the engine
+dying is heard before it's seen.
+
+43
+00:02:35,180 --> 00:02:38,760
+Most are straight cuts, and that's fine,
+as long as you can say why.
+
+44
+00:02:38,800 --> 00:02:40,920
+Our file listed 12 conflicts:
+
+45
+00:02:40,960 --> 00:02:44,520
+fixes that worked alone,
+and collide in one film.
+
+46
+00:02:44,560 --> 00:02:47,480
+Two lessons wanted different
+takes of the same four rows.
+
+47
+00:02:47,520 --> 00:02:51,600
+It recommended an answer for each,
+and said which choices were ours.
+
+48
+00:02:51,640 --> 00:02:53,830
+We steered it in three places.
+
+49
+00:02:54,500 --> 00:02:56,400
+It called five cuts cutaways.
+
+50
+00:02:56,440 --> 00:03:00,680
+A cutaway sits over a shot whose
+sound runs on, and none of these does.
+
+51
+00:03:00,720 --> 00:03:03,010
+It made up an order
+for the race to the ramp,
+
+52
+00:03:03,050 --> 00:03:06,220
+so we used the order we measured
+in lesson 7.8.
+
+53
+00:03:06,260 --> 00:03:09,560
+And it offered the film's
+own Rosa for a reused shot.
+
+54
+00:03:09,600 --> 00:03:11,790
+We checked the frames, and took it.
+
+55
+00:03:14,520 --> 00:03:17,050
+Then one note to the assistant in Resolve:
+
+56
+00:03:18,700 --> 00:03:20,950
+every piece, its frames,
+
+57
+00:03:21,100 --> 00:03:24,810
+the sound and the score.
+
+58
+00:03:26,540 --> 00:03:28,530
+Here it is, word for word.
+
+59
+00:03:31,160 --> 00:03:32,670
+And its reply.
+
+60
+00:03:34,780 --> 00:03:38,210
+47 pieces on five tracks,
+in about two minutes.
+
+61
+00:03:38,320 --> 00:03:42,040
+We checked every piece against
+its source: all frame-exact.
+
+62
+00:03:42,080 --> 00:03:44,490
+Here's the first rough cut, whole.
+
+63
+00:04:05,200 --> 00:04:07,300
+VIC: Pull over. I'm taking the car.
+
+64
+00:04:09,540 --> 00:04:11,540
+ROSA: You can have it when it stops.
+
+65
+00:05:13,280 --> 00:05:16,250
+Step three: does each cut work?
+
+66
+00:05:16,520 --> 00:05:18,000
+This is the checklist.
+
+67
+00:05:18,040 --> 00:05:21,100
+Walter Murch ranks what a cut must do.
+
+68
+00:05:21,140 --> 00:05:24,160
+Emotion first: 51 percent.
+
+69
+00:05:24,200 --> 00:05:26,160
+Story: 23.
+
+70
+00:05:26,200 --> 00:05:28,030
+Rhythm: 10.
+
+71
+00:05:28,100 --> 00:05:30,280
+Then where the eye goes, the flat picture,
+
+72
+00:05:30,320 --> 00:05:33,460
+and the space of the scene:
+16 between them.
+
+73
+00:05:33,500 --> 00:05:37,270
+When two pull against each other,
+the higher one wins.
+
+74
+00:05:37,380 --> 00:05:41,020
+Dmytryk's seven rules become
+questions you ask of every cut.
+
+75
+00:05:41,060 --> 00:05:42,340
+Is there a reason?
+
+76
+00:05:42,380 --> 00:05:44,960
+Not sure of the frame? Cut long.
+
+77
+00:05:45,000 --> 00:05:46,660
+Can it cut in movement?
+
+78
+00:05:46,700 --> 00:05:48,640
+Is the next shot fresh?
+
+79
+00:05:48,680 --> 00:05:51,700
+Does the scene start and end in motion?
+
+80
+00:05:51,740 --> 00:05:54,460
+Does it keep the feeling,
+not just the match?
+
+81
+00:05:54,500 --> 00:05:56,320
+Substance before form?
+
+82
+00:05:56,360 --> 00:05:59,150
+Run it on the first cut,
+and three things fail.
+
+83
+00:05:59,840 --> 00:06:01,700
+First, story.
+
+84
+00:06:01,740 --> 00:06:04,320
+The film turns on the moment
+Rosa sees the gun.
+
+85
+00:06:04,360 --> 00:06:08,200
+But in this wide shot, it's
+in his hand from the very first frame.
+
+86
+00:06:08,240 --> 00:06:10,080
+We see it before she does.
+
+87
+00:06:10,120 --> 00:06:13,780
+Two of our own fixes collided:
+one lesson's cut needed this take,
+
+88
+00:06:13,820 --> 00:06:15,740
+another's needed a different one.
+
+89
+00:06:15,780 --> 00:06:17,750
+That's the rule of threes.
+
+90
+00:06:18,420 --> 00:06:19,960
+Second, emotion.
+
+91
+00:06:20,000 --> 00:06:23,300
+Just as the race meets,
+the film goes nearly silent.
+
+92
+00:06:23,340 --> 00:06:27,000
+This shot has no sound,
+and the score is in its quiet.
+
+93
+00:06:27,040 --> 00:06:31,420
+The level falls 12 to 20 decibels
+below the shots on either side.
+
+94
+00:06:31,460 --> 00:06:34,280
+Third, the getaway starts in near silence:
+
+95
+00:06:34,320 --> 00:06:36,750
+three shots with only rain under them.
+
+96
+00:06:39,440 --> 00:06:41,640
+Step four: refine.
+
+97
+00:06:41,680 --> 00:06:44,170
+Our second note makes three changes.
+
+98
+00:06:44,840 --> 00:06:47,990
+Each one names the piece,
+the frames, and why.
+
+99
+00:06:49,620 --> 00:06:53,780
+For the gun, we went back to the take
+we chose in lesson 7.3.
+
+100
+00:06:53,820 --> 00:06:55,940
+Vic, close up, says his line,
+
+101
+00:06:55,980 --> 00:07:00,060
+and the gun comes into the foreground
+on his last word, as she sees it.
+
+102
+00:07:00,100 --> 00:07:01,370
+Before.
+
+103
+00:07:02,000 --> 00:07:04,100
+VIC: Pull over. I'm taking the car.
+
+104
+00:07:05,120 --> 00:07:06,290
+After.
+
+105
+00:07:06,619 --> 00:07:08,620
+VIC: Pull over. I'm taking the car.
+
+106
+00:07:11,600 --> 00:07:15,440
+For the race, we borrowed the sound
+of the other take of the same shot.
+
+107
+00:07:15,480 --> 00:07:16,790
+Before.
+
+108
+00:07:22,480 --> 00:07:23,670
+After.
+
+109
+00:07:31,420 --> 00:07:34,030
+And the score now comes in with Vic's run.
+
+110
+00:07:47,880 --> 00:07:51,870
+The assistant built version two,
+and warned us the score was off.
+
+111
+00:07:53,460 --> 00:07:56,120
+We measured it: the hit
+was still on the landing.
+
+112
+00:07:56,160 --> 00:07:59,090
+It had checked the wrong
+frame, and it agreed.
+
+113
+00:07:59,780 --> 00:08:01,570
+Check its warnings, too.
+
+114
+00:08:04,400 --> 00:08:06,810
+Step five: feedback.
+
+115
+00:08:06,880 --> 00:08:10,800
+The book says to watch someone watch it,
+and see where they lean in.
+
+116
+00:08:10,840 --> 00:08:12,380
+Do that with a person.
+
+117
+00:08:12,420 --> 00:08:17,150
+We also showed version two to a fresh
+AI assistant, as a test audience.
+
+118
+00:08:18,320 --> 00:08:21,240
+It pulled still frames from
+the file, four every second,
+
+119
+00:08:21,280 --> 00:08:23,820
+and read them with
+the two lines as captions.
+
+120
+00:08:23,860 --> 00:08:25,900
+That's not the film with its sound.
+
+121
+00:08:25,940 --> 00:08:30,160
+It leaned in where we hoped: her eyes,
+the gun, the shove, the ramp.
+
+122
+00:08:30,200 --> 00:08:33,760
+It drifted on the empty alley at
+the start, and after the escape.
+
+123
+00:08:33,800 --> 00:08:37,820
+And it asked what's in the bag,
+and why the ferry matters.
+
+124
+00:08:37,860 --> 00:08:39,850
+Sort feedback three ways.
+
+125
+00:08:40,280 --> 00:08:44,820
+Some you cut now: we cut the alley
+shorter, and one shot on the dock.
+
+126
+00:08:44,860 --> 00:08:46,760
+Some you keep, with a reason.
+
+127
+00:08:46,800 --> 00:08:49,680
+The held ending's job is
+the breath and the rain,
+
+128
+00:08:49,720 --> 00:08:52,080
+and a reader of stills can't hear them.
+
+129
+00:08:52,120 --> 00:08:53,900
+And some the edit can't fix.
+
+130
+00:08:53,940 --> 00:08:57,780
+Where the ferry fits needs a sound:
+a horn, in Module 8.
+
+131
+00:08:57,820 --> 00:09:00,370
+What's in the bag needs the script.
+
+132
+00:09:00,580 --> 00:09:04,020
+Step six: iterate, and know when to stop.
+
+133
+00:09:04,060 --> 00:09:06,470
+Our third note made the two trims.
+
+134
+00:09:08,820 --> 00:09:11,240
+Then the rule of threes
+caught us once more.
+
+135
+00:09:11,280 --> 00:09:13,420
+The gun fix had cost us the L-cut
+
+136
+00:09:13,460 --> 00:09:15,543
+from lesson 7.2.
+
+137
+00:09:15,960 --> 00:09:17,940
+VIC: Pull over. I'm taking the car.
+
+138
+00:09:20,380 --> 00:09:22,360
+VIC: Pull over. I'm taking the car.
+
+139
+00:09:23,820 --> 00:09:28,080
+A fourth note won it back,
+from the same take: Vic says pull over,
+
+140
+00:09:28,120 --> 00:09:32,530
+close up, and the rest of his line
+runs on under Rosa as the gun comes in.
+
+141
+00:09:34,140 --> 00:09:38,010
+The notes left aren't cutting notes,
+so the rough cut is done.
+
+142
+00:09:40,760 --> 00:09:42,880
+What the edit saved.
+
+143
+00:09:42,920 --> 00:09:46,660
+Seven of the fixes we priced
+in lesson 7.1 are in this cut,
+
+144
+00:09:46,700 --> 00:09:48,440
+every one made by cutting.
+
+145
+00:09:48,480 --> 00:09:51,840
+Re-taken, they would have cost
+about 1,200 credits.
+
+146
+00:09:51,880 --> 00:09:54,580
+Four versions of the whole film cost none.
+
+147
+00:09:54,620 --> 00:09:57,570
+Here it is: Burnout, the rough cut.
+
+148
+00:10:17,000 --> 00:10:18,980
+VIC: Pull over. I'm taking the car.
+
+149
+00:10:21,780 --> 00:10:23,780
+ROSA: You can have it when it stops.
+
+150
+00:11:24,760 --> 00:11:28,080
+Every message in this lesson is
+in the resources as a template:
+
+151
+00:11:28,120 --> 00:11:32,130
+the plan, the notes,
+the screening, and the checklist.
+
+152
+00:11:34,360 --> 00:11:35,520
+Now yours.
+
+153
+00:11:35,560 --> 00:11:38,380
+Give a chat your rows,
+your takes and your fixes,
+
+154
+00:11:38,420 --> 00:11:41,260
+and ask for a reason for every cut.
+
+155
+00:11:41,300 --> 00:11:43,880
+Turn the plan into one exact note.
+
+156
+00:11:43,920 --> 00:11:48,080
+Watch the whole film, and ask every
+cut the questions on the checklist.
+
+157
+00:11:48,120 --> 00:11:53,260
+Note, recut, show someone, and stop
+when the notes stop being cutting notes.
+
+158
+00:11:53,300 --> 00:11:55,830
+You're done when your film
+plays start to finish,
+
+159
+00:11:55,870 --> 00:11:58,760
+and you can say why every cut is there.
+
+160
+00:11:58,800 --> 00:12:01,230
+Next: post your rough cut.

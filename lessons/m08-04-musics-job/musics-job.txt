@@ -1,0 +1,39 @@
+LESSON 8.4 · MUSIC'S JOB
+Learn AI Filmmaking · Module 8 (Sound)
+
+This file is a copy of the jobs and questions from the video, so you can work from them. The teaching is in the video.
+
+THREE JOBS
+  MOOD        it tells us how to feel about what we see.
+  LEITMOTIF   a theme tied to a character, a place or an idea, which comes back when they do.
+  CLOCK       a beat that pushes time forward, so we feel it running out.
+
+TWO CHOICES
+  WITH OR AGAINST   music that matches the picture, or contradicts it on purpose.
+  WHERE IT STOPS    silence after music is louder than if it had never played.
+
+WHY IT WORKS
+- We hear music before we think about it, so it reaches feeling first.
+- It tells us how to read a shot; a theme can stand in for something we never see.
+- In an AI film a cue costs a few credits and fills any gap. The job is choosing where it plays, and where it doesn't.
+
+THE COMMON MISTAKES
+1. Music under everything, so it stops meaning anything.
+2. Music that fights the lines: too loud, or with words of its own.
+3. Music against the picture by accident, from a track nobody chose for the scene.
+4. A cue that fades away instead of stopping where the story turns.
+
+OURS · POINT LAST SEEN
+- Mood: a low drone in with the shape (shot 9, 29.3 s).
+- A stop: the drone cut dead on the cut to his freeze (33.3 s).
+- A clock: a heartbeat pulse, about two beats a second, under the run (44.0-47.1 s), stopping on the cut to his count.
+- A leitmotif: the same drone back with the pale hand by the high lamp (shot 18, 55.2 s), rising, then stopping with the lamp (58.0 s).
+- In the mix the drone was lifted +9 dB above 180 Hz, so it carries on small speakers.
+- The drone's prompt (Runway, generate_music, 4 credits): "Dark horror film score, instrumental, no vocals: a very low sub-bass drone, barely audible, slowly swelling, with a faint cold metallic shimmer above it. No melody, no drums."
+
+QUESTIONS FOR YOUR CUT
+[ ] Where does music play, and where does it not?
+[ ] What should the audience feel in each cue?
+[ ] Does your threat or your hero have a theme that comes back?
+[ ] Which one stretch needs a clock?
+[ ] Where does each cue stop, and on which cut?

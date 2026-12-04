@@ -1,0 +1,398 @@
+1
+00:00:00,780 --> 00:00:04,120
+Point Last Seen is this
+lesson's example film.
+
+2
+00:00:04,160 --> 00:00:05,600
+First, a version we changed.
+
+3
+00:00:05,640 --> 00:00:06,750
+Listen.
+
+4
+00:00:07,075 --> 00:00:09,175
+VOICE (FAR OFF, LEFT):
+Help... over here...
+
+5
+00:00:09,275 --> 00:00:12,125
+[rain; no music]
+
+6
+00:00:12,185 --> 00:00:13,165
+VOICE (NEARER): Daniel.
+
+7
+00:00:13,225 --> 00:00:15,075
+[rain]
+
+8
+00:00:15,920 --> 00:00:17,960
+That version had no music.
+
+9
+00:00:18,000 --> 00:00:19,440
+Now as the film plays it.
+
+10
+00:00:19,480 --> 00:00:20,480
+Listen.
+
+11
+00:00:20,783 --> 00:00:22,873
+VOICE (FAR OFF, LEFT):
+Help... over here...
+
+12
+00:00:22,913 --> 00:00:25,853
+[a low drone]
+
+13
+00:00:25,893 --> 00:00:26,873
+VOICE (NEARER): Daniel.
+
+14
+00:00:26,913 --> 00:00:28,783
+[the drone cuts out]
+
+15
+00:00:29,820 --> 00:00:34,200
+A low drone came in with the shape,
+and stopped dead when he froze.
+
+16
+00:00:34,240 --> 00:00:36,100
+That's music doing its job.
+
+17
+00:00:36,140 --> 00:00:40,150
+We'll learn its jobs on our
+film, then you use them on yours.
+
+18
+00:00:43,880 --> 00:00:46,220
+Film music has three big jobs.
+
+19
+00:00:46,260 --> 00:00:49,800
+Mood: it tells us how to
+feel about what we see.
+
+20
+00:00:49,840 --> 00:00:52,200
+A leitmotif: a theme tied to a character,
+
+21
+00:00:52,240 --> 00:00:55,420
+a place or an idea, which
+comes back when they do.
+
+22
+00:00:55,460 --> 00:01:00,360
+And a clock: a beat that pushes time
+forward, so we feel it running out.
+
+23
+00:01:00,400 --> 00:01:04,740
+Then two choices: whether the music
+goes with the picture or against it,
+
+24
+00:01:04,780 --> 00:01:06,080
+and where it stops.
+
+25
+00:01:06,120 --> 00:01:09,280
+Here's the same scene with our
+course's own theme under it,
+
+26
+00:01:09,320 --> 00:01:12,000
+laid exactly where the drone was.
+
+27
+00:01:12,040 --> 00:01:13,230
+Listen.
+
+28
+00:01:13,533 --> 00:01:15,623
+VOICE (FAR OFF, LEFT):
+Help... over here...
+
+29
+00:01:15,663 --> 00:01:18,603
+[a hopeful piano theme]
+
+30
+00:01:18,643 --> 00:01:19,623
+VOICE (NEARER): Daniel.
+
+31
+00:01:19,663 --> 00:01:21,533
+[the piano cuts out]
+
+32
+00:01:22,380 --> 00:01:24,720
+Same picture, same shape.
+
+33
+00:01:24,760 --> 00:01:29,840
+The piano says nothing's wrong,
+and the picture says something is.
+
+34
+00:01:29,880 --> 00:01:32,320
+That's music against the picture.
+
+35
+00:01:32,360 --> 00:01:35,890
+It can be powerful, but
+only when you mean it.
+
+36
+00:01:38,220 --> 00:01:39,850
+Why does it work?
+
+37
+00:01:39,900 --> 00:01:43,700
+We hear music before we think about
+it, so it reaches feeling first.
+
+38
+00:01:43,740 --> 00:01:45,440
+It tells us how to read a shot,
+
+39
+00:01:45,480 --> 00:01:49,040
+and a theme can stand in
+for something we never see.
+
+40
+00:01:49,080 --> 00:01:54,180
+And when music stops, the silence is
+louder than if it had never played.
+
+41
+00:01:54,220 --> 00:01:58,660
+In an AI film, a cue costs a
+few credits and fills any gap,
+
+42
+00:01:58,700 --> 00:02:00,600
+so music everywhere is easy.
+
+43
+00:02:00,640 --> 00:02:04,510
+The job is choosing where it
+plays, and where it doesn't.
+
+44
+00:02:06,780 --> 00:02:08,100
+Three films.
+
+45
+00:02:08,140 --> 00:02:11,300
+In Jaws, John Williams
+gave the shark two notes.
+
+46
+00:02:11,340 --> 00:02:14,240
+We hardly see the shark, so
+the notes stand in for it,
+
+47
+00:02:14,280 --> 00:02:19,630
+and they speed up as it comes closer:
+a leitmotif and a clock at once.
+
+48
+00:02:19,780 --> 00:02:24,480
+Doctor Strangelove ends on nuclear
+explosions under a gentle wartime song,
+
+49
+00:02:24,520 --> 00:02:27,580
+We'll Meet Again: music
+against the picture.
+
+50
+00:02:27,620 --> 00:02:29,080
+And in Saving Private Ryan,
+
+51
+00:02:29,120 --> 00:02:32,540
+the landing on Omaha Beach
+plays with no score at all,
+
+52
+00:02:32,580 --> 00:02:34,770
+only the sound of the battle.
+
+53
+00:02:37,060 --> 00:02:38,700
+The common mistakes.
+
+54
+00:02:38,740 --> 00:02:42,380
+Music under everything, so
+it stops meaning anything.
+
+55
+00:02:42,420 --> 00:02:46,700
+Music that fights the lines: too
+loud, or with words of its own.
+
+56
+00:02:46,740 --> 00:02:48,800
+Music against the picture by accident,
+
+57
+00:02:48,840 --> 00:02:50,980
+from a track nobody chose for the scene.
+
+58
+00:02:51,020 --> 00:02:55,570
+And a cue that fades away instead
+of stopping where the story turns.
+
+59
+00:02:57,920 --> 00:03:01,180
+Here's ours: the music on our timeline.
+
+60
+00:03:01,220 --> 00:03:04,800
+You heard the drone come in with the
+shape and stop dead when he froze.
+
+61
+00:03:04,840 --> 00:03:06,820
+That's mood, and a stop.
+
+62
+00:03:06,860 --> 00:03:07,680
+Now his run.
+
+63
+00:03:07,720 --> 00:03:08,870
+Listen.
+
+64
+00:03:09,062 --> 00:03:12,072
+[a heartbeat pulse under his run]
+
+65
+00:03:12,132 --> 00:03:13,942
+[the pulse stops]
+
+66
+00:03:14,800 --> 00:03:18,100
+A pulse like a heartbeat,
+about two beats a second,
+
+67
+00:03:18,140 --> 00:03:21,020
+under the run, and it stopped
+on the cut to his count.
+
+68
+00:03:21,060 --> 00:03:22,360
+That's our clock.
+
+69
+00:03:22,400 --> 00:03:23,160
+Now the end.
+
+70
+00:03:23,200 --> 00:03:24,370
+Listen.
+
+71
+00:03:25,128 --> 00:03:27,958
+[a low drone, rising; a swell]
+
+72
+00:03:28,018 --> 00:03:28,558
+[silence]
+
+73
+00:03:29,380 --> 00:03:33,320
+The drone came back, with the
+pale hand beside the high lamp.
+
+74
+00:03:33,360 --> 00:03:36,660
+The sound that came with the
+shape now comes with the creature.
+
+75
+00:03:36,700 --> 00:03:38,240
+That's our leitmotif.
+
+76
+00:03:38,280 --> 00:03:40,370
+Then it stops with the lamp.
+
+77
+00:03:42,740 --> 00:03:45,180
+Each cue was one prompt.
+
+78
+00:03:45,220 --> 00:03:48,660
+Here's the drone's, word for word,
+and the start of what came back.
+
+79
+00:03:48,700 --> 00:03:49,700
+Listen.
+
+80
+00:03:49,892 --> 00:03:55,692
+[the drone, as generated]
+
+81
+00:03:56,600 --> 00:04:00,550
+That's the reply: 31
+seconds, for four credits.
+
+82
+00:04:00,700 --> 00:04:04,400
+In the mix we lifted everything above
+its lowest notes, so it carries,
+
+83
+00:04:04,440 --> 00:04:09,610
+and used its first few seconds twice:
+with the shape, and with the hand.
+
+84
+00:04:11,720 --> 00:04:15,350
+The jobs and the questions
+are in your resources.
+
+85
+00:04:17,259 --> 00:04:18,779
+Now yours.
+
+86
+00:04:18,819 --> 00:04:22,320
+In your cut, decide where music
+plays and where it doesn't.
+
+87
+00:04:22,360 --> 00:04:26,120
+Give your threat or your
+hero a theme that comes back.
+
+88
+00:04:26,160 --> 00:04:28,180
+Find the one stretch that needs a clock.
+
+89
+00:04:28,220 --> 00:04:30,880
+And choose the moment your music stops.
+
+90
+00:04:30,920 --> 00:04:34,750
+Next: 8.5, voice, effects and music.

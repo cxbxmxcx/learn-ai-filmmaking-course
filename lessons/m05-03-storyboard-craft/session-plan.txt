@@ -1,0 +1,151 @@
+PLANNING SESSION
+Learn AI Filmmaking, lesson 5.3: Storyboard craft. Example film: Point Last Seen.
+
+One plain chat with Claude Sonnet, 12 November 2026. Our message and its reply, word for word. Before sending each panel's prompt to the picture model, we replaced [look line] with the look line, word for word; nothing else was changed.
+
+
+WE SENT
+
+I'm storyboarding the last scene of my 90-second horror film, Point Last Seen, and I want to plan it before I draw a single frame. Here's the scene from my notes, word for word:
+
+SCENE (beats 5 to 8)
+5. The voice calls again, closer. Now it says his name: "Daniel."
+6. His beam finds a trunk that's too thin and too tall. Long fingers curl around the tree beside it, and a pale head tilts toward him.
+7. The turn: he runs back to the line and counts the headlamps. Eleven. There were ten.
+8. The eleventh headlamp turns toward him. Black.
+
+Before this, the search line has been sweeping through the birches, the voice has called "Help… over here…" from off to the left, Daniel has broken from the line toward it, and the radio has said the hiker is safe at base.
+
+CAST
+DANIEL: an East Asian man in his thirties with a short beard, a red rescue jacket with silver reflective bands, a headlamp, and a radio on a shoulder strap.
+THE SEARCH LINE: ten volunteers in red and orange jackets, each with a headlamp.
+THE MIMIC: about three metres tall and far too thin, pale grey skin marked like birch bark, long fingers like peeling bark, and a smooth, pale head whose face is never seen clearly. It stands among the birches and passes for one.
+
+PLACE
+A dense birch forest at night, in rain and mist, with a helicopter searchlight overhead.
+
+LOOK LINE
+Horror film still shot at night on a modern digital cinema camera: real darkness, the only light from headlamps, torches and a distant helicopter searchlight; cold rain and mist catching the beams; white birch trunks glowing in the light against black; deep blacks that keep detail, restrained desaturated colour with a cold blue cast, natural sensor grain. Perceptual realism, nothing glossy or rendered, no HDR, no glow. No text, letters, numbers, logos or watermarks anywhere. 16:9.
+
+Plan it in two parts.
+
+1. An overhead plan, in words: where the search line is and which way it moves, where the voice and the mimic are, where Daniel goes, and which side of the action the camera stays on.
+
+2. A panel list of about ten panels. For each panel:
+- the shot: its size and angle;
+- who or what is in it, and which way they face or move on screen;
+- the cut into the next panel, from this list: CUT, FADE IN, FADE OUT, DISSOLVE, WIPE, MATCH CUT, JUMP CUT, L-CUT, J-CUT, CROSS ZOOM;
+- a sound note wherever sound crosses a cut;
+- the panel's first frame as an image prompt: name the place in it, put each cast description in square brackets after the name, and end with my look line, word for word.
+
+Follow three rules. Keep the camera on one side of the action, so everything keeps its direction across the cuts, and show any turn on screen. Open the place wide, and name it in every panel. Give every cut what it needs: a match cut a shape that carries across, a jump cut the same framing, a J-cut or an L-cut its sound. Keep the mimic half-seen.
+
+
+CLAUDE REPLIED
+
+# Point Last Seen, beats 5 to 8: scene plan
+
+## Part 1. Overhead plan
+
+Use compass points. Screen left is west and screen right is east.
+
+- **Camera:** it sits on the south side of the whole scene, looking north, and never crosses to the north. Anything moving west goes screen left, and anything moving east goes screen right.
+- **Search line:** ten volunteers in a row running east to west across the clearing. It advances north, away from the camera, sweeping the birches.
+- **Daniel:** he has broken from the west end of the line. At the start of the scene he is about 15 m west of it, facing west toward the voice.
+- **Voice and mimic:** far to the west, about 40 m from the line, beyond Daniel. The voice comes from there and gets closer through beat 5.
+- **Daniel's route:**
+  - He walks west toward the voice, with the camera tracking him from the south.
+  - He stops at the thin trunk.
+  - He turns on screen, from facing west to facing east.
+  - He runs east to the west end of the line.
+  - He stops there and counts the lamps from left to right.
+- **Eleventh headlamp:** it stands at the east (right) end of the line, higher than the others, past the end of the row. The mimic is behind it.
+- **Helicopter searchlight:** high and distant at upper right, a pale sweep on the mist. It never lights the mimic's face.
+
+## Part 2. Panel list (11 panels)
+
+Look line, used word for word at the end of every prompt:
+
+> Horror film still shot at night on a modern digital cinema camera: real darkness, the only light from headlamps, torches and a distant helicopter searchlight; cold rain and mist catching the beams; white birch trunks glowing in the light against black; deep blacks that keep detail, restrained desaturated colour with a cold blue cast, natural sensor grain. Perceptual realism, nothing glossy or rendered, no HDR, no glow. No text, letters, numbers, logos or watermarks anywhere. 16:9.
+
+**Panel 1. Open wide**
+- **Shot:** extreme wide, eye level, from the south.
+- **In frame:** the clearing and birches fill the frame. The search line is a row of small lamps on the right, drifting away north. Daniel is small at left of centre, facing screen left. The searchlight's pale sweep is at upper right.
+- **Cut:** J-CUT into panel 2.
+- **Sound:** over the last second of this wide, the voice, closer and from the left, says "Daniel." The picture changes after the name has landed.
+- **Prompt:** A dense birch forest at night, in rain and mist, with a helicopter searchlight overhead, seen from a distance. Daniel [an East Asian man in his thirties with a short beard, a red rescue jacket with silver reflective bands, a headlamp, and a radio on a shoulder strap] stands small at left of centre, facing left into the dark. The search line [ten volunteers in red and orange jackets, each with a headlamp] is a row of tiny lamps on the right, moving away from camera. [look line]
+
+**Panel 2. Daniel hears his name**
+- **Shot:** close-up, eye level.
+- **In frame:** Daniel in profile, facing screen left. His beam points left. Rain streaks through the light. The line's glow is a soft blur behind his right shoulder.
+- **Cut:** CUT.
+- **Prompt:** In the dense birch forest at night, in rain and mist, with a helicopter searchlight overhead, a close-up of Daniel [an East Asian man in his thirties with a short beard, a red rescue jacket with silver reflective bands, a headlamp, and a radio on a shoulder strap] in profile facing left, rain in his headlamp beam, white birch trunks behind him against black, the line's lamps a faint blur far behind. [look line]
+
+**Panel 3. He goes toward it**
+- **Shot:** medium wide, tracking, eye level, from the south.
+- **In frame:** Daniel walks left across the frame. His beam sweeps the trunks ahead of him. One pale birch trunk sits in the beam at the left third of the frame.
+- **Cut:** MATCH CUT into panel 4.
+- **Match shape:** a tall pale vertical trunk held at the left third of the frame in both panels.
+- **Prompt:** In the dense birch forest at night, in rain and mist, with a helicopter searchlight overhead, a medium wide tracking shot of Daniel [an East Asian man in his thirties with a short beard, a red rescue jacket with silver reflective bands, a headlamp, and a radio on a shoulder strap] walking left, his beam sweeping ahead, one pale birch trunk lit at the left third of the frame. [look line]
+
+**Panel 4. The beam finds it**
+- **Shot:** wide, low angle.
+- **In frame:** Daniel is small at right, facing left, beam raised. In the left third, the same pale vertical now reads wrong: a trunk too thin and too tall, its top lost in mist above the beam. The mimic is only a shape. No head, no face.
+- **Cut:** CUT.
+- **Prompt:** In the dense birch forest at night, in rain and mist, with a helicopter searchlight overhead, a low-angle wide shot. Daniel [an East Asian man in his thirties with a short beard, a red rescue jacket with silver reflective bands, a headlamp, and a radio on a shoulder strap] stands small at right, facing left, his beam up. In the left third, among ordinary birches, one trunk is too thin and too tall, its top lost in mist; the mimic [about three metres tall and far too thin, pale grey skin marked like birch bark, long fingers like peeling bark, and a smooth, pale head whose face is never seen clearly] is only a barely noticed shape, the head out of the light. [look line]
+
+**Panel 5. The fingers**
+- **Shot:** close-up, slightly low angle.
+- **In frame:** at the left, long pale fingers curl around the edge of the birch next to the thin trunk. Daniel's beam grazes them from screen right. Nothing above the hand is visible.
+- **Cut:** CUT.
+- **Prompt:** In the dense birch forest at night, in rain and mist, with a helicopter searchlight overhead, a close-up of one birch trunk with long pale fingers curling around its edge at left, lit from the right by a headlamp beam, the rest of the mimic [about three metres tall and far too thin, pale grey skin marked like birch bark, long fingers like peeling bark, and a smooth, pale head whose face is never seen clearly] lost in black and mist. [look line]
+
+**Panel 6. The head tilts**
+- **Shot:** medium, low angle, looking up past a trunk.
+- **In frame:** Daniel's beam climbs. A smooth pale head tilts toward the right, toward Daniel, half-hidden by a birch. The face is turned away and rain-blurred, a pale oval with no features.
+- **Cut:** L-CUT into panel 7.
+- **Sound:** over panel 7, the voice again, very close and soft: "Daniel…". Its direction stays left.
+- **Prompt:** In the dense birch forest at night, in rain and mist, with a helicopter searchlight overhead, a low-angle medium shot up past a birch trunk. The mimic [about three metres tall and far too thin, pale grey skin marked like birch bark, long fingers like peeling bark, and a smooth, pale head whose face is never seen clearly] is half-hidden behind the trunk at left, its pale head tilting toward the right, the face turned away and lost in rain and mist. Daniel's headlamp beam enters from the right edge of frame. [look line]
+
+**Panel 7. The turn**
+- **Shot:** medium, eye level, from the south.
+- **In frame:** Daniel in profile facing left, then he pivots on his heel through the shot until he faces right (east). His beam swings across the trunks with him. The turn happens on screen, in one take.
+- **Cut:** CUT.
+- **Prompt (first frame):** In the dense birch forest at night, in rain and mist, with a helicopter searchlight overhead, a medium shot of Daniel [an East Asian man in his thirties with a short beard, a red rescue jacket with silver reflective bands, a headlamp, and a radio on a shoulder strap] in profile facing left, his shoulders just starting to twist, his beam beginning to swing, white birches behind him. [look line]
+
+**Panel 8. He runs back**
+- **Shot:** wide, tracking, eye level, from the south.
+- **In frame:** Daniel runs right across the frame. The line's lamps glow at the right, small and getting closer. His beam bounces across the trunks.
+- **Cut:** L-CUT into panel 9.
+- **Sound:** his boots and breath carry over the first second of panel 9, then stop as he does.
+- **Prompt:** In the dense birch forest at night, in rain and mist, with a helicopter searchlight overhead, a wide tracking shot of Daniel [an East Asian man in his thirties with a short beard, a red rescue jacket with silver reflective bands, a headlamp, and a radio on a shoulder strap] running right, his beam bouncing across birch trunks. At the right, the search line [ten volunteers in red and orange jackets, each with a headlamp] is a row of lamps in the mist. [look line]
+
+**Panel 9. Count the lamps**
+- **Shot:** medium wide, eye level, locked off. This framing is repeated in panel 10.
+- **In frame:** Daniel at left foreground, facing right, breathing hard. The line stretches across the frame to the right in the mid-distance, ten lamps. The right end is dark.
+- **Cut:** JUMP CUT into panel 10 (same framing).
+- **Prompt:** In the dense birch forest at night, in rain and mist, with a helicopter searchlight overhead, a locked-off medium wide shot. Daniel [an East Asian man in his thirties with a short beard, a red rescue jacket with silver reflective bands, a headlamp, and a radio on a shoulder strap] stands at left foreground facing right, breathing hard. The search line [ten volunteers in red and orange jackets, each with a headlamp] stretches across the mid-distance to the right, ten lamps, the far right end dark. [look line]
+
+**Panel 10. Eleven**
+- **Shot:** the same framing as panel 9. Only the lamps change.
+- **In frame:** Daniel is in the same place and pose. At the far right end of the line, one more headlamp has appeared, higher than the others and almost still. Eleven lamps.
+- **Cut:** CUT.
+- **Prompt:** In the dense birch forest at night, in rain and mist, with a helicopter searchlight overhead, a locked-off medium wide shot, identical to the previous frame. Daniel [an East Asian man in his thirties with a short beard, a red rescue jacket with silver reflective bands, a headlamp, and a radio on a shoulder strap] stands at left foreground facing right. The search line [ten volunteers in red and orange jackets, each with a headlamp] stretches across the mid-distance, and at its far right end one more headlamp burns higher than the rest, making eleven lamps. [look line]
+
+**Panel 11. The eleventh turns**
+- **Shot:** wide, low angle, from the south.
+- **In frame:** Daniel is small at left, facing right. The eleventh lamp is at right, high above the line, and swings slowly toward him. Behind the lamp is a tall, thin black shape with no face visible. The mimic is only the beam and the dark.
+- **Cut:** FADE OUT.
+- **Sound:** rain, the line's muffled calls, then a single dry click. Silence at black.
+- **Prompt:** In the dense birch forest at night, in rain and mist, with a helicopter searchlight overhead, a low-angle wide shot. Daniel [an East Asian man in his thirties with a short beard, a red rescue jacket with silver reflective bands, a headlamp, and a radio on a shoulder strap] stands small at left, facing right. At the right end of the search line [ten volunteers in red and orange jackets, each with a headlamp], an eleventh headlamp burns high and turns toward him, the mimic [about three metres tall and far too thin, pale grey skin marked like birch bark, long fingers like peeling bark, and a smooth, pale head whose face is never seen clearly] only a tall black shape behind the beam, no face visible. [look line]
+
+## Checks against your rules
+
+- **One side of the action:** the camera stays south throughout. West is always screen left and east is always screen right. Daniel faces left in panels 1 to 7 and right in panels 8 to 11.
+- **The turn:** it is shown in one continuous take in panel 7.
+- **Open wide and name the place:** panel 1 is the wide, and every prompt names the dense birch forest at night.
+- **Cuts:**
+  - The match cut (3 to 4) carries the pale vertical trunk at the left third.
+  - The jump cut (9 to 10) uses identical framing.
+  - The J-cut (1 to 2) and both L-cuts (6 to 7, 8 to 9) each have their sound written in.
+- **Mimic half-seen:** across panels 4, 5, 6 and 11 it appears only as a thin trunk, fingers, a turned-away head and a black shape. If your image tool draws the full figure in panels 4, 5 or 11, add "out of frame" or "not visible" wording after the bracket. Don't change the bracketed description.

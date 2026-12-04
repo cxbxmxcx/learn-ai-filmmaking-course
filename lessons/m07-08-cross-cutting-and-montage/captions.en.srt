@@ -1,0 +1,393 @@
+1
+00:00:00,800 --> 00:00:03,400
+Burnout is this lesson's example film.
+
+2
+00:00:03,440 --> 00:00:04,980
+Vic is out on the street.
+
+3
+00:00:05,020 --> 00:00:06,720
+Rosa has a ferry to catch.
+
+4
+00:00:06,760 --> 00:00:09,110
+Here's how our first cut gets her there.
+
+5
+00:00:19,960 --> 00:00:23,340
+She drives, she arrives, she boards.
+
+6
+00:00:23,380 --> 00:00:25,480
+Everything happens, and there's no race.
+
+7
+00:00:25,520 --> 00:00:28,500
+The race is made in the edit,
+from shots we already have.
+
+8
+00:00:28,540 --> 00:00:31,350
+Burnout first, then yours.
+
+9
+00:00:35,760 --> 00:00:38,440
+Cross-cutting means cutting
+back and forth between
+
+10
+00:00:38,480 --> 00:00:41,160
+two lines of action
+happening at the same time,
+
+11
+00:00:41,200 --> 00:00:42,780
+in different places.
+
+12
+00:00:42,820 --> 00:00:46,480
+The audience holds both in mind,
+and waits for them to meet.
+
+13
+00:00:46,520 --> 00:00:48,140
+That waiting is tension.
+
+14
+00:00:48,180 --> 00:00:50,460
+Cut between a deadline
+and someone racing it,
+
+15
+00:00:50,500 --> 00:00:54,400
+and every cut away makes the audience ask:
+will they make it?
+
+16
+00:00:54,440 --> 00:00:55,800
+It can also make a point.
+
+17
+00:00:55,840 --> 00:00:59,840
+The Godfather cross-cuts a baptism
+with the killings it's covering for.
+
+18
+00:00:59,880 --> 00:01:03,600
+Every cut back to the church
+makes the vows mean the opposite.
+
+19
+00:01:03,640 --> 00:01:06,160
+Ours: the race for the ferry.
+
+20
+00:01:06,200 --> 00:01:07,800
+One line is the ramp, lifting.
+
+21
+00:01:07,840 --> 00:01:09,980
+The other is the car, racing to it.
+
+22
+00:01:10,020 --> 00:01:11,210
+Watch.
+
+23
+00:01:24,040 --> 00:01:28,080
+The ramp is one take, cut into
+four pieces, each one higher.
+
+24
+00:01:28,120 --> 00:01:30,920
+Between them, the car:
+pulling away from Vic,
+
+25
+00:01:30,960 --> 00:01:33,160
+through the trucks, Rosa at the wheel.
+
+26
+00:01:33,200 --> 00:01:36,200
+The ramp's pieces get shorter,
+and so do the car's,
+
+27
+00:01:36,240 --> 00:01:40,480
+so each round is shorter than the last,
+and the race speeds up.
+
+28
+00:01:40,520 --> 00:01:42,800
+Then the two lines meet, on the ramp.
+
+29
+00:01:42,840 --> 00:01:46,380
+The common mistake is cutting between
+two lines at one steady length,
+
+30
+00:01:46,420 --> 00:01:48,620
+or between lines that never meet.
+
+31
+00:01:48,660 --> 00:01:51,380
+Tension needs a deadline, and an ending.
+
+32
+00:01:51,420 --> 00:01:53,080
+Ours needed no new shots.
+
+33
+00:01:53,120 --> 00:01:58,750
+One take, cut four times, and two shots
+from earlier in the chase, reused.
+
+34
+00:02:01,540 --> 00:02:03,720
+Cutting also compresses time.
+
+35
+00:02:03,760 --> 00:02:06,720
+Leave out the middle,
+and the audience fills it in.
+
+36
+00:02:06,760 --> 00:02:09,220
+Up tells a whole marriage
+in about four minutes,
+
+37
+00:02:09,260 --> 00:02:12,680
+without a word: the same
+couple, young, then old.
+
+38
+00:02:12,720 --> 00:02:15,840
+The drive from the corner
+to the harbour would take minutes.
+
+39
+00:02:15,880 --> 00:02:19,040
+In the cross-cut, it takes three
+shots and about four seconds,
+
+40
+00:02:19,080 --> 00:02:21,810
+and nobody asks where the rest went.
+
+41
+00:02:21,860 --> 00:02:24,180
+The common mistake is
+leaving out too much,
+
+42
+00:02:24,220 --> 00:02:26,700
+so the audience loses where they are.
+
+43
+00:02:26,740 --> 00:02:28,720
+Keep one thing that anchors them.
+
+44
+00:02:28,760 --> 00:02:34,250
+Ours is the ramp: every time we come back,
+it's higher, so time is passing.
+
+45
+00:02:36,940 --> 00:02:40,920
+A montage is a run of short shots
+that add up to one idea,
+
+46
+00:02:40,960 --> 00:02:42,740
+often cut to music.
+
+47
+00:02:42,780 --> 00:02:44,260
+Each shot stands alone.
+
+48
+00:02:44,300 --> 00:02:46,720
+The pattern and the music carry it.
+
+49
+00:02:46,760 --> 00:02:51,480
+Some montages cut on fixed lengths
+of the music, a beat or two at a time.
+
+50
+00:02:51,520 --> 00:02:55,750
+Rocky's training montage puts weeks
+of training into a few minutes.
+
+51
+00:02:55,840 --> 00:03:00,120
+For a generator, a montage is
+the cheapest minute of film there is.
+
+52
+00:03:00,160 --> 00:03:04,600
+Shots that stand alone don't have
+to match, so continuity slips don't show.
+
+53
+00:03:04,640 --> 00:03:06,700
+And you may not need a single new shot.
+
+54
+00:03:06,740 --> 00:03:10,440
+Our string-out trimmed nearly
+79 seconds off its takes:
+
+55
+00:03:10,480 --> 00:03:13,180
+heads and tails, already paid for.
+
+56
+00:03:13,220 --> 00:03:17,350
+Here are sixteen of them,
+two beats each, on our temp score.
+
+57
+00:03:36,860 --> 00:03:39,180
+The leap hangs
+in the quiet before the hit.
+
+58
+00:03:39,220 --> 00:03:43,040
+The landing comes on it,
+and the car now faces the other way.
+
+59
+00:03:43,080 --> 00:03:45,940
+In a montage, nobody notices.
+
+60
+00:03:45,980 --> 00:03:49,140
+About fourteen seconds of film,
+cut from the floor.
+
+61
+00:03:49,180 --> 00:03:53,500
+The common mistake is a montage
+with no shape: shots in any order.
+
+62
+00:03:53,540 --> 00:03:58,830
+Ours builds: the getaway,
+the chase, the leap, the ending.
+
+63
+00:04:01,540 --> 00:04:05,180
+The assistant in Resolve built
+all three cuts from one message.
+
+64
+00:04:05,220 --> 00:04:07,270
+Here's our note, word for word.
+
+65
+00:04:10,600 --> 00:04:12,130
+And its reply.
+
+66
+00:04:14,280 --> 00:04:18,000
+It said it couldn't hear the score,
+so it guessed where the hit falls,
+
+67
+00:04:18,040 --> 00:04:21,420
+and named the wrong piece:
+our note never said which.
+
+68
+00:04:21,460 --> 00:04:22,880
+The cut itself was right.
+
+69
+00:04:22,920 --> 00:04:26,970
+We measured it: the landing
+lands within a frame of the hit.
+
+70
+00:04:41,040 --> 00:04:43,520
+Our first cross-cut had
+a mistake of its own:
+
+71
+00:04:43,560 --> 00:04:47,520
+the car's pieces got longer,
+so the race didn't speed up.
+
+72
+00:04:47,560 --> 00:04:49,530
+Our second note recut it.
+
+73
+00:04:52,760 --> 00:04:54,290
+And its reply.
+
+74
+00:04:56,420 --> 00:04:59,370
+Every piece in every cut is frame-exact.
+
+75
+00:05:02,060 --> 00:05:03,910
+What the edit saved.
+
+76
+00:05:04,020 --> 00:05:06,000
+The race: no new shots.
+
+77
+00:05:06,040 --> 00:05:08,760
+The montage: footage we'd thrown away.
+
+78
+00:05:08,800 --> 00:05:12,890
+Zero credits for both, and a scene
+that wasn't in the first cut at all.
+
+79
+00:05:15,620 --> 00:05:17,000
+Now yours.
+
+80
+00:05:17,040 --> 00:05:19,460
+Find two things happening
+at once in your film,
+
+81
+00:05:19,500 --> 00:05:23,400
+and cut between them,
+shorter each time, until they meet.
+
+82
+00:05:23,440 --> 00:05:25,580
+Leave out a middle
+the audience can fill in,
+
+83
+00:05:25,620 --> 00:05:27,620
+and keep one thing that anchors them.
+
+84
+00:05:27,660 --> 00:05:29,640
+Then open your offcuts.
+
+85
+00:05:29,680 --> 00:05:33,720
+Pick a run of short pieces with a shape,
+and cut them to the beat.
+
+86
+00:05:33,760 --> 00:05:37,070
+You're done when your film has
+a race it didn't have before.
+
+87
+00:05:37,140 --> 00:05:40,390
+Next: cutting the example film,
+start to finish.

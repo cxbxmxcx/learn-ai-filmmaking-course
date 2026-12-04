@@ -1,0 +1,218 @@
+CHARACTER SHEET
+Learn AI Filmmaking, lesson 3.5. What a character sheet is, the four steps, our anchors, the prompts we used, what came back, the requests we typed, a checklist, and the whole conversation.
+
+Every prompt in this lesson, as a template to fill in, is in prompt-templates.txt, beside this file.
+
+Words alone gave us the right kind of dinosaur with the wrong neck. A character sheet is the one picture every later prompt can point to, so the model stops guessing.
+
+WHAT A CHARACTER SHEET IS
+
+  One character, alone, on a plain background, seen from several sides. Ours has four views: front, three-quarter, side and back.
+  It answers the questions a model would otherwise guess: what the back looks like, how long the tail is, whether the stripes go all the way round.
+  You attach it to a prompt as a reference picture. In ChatGPT, add the picture to your message. In Runway, the image models take reference images.
+
+THE FOUR STEPS
+
+  1. Anchors
+    Features you can check at a glance, on every picture, for the rest of the film. Five at most.
+    A good anchor is something you can count or compare: "no neck", "three toes on every foot".
+    A weak anchor is a general idea: "round", "stubby", "cute". The model reads it differently each time.
+
+  2. A reference
+    The picture of your character you like best. Check it against the anchors before you use it. It may not match your own notes.
+
+  3. The sheet
+    Ask for four views side by side, full body, on a plain background, with nothing else in the picture. Attach the reference. Put the anchors in the prompt in words.
+    Then check every view against every anchor. Fix what is wrong with an edit.
+
+  4. A test
+    Use the sheet in a real shot. Attach it, and put the anchors in the subject part of the prompt. Generate twice and check both takes.
+
+OUR ANCHORS FOR PICKLES
+The assistant proposed five. We made three decisions of our own, marked below.
+
+  1. No neck. A body like a ball, and a big round head sitting straight on it. A round yellow belly.
+     (Our decision: shapes, not ratios. And the belly, which was in our reference picture and not in our notes.)
+  2. Five round yellow spots, all the same size, in one row: on top of his head, on the back of his head, between his shoulders, in the middle of his back, and just above his tail.
+     (Our decision: all one size, so a child can count them. The five places came later, when counting failed.)
+  3. Two huge white eyes, each with a small black dot pupil.
+  4. Three short, rounded toes on every foot. A short stubby tail, just a small rounded nub.
+  5. The same shape at every size. Only his size changes.
+
+OUR REFERENCE PICTURE, CHECKED
+
+  We used a picture from lesson 3.3. It had six spots, where our notes say five, and a yellow belly our notes never mention.
+  We kept the belly and went back to five spots. The sheet is where you decide, and afterwards your notes should say what the sheet shows.
+
+THE SHEET PROMPT
+The assistant wrote ours, in the five parts of lesson 3.4. It is in the conversation at the end of this file. Its shape, for your own character:
+
+  Camera: One wide, straight-on picture at eye level, a character turnaround sheet with four views of the same [character] side by side in a single row, from left to right: front view, three-quarter view, side view and back view. Each view shows the whole body, head to feet, at the same size and the same height, with equal space between them.
+
+  Subject: Match the attached reference picture exactly. [Name] is [your anchors, in words].
+
+  Action: [He or she] stands still and upright in a relaxed neutral pose.
+
+  Setting: A plain, empty, light grey background and a flat floor with nothing else in the picture: no props, no people, no furniture and no shadows or patterns on the background.
+
+  Look: [your film's style words]. Lighting: high-key and bright with low contrast, soft even light from all sides with plenty of soft fill and no hard shadows.
+
+  No text anywhere.
+
+  The book notes that some image models need the words "turnaround" or "model sheet" as well as "character sheet".
+
+WHAT CAME BACK, AND HOW WE FIXED IT
+
+  The first sheet: four views of one dinosaur. No neck, two eyes and three toes in every view. But the spots: five in the back view, six in the side view, six in the three-quarter view. The prompt had said "exactly five".
+  The book warns about this. A character can vary from pose to pose on its own sheet.
+
+  We fixed it with edits of that picture, not with a new take.
+
+  Edit 1, a count. We asked for "exactly five round yellow spots" in the two views that were wrong. It came back with six.
+  Edit 2, which one to delete. We asked it to "delete the lowest yellow spot, the one nearest the tail". It deleted two. Four spots.
+  Edit 3, five places. "... yellow spots in these five places only: one on top of his head, one on the back of his head, one between his shoulders, one in the middle of his back, and one just above his tail." Five, five and five.
+
+  So asking for a count of five failed twice, and naming five places worked. When a count matters, name the places.
+
+  We also ran the whole sheet again, with the five places in the prompt. The spots came out right in every view, and other things changed: he lost his smile, his pupils shrank and his toes turned green. A new take redraws everything. An edit keeps what was right.
+
+THE TEST
+
+  Sheet only. We attached the sheet to lesson 3.4's horse-size prompt and changed nothing else. Two takes. His yellow belly came across. His long neck came back, both times. That prompt never mentions the sheet.
+
+  Sheet and anchors. We asked the assistant to rewrite one part, the subject. The new subject begins:
+    "Pickles, drawn exactly as in the attached character sheet: copy his shape, colours and details from the sheet and do not redesign him."
+  Then it repeats the anchors in words, and ends:
+    "He is the size of a horse, but he is only bigger and keeps exactly the same shape and proportions as on the sheet, with the same round ball body, the same big round head and no neck."
+  The camera, action, setting and look parts were not touched.
+
+  Take 1 passed every anchor: no neck, five spots, three toes on each visible foot. Take 2 had the five spots and two small extra bits of yellow beside the top one, so we kept take 1.
+
+EVERY SIZE, AND THE REST OF THE CAST
+
+  As big as a bus: the same subject words, with "the size of a horse" changed to "as big as a bus". The rest of that prompt is a different shot from lesson 3.4, the wide one from a child's desk, so its camera, action and setting are its own.
+  That prompt says only "their teacher", so the teacher in it is not Ms. Pemberton. We made a second take with her description added. Pickles came back with six spots in that one, so we kept the first.
+  Small enough for a shoebox: a new prompt of its own, with two sheets attached, Theo's and Pickles'.
+
+  Theo's sheet took the same four steps, with two shortcuts: his anchors came straight from our notes, and we wrote his prompt ourselves on the pattern of the chat's. His anchors: curly dark hair, freckles, a gap between his two front teeth, and a knitted jumper in wide stripes of red, yellow and blue. It came out the same in all four views on the first take.
+
+  We also made a sheet for Ms. Pemberton, and it is not in the lesson. Her anchors include cat-eye glasses on a chain. On her sheet the glasses came back round, and the chain came back as a necklace. It fails one anchor, so it needs an edit before it is used.
+
+IN MOTION
+
+  We made one five-second clip from the horse-size still (Kling 3.0 Pro, 60 credits). The sheet itself was not given to the video model: it started from the still.
+  At the end, Pickles has no neck, five spots and three toes on each visible foot.
+  The teacher changed. Her lips are red by the end, and nothing in the still showed their colour. A video model starts from your frame and makes up what the frame doesn't show. Keeping a character in motion is Module 6.
+
+YOUR TURN
+
+  1. Pick your main character.
+  2. Give your chat your notes and ask for anchors, with the first request below. Then make your own decisions.
+  3. Choose your best picture of the character and check it against the anchors.
+  4. Ask for the sheet prompt, with the second request below. Attach your picture and generate.
+  5. Check every view against every anchor. Fix what is wrong with an edit. If a count is wrong, name the places.
+  6. Test it. Take one of your three shots, attach the sheet, put the anchors in the subject part, and generate twice. The third request below asks for the new subject part.
+
+  You are done when your sheet passes every anchor in every view, and one shot made with it passes them too.
+
+THE THREE REQUESTS WE TYPED (change the parts in square brackets)
+
+  First, for the anchors:
+
+    Next job: a character sheet for [Pickles], so every later picture can use it as a reference.
+
+    Here's everything my notes say about [him]: [round and green, five yellow spots along his spine, huge white eyes, three toes on each foot, a stubby tail. He keeps the same proportions at every size, from a shoebox to a bus.]
+
+    Before I make the sheet, I want a short list of anchors: the features I'll check on every picture of [him] from now on. Which of my details will an image model find hard to keep the same from one picture to the next, and what would you change or add so that each anchor can be checked at a glance? Five anchors at most. Don't write the prompt yet.
+
+  Second, for the sheet prompt, after your own decisions:
+
+    Now write the image prompt for the sheet. I'll attach one picture of [him] as the reference. I want one picture with four views of [him] side by side: front, three-quarter, side and back. Full body, standing, on a plain background, with nothing else in the picture. Put the anchors into the prompt in words, and end with: No text anywhere.
+
+  Third, for the test, if the character comes back wrong with the sheet attached:
+
+    I attached the sheet to [your prompt for my shot] and ran it twice without changing a word. [Say what came across and what didn't.] Rewrite only the Subject part of that prompt, so the model uses the attached sheet and my anchors for [Pickles]. Give me the new Subject part and nothing else.
+
+  We typed them into the same chat as lessons 3.1 to 3.4, so the assistant already knew the film. In a new chat, start with a sentence or two about your film.
+
+A CHECKLIST FOR EVERY PICTURE OF YOUR CHARACTER
+
+  [ ] Each anchor, one at a time. Count what can be counted.
+  [ ] On a sheet: every view, not only the front.
+  [ ] In a shot: both takes.
+  [ ] Anything new that the prompt didn't ask for.
+  [ ] If it fails: edit the picture, don't roll again, unless most of it is wrong.
+
+WHAT WE TESTED, AND WHAT WE DIDN'T
+
+  - Every test here is one or two generations on one image model (GPT Image, on a ChatGPT plan), on one day. The lesson gives the counts. Your model may behave differently, so run the checks on yours.
+  - "Asking for five failed twice, naming five places worked" is what happened to us: twice each way. It is a rule of thumb, not a law.
+  - The bus-size picture shows five spots. A second take of it showed six, and we didn't use it. Check every take, even when the last one passed.
+  - In the conversation below, our third message says the sheet worked "after one fix". It took three edits. The third, naming the five places, is the one that worked.
+  - The shoebox picture shows him from the chest up. Its prompt says "round yellow spots on top of his head and down his back", not the five places, because most of his back is in the box.
+  - The clip is one five-second clip from one start frame, with no reference pictures. It says nothing yet about longer shots or new angles.
+  - The class of ten children has no sheet. They differ from picture to picture.
+  - This lesson changes our film's own notes: Pickles now has a round yellow belly, and his five spots have fixed places. The sheet is the reference from now on.
+  - The book describes other ways to keep a character: reference weights, training a custom model on pictures of the character, and compositing the character into the shot by hand. This course uses reference pictures. The others are outside it.
+  - All the stills are GPT Image on a ChatGPT plan. The clip cost 60 Runway credits.
+
+THE WHOLE CONVERSATION
+
+ANCHORS, THEN THE SHEET
+The same conversation as lessons 3.1 to 3.4 (`../../m03-01-film-language-for-prompts/assets/session-shots.txt`, then `../../m03-02-moving-the-camera/assets/session-camera.txt`, `../../m03-03-lighting/assets/session-light.txt` and `../../m03-04-the-five-part-shot-prompt/assets/session-prompt.txt`), carried on with the same Claude Sonnet on 11 November 2026. Unedited. Its last turn there was the five-part prompt that begins "Camera: Medium wide two-shot at eye level".
+
+YOU:
+Next job: a character sheet for Pickles, so every later picture can use it as a reference. The five-part prompt gave me the same dinosaur three times, but with a long neck, and my Pickles doesn't have one.
+
+Here's everything my notes say about him: round and green, five yellow spots along his spine, huge white eyes, three toes on each foot, a stubby tail. He keeps the same proportions at every size, from a shoebox to a bus.
+
+Before I make the sheet, I want a short list of anchors: the features I'll check on every picture of him from now on. Which of my details will an image model find hard to keep the same from one picture to the next, and what would you change or add so that each anchor can be checked at a glance? Five anchors at most. Don't write the prompt yet.
+
+CLAUDE:
+Five anchors, in order of how likely each is to drift. Anything the model can only read as a general idea ("round", "stubby") it will reinterpret each time, so each anchor below swaps the idea for something you can count or compare.
+
+1. **Body shape and no neck.** "Round and green" is what let the long neck in, because the model fills in the usual dinosaur shape. Change it to a fixed shape and say what is missing: a body like a fat pear or a ball, with the head joined straight to the body and no visible neck, and the head no wider than a third of the body. Check at a glance: is there any neck line between head and body?
+
+2. **Spot count and position.** "Five yellow spots along his spine" will drift to three, seven or random places. Add a fixed layout: exactly five spots, in one row from the top of the head to the base of the tail, getting smaller toward the tail, all the same yellow and all round. Check at a glance: count five, and check the order of sizes.
+
+3. **Eyes.** "Huge white eyes" is vague about size and pupils. Add: two eyes, each about a quarter of the head's width, set on the front of the face, with a small black dot pupil in each. Without the pupil, the model may leave the eyes blank or add its own colour. Check at a glance: two eyes, white with black dots, big.
+
+4. **Feet and tail.** "Three toes" often turns into four or five, and "stubby" tail can come out long. Add: exactly three toes on every foot, short and rounded, and a tail no longer than the body is tall, ending in a blunt rounded tip. Check at a glance: count three toes on each visible foot, and compare the tail to the body.
+
+5. **Proportions at every size.** This is the one your notes already say, but "same proportions" is a rule the model can't follow unless it has a measurement. Add a fixed ratio, for example body height equal to body length, and head about as wide as one third of the body, and state that scale changes only how big he is relative to the room, never his shape. Check at a glance: lay two pictures at different sizes side by side at the same height and see if the outlines match.
+
+Two things I'd add to the sheet itself, not as anchors: a single flat green (name one shade, not just "green") and the clay material (fingerprints, matte finish), so the colour and texture don't change between pictures.
+
+YOU:
+Good. I'll take all five, with three decisions of my own.
+
+One: the spots are all the same size, so a child can count them. Five, in one row, from the top of his head to the base of his tail.
+
+Two: the picture I'm using as a reference gives him a round yellow belly that my notes never mentioned. I like it, so it goes into the first anchor.
+
+Three: no ratios. I can't measure a third of a body at a glance, and in my picture his head is big, about as wide as his body. Say it in shapes: a body like a ball, a big round head sitting straight on it, no neck.
+
+Now write the image prompt for the sheet. I'll attach one picture of him as the reference. I want one picture with four views of him side by side: front, three-quarter, side and back. Full body, standing, on a plain background, with nothing else in the picture. Put the anchors into the prompt in words, and end with: No text anywhere.
+
+CLAUDE:
+Camera: One wide, straight-on picture at eye level, a character turnaround sheet with four views of the same dinosaur side by side in a single row, from left to right: front view, three-quarter view, side view and back view. Each view shows the whole body, head to feet, at the same size and the same height, with equal space between them.
+
+Subject: Match the attached reference picture exactly. Pickles is a clay dinosaur with a body like a ball and a big round head sitting straight on the body, with no neck at all, and the head is about as wide as the body. He is one flat green, with a round yellow belly. Along his back he has exactly five round yellow spots, all the same size, in one row from the top of his head to the base of his tail. He has two huge white eyes on the front of his face, each with a small black dot pupil. He has short legs with exactly three short, rounded toes on every foot, and a short stubby tail that is just a small rounded nub. In the back view the five spots are clearly visible in their row, and in the side view the spots run along his spine from head to tail.
+
+Action: He stands still and upright on all four feet in a relaxed neutral pose, with his mouth closed, looking forward in the front view and turning naturally with his body in the other views.
+
+Setting: A plain, empty, light grey background and a flat floor with nothing else in the picture: no props, no people, no furniture and no shadows or patterns on the background.
+
+Look: Handmade clay stop-motion style with visible fingerprints in the clay and a matte finish, bright saturated kids' comedy colours. Lighting: high-key and bright with low contrast, soft even light from all sides with plenty of soft fill and no hard shadows.
+
+No text anywhere.
+
+YOU:
+The sheet worked, after one fix: the side views came back with six spots until I named the five places (top of his head, back of his head, between his shoulders, middle of his back, just above his tail).
+
+Then I attached the sheet to your horse-size prompt from before, the one that begins "Camera: Medium wide two-shot at eye level", and ran it twice without changing a word. His yellow belly came across. His long neck came back, both times.
+
+Rewrite only the Subject part of that prompt, so the model uses the attached sheet and my anchors for Pickles. He is the size of a horse in this shot. Keep Ms. Pemberton's sentence as it is. Give me the new Subject part and nothing else.
+
+CLAUDE:
+Subject: Pickles, drawn exactly as in the attached character sheet: copy his shape, colours and details from the sheet and do not redesign him. He is a clay dinosaur with a body like a ball and a big round head sitting straight on the body, with no neck at all, so the head touches the body directly and nothing stretches between them, and the head is about as wide as the body. He is one flat green with a round yellow belly. Along his back he has exactly five round yellow spots, all the same size: on top of his head, on the back of his head, between his shoulders, in the middle of his back and just above his tail. He has two huge white eyes with a small black dot pupil in each, short legs with exactly three short, rounded toes on every foot, and a short stubby tail that is just a small rounded nub. He is the size of a horse, but he is only bigger and keeps exactly the same shape and proportions as on the sheet, with the same round ball body, the same big round head and no neck. Ms. Pemberton, a tall clay teacher with a brown beehive hairdo, cat-eye glasses on a chain, a red cardigan and a plaid skirt.

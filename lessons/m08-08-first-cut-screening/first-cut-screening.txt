@@ -1,0 +1,32 @@
+LESSON 8.8 · CHECKPOINT: FIRST CUT SCREENING
+Learn AI Filmmaking · Module 8 (Sound)
+
+This file is a copy of the checkpoint from the video, so you can work from it.
+
+YOU'RE DONE WHEN
+[ ] Your whole film plays start to finish, with its sound.
+[ ] It measures about -14 LUFS, with no true peak above -1 dBTP (8.7).
+[ ] It's posted to the community with three lines.
+
+KEEP EVERY VERSION
+Keep every mix, the note that changed each one, and what you measured. Ours:
+  V8     one walking recording, laid over        note: "in his head"                   -25.5 LUFS
+  V9     placed steps, faint layers              note: "layered on top of the video"   -26.0 LUFS
+  V10    built inside each shot                  note: "better"                        -26.1 LUFS
+  FINAL  V10, limited after Resolve (8.7)        the target                            -14.1 LUFS, true peak -1.7
+
+THE POST · TEMPLATE
+[TITLE], first cut with sound ([LENGTH] s, about -14 LUFS).
+Listen to [THE MOMENT] at about [TIME], and [ANOTHER MOMENT] at [TIME].
+My question: [ONE QUESTION ABOUT THE SOUND].
+  Ours: Point Last Seen, first cut with sound (60 s, -14 LUFS). / Listen to the radio at about 0:22, and the voice at 0:32. / My question: when the voice says his name, where is it coming from?
+
+SORT THE ANSWERS
+1. Fix in the mix now.
+2. Keep, with a reason (say the reason).
+3. Not a sound note: carry it forward (effects in Module 9, the grade in Module 10).
+Then answer another learner's question about their sound.
+
+OURS, GOING FORWARD (from the film's picture reviews)
+- Module 9, effects: shot 1 has no rain; shot 15 stutters (about 45.6-46.3 s).
+- Module 10, the grade: shot 12 is darker than shots 11 and 13; the hand in shot 18 looks too human.

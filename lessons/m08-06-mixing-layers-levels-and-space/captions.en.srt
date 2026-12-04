@@ -1,0 +1,454 @@
+1
+00:00:00,800 --> 00:00:04,380
+Point Last Seen is this
+lesson's example film.
+
+2
+00:00:04,420 --> 00:00:07,879
+Here are the same five seconds
+of it, mixed three times.
+
+3
+00:00:07,919 --> 00:00:08,740
+The first mix.
+
+4
+00:00:08,780 --> 00:00:09,890
+Listen.
+
+5
+00:00:10,058 --> 00:00:15,058
+[the walk: steps, rain]
+
+6
+00:00:15,540 --> 00:00:16,793
+The second.
+
+7
+00:00:16,933 --> 00:00:21,933
+[the walk: steps, rain]
+
+8
+00:00:22,420 --> 00:00:23,710
+The third.
+
+9
+00:00:23,850 --> 00:00:28,850
+[the walk: steps, rain]
+
+10
+00:00:29,760 --> 00:00:32,620
+The first laid one walking
+recording over the shot.
+
+11
+00:00:32,660 --> 00:00:35,860
+The note on it: the steps sounded
+like they were in his head.
+
+12
+00:00:35,900 --> 00:00:38,660
+The second laid single
+steps, placed where he walks.
+
+13
+00:00:38,700 --> 00:00:41,960
+The note: it sounded
+layered on top of the video.
+
+14
+00:00:42,000 --> 00:00:44,420
+The third built the
+sound inside each shot.
+
+15
+00:00:44,460 --> 00:00:45,920
+The note: better.
+
+16
+00:00:45,960 --> 00:00:46,680
+That's mixing.
+
+17
+00:00:46,720 --> 00:00:49,430
+We'll learn it on our
+film, then you mix yours.
+
+18
+00:00:53,140 --> 00:00:55,140
+A mix makes three choices.
+
+19
+00:00:55,180 --> 00:00:58,600
+Layers: which sounds play,
+and how many at once.
+
+20
+00:00:58,640 --> 00:01:01,800
+Levels: how loud each one
+is against the others.
+
+21
+00:01:01,840 --> 00:01:05,200
+And space: where each
+one sits, left or right,
+
+22
+00:01:05,240 --> 00:01:08,080
+near or far, and in what kind of place.
+
+23
+00:01:08,120 --> 00:01:12,590
+Get them right, and the sound seems
+to come from inside the picture.
+
+24
+00:01:14,980 --> 00:01:16,610
+Why does it matter?
+
+25
+00:01:16,760 --> 00:01:18,500
+Your ears know a real place.
+
+26
+00:01:18,540 --> 00:01:21,920
+In one, every sound comes
+from somewhere, at a distance,
+
+27
+00:01:21,960 --> 00:01:25,020
+in the same air, and it
+changes when you move.
+
+28
+00:01:25,060 --> 00:01:28,840
+A mix that gets that right is
+believed, and stops being noticed.
+
+29
+00:01:28,880 --> 00:01:31,060
+One that doesn't sounds pasted on.
+
+30
+00:01:31,100 --> 00:01:35,520
+In an AI film, every sound comes
+clean and dry from a different model,
+
+31
+00:01:35,560 --> 00:01:38,290
+so nothing sits anywhere
+until you place it.
+
+32
+00:01:40,680 --> 00:01:43,160
+Two lessons from Walter Murch.
+
+33
+00:01:43,200 --> 00:01:48,000
+On THX 1138, he laid the
+footsteps of robot police.
+
+34
+00:01:48,040 --> 00:01:51,320
+With one or two robots, the
+steps had to match their feet.
+
+35
+00:01:51,360 --> 00:01:56,580
+With three, nothing had to be in sync:
+the steps had blurred into one sound.
+
+36
+00:01:56,620 --> 00:01:59,360
+He called it his law of two-and-a-half.
+
+37
+00:01:59,400 --> 00:02:00,600
+On American Graffiti,
+
+38
+00:02:00,640 --> 00:02:02,840
+he played the film's radio
+songs through a speaker
+
+39
+00:02:02,880 --> 00:02:05,620
+outdoors and recorded them
+again from a distance,
+
+40
+00:02:05,660 --> 00:02:07,700
+so the music sounds like
+it's out in the street.
+
+41
+00:02:07,740 --> 00:02:10,370
+He called it worldizing.
+
+42
+00:02:12,680 --> 00:02:14,340
+The common mistakes.
+
+43
+00:02:14,380 --> 00:02:17,780
+One sound for the whole
+world, so nothing changes.
+
+44
+00:02:17,820 --> 00:02:21,720
+Every sound close and in the middle,
+so it's in the listener's head.
+
+45
+00:02:21,760 --> 00:02:25,500
+Sound laid on top of the picture,
+the same through every cut.
+
+46
+00:02:25,540 --> 00:02:27,320
+And checking each sound alone:
+
+47
+00:02:27,360 --> 00:02:31,270
+a sound can be fine by
+itself, and lost in the mix.
+
+48
+00:02:33,560 --> 00:02:36,440
+Here's ours. First, layers.
+
+49
+00:02:36,480 --> 00:02:39,520
+These are our beds alone, played
+much louder than in the film.
+
+50
+00:02:39,560 --> 00:02:40,560
+Listen.
+
+51
+00:02:40,767 --> 00:02:45,567
+[rain, forest air, drips]
+
+52
+00:02:46,460 --> 00:02:51,480
+Four layers: the forest's
+air, far rain, near rain,
+
+53
+00:02:51,520 --> 00:02:55,360
+and rain on his hood when we're close
+on him, with single drips around them.
+
+54
+00:02:55,400 --> 00:02:56,580
+Each one is faint.
+
+55
+00:02:56,620 --> 00:03:00,220
+In the film, they sit more than
+30 decibels under the radio line.
+
+56
+00:03:00,260 --> 00:03:02,000
+Next, space.
+
+57
+00:03:02,040 --> 00:03:04,100
+Here are his steps alone, in shot 4.
+
+58
+00:03:04,140 --> 00:03:05,290
+Listen.
+
+59
+00:03:05,517 --> 00:03:08,105
+[his steps, off left, moving away]
+
+60
+00:03:08,880 --> 00:03:12,060
+One recorded step at a time,
+each a little different,
+
+61
+00:03:12,100 --> 00:03:16,200
+and a little duller and lower, so
+it's under him, not in your ear.
+
+62
+00:03:16,240 --> 00:03:18,620
+Placed where he is: off to the left,
+
+63
+00:03:18,660 --> 00:03:21,340
+and further away as he
+walks into the trees.
+
+64
+00:03:21,380 --> 00:03:23,700
+The second mix laid them
+in a walking rhythm.
+
+65
+00:03:23,740 --> 00:03:27,040
+The third put them on the steps
+the video model had already made.
+
+66
+00:03:27,080 --> 00:03:29,900
+Now, inside the shot: shots 5 to 7,
+
+67
+00:03:29,940 --> 00:03:32,500
+in the second mix, then the third.
+
+68
+00:03:32,540 --> 00:03:33,770
+Listen.
+
+69
+00:03:33,883 --> 00:03:34,703
+[shot 5: rain]
+
+70
+00:03:34,753 --> 00:03:39,683
+[shots 6, then 7: rain, the line far off]
+
+71
+00:03:40,383 --> 00:03:41,203
+[shot 5: rain]
+
+72
+00:03:41,253 --> 00:03:46,183
+[shot 6: louder; then 7: almost silent]
+
+73
+00:03:47,040 --> 00:03:49,340
+The third keeps each take's own sound,
+
+74
+00:03:49,380 --> 00:03:53,700
+the sound the video model made with
+the picture, with its music taken out.
+
+75
+00:03:53,740 --> 00:03:56,620
+Every effect and bed we added
+takes on that shot's tone.
+
+76
+00:03:56,660 --> 00:04:00,350
+So when the shot changes,
+the sound changes with it.
+
+77
+00:04:00,660 --> 00:04:02,320
+Last, levels.
+
+78
+00:04:02,360 --> 00:04:05,060
+We measured, not guessed:
+each mix moves as one,
+
+79
+00:04:05,100 --> 00:04:08,300
+so the lines sit at minus 23 LUFS,
+
+80
+00:04:08,340 --> 00:04:10,340
+and everything else is set under them.
+
+81
+00:04:10,380 --> 00:04:14,740
+Now one sound: our creature's
+first creak, alone, played louder.
+
+82
+00:04:14,780 --> 00:04:17,000
+Next, the same seconds in the film.
+
+83
+00:04:17,040 --> 00:04:18,250
+Listen.
+
+84
+00:04:18,875 --> 00:04:21,475
+[a creak, far off]
+
+85
+00:04:22,175 --> 00:04:25,225
+[a low drone]
+
+86
+00:04:26,100 --> 00:04:27,020
+In the film,
+
+87
+00:04:27,060 --> 00:04:30,540
+it sits more than 20 decibels under
+the drone that comes in with it,
+
+88
+00:04:30,580 --> 00:04:31,920
+and it's lost.
+
+89
+00:04:31,960 --> 00:04:34,060
+Alone, it was fine.
+
+90
+00:04:34,100 --> 00:04:36,100
+Only the full mix tells you.
+
+91
+00:04:36,140 --> 00:04:40,000
+Our assistant built every mix in code
+and measured it, but it can't hear.
+
+92
+00:04:40,040 --> 00:04:43,180
+A person listened, and each
+new mix followed a note.
+
+93
+00:04:43,220 --> 00:04:44,960
+The meter sets the levels.
+
+94
+00:04:45,000 --> 00:04:46,810
+The ears decide.
+
+95
+00:04:48,900 --> 00:04:53,530
+The layers, the placing and the
+checks are in your resources.
+
+96
+00:04:55,440 --> 00:04:57,050
+Now yours.
+
+97
+00:04:57,120 --> 00:04:59,280
+Build the world in faint layers.
+
+98
+00:04:59,320 --> 00:05:03,740
+Place every effect: left
+or right, near or far.
+
+99
+00:05:03,780 --> 00:05:05,780
+Start from each take's own sound.
+
+100
+00:05:05,820 --> 00:05:07,460
+Set the levels by measuring,
+
+101
+00:05:07,500 --> 00:05:11,090
+then listen to the whole
+mix, with your eyes closed.
+
+102
+00:05:11,240 --> 00:05:15,290
+Next: 8.7, sound for the film.

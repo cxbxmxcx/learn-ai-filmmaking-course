@@ -1,0 +1,55 @@
+Disclosure and rights log for **No Quarter** (15 s, `G:\My Drive\Courses\Learn_AI_Filmmaking\films\no-quarter\film\renders\nq-master-graded.mov`), built from the film's own records and checked against the live rules on 1 Dec 2026. Nothing was posted or signed into anywhere.
+
+---
+
+## 1. The disclosure for the YouTube description
+
+> **How this film was made.** No Quarter is a fully AI-generated short film, made for the Learn AI Filmmaking course. All five shots were generated from text prompts with Runway's Gen-4.5 video model. The score, the sea, the ship's bell and the lookout's shout were generated with ElevenLabs audio models through Runway; the voice is a synthetic stock voice, not a real person. No real person, ship, place or event is depicted. Edited, upscaled and colour graded in DaVinci Resolve Studio.
+
+**Tick YouTube's AI disclosure: yes.** At upload, under "Altered content" / "AI use" in YouTube Studio, answer **Yes** — specifically to "generates a realistic scene that didn't actually occur."
+
+Why: YouTube's live policy ("Disclosing use of GenAI content") requires disclosure of AI content *that seems realistic*, and it lists two triggers this film hits squarely: (a) generating a realistic scene that didn't occur — the prompts asked for "real ocean water, 35mm film look," and the shots read as live-action footage of a ship at sea; and (b) AI-generated music (which can draw the more prominent player-level label). The Super Scale upscale and the grade alone would *not* have triggered it — YouTube explicitly lists upscaling and colour work as exempt "minor edits" — but that's moot when the underlying picture is wholly synthetic. Disclosing does not limit reach or monetization; consistently failing to disclose risks manual labels, removal, or YPP suspension, and YouTube may auto-label AI content it detects anyway.
+
+## 2. One end-credit line
+
+> All picture and sound in this film were generated with AI — picture: Runway Gen-4.5; music, voice and effects: ElevenLabs models via Runway — and edited, upscaled and graded in DaVinci Resolve Studio.
+
+## 3. Rights log
+
+Every generation went through your Runway account (the records track the credit balance before/after each one), so Runway's Terms of Use (last updated 23 Oct 2026) govern all nine generated elements. Key clauses, verified today: §4.4 "The Company does not claim ownership of any of your Inputs or Outputs" and "the Company does not restrict your commercial use of your Outputs" (conditioned on compliance with the Agreement); Runway keeps a perpetual, sublicensable license to your inputs and outputs, including for model training; §10.1(a) "OUTPUTS MAY NOT BE UNIQUE AND SIMILAR OUTPUTS MAY BE GENERATED FOR OTHER USERS."
+
+Separately, under US law (Copyright Office, *Copyrightability* report, 29 Jan 2025), prompt-only AI outputs likely carry **no copyright at all** — "owns" below means "holds whatever rights exist, with no claim from the tool," not "holds a copyright."
+
+| # | Element (where in the film) | Tool and model | Record (task ID / file) | Who owns it under current terms | Check |
+|---|---|---|---|---|---|
+| 1 | Sail shot (0–3 s) | Runway Gen-4.5 text-to-video, 720p | task 36d715b0…, m01-01 takes.json, SHA-256 on file | You (Runway ToU §4.4); likely no underlying copyright (prompt-only) | — |
+| 2 | Lookout at the spyglass (3–6 s) | Runway Gen-4.5 | task ce9b9e58…, m01-01 takes.json | Same | — |
+| 3 | Ship out of the fog (6–8 s) | Runway Gen-4.5; prompt drafted by a Claude Sonnet assistant, rendered unedited | task 03231bc0…, m01-01 takes.json | You, on both links: Runway ToU for the clip; Anthropic's Consumer Terms §4 assign you "all of our right, title, and interest—if any—in Outputs" for the prompt text | The "—if any—" is doing real work: an AI-drafted prompt adds no human authorship |
+| 4 | Flag (8–13 s, then black to 15 s) | Runway Gen-4.5 | task 887922a2…, m01-01 takes.json | Same as 1 | — |
+| 5 | Her reaction, cutaway on V2 (10–11.5 s) | Runway Gen-4.5 (shot-2-take-2, lesson 1.2's "many actions" test) | Identified in m04-01 RECORDS.md; its task ID lives in **lesson 1.2's records**, not in the files you listed | Same as 1 | **Copy its task ID + SHA-256 into this log from 1.2's records so all five shots have provenance** |
+| 6 | Score | ElevenLabs Music v2.5, via Runway (5 credits) | task f659d13c…, m01-03 takes.json | You under Runway ToU §4.4 (no third-party carve-out in the ToU) | See the third-party-audio note below; AI music is the strongest YouTube-label trigger |
+| 7 | Sea ambience | Sound Effects model, Runway Audio tab (ElevenLabs), via Runway MCP (16 credits) | task 1efd8f10…, m04-04 RECORDS.md | Same | Same note |
+| 8 | The shout "Black flag! All hands!" | Eleven v4 TTS, stock voice "Maya", via Runway (1 credit) | task 5c5b6850…, m04-04 RECORDS.md | Same | Confirm "Maya" is a Runway-provided stock voice, not a custom/cloned voice (the record says Audio-tab stock; a real person's cloned voice would be a YouTube privacy-removal risk — not the case here) |
+| 9 | Ship's bell | Sound Effects model, via Runway (5 credits) | task 33f34d75…, m04-05 RECORDS.md | Same | — |
+| 10 | Edit, sound mix, levels, the dip, the J-cut (v2→v3→v4→NQ v7) | DaVinci Resolve Studio 21.1.1, built by you with Claude assistants | m04-01/04/05 RECORDS.md; `states.json`, measured.json | You. Blackmagic's EULA (read locally, `C:\Program Files\Blackmagic Design\DaVinci Resolve\Documents\License.html`) is a plain software license and claims nothing in rendered output | The human selection/arrangement here is your best claim to copyright in the *film as a whole* (USCO: AI-assisted compilation can be protected); the more of it an assistant did, the thinner that claim |
+| 11 | Super Scale upscale (lesson 10.2, five shots at 0.5) and grade (10.4) | Resolve Studio local ML/colour tools, set and built by a Claude assistant | lesson 10.2/10.4 records; nq-clean.mov → nq-master-graded.mov | You (same EULA; no generative service involved) | None for rights; exempt "minor edit" for YouTube |
+
+**What you must check / what isn't settled:**
+- **The third-party audio chain (elements 6–9).** Runway's ToU doesn't mention ElevenLabs or any third-party model terms, so on its face §4.4 covers these outputs like any other. But Runway's help center refused automated reading (HTTP 403), so I could not verify whether Runway posts separate terms for Audio-tab models (its "Creating with Eleven V3" article confirms they're third-party but I couldn't read it). ElevenLabs' own documents say model-provider terms can apply when its models power other products — those don't bind you directly (your contract is with Runway), but the indemnity chain for the music is the least settled link. Check that help article while signed in; your task IDs and SHA-256es are your provenance if a Content ID claim ever lands on the score.
+- **Copyright in the raw shots: effectively none.** USCO Part 2 (Jan 2025, still the governing US guidance): prompts alone don't make you the author. You can publish and monetize, but you likely can't stop someone else using a similar Gen-4.5 output — and Runway warns outputs may not be unique.
+- **Runway keeps a license.** Not an ownership issue, but your inputs and outputs can be used by Runway, including to train its models; current ToU shows no opt-out.
+- **Compliance condition.** Runway's "no restriction on commercial use" is conditioned on compliance with the Agreement — keep the account in good standing.
+- **Scope of my check.** I verified the platform rule (YouTube), US copyright guidance, Runway's ToU, Anthropic's Consumer Terms and the BMD EULA. I did **not** review statutory disclosure law elsewhere (e.g. EU AI Act Art. 50 transparency, in force for deployers since Aug 2026) — the YouTube label plus the description paragraph is the standard practical answer, but that's outside what I checked.
+
+## 4. Sources
+
+- YouTube Help, "Disclosing use of GenAI content" — https://support.google.com/youtube/answer/14328491?hl=en — no last-updated date shown (page © 2026 Google); read 1 Dec 2026. (Realistic-content test, the four triggers incl. "generates a realistic scene that didn't occur" and AI music; exempt minor edits incl. upscaling; label placement; penalties.)
+- YouTube Help, "Understanding 'How this content was made' disclosures" — https://support.google.com/youtube/answer/15447836?hl=en — surfaced in search 1 Dec 2026 (label wording viewers see).
+- Runway, Terms of Use — https://runway.com/terms-of-use — last updated 23 Oct 2026; read 1 Dec 2026. (§4.4 no ownership claim, no commercial restriction, training license; §10.1(a) outputs may not be unique; §5(viii) no competing-model use.)
+- Runway Help, "Creating with Eleven V3" — https://help.runwayml.com/hc/en-us/articles/54002184885011 — confirms Eleven V3 is a third-party ElevenLabs model on Runway; full article returned 403 to automated reading, 1 Dec 2026 — this is the open check.
+- U.S. Copyright Office, *Copyright and Artificial Intelligence, Part 2: Copyrightability* — https://www.copyright.gov/newsnet/2025/1060.html — released 29 Jan 2025; read via the Office's notice and firm summaries (Skadden, Reed Smith) 1 Dec 2026. (Human authorship required; prompts alone insufficient; selection/arrangement/modification can be protected; AI content inside a larger human work doesn't taint the whole.)
+- Anthropic, Consumer Terms of Service — https://www.anthropic.com/legal/consumer-terms — effective 8 Oct 2025; read 1 Dec 2026. (§4: "we assign to you all of our right, title, and interest—if any—in Outputs.")
+- Blackmagic Design, DaVinci Resolve license — read locally from `C:\Program Files\Blackmagic Design\DaVinci Resolve\Documents\License.html` (ships with your Studio 21.1.1 install), 1 Dec 2026. (Standard software EULA; no claim on rendered output.)
+- Film records used: `videos\m01-01-idea-to-three-shots\assets\clips\takes.json`, `videos\m01-03-cut-it-to-music\assets\clips\takes.json`, `videos\m04-01-resolves-edit-page\assets\RECORDS.md` (read to trace the reaction shot), `videos\m04-04-layering-simple-sound\assets\RECORDS.md`, `videos\m04-05-recut-your-first-film\assets\RECORDS.md` (all under `G:\My Drive\Courses\Learn_AI_Filmmaking\`).
+
+One action item before upload: pull the reaction shot's task ID from lesson 1.2's records into this log (row 5) — everything else has full provenance (task ID + SHA-256).

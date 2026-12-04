@@ -1,0 +1,38 @@
+RE-CUT YOUR FIRST FILM
+Learn AI Filmmaking, lesson 4.5, the Module 4 checkpoint. DaVinci Resolve 21 (the free version is fine), the Edit page. Windows keys; on a Mac, Alt is Option.
+
+WHAT YOU NEED
+- A copy of your first film's timeline (Module 1), with your sound from lesson 4.4 on its own track, its level set and its fades in.
+- That sound belongs to one shot: a door, a splash, a line someone says. A sound under the whole film can't make a J-cut or an L-cut.
+
+A J-CUT: THE SOUND COMES FIRST
+- Find the cut to the sound's shot.
+- Drag the sound's clip left so it starts before that cut. Ours: the ship's bell at 4.75 s, 1.25 s before the cut to the ship at 6 s.
+- On the tracks, the sound's edge sits to the left of the picture's cut.
+
+AN L-CUT: THE SOUND RUNS ON
+- Start the sound in its own shot, and let it run on past the next cut. Ours, from lesson 4.4: Ama's shout runs on over the cut back to the flag.
+- On the tracks, the sound's end sits to the right of the picture's cut.
+
+A VOICE? If you lowered the music under it (lesson 4.4), the dip is keyframes on the music clip. Move the voice and the dip stays where it was: move the music's four keyframes by the same amount.
+
+Your first film's shots have no sound of their own, so there's nothing to unlink: you just move the clip. (A clip with its own sound: lesson 4.3, Alt-click the cut on one track and drag.)
+
+CHECK IT
+- Play it. Point to the sound's edge and the picture's cut.
+- Is it loud enough to hear, and still under the music? Ours sits about 3 dB under.
+
+VERSION TWO
+- Render it under a new name (Deliver page, or Quick Export): {your film} v2. Keep version one; don't render over it.
+- (Ours is No Quarter v4 in Resolve: v1 was Module 1's cut, v2 lesson 4.1's re-cut, v3 lesson 4.4's layers. Yours only needs two.)
+
+POST IT IN THE COURSE COMMUNITY, WITH THREE SHORT LINES
+- What you added.
+- Where to listen, with a time.
+- One question for whoever watches.
+- Then answer one other learner's question.
+
+OURS, FOR NO QUARTER
+- Added: a ship's bell, a J-cut into the ship. The sea, Ama's shout and the dip came in 4.4.
+- Listen at 4.75 s: the bell starts before we see the ship.
+- Our question: does the bell come too early, or too late?

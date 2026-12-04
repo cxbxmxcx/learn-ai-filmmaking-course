@@ -1,0 +1,49 @@
+READING THE BOARD
+Learn AI Filmmaking, lesson 5.2: The storyboard
+
+A storyboard is one picture for every row of your shot table, laid out in the order the film plays. You read it as a film, not as a set of pictures: a frame can be fine on its own and still break the cut.
+
+
+MAKE IT
+
+1. Sheets first. One reference sheet for every person and thing that shows up in more than one shot (prompt templates 1 and 2). Check the small details in every view.
+2. One frame per row. The row's first frame, word for word, with only the sheets for who and what the row names (prompt template 3). Make each once.
+3. Lay it out in order. Any tool that holds pictures in a grid will do: a slide deck, a document, a design app. Twelve to a page reads well. Under each frame, copy three things from its row: the row number, its seconds and its cut.
+
+
+READ IT, PAIR BY PAIR
+
+Put each frame against the one before it, and ask four things:
+
+1. Same people, same car? Faces, clothes, the details on the sheet.
+2. Same place? Does the place change only where the script changes it? Look through the windows too.
+3. Same direction? Is everything moving the same way across the screen as in the frame before, and as the row's action says?
+4. Does the cut work? Read the cut under the first frame, and look at the second.
+
+Then give your chat the pages and the table and ask it to read the board too (prompt template 4). Check its list against yours, one row at a time. Keep what's right, and cross out what isn't.
+
+
+MARK THE FRAMES THAT FAIL
+
+Mark each one on the board, and write one line on what's wrong. Don't fix anything yet. That list is your difficult shots, and the next lesson starts from it.
+
+Ours, from Burnout's board:
+
+  8          The car faces left. Its row's action says left to right.
+  20         The jump cut into 21 flips Vic to the other side of the screen. (The chat found this one.)
+  25-27      The car park doesn't keep its shape: a roof over the top level, and the landing under one.
+  28         The motorbikes face away from the gap they brake at. (The chat found this one.)
+  32-33      The car arrives facing right and is parked facing left.
+  36         The car flies off the ferry, towards the dock.
+  38         The camera is behind the car, so the police lights are ahead of it, not on the dock. (The chat found this one.)
+  39         The car faces left on the deck. Its row's action says left to right.
+  41-45      The ferry is gone: a city street through the windows.
+
+Noticed, not marked: Vic has a cut on his cheek in 11 and 33 and nowhere else, and Rosa has scratches in 16 and 44. Their faces, hair and clothes hold; the marks come and go. Make-up is part of "same people": if your story doesn't explain a mark, list it with the failures.
+
+Most of ours share a cause: what the picture needed wasn't in the first frame. Which way things travel is written in the action column, and a picture model only reads the first frame. The rows inside the car never say it's on a ferry.
+
+
+DONE WHEN
+
+Every row has a frame, the board is in order, and the failures are marked.

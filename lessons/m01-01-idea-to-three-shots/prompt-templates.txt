@@ -1,0 +1,54 @@
+PROMPT TEMPLATES
+Learn AI Filmmaking, lesson 1.1: Idea to three shots
+
+Every prompt this lesson shows, in the order it shows them, ready to copy. Replace each {blank in curly brackets} with your own film's details and leave the rest word for word. Under each template is ours, for No Quarter, so you can see one filled in.
+
+The steps around these prompts are in three-shot-prompts.txt, beside this file.
+
+
+1. THE ONE-LINE IDEA
+   One person, one thing noticed, one change. If it needs the words "and then", it's too long for three shots.
+
+    {someone} notices {something}, and it changes things.
+
+    Ours: A lookout sees a sail in the fog, and it's flying the black flag.
+
+
+2. THE SHOT PROMPT
+   Four parts, then "No text." Shot 1 shows the place, shot 2 the person, shot 3 what changes. Keep the light and look words the same in all three.
+
+    {shot size} of {who or what, doing one thing}. {camera move}. {light and look}. No text.
+
+    Ours, shot 1: Wide shot of a single patched grey sail emerging from thick fog on a flat calm sea at dawn. Slow push in. Cold blue dawn light, haze, real ocean water, 35mm film look, fine grain. No text.
+    Ours, shot 2: Medium shot of a young Black woman with cropped hair and a torn cream linen shirt, standing at the rail of a wooden ship, raising a brass spyglass to her eye. Slow push in. Cold blue dawn light, fog behind her, 35mm film look, fine grain. No text.
+    Ours, shot 3: Low angle shot of a black flag with a white skull and crossed bones unfurling and snapping in the wind at the top of a ship's mast. Static camera. Cold blue dawn light, fog, 35mm film look, fine grain. No text.
+
+
+3. THE REQUEST TO YOUR ASSISTANT
+   Paste this into a new chat with your assistant. The square brackets are for the assistant to fill; the curly one is yours.
+
+    I'm making a 15-second film with three shots, five seconds each. Here's my idea in one line: {your one line}
+
+    Write three video prompts using this template:
+    [SHOT SIZE] of [WHO OR WHAT, DOING ONE THING]. [CAMERA MOVE]. [LIGHT AND LOOK].
+
+    Shot 1 shows the place. Shot 2 shows the person. Shot 3 shows what changes.
+    Use the same LIGHT AND LOOK words in all three shots. One action per shot. No text on screen. The person is invented, not a real person.
+
+   Ours, with our line in it:
+
+    I'm making a 15-second film with three shots, five seconds each. Here's my idea in one line: A lookout sees a sail in the fog, and it's flying the black flag.
+
+    Write three video prompts using this template:
+    [SHOT SIZE] of [WHO OR WHAT, DOING ONE THING]. [CAMERA MOVE]. [LIGHT AND LOOK].
+
+    Shot 1 shows the place. Shot 2 shows the person. Shot 3 shows what changes.
+    Use the same LIGHT AND LOOK words in all three shots. One action per shot. No text on screen. The person is invented, not a real person.
+
+   What came back for us, unedited (a new Claude Sonnet chat):
+
+    1. Wide shot of a weathered wooden crow's nest high on a ship's mast, empty rigging creaking in the wind. Slow push-in toward the nest. Cold grey fog, desaturated teal and steel tones, soft diffused overcast light, 35mm film grain.
+    2. Close-up of an invented young sailor with a salt-weathered face and a wool cap, lifting a brass spyglass to one eye. Slow push-in on the face. Cold grey fog, desaturated teal and steel tones, soft diffused overcast light, 35mm film grain.
+    3. Wide shot of a tall dark sailing ship slowly emerging from thick fog, a black flag whipping at its mast. Static camera. Cold grey fog, desaturated teal and steel tones, soft diffused overcast light, 35mm film grain.
+
+   Then edit the draft yourself. Ask of every prompt: what does this shot have to show, and will it be big enough to see? Our edited prompts are under template 2.

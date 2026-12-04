@@ -1,0 +1,497 @@
+1
+00:00:00,400 --> 00:00:03,900
+[No Quarter: the sea, and music]
+
+2
+00:00:04,880 --> 00:00:07,820
+In the last lesson,
+our look turned her skin grey.
+
+3
+00:00:07,860 --> 00:00:11,560
+This is the same look,
+built by an AI assistant from our notes,
+
+4
+00:00:11,600 --> 00:00:13,360
+with her skin kept out of it.
+
+5
+00:00:13,400 --> 00:00:15,780
+No Quarter is this lesson's example film.
+
+6
+00:00:15,820 --> 00:00:19,120
+The assistant builds the grade,
+and we check every step.
+
+7
+00:00:19,160 --> 00:00:20,870
+Then you do yours.
+
+8
+00:00:21,300 --> 00:00:25,880
+This lesson: the brief, what the assistant
+can do inside Resolve, the match,
+
+9
+00:00:25,920 --> 00:00:31,490
+the look, her skin, the horizon,
+every cut again, and the free route.
+
+10
+00:00:32,559 --> 00:00:35,520
+The brief is our grade
+notes from the last lesson.
+
+11
+00:00:35,560 --> 00:00:39,110
+Notes one to three are decided:
+the reference, the match, and the look.
+
+12
+00:00:39,150 --> 00:00:42,740
+Four to six were left for this lesson:
+keep her skin out of the look,
+
+13
+00:00:42,780 --> 00:00:46,500
+fix the pinker horizon in S1,
+and one last match.
+
+14
+00:00:46,540 --> 00:00:48,720
+Here's the message we sent, word for word.
+
+15
+00:00:48,760 --> 00:00:51,060
+Where the notes are, and which timeline.
+
+16
+00:00:51,100 --> 00:00:52,500
+Follow the notes in order.
+
+17
+00:00:52,540 --> 00:00:56,820
+After each step, render,
+measure, and tell us the numbers.
+
+18
+00:00:56,860 --> 00:00:58,700
+Say what Resolve won't let it do.
+
+19
+00:00:58,740 --> 00:01:00,900
+Then write the steps for the free version.
+
+20
+00:01:00,940 --> 00:01:04,380
+And the rules: scripting only,
+and nothing deleted.
+
+21
+00:01:04,420 --> 00:01:06,980
+To do this,
+you need DaVinci Resolve Studio.
+
+22
+00:01:07,020 --> 00:01:09,520
+The assistant works through
+Resolve's scripting,
+
+23
+00:01:09,560 --> 00:01:13,380
+and since version twenty-one point one,
+that's in Studio only.
+
+24
+00:01:13,420 --> 00:01:15,590
+The free route comes at the end.
+
+25
+00:01:17,120 --> 00:01:19,760
+Here's how it built the grade,
+in its own words.
+
+26
+00:01:19,800 --> 00:01:22,400
+Through scripting,
+it can set each shot's primaries,
+
+27
+00:01:22,440 --> 00:01:24,120
+and put a LUT on a node.
+
+28
+00:01:24,160 --> 00:01:27,360
+It can't add a node,
+or draw a qualifier or a window.
+
+29
+00:01:27,400 --> 00:01:29,360
+So it wrote its keys as small programs,
+
+30
+00:01:29,400 --> 00:01:33,120
+called DCTLs, that sit where a LUT goes.
+
+31
+00:01:33,160 --> 00:01:34,360
+We tested the order.
+
+32
+00:01:34,400 --> 00:01:37,100
+Inside a node,
+the primaries come first, then the LUT.
+
+33
+00:01:37,140 --> 00:01:39,140
+So the match comes before the look.
+
+34
+00:01:39,180 --> 00:01:41,120
+Here's S1 on the Color page.
+
+35
+00:01:41,160 --> 00:01:45,180
+One node, with a LUT on it,
+and the match in the primaries.
+
+36
+00:01:45,220 --> 00:01:48,470
+Lift and gain land within
+two hundredths of our notes.
+
+37
+00:01:49,980 --> 00:01:52,360
+Step one, the match.
+
+38
+00:01:52,400 --> 00:01:55,380
+It reports every cut agreeing,
+blue over red.
+
+39
+00:01:55,420 --> 00:01:56,940
+Don't take its word for it.
+
+40
+00:01:56,980 --> 00:01:59,840
+We measured its renders
+with the last lesson's measures,
+
+41
+00:01:59,880 --> 00:02:01,800
+and we get the same numbers.
+
+42
+00:02:01,840 --> 00:02:04,760
+Then the look, one recipe on every shot.
+
+43
+00:02:04,800 --> 00:02:09,540
+The sky turns cold, and two cuts
+drift apart, as note six said.
+
+44
+00:02:09,580 --> 00:02:13,200
+And on the vectorscope,
+her skin falls from about nine to three.
+
+45
+00:02:13,240 --> 00:02:14,930
+It goes grey.
+
+46
+00:02:16,420 --> 00:02:17,660
+Note four.
+
+47
+00:02:17,700 --> 00:02:21,200
+Its first skin key brought her
+colour back, and its numbers passed.
+
+48
+00:02:21,240 --> 00:02:23,340
+But a number only checks what it measures.
+
+49
+00:02:23,380 --> 00:02:25,130
+So we checked what the key touched:
+
+50
+00:02:25,170 --> 00:02:28,220
+the difference between the look
+with the key and without it.
+
+51
+00:02:28,260 --> 00:02:29,980
+Her face and hands, yes.
+
+52
+00:02:30,020 --> 00:02:32,620
+But also the wooden rail, the hull boards,
+
+53
+00:02:32,660 --> 00:02:35,100
+and blocks of her shirt that come and go.
+
+54
+00:02:35,140 --> 00:02:37,980
+A qualifier picks colours, not objects.
+
+55
+00:02:38,020 --> 00:02:40,100
+So we sent it back, with two asks.
+
+56
+00:02:40,140 --> 00:02:42,140
+Keep the key to her skin only.
+
+57
+00:02:42,180 --> 00:02:45,130
+And check the key itself, moving.
+
+58
+00:02:47,400 --> 00:02:50,040
+It measured, and agreed.
+
+59
+00:02:50,080 --> 00:02:53,520
+The wet wood and the shirt folds
+sit on the same colour as her skin,
+
+60
+00:02:53,560 --> 00:02:55,560
+so no colour key can separate them.
+
+61
+00:02:55,600 --> 00:02:57,540
+It needs a shape that moves with her.
+
+62
+00:02:57,580 --> 00:03:01,540
+By hand in Resolve,
+that's a qualifier plus a tracked window.
+
+63
+00:03:01,580 --> 00:03:03,180
+Scripting can't track a window,
+
+64
+00:03:03,220 --> 00:03:06,060
+so the assistant built
+the matte outside Resolve,
+
+65
+00:03:06,100 --> 00:03:10,700
+frame by frame, and used it
+in a small Fusion comp on her two shots.
+
+66
+00:03:10,740 --> 00:03:13,940
+Adding that by script opened
+file dialogs in Resolve.
+
+67
+00:03:13,980 --> 00:03:18,120
+The assistant stopped, told us
+which buttons to press, and waited.
+
+68
+00:03:18,160 --> 00:03:20,070
+We pressed them by hand.
+
+69
+00:03:23,540 --> 00:03:27,980
+Then it moved the look off the group,
+into each shot's own node,
+
+70
+00:03:28,020 --> 00:03:31,600
+and reported her skin kept,
+and nothing else touched.
+
+71
+00:03:31,640 --> 00:03:34,220
+Our check, the same way as before.
+
+72
+00:03:34,260 --> 00:03:37,400
+Now the key touches her skin,
+and nothing else.
+
+73
+00:03:37,440 --> 00:03:39,740
+The rail and the brass stay in the look.
+
+74
+00:03:39,780 --> 00:03:44,180
+And her skin keeps most of its colour:
+eight and a half, and six.
+
+75
+00:03:44,220 --> 00:03:46,520
+Matched, it was about nine and eight.
+
+76
+00:03:46,560 --> 00:03:48,650
+The look alone gave three.
+
+77
+00:03:50,200 --> 00:03:51,500
+Note five.
+
+78
+00:03:51,540 --> 00:03:54,580
+The match turned the horizon in S1 pinker.
+
+79
+00:03:54,620 --> 00:03:57,860
+Here it is, before the match, and matched.
+
+80
+00:03:57,900 --> 00:04:00,360
+The look itself takes
+most of the pink back out.
+
+81
+00:04:00,400 --> 00:04:02,800
+The assistant's fix finishes the job.
+
+82
+00:04:02,840 --> 00:04:04,940
+It keyed the bright pink inside a window,
+
+83
+00:04:04,980 --> 00:04:08,100
+left of the sail,
+and moved it towards blue.
+
+84
+00:04:08,140 --> 00:04:12,900
+On the patch we measured last time,
+blue over red goes from point nine six,
+
+85
+00:04:12,940 --> 00:04:15,980
+matched,
+to one point one two with the look,
+
+86
+00:04:16,020 --> 00:04:18,890
+and one point one six, fixed.
+
+87
+00:04:20,440 --> 00:04:23,420
+Note six: check every cut again.
+
+88
+00:04:23,460 --> 00:04:27,920
+After one last match in each
+shot's primaries, every cut agrees.
+
+89
+00:04:27,960 --> 00:04:31,080
+The darkest point in S1 stays in the fog,
+not black.
+
+90
+00:04:31,120 --> 00:04:35,320
+And the jumps in brightness stay,
+because they're the shots themselves.
+
+91
+00:04:35,360 --> 00:04:37,450
+Here's No Quarter, graded.
+
+92
+00:04:37,600 --> 00:04:48,080
+[No Quarter, graded: the sea under
+the music, and a distant bell]
+
+93
+00:04:48,120 --> 00:04:50,400
+[Ama shouts: “Black flag! All hands!”]
+
+94
+00:04:51,500 --> 00:04:54,740
+With the free version,
+the assistant can't reach Resolve,
+
+95
+00:04:54,780 --> 00:04:58,460
+but every step works by hand,
+and it wrote the steps for you.
+
+96
+00:04:58,500 --> 00:05:00,460
+Type the numbers into the primaries:
+
+97
+00:05:00,500 --> 00:05:03,180
+the match in each shot,
+then the look after it.
+
+98
+00:05:03,220 --> 00:05:06,020
+For her skin,
+in her two shots, a qualifier,
+
+99
+00:05:06,060 --> 00:05:09,800
+with the highlight on to see the key,
+and a window that tracks her.
+
+100
+00:05:09,840 --> 00:05:13,760
+For the horizon,
+a window and a qualifier on S1.
+
+101
+00:05:13,800 --> 00:05:17,770
+Then check every cut with a still
+and a wipe, on the parade.
+
+102
+00:05:19,460 --> 00:05:23,240
+Everything's in your resources:
+the messages, the replies,
+
+103
+00:05:23,280 --> 00:05:25,060
+the steps for the free version,
+
+104
+00:05:25,100 --> 00:05:28,830
+a message template for yours,
+and our grade notes.
+
+105
+00:05:30,320 --> 00:05:31,980
+Now yours.
+
+106
+00:05:32,020 --> 00:05:35,980
+Send your grade notes to an assistant,
+and ask it to measure every step.
+
+107
+00:05:36,020 --> 00:05:37,760
+Then check three things yourself.
+
+108
+00:05:37,800 --> 00:05:40,340
+Its numbers, against your own measure.
+
+109
+00:05:40,380 --> 00:05:42,480
+What each key touches, moving.
+
+110
+00:05:42,520 --> 00:05:44,220
+And the film, played through.
+
+111
+00:05:44,260 --> 00:05:46,270
+Next, you post your master.

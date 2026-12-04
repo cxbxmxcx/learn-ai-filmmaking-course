@@ -1,0 +1,26 @@
+PROMPT TEMPLATES
+Learn AI Filmmaking, lesson 3.2: Moving the camera
+
+Every prompt this lesson shows, in the order it shows them, ready to copy. Replace each {blank in curly brackets} with your own film's details and leave the rest word for word. Under each template is ours, for Show and Tell, so you can see one filled in.
+
+The terms, what came back for us, and the whole conversation are in camera-moves-sheet.txt, beside this file.
+
+
+1. SHOULD THE CAMERA MOVE?
+   In the same chat as lesson 3.1, after the image prompt for your shot.
+
+    That prompt gave me the shot I wanted. Now the camera. It's a {length}-second shot, and it starts on that picture. Should the camera move? Give me three options, and make one of them no move at all. For each one, name the move in standard film terms and say in one sentence what it tells the audience. Don't pick one.
+
+   Ours, word for word:
+
+    That prompt gave me the shot I wanted. Now the camera. It's a five-second shot, and it starts on that picture. Should the camera move? Give me three options, and make one of them no move at all. For each one, name the move in standard film terms and say in one sentence what it tells the audience. Don't pick one.
+
+
+2. THE ONE SENTENCE FOR THE MOVE
+   In the same chat. You choose; say why, how it should go and where it should end.
+
+    Number {N}, {the move}, because {your reason}. Keep it {slow or fast}, and end on {what the shot ends on}. Write the one sentence I add to the video prompt for that move, and nothing else.
+
+   Ours, word for word:
+
+    Number 3, the tilt up, because it finishes what the shot started: a kid looking up. Keep it slow, and end on his head and the sky through the hole. Write the one sentence I add to the video prompt for that move, and nothing else.

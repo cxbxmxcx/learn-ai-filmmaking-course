@@ -1,0 +1,501 @@
+1
+00:00:00,800 --> 00:00:04,000
+Seventh in Line is this
+lesson's example film.
+
+2
+00:00:04,040 --> 00:00:07,900
+The great hall, the funeral
+feast, and seven heirs.
+
+3
+00:00:07,940 --> 00:00:09,960
+The chandelier is about to fall.
+
+4
+00:00:10,000 --> 00:00:14,220
+We gave the video model this frame,
+with three words: a chandelier falls.
+
+5
+00:00:14,260 --> 00:00:15,410
+Watch.
+
+6
+00:00:21,600 --> 00:00:22,580
+It fell.
+
+7
+00:00:22,620 --> 00:00:26,080
+And something about it is off,
+even if it's hard to say what.
+
+8
+00:00:26,120 --> 00:00:28,020
+Why does an effect look fake?
+
+9
+00:00:28,060 --> 00:00:30,740
+That's this lesson:
+what makes an effect believable,
+
+10
+00:00:30,780 --> 00:00:33,220
+why your eye catches it, two films,
+
+11
+00:00:33,260 --> 00:00:35,200
+one that got it right and one that didn't,
+
+12
+00:00:35,240 --> 00:00:37,340
+and how to prompt one that belongs.
+
+13
+00:00:37,380 --> 00:00:39,050
+Then you do yours.
+
+14
+00:00:42,760 --> 00:00:45,840
+An effect looks fake when it
+doesn't belong to its shot.
+
+15
+00:00:45,880 --> 00:00:49,760
+The thing itself, the chandelier or
+the explosion, is only part of it.
+
+16
+00:00:49,800 --> 00:00:51,940
+The rest is how the world answers it.
+
+17
+00:00:51,980 --> 00:00:54,940
+In the book, this figure
+takes an explosion apart.
+
+18
+00:00:54,980 --> 00:00:56,980
+The light it throws on
+everything around it.
+
+19
+00:00:57,020 --> 00:00:59,600
+The smoke and dust it pushes into the air.
+
+20
+00:00:59,640 --> 00:01:01,560
+The arc of what flies.
+
+21
+00:01:01,600 --> 00:01:03,720
+What it does to the surfaces it hits.
+
+22
+00:01:03,760 --> 00:01:05,560
+And the camera's response.
+
+23
+00:01:05,600 --> 00:01:09,430
+Take those away,
+and what's left looks pasted on.
+
+24
+00:01:11,200 --> 00:01:14,900
+Look at ours again,
+with those five in mind: the light,
+
+25
+00:01:14,940 --> 00:01:19,380
+the air, the weight,
+the surfaces, the camera.
+
+26
+00:01:19,420 --> 00:01:21,640
+Which of them answer the fall?
+
+27
+00:01:21,680 --> 00:01:24,290
+Pause, and decide for yourself.
+
+28
+00:01:26,260 --> 00:01:27,900
+Why does the eye catch it?
+
+29
+00:01:27,940 --> 00:01:31,540
+You've watched things fall,
+burn and splash your whole life.
+
+30
+00:01:31,580 --> 00:01:33,580
+You know how fast a heavy thing drops,
+
+31
+00:01:33,620 --> 00:01:35,760
+and that a fire lights the faces near it.
+
+32
+00:01:35,800 --> 00:01:38,440
+You check that before
+you check any detail.
+
+33
+00:01:38,480 --> 00:01:40,160
+And films have trained us too.
+
+34
+00:01:40,200 --> 00:01:42,560
+The book points out
+that real explosions are
+
+35
+00:01:42,600 --> 00:01:45,580
+often far less dramatic
+than the ones on screen.
+
+36
+00:01:45,620 --> 00:01:50,410
+Audiences expect the film version,
+so we build effects the way films do.
+
+37
+00:01:52,400 --> 00:01:55,740
+Two films, described
+over our own sketches.
+
+38
+00:01:55,780 --> 00:01:58,180
+Jurassic Park, 1993.
+
+39
+00:01:58,220 --> 00:02:01,820
+In the storm, some shots
+of the T-rex are made by computer.
+
+40
+00:02:01,860 --> 00:02:04,200
+The rain was already
+falling in those shots.
+
+41
+00:02:04,240 --> 00:02:06,200
+The team filmed more rain and splashes
+
+42
+00:02:06,240 --> 00:02:08,340
+against black and layered them over it,
+
+43
+00:02:08,380 --> 00:02:11,200
+and they wrote a shader
+that runs rain down its skin.
+
+44
+00:02:11,240 --> 00:02:13,660
+It gets as wet as everything
+else in the frame.
+
+45
+00:02:13,700 --> 00:02:15,410
+It belongs.
+
+46
+00:02:17,160 --> 00:02:20,000
+The Mummy Returns, 2001.
+
+47
+00:02:20,040 --> 00:02:24,580
+The Scorpion King, a creature made
+by computer on an actor's likeness.
+
+48
+00:02:24,620 --> 00:02:26,480
+The effects supervisor
+has said his team had
+
+49
+00:02:26,520 --> 00:02:28,560
+only a few days of reference of the actor.
+
+50
+00:02:28,600 --> 00:02:33,300
+Up close, the skin has no fine detail,
+and it reads as plastic.
+
+51
+00:02:33,340 --> 00:02:35,260
+It's still the shot people point to.
+
+52
+00:02:35,300 --> 00:02:38,450
+What it lacked was enough
+of the real thing to match.
+
+53
+00:02:44,000 --> 00:02:47,000
+So how do you prompt
+an effect that belongs?
+
+54
+00:02:47,040 --> 00:02:49,680
+The book calls it the prompting balance.
+
+55
+00:02:49,720 --> 00:02:51,760
+Too vague, and the model improvises.
+
+56
+00:02:51,800 --> 00:02:55,180
+You get the effect, but not
+where or how you wanted it.
+
+57
+00:02:55,220 --> 00:02:58,920
+Over-specified in the wrong way,
+and the effects fight the shot.
+
+58
+00:02:58,960 --> 00:03:02,060
+The sweet spot frames
+the effect inside the scene:
+
+59
+00:03:02,100 --> 00:03:05,480
+what causes it, where it happens,
+what it does to the light,
+
+60
+00:03:05,520 --> 00:03:09,180
+to the air, who reacts,
+and what the camera does,
+
+61
+00:03:09,220 --> 00:03:14,700
+in words the model knows,
+like dust burst or candle smoke.
+
+62
+00:03:14,740 --> 00:03:18,160
+The common mistake is naming
+the effect and not the scene.
+
+63
+00:03:18,200 --> 00:03:20,080
+And it isn't about length.
+
+64
+00:03:20,120 --> 00:03:22,980
+Our over-specified prompt is 55 words.
+
+65
+00:03:23,020 --> 00:03:25,650
+Our framed one is 93.
+
+66
+00:03:27,640 --> 00:03:31,400
+Here are ours: the same
+first frame, three prompts.
+
+67
+00:03:31,440 --> 00:03:34,160
+Prompt A is the vague one,
+the three words you saw.
+
+68
+00:03:34,200 --> 00:03:36,520
+The model chose everything we didn't say.
+
+69
+00:03:36,560 --> 00:03:38,100
+It comes down onto the table.
+
+70
+00:03:38,140 --> 00:03:42,480
+The heirs cover their faces,
+Wren too, and dust hazes the hall.
+
+71
+00:03:42,520 --> 00:03:45,000
+In our film, Wren doesn't notice a thing.
+
+72
+00:03:45,040 --> 00:03:47,550
+That's the joke, and it's gone.
+
+73
+00:03:49,520 --> 00:03:52,000
+Prompt B piles on effects words.
+
+74
+00:03:52,040 --> 00:03:54,420
+Every effect, and no scene.
+
+75
+00:03:54,460 --> 00:03:55,650
+Watch.
+
+76
+00:04:01,540 --> 00:04:03,940
+The camera leaves the heirs
+for the ceiling.
+
+77
+00:04:03,980 --> 00:04:07,300
+Light shafts, sparks,
+and the chandelier explodes on the table,
+
+78
+00:04:07,340 --> 00:04:09,380
+which candles and iron don't do.
+
+79
+00:04:09,420 --> 00:04:11,360
+Then dust whites out the frame.
+
+80
+00:04:11,400 --> 00:04:13,080
+The effects we listed are there:
+
+81
+00:04:13,120 --> 00:04:16,440
+the light shafts,
+the sparks, the dust storm.
+
+82
+00:04:16,480 --> 00:04:18,070
+The scene isn't.
+
+83
+00:04:20,020 --> 00:04:22,140
+Prompt C frames it in the scene.
+
+84
+00:04:22,180 --> 00:04:23,140
+Where it comes from.
+
+85
+00:04:23,180 --> 00:04:26,320
+The place: the table,
+in front of the prince in blue.
+
+86
+00:04:26,360 --> 00:04:27,740
+The light and the smoke.
+
+87
+00:04:27,780 --> 00:04:29,820
+Who reacts, and who doesn't.
+
+88
+00:04:29,860 --> 00:04:30,880
+And the camera.
+
+89
+00:04:30,920 --> 00:04:32,150
+Watch.
+
+90
+00:04:38,340 --> 00:04:39,660
+The scene is right.
+
+91
+00:04:39,700 --> 00:04:42,360
+It lands on the table
+in front of the prince in blue.
+
+92
+00:04:42,400 --> 00:04:45,100
+Its candles go out, and smoke rises.
+
+93
+00:04:45,140 --> 00:04:48,740
+The heirs gasp, and Wren
+keeps her chin on her hand.
+
+94
+00:04:48,780 --> 00:04:50,510
+The joke is back.
+
+95
+00:04:52,480 --> 00:04:55,970
+But look at the fall itself,
+one frame at a time.
+
+96
+00:05:02,140 --> 00:05:05,060
+At frame 33, it's on the table.
+
+97
+00:05:05,100 --> 00:05:08,060
+Seven frames later,
+it's back up at their heads.
+
+98
+00:05:08,100 --> 00:05:09,440
+Then it falls again.
+
+99
+00:05:09,480 --> 00:05:11,120
+Iron doesn't bounce.
+
+100
+00:05:11,160 --> 00:05:14,920
+And the flicker and the goblets
+we asked for, we can't see.
+
+101
+00:05:14,960 --> 00:05:16,800
+Framing the effect fixed the scene.
+
+102
+00:05:16,840 --> 00:05:18,620
+It didn't fix the physics.
+
+103
+00:05:18,660 --> 00:05:22,270
+That takes the pillars,
+one at a time, in the next lesson.
+
+104
+00:05:24,440 --> 00:05:29,050
+Every prompt in this lesson is
+in your resources, as a template.
+
+105
+00:05:29,260 --> 00:05:33,990
+Copy it, fill in the blanks for your film,
+and check it against ours.
+
+106
+00:05:35,900 --> 00:05:36,960
+Now yours.
+
+107
+00:05:37,000 --> 00:05:40,160
+Pick one effect your film needs,
+or one you've made.
+
+108
+00:05:40,200 --> 00:05:42,720
+Play it, and name what's
+missing: the light,
+
+109
+00:05:42,760 --> 00:05:46,580
+the air, the weight,
+the surfaces, the camera.
+
+110
+00:05:46,620 --> 00:05:49,200
+Then write the framed prompt:
+where it comes from,
+
+111
+00:05:49,240 --> 00:05:53,300
+the place, the light, the air,
+who reacts, and the camera.
+
+112
+00:05:53,340 --> 00:05:55,310
+Next, the pillars.

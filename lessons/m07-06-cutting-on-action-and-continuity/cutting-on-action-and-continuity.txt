@@ -1,0 +1,48 @@
+LESSON 7.6 · CUTTING ON ACTION AND CONTINUITY
+Learn AI Filmmaking · Module 7 (Editing)
+
+This file is a copy of the steps and the note from the video, so you can work from it. The teaching is in the video.
+
+THE STEPS
+1. Play your rough cut, and stop at every cut.
+2. Ask three things at each one:
+   - Does a movement carry across? (match on action)
+   - Does each look land where the other person is? (eyelines)
+   - Does left stay left? (the 180-degree line: people, and the way things travel)
+3. Mark each break, then choose a fix:
+   - Cut on the action: end the first shot mid-movement, start the next with the movement already going.
+   - Flip the shot. Free, but it mirrors everything: rings, scars, hair partings, which side the steering wheel is on, any writing. Check what flips.
+   - Put a neutral shot between: head-on or tail-on, right on the line. After it, a new direction reads as a turn.
+   - Put a cutaway between: a shot of something else, so the audience rebuilds the room.
+   - Or keep it on purpose, and write down why. A break works when everything around it holds and it lands on a moment that matters.
+4. Send the fixes to the assistant in Resolve as one note (template below).
+
+YOU'RE DONE WHEN
+Nobody watching notices a cut you didn't mean.
+
+NOTE TO THE ASSISTANT · TEMPLATE
+(Paste it under your standing instruction from lesson 4.2. Fill in the brackets.)
+
+    I'm fixing continuity in my film, [TITLE], in DaVinci Resolve. Please make a new project called "[PROJECT]" ([WIDTH]x[HEIGHT], [FPS] fps) and import these clips into its Media Pool:
+    - [FULL PATH TO CLIP] ([what happens in it; frames; with or without sound])
+    Build these timelines. Each starts at 0 s, with picture on V1 and each clip's own sound on A1. Frame numbers count from 0, and an end frame is the first frame not used.
+    1. "[TIMELINE NAME]": [clip] frames [A] to [B], then [clip] frames [C] to [D]. ([Why: e.g. the first ends mid-movement; the second starts with the movement already going.])
+    2. "[TIMELINE NAME]": [clip] cut into its shots at frames [list]. Flip shots [numbers] horizontally. ([Why: which side of the line the film keeps.])
+    Then render each timeline as an H.264 MP4 file, [WIDTH]x[HEIGHT], [FPS] fps, into [FOLDER], named [names].
+    Tell me every clip on every timeline with its source frames and timeline frames, which clips you flipped and how, and each timeline's length.
+
+Then check its work: play each render, and compare the frames against your sources. It reports what it did; it didn't look at the picture.
+
+OUR NOTE, SHORTENED (BURNOUT, 19 NOV 2026)
+Sent to a fresh Claude Sonnet assistant with the Resolve MCP, under the standing instruction. The video shows it word for word. Its first build came out one frame short per clip; it noticed, rebuilt the timelines and renders, and reported both. We then checked every render against the sources frame by frame.
+
+    I'm fixing continuity in my short film, Burnout, in DaVinci Resolve. Please make a new project called "Burnout Continuity" (1280x720, 24 fps) and import these five clips into its Media Pool: rows 31, 32 and 20 from the shoot, and runs 1 and 3 from the several-shot lesson.
+    Five timelines: "Shove at rest" (row 31 frames 24 to 97, then row 32 frames 0 to 67); "Shove on action" (row 31 frames 24 to 63, then row 32 frames 18 to 67); "Run 1 flipped" (seven shots, 3, 4, 6 and 7 flipped horizontally); "Run 3 flipped" (seven shots, 1, 3, 6 and 7 flipped); "Wrench jump cut" (four pieces of row 20: frames 0 to 12, 30 to 42, 62 to 74 and 84 to 96).
+    (Shortened here: the full message, with every path, is in the course's records.)
+
+FILMS MENTIONED (described, not shown; the pictures in the video are our own sketches)
+- 2001: A Space Odyssey (1968): the bone thrown into the air, and the match cut to a craft in orbit: a match on action meant to be seen.
+- Rear Window (1954): built on eyeline cuts: a man looks, the cut shows what he sees, the cut back shows what he makes of it.
+- The Shining (1980): film writers point to the washroom scene, where the camera crosses the line, and read it as a crossing chosen on purpose.
+- Breathless (1960): the car ride through Paris, cut as jump cuts; by most accounts decided in the cutting room.
+- Edward Dmytryk, On Film Editing (1984), rule 6: "Cut for proper values rather than for proper matches."

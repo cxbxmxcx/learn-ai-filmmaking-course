@@ -1,0 +1,477 @@
+1
+00:00:00,820 --> 00:00:04,340
+Point Last Seen is this
+lesson's example film.
+
+2
+00:00:04,380 --> 00:00:06,720
+Its sound is made and mixed.
+
+3
+00:00:06,760 --> 00:00:08,880
+Here it is, as it came out of the mix.
+
+4
+00:00:08,920 --> 00:00:10,070
+Listen.
+
+5
+00:00:11,018 --> 00:00:15,718
+RADIO: [a squelch] All teams, the subject
+is at base. He's safe. Stand down.
+
+6
+00:00:17,480 --> 00:00:18,460
+Quiet.
+
+7
+00:00:18,500 --> 00:00:21,540
+Now the same seconds, played
+as loud as films play online.
+
+8
+00:00:21,580 --> 00:00:22,750
+Listen.
+
+9
+00:00:23,685 --> 00:00:28,385
+RADIO: [a squelch] All teams, the subject
+is at base. He's safe. Stand down.
+
+10
+00:00:30,120 --> 00:00:32,660
+The whole film came up about 12 decibels.
+
+11
+00:00:32,700 --> 00:00:34,860
+This line came up a
+little less, about ten.
+
+12
+00:00:34,900 --> 00:00:35,900
+We'll see why.
+
+13
+00:00:35,940 --> 00:00:38,520
+Getting there is this
+lesson, in four steps:
+
+14
+00:00:38,560 --> 00:00:40,680
+the assistant builds it and measures it;
+
+15
+00:00:40,720 --> 00:00:42,160
+a limiter, by hand;
+
+16
+00:00:42,200 --> 00:00:43,760
+limiting after Resolve;
+
+17
+00:00:43,800 --> 00:00:44,760
+and listening.
+
+18
+00:00:44,800 --> 00:00:46,450
+Then you do yours.
+
+19
+00:00:50,180 --> 00:00:51,280
+Two numbers.
+
+20
+00:00:51,320 --> 00:00:56,560
+Loudness, in LUFS: how loud the whole
+film sounds, on average, to the ear.
+
+21
+00:00:56,600 --> 00:01:00,360
+And true peak: the single loudest moment.
+
+22
+00:01:00,400 --> 00:01:04,180
+YouTube plays videos
+at about minus 14 LUFS.
+
+23
+00:01:04,220 --> 00:01:07,960
+It turns louder ones down, but
+it doesn't turn quieter ones up.
+
+24
+00:01:08,000 --> 00:01:12,170
+So we aim for minus 14,
+with no peak above minus 1.
+
+25
+00:01:14,520 --> 00:01:17,020
+Step one: the assistant builds it.
+
+26
+00:01:17,060 --> 00:01:19,720
+It got the same standing
+instruction as in Module 4,
+
+27
+00:01:19,760 --> 00:01:24,750
+plus one line: no mouse, no
+keyboard, no screenshots.
+
+28
+00:01:25,320 --> 00:01:27,340
+Then this message, shown word for word.
+
+29
+00:01:27,380 --> 00:01:31,220
+Five layers, each on its
+own track with a name,
+
+30
+00:01:31,260 --> 00:01:32,760
+every level at zero.
+
+31
+00:01:32,800 --> 00:01:36,650
+Then render it, measure it,
+and tell us what it can't do.
+
+32
+00:01:37,020 --> 00:01:41,160
+Here's what it built: dialogue,
+effects, the takes' own sound,
+
+33
+00:01:41,200 --> 00:01:45,560
+the beds, and the music,
+each on its own named track.
+
+34
+00:01:45,600 --> 00:01:48,940
+Its measurement: minus 26 LUFS,
+
+35
+00:01:48,980 --> 00:01:51,650
+peaking at minus 1.9.
+
+36
+00:01:51,780 --> 00:01:55,220
+To reach minus 14, it
+needs 12 decibels more.
+
+37
+00:01:55,260 --> 00:01:59,630
+But the peaks are already near
+the top, so 12 more would clip.
+
+38
+00:01:59,760 --> 00:02:03,560
+It also said Resolve's Normalize
+couldn't be run from a script.
+
+39
+00:02:03,600 --> 00:02:04,520
+It can.
+
+40
+00:02:04,560 --> 00:02:06,100
+We tried it before the session,
+
+41
+00:02:06,140 --> 00:02:08,580
+and it only raised the
+film by about 1 decibel,
+
+42
+00:02:08,620 --> 00:02:10,640
+because it stops at the peaks.
+
+43
+00:02:10,680 --> 00:02:12,730
+Check what your assistant tells you.
+
+44
+00:02:15,800 --> 00:02:17,800
+Step two needs a person.
+
+45
+00:02:17,840 --> 00:02:19,420
+Gain alone can't do it.
+
+46
+00:02:19,460 --> 00:02:23,260
+You need a limiter: it holds
+back the few loudest moments,
+
+47
+00:02:23,300 --> 00:02:24,920
+so everything else can come up.
+
+48
+00:02:24,960 --> 00:02:27,100
+In Resolve it lives on the main bus,
+
+49
+00:02:27,140 --> 00:02:30,500
+in the Fairlight mixer, and
+a script can't switch it on.
+
+50
+00:02:30,540 --> 00:02:32,430
+So we did it by hand.
+
+51
+00:02:32,800 --> 00:02:36,500
+Then the assistant raised all
+five tracks by 12 decibels,
+
+52
+00:02:36,540 --> 00:02:38,060
+together, and rendered.
+
+53
+00:02:38,100 --> 00:02:42,840
+Minus 14.5 LUFS: on target.
+
+54
+00:02:42,880 --> 00:02:47,170
+But the peaks went over the top, and
+lowering the gain hardly moved them.
+
+55
+00:02:48,520 --> 00:02:52,280
+So we asked for an uncompressed copy,
+to see where the peaks came from.
+
+56
+00:02:52,320 --> 00:02:55,340
+They were in Resolve's
+own mix, right at the top.
+
+57
+00:02:55,380 --> 00:02:58,360
+We lowered the limiter's
+threshold and made it faster.
+
+58
+00:02:58,400 --> 00:03:00,280
+Every render still clipped.
+
+59
+00:03:00,320 --> 00:03:04,030
+The limiter wasn't holding the
+export, and we didn't find why.
+
+60
+00:03:06,400 --> 00:03:08,460
+So we limited after Resolve.
+
+61
+00:03:08,500 --> 00:03:12,480
+The assistant set the tracks back
+to zero, exported a clean copy,
+
+62
+00:03:12,520 --> 00:03:15,880
+and ran it through a
+free limiter, ffmpeg's.
+
+63
+00:03:15,920 --> 00:03:17,620
+We'd asked for the limiter first.
+
+64
+00:03:17,660 --> 00:03:19,660
+It put the gain first, which is right:
+
+65
+00:03:19,700 --> 00:03:23,300
+the limiter has to come last,
+so nothing gets past it.
+
+66
+00:03:23,340 --> 00:03:28,050
+13.8 decibels up, nothing
+allowed past minus 2.5.
+
+67
+00:03:28,100 --> 00:03:31,300
+Why minus 2.5, when the target is minus 1?
+
+68
+00:03:31,340 --> 00:03:35,520
+The limiter holds each sample, but
+the true peak, between the samples,
+
+69
+00:03:35,560 --> 00:03:39,000
+lands a little higher, and the
+compressed file can shift it again.
+
+70
+00:03:39,040 --> 00:03:43,300
+At minus two, its tests
+still peaked at minus 1.
+
+71
+00:03:43,340 --> 00:03:47,700
+The result: minus 14.1 LUFS.
+
+72
+00:03:47,740 --> 00:03:50,480
+True peak, minus 1.7.
+
+73
+00:03:50,520 --> 00:03:51,890
+On target.
+
+74
+00:03:55,020 --> 00:03:57,080
+Last step: listen.
+
+75
+00:03:57,120 --> 00:03:58,560
+The meter got us there.
+
+76
+00:03:58,600 --> 00:04:01,220
+The ears decide whether
+it still sounds right.
+
+77
+00:04:01,260 --> 00:04:03,820
+Here's the end, as mixed,
+then at the target.
+
+78
+00:04:03,860 --> 00:04:07,590
+Listen for the swell, and
+the silence after the lamp.
+
+79
+00:04:08,467 --> 00:04:10,597
+[breath; the line, muffled]
+
+80
+00:04:10,697 --> 00:04:12,397
+[a radio squelch, on the lamp]
+
+81
+00:04:12,497 --> 00:04:15,297
+[a swell; the drone rises]
+
+82
+00:04:15,397 --> 00:04:17,597
+[silence]
+
+83
+00:04:19,300 --> 00:04:21,430
+[breath; the line, muffled]
+
+84
+00:04:21,530 --> 00:04:23,230
+[a radio squelch, on the lamp]
+
+85
+00:04:23,330 --> 00:04:26,130
+[a swell; the drone rises]
+
+86
+00:04:26,230 --> 00:04:28,430
+[silence]
+
+87
+00:04:29,500 --> 00:04:33,820
+The swell still rises, and
+the silence is still silent.
+
+88
+00:04:33,860 --> 00:04:37,100
+Measured, his steps came
+up about 13 decibels.
+
+89
+00:04:37,140 --> 00:04:39,360
+The radio line and the swell came up less,
+
+90
+00:04:39,400 --> 00:04:41,260
+because the limiter held them back.
+
+91
+00:04:41,300 --> 00:04:43,720
+Push a limiter too hard,
+and you can hear it.
+
+92
+00:04:43,760 --> 00:04:47,420
+Here are the same seconds: ours,
+then over-limited on purpose.
+
+93
+00:04:47,460 --> 00:04:48,650
+Listen.
+
+94
+00:04:48,800 --> 00:04:50,750
+[a radio squelch, on the lamp]
+
+95
+00:04:50,850 --> 00:04:54,100
+[a swell; the drone rises]
+
+96
+00:04:55,008 --> 00:04:56,958
+[the squelch, squashed flat]
+
+97
+00:04:57,058 --> 00:05:00,308
+[the swell, pumping]
+
+98
+00:05:01,400 --> 00:05:03,620
+Flat, and pumping.
+
+99
+00:05:03,660 --> 00:05:07,730
+Listen for that, start to
+finish, before you post.
+
+100
+00:05:09,860 --> 00:05:14,910
+Every prompt in this lesson is
+in your resources, as a template.
+
+101
+00:05:15,180 --> 00:05:20,170
+Copy it, fill in the blanks for your
+film, and check it against ours.
+
+102
+00:05:22,100 --> 00:05:23,300
+Now yours.
+
+103
+00:05:23,340 --> 00:05:25,260
+Put your sounds on tracks by layer.
+
+104
+00:05:25,300 --> 00:05:27,060
+Let your assistant measure the film.
+
+105
+00:05:27,100 --> 00:05:30,540
+Use a limiter to reach
+about minus 14 LUFS,
+
+106
+00:05:30,580 --> 00:05:32,700
+with no peak above minus 1.
+
+107
+00:05:32,740 --> 00:05:34,800
+Then listen, start to finish.
+
+108
+00:05:34,840 --> 00:05:38,650
+Next: 8.8, the First Cut Screening.

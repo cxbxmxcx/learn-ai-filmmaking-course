@@ -1,0 +1,18 @@
+PROMPT TEMPLATES
+Learn AI Filmmaking, lesson 9.10: Checkpoint: your effects shots
+
+1. THE POST (three lines)
+
+{Your film}, {the beat}, prompted and composited. Watch {what} at about {time}, and {what} at about {time}. {One question you want
+answered}?
+
+   Ours: "Seventh in Line, the swarm, prompted and composited. Watch the near tower, top right, at about 1 s, and the front ranks at
+   about 2 s. In the layered one, do the bees sit in the valley's light?"
+
+2. ASKING THE ASSISTANT TO SORT THE ANSWERS (paste the answers below it)
+
+Here are the answers to my effects post. Sort each one into three groups: what a new layer or a new try can fix now; what I should keep,
+and why; and what's the grade's job (matching every shot, the film's look). Quote each answer word for word under its group, and don't add any of
+your own.
+
+   (No example run in this lesson: there are no community answers yet. Check your sort against the three groups above.)

@@ -1,0 +1,550 @@
+1
+00:00:00,600 --> 00:00:03,845
+No Quarter is this lesson's
+first example film.
+
+2
+00:00:03,888 --> 00:00:06,044
+For the cuts that need
+a voice and a storm,
+
+3
+00:00:06,090 --> 00:00:10,828
+we borrow a second film, Liability,
+the one we wrote in lesson 2.4.
+
+4
+00:00:10,870 --> 00:00:14,873
+In the next module, your board
+will say things like L-cut here,
+
+5
+00:00:14,918 --> 00:00:16,646
+and dissolve there.
+
+6
+00:00:16,726 --> 00:00:19,296
+Here are ten of them,
+each made once in Resolve,
+
+7
+00:00:19,340 --> 00:00:21,814
+and what each one looks
+like on the tracks.
+
+8
+00:00:21,855 --> 00:00:25,129
+We make them on ours,
+then you make three on yours.
+
+9
+00:00:26,537 --> 00:00:32,926
+[A whisper of wind,
+then the storm's roar.]
+
+10
+00:00:36,320 --> 00:00:38,623
+Most of them aren't effects.
+
+11
+00:00:38,679 --> 00:00:42,050
+Seven of the ten are a plain cut,
+with nothing added.
+
+12
+00:00:42,090 --> 00:00:43,772
+Only three things change.
+
+13
+00:00:43,813 --> 00:00:46,280
+Where the sound cuts, against the picture.
+
+14
+00:00:46,320 --> 00:00:48,212
+What's in the frames on either side.
+
+15
+00:00:48,253 --> 00:00:51,962
+And whether the shots overlap,
+or pass through black.
+
+16
+00:00:54,243 --> 00:00:56,003
+First, the straight cut.
+
+17
+00:00:56,043 --> 00:00:58,252
+Picture and sound cut on the same frame:
+
+18
+00:00:58,300 --> 00:01:01,481
+one line, straight down
+through both tracks.
+
+19
+00:01:01,528 --> 00:01:04,726
+Okafor says good morning,
+then we see the android.
+
+20
+00:01:04,769 --> 00:01:07,126
+Every cut in your first film was this one.
+
+21
+00:01:07,743 --> 00:01:14,298
+[Okafor: “Good morning.”
+A straight cut to the android.]
+
+22
+00:01:14,700 --> 00:01:16,540
+Now the L-cut.
+
+23
+00:01:16,580 --> 00:01:19,120
+Same two clips, same sound.
+
+24
+00:01:19,160 --> 00:01:22,886
+Only the picture cut moves,
+1.17 seconds earlier,
+
+25
+00:01:22,931 --> 00:01:25,765
+so her voice runs on under the android.
+
+26
+00:01:25,805 --> 00:01:29,250
+On the tracks, the sound cut sits
+to the right of the picture cut:
+
+27
+00:01:29,290 --> 00:01:31,038
+the shape of an L.
+
+28
+00:01:31,111 --> 00:01:34,011
+To make it, hold Alt
+and click the picture's cut,
+
+29
+00:01:34,051 --> 00:01:37,243
+so only the picture is selected,
+and drag it left.
+
+30
+00:01:37,286 --> 00:01:40,584
+Or tap the comma key, a frame at a time.
+
+31
+00:01:41,164 --> 00:01:47,762
+[Okafor: “Good morning.”
+Her voice runs on over the android.]
+
+32
+00:01:48,159 --> 00:01:51,666
+The J-cut is the same
+thing the other way round.
+
+33
+00:01:51,708 --> 00:01:53,566
+We hear her before we see her.
+
+34
+00:01:53,606 --> 00:01:55,560
+Her sound starts under the android,
+
+35
+00:01:55,600 --> 00:01:58,345
+three quarters of a second
+before her picture.
+
+36
+00:01:58,385 --> 00:02:01,993
+On the tracks, the sound
+cut sits to the left: a J.
+
+37
+00:02:02,037 --> 00:02:06,220
+Same move: Alt-click the sound's cut,
+and drag it left.
+
+38
+00:02:06,838 --> 00:02:14,951
+[Over the android, Okafor:
+“Good morning.” Then we see her.]
+
+39
+00:02:15,341 --> 00:02:17,486
+A cutaway, you've already made.
+
+40
+00:02:17,529 --> 00:02:22,686
+In lesson 4.1, her reaction went on
+a second video track, over the flag.
+
+41
+00:02:22,726 --> 00:02:24,460
+The picture cuts away and back.
+
+42
+00:02:24,500 --> 00:02:27,009
+The sound underneath never cuts.
+
+43
+00:02:27,622 --> 00:02:35,506
+[Version two's music. Her reaction,
+then back to the flag.]
+
+44
+00:02:35,900 --> 00:02:40,010
+The next three look the same
+on the tracks: one plain line.
+
+45
+00:02:40,050 --> 00:02:42,021
+The difference is in the frames.
+
+46
+00:02:42,064 --> 00:02:44,960
+A match cut joins two shots
+that share a shape,
+
+47
+00:02:45,000 --> 00:02:46,898
+in the same place in the frame.
+
+48
+00:02:46,938 --> 00:02:51,720
+Their ship, then ours: the same shape,
+in the same place in the fog.
+
+49
+00:02:51,760 --> 00:02:54,932
+To make one, step through both
+clips with the arrow keys,
+
+50
+00:02:54,980 --> 00:02:58,149
+find the two frames
+that match, and cut there.
+
+51
+00:02:58,734 --> 00:03:06,534
+[Music. Their ship,
+then ours.]
+
+52
+00:03:06,920 --> 00:03:10,205
+A jump cut takes a piece out
+of the middle of one shot.
+
+53
+00:03:10,247 --> 00:03:15,734
+Our lookout loses most of a second,
+and jumps: spyglass up, then facing us.
+
+54
+00:03:15,778 --> 00:03:19,968
+On the tracks, it's the same clip
+twice, and its source time skips.
+
+55
+00:03:20,014 --> 00:03:24,464
+You know how: split it twice,
+and ripple delete the middle.
+
+56
+00:03:25,052 --> 00:03:31,888
+[Music.
+The lookout jumps.]
+
+57
+00:03:32,262 --> 00:03:36,005
+A smash cut goes from quiet
+to loud in one frame.
+
+58
+00:03:36,045 --> 00:03:41,394
+The android stands still in a whisper
+of wind, then the storm, at full roar.
+
+59
+00:03:41,435 --> 00:03:43,267
+The picture is a plain cut.
+
+60
+00:03:43,307 --> 00:03:47,910
+Look at the sound: the waveform
+jumps from a thin line to a full one.
+
+61
+00:03:48,402 --> 00:03:54,802
+[A whisper of wind,
+then the storm's roar.]
+
+62
+00:03:55,200 --> 00:03:57,865
+Now the three that put
+something on the cut.
+
+63
+00:03:57,905 --> 00:04:00,578
+A dissolve blends one shot into the next.
+
+64
+00:04:00,622 --> 00:04:03,323
+On the tracks,
+a block sits across the cut.
+
+65
+00:04:03,363 --> 00:04:07,469
+Both clips run on under it,
+so each needs spare frames past the cut:
+
+66
+00:04:07,509 --> 00:04:09,970
+here, half a second on each side.
+
+67
+00:04:10,010 --> 00:04:13,572
+To make one, click the cut,
+and press Control T.
+
+68
+00:04:13,613 --> 00:04:16,048
+That's a one second dissolve.
+
+69
+00:04:16,689 --> 00:04:22,158
+[Music. The lookout
+dissolves into the ship.]
+
+70
+00:04:22,541 --> 00:04:25,846
+A fade goes down to black,
+or comes up out of it.
+
+71
+00:04:25,887 --> 00:04:27,840
+Ours takes the sail down to black,
+
+72
+00:04:27,885 --> 00:04:31,260
+and brings the flag up out of it:
+through black, on the cut.
+
+73
+00:04:31,300 --> 00:04:35,605
+There's no block on the tracks,
+just a slope in each clip's corner.
+
+74
+00:04:35,645 --> 00:04:37,760
+To make one, hover over the clip,
+
+75
+00:04:37,800 --> 00:04:40,767
+and drag the small white
+handle at its top corner.
+
+76
+00:04:40,812 --> 00:04:43,173
+Sound clips have the same handles.
+
+77
+00:04:43,783 --> 00:04:49,797
+[Music. The sail fades to black,
+then the flag fades up.]
+
+78
+00:04:50,179 --> 00:04:53,366
+A wipe brings in the next
+shot behind a moving edge.
+
+79
+00:04:53,408 --> 00:04:57,860
+The storm, then the rig,
+with an edge sweeping up the frame.
+
+80
+00:04:57,900 --> 00:05:01,961
+On the tracks, it's a block,
+like the dissolve, with a different name.
+
+81
+00:05:02,004 --> 00:05:03,456
+To make one, open Effects,
+
+82
+00:05:03,496 --> 00:05:08,010
+find Edge Wipe under Video Transitions,
+and drag it onto the cut.
+
+83
+00:05:08,600 --> 00:05:14,583
+[The storm's roar. An edge
+wipes up the frame to the rig.]
+
+84
+00:05:14,980 --> 00:05:17,888
+So on the tracks, there are three shapes.
+
+85
+00:05:17,934 --> 00:05:20,290
+A line straight down: the straight cut,
+
+86
+00:05:20,330 --> 00:05:23,720
+and the match, jump and smash cuts too.
+
+87
+00:05:23,760 --> 00:05:26,655
+Or that line, split into an L or a J.
+
+88
+00:05:26,699 --> 00:05:28,767
+A clip above, for a cutaway.
+
+89
+00:05:28,807 --> 00:05:30,080
+Or something on the cut:
+
+90
+00:05:30,120 --> 00:05:34,014
+a block for a dissolve or
+a wipe, slopes for a fade.
+
+91
+00:05:34,055 --> 00:05:37,418
+When to use each one is Module Seven.
+
+92
+00:05:39,684 --> 00:05:42,920
+Or name the cut to your assistant,
+with the numbers.
+
+93
+00:05:42,964 --> 00:05:45,660
+It got the same standing
+instruction as last lesson,
+
+94
+00:05:45,700 --> 00:05:47,600
+then this message, word for word.
+
+95
+00:05:47,642 --> 00:05:51,159
+On a copy of the straight cut,
+make it an L-cut:
+
+96
+00:05:51,199 --> 00:05:56,246
+move the picture cut to 1.92 seconds,
+and leave the sound cut where it is.
+
+97
+00:05:56,286 --> 00:06:00,484
+Then fade out the last second,
+and tell us every clip's numbers.
+
+98
+00:06:03,982 --> 00:06:05,846
+It replied in under a minute.
+
+99
+00:06:05,886 --> 00:06:07,556
+It can't trim from a script,
+
+100
+00:06:07,610 --> 00:06:10,519
+so it deleted the four clips
+and placed them again.
+
+101
+00:06:10,563 --> 00:06:13,306
+It listed every clip, in seconds.
+
+102
+00:06:13,348 --> 00:06:16,574
+And it told us it hadn't watched
+or listened to the result.
+
+103
+00:06:19,159 --> 00:06:23,833
+Every number it gave back matches
+our L-cut, frame for frame.
+
+104
+00:06:23,874 --> 00:06:25,410
+So we watched it.
+
+105
+00:06:27,465 --> 00:06:35,073
+[Okafor: “Good morning.” Her voice
+runs on; the android fades to black.]
+
+106
+00:06:35,480 --> 00:06:38,573
+So name the cut, and give the numbers.
+
+107
+00:06:38,614 --> 00:06:40,294
+The numbers made it exact.
+
+108
+00:06:40,334 --> 00:06:42,603
+Watching it is still yours.
+
+109
+00:06:45,202 --> 00:06:50,065
+Every prompt in this lesson is
+in your resources, as a template.
+
+110
+00:06:50,248 --> 00:06:55,270
+Copy it, fill in the blanks for your film,
+and check it against ours.
+
+111
+00:06:57,980 --> 00:06:59,207
+Now yours.
+
+112
+00:06:59,252 --> 00:07:03,755
+First, make one J-cut or L-cut
+on our two Liability clips,
+
+113
+00:07:03,799 --> 00:07:06,566
+in your resources:
+they come with their sound.
+
+114
+00:07:06,608 --> 00:07:10,700
+Then, on a copy of your first film,
+make one dissolve and one fade,
+
+115
+00:07:10,740 --> 00:07:13,300
+by hand or by naming them
+to your assistant.
+
+116
+00:07:13,340 --> 00:07:16,245
+Find each one on the tracks,
+and watch each one play.
+
+117
+00:07:16,285 --> 00:07:20,640
+You're done when you can point
+to all three, and say what each one did.
+
+118
+00:07:20,680 --> 00:07:24,160
+Your own film gets its
+split sound in lesson 4.5.
+
+119
+00:07:24,200 --> 00:07:28,610
+Next: the sound under
+your pictures, in layers.

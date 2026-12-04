@@ -1,0 +1,169 @@
+YOUR LOOK BOOK
+Learn AI Filmmaking, lesson 3.6, the checkpoint for Module 3. What a look book is, how to build it, the request we typed, what our chat found, the check, what to post, and the whole conversation.
+
+Our own page is beside this file: show-and-tell-look-book.png.
+
+WHAT A LOOK BOOK IS
+
+  One page that holds how your film looks: the look, the cast, and three shots.
+  It is where the words get one wording, and where the pictures sit side by side.
+  From now on, every prompt takes its last part from this page, and every picture is checked against it.
+
+BUILD IT: ONE PAGE, THREE PARTS
+
+  1. Look
+    Your style words and your look line (lesson 3.3). Together they are the last part of every prompt.
+
+  2. Cast
+    Your character sheet (lesson 3.5), with its anchors beside it, word for word from your notes. Say where the prompt words that passed are kept.
+    Any other character: a sheet if you have one, their description if you don't.
+
+  3. Shots
+    Three stills, in the order of your script. Under each one, its shot words: how far, how high, whose eyes (lesson 3.1), and the camera move or "static camera" (lesson 3.2). And the line of the script it comes from, word for word.
+
+  Use anything that makes a page: a document, a slide, a design tool. Put the pictures in yourself.
+  For the words, ask your chat. They are all in the conversation already.
+
+THE REQUEST WE TYPED (change the parts in square brackets)
+It is also in prompt-templates.txt, beside this file, as a template with blanks, with the edit that put the right teacher in.
+
+    Last job for this module: a look book. One page that holds the film's look so far: the look, the cast, and three shots. I'll lay out the pictures myself. I need the words, and they're all somewhere in this conversation.
+
+    Gather these, and don't rewrite any of them:
+
+    1. The look: our style words and the look line.
+    2. [Pickles'] anchors, as I decided them[, with the five places].
+    3. One line of shot words for each of my three shots: framing, angle, whose point of view, and the camera move if we chose one. The three shots are: [one line each, so the chat knows which three you mean].
+
+    If anything was said two ways in this conversation, don't choose for me. List it at the end, and I'll decide.
+
+  Two things in that request do the work.
+  "Don't rewrite any of them": you want the words you used, not better ones. A prompt that says the same thing in new words is a new prompt.
+  "If anything was said two ways, don't choose for me": a chat asked to tidy up will quietly pick one version. Ask it to show you both.
+
+  If your prompts are not in one chat, paste them in first.
+
+WHAT OUR CHAT FOUND, AND WHAT WE DECIDED
+
+  It gathered the words and listed five things we had said two ways. Its full reply is at the end of this file.
+
+  1. Style words, three versions. The bus prompt said "shallow depth of field", the horse prompt said "a miniature-set feel", and the sheet's prompt said "and a matte finish". Two spelled it "colors" and one "colours".
+     We decided: the horse prompt's version, spelled "colours". It is on the page, and it is the only version from now on.
+  2. Lighting on the sheet. The sheet's prompt has its own lighting line: light from all sides, because a sheet has a plain background.
+     We decided: it stays. A sheet is not a shot. Shots use the look line.
+  3. The bus shot's framing. First a medium close-up, then wide.
+     We decided: wide. The page says so.
+  4. Points of view. Two of our three shots never had one.
+     We decided: both are objective, nobody's view. The page says so.
+  5. The bus prompt's Pickles. The chat's own bus prompt was written before the anchors.
+     Already done: in lesson 3.5 we made the bus picture again with the sheet attached and the anchors in the subject part. We hadn't told the chat.
+
+  The first one matters most. Lesson 3.4's second rule is the same details in the same words. We had broken it without noticing, one prompt at a time.
+
+  The chat missed a sixth. We wrote some prompts ourselves, outside the chat, and one of them used a longer set of style words. It can only compare what it has seen.
+
+CHECK IT: THREE STILLS, SIDE BY SIDE
+
+  Put your three stills next to each other and look at them together.
+
+  [ ] Was any still made before your character sheet? Make it again with the sheet attached and the anchors in the subject part.
+  [ ] Your main character: every anchor, on every still. Count what can be counted.
+  [ ] Everyone else in the frame. Is it the same person in each still?
+  [ ] The place. Same walls, same furniture, same colours?
+  [ ] The look. Do the three look like one film?
+
+  What ours showed: the teacher in the bus shot was not Ms. Pemberton. That prompt said only "their teacher", so the model made one up. Lesson 3.5 showed that picture for Pickles, who was right in it.
+  We fixed it with one edit of the picture: replace only the teacher, with her description in words and the horse shot attached so the model could see her. Pickles kept his five spots.
+
+  What ours still shows: the room changes. The desks have blue frames in the horse shot and are plain wood in the bus shot. The blackboard is black in the horse shot and green in the other two. The horse prompt says only "desks, a blackboard and tall windows", so the model chose. We have not fixed it. It is written at the bottom of our page, and it is the question we posted.
+
+POST IT
+
+  Post your page, with three short lines:
+
+    The model that made your stills.
+    The anchor that was hardest to keep.
+    One question for whoever looks.
+
+  Ours:
+    Model: GPT Image.
+    Hardest: five spots.
+    Ask: is this one room?
+
+  A good question can be answered by looking: "is this one room?", "is it the same boy in all three?". "Do you like it?" can't.
+  Then open someone else's look book, and answer their question.
+
+KEEP IT
+
+  Save your page and your character sheet in your references folder, as version one.
+  Keep the chat. It holds the words, and it now knows which version you chose.
+  When the look changes, change the page first, then the prompts.
+
+ONE MORE LOOK
+
+  Put your three stills in script order and read your script between them.
+  Ours: the shoebox is beat 1, the horse is beat 3, the bus is beat 4. Between the first two, the script has a crayon, a pop, and a dinosaur the size of a dog. There is no picture of any of it.
+  Three shots are not a film. Module 5 is about seeing the whole film before you pay for any of it. First, Module 4 puts your film in an editor.
+
+  You are done when your look book is posted with its three lines, and version one is saved.
+
+WHAT WE TESTED, AND WHAT WE DIDN'T
+
+  - The gathering is one request to one chat (Claude Sonnet), which had the whole of lessons 3.1 to 3.5 in it. We checked every quotation in its reply against that conversation. They match word for word, with two exceptions: one line it adapted for the page, and said so ("He keeps exactly the same shape and proportions as on the sheet"), and one capital letter. Check yours the same way: search your chat for each line.
+  - The edit is one edit on one image model (GPT Image, on a ChatGPT plan), on one day. It worked first time. Yours may not.
+  - An edit like this redraws the whole picture very slightly. We compared the two pictures: the teacher changed, and nothing else looks different.
+  - Our page is laid out by a small script from the pictures and the words. Nothing on it is generated. Pickles' anchors and the three beats under the stills are word for word from our film's notes. Our film has beats in its notes where yours has a script.
+  - The room is not fixed. The ten children are not the same from picture to picture. Ms. Pemberton has no sheet yet.
+  - The example post in the video is drawn. The course community doesn't exist yet.
+  - No Runway credits were spent on this lesson.
+
+THE WHOLE CONVERSATION
+
+GATHER THE WORDS
+The same conversation as lessons 3.1 to 3.5 (`../../m03-01-film-language-for-prompts/assets/session-shots.txt`, then `../../m03-02-moving-the-camera/assets/session-camera.txt`, `../../m03-03-lighting/assets/session-light.txt`, `../../m03-04-the-five-part-shot-prompt/assets/session-prompt.txt` and `../../m03-05-character-sheet/assets/session-sheet.txt`), carried on with the same Claude Sonnet on 11 November 2026. Unedited. Its last turn there was the Subject part that begins "Subject: Pickles, drawn exactly as in the attached character sheet".
+
+YOU:
+Last job for this module: a look book. One page that holds the film's look so far: the look, the cast, and three shots. I'll lay out the pictures myself. I need the words, and they're all somewhere in this conversation.
+
+Gather these, and don't rewrite any of them:
+
+1. The look: our style words and the look line.
+2. Pickles' anchors, as I decided them, with the five places.
+3. One line of shot words for each of my three shots: framing, angle, whose point of view, and the camera move if we chose one. The three shots are: Theo opens the shoebox (I wrote that prompt myself: a medium shot at eye level); Pickles the size of a horse, with Ms. Pemberton; and Pickles as big as a bus, with his head through the roof.
+
+If anything was said two ways in this conversation, don't choose for me. List it at the end, and I'll decide.
+
+CLAUDE:
+All text below is copied word for word from this conversation. I put each item where it belongs in the look book, and the two-way items are listed at the end for you to decide.
+
+**1. The look**
+
+Style words (as used in the horse-size prompt, our last full prompt with the look line):
+"Handmade clay stop-motion style with visible fingerprints in the clay, bright saturated kids' comedy colors, a miniature-set feel."
+
+Look line:
+"Lighting: high-key and bright with low contrast, soft even warm daylight streaming in through the classroom windows with plenty of soft fill and no hard shadows."
+
+**2. Pickles' anchors** (the Pickles sentences of the latest Subject, with your three decisions and the five places)
+
+"Pickles, drawn exactly as in the attached character sheet: copy his shape, colours and details from the sheet and do not redesign him. He is a clay dinosaur with a body like a ball and a big round head sitting straight on the body, with no neck at all, so the head touches the body directly and nothing stretches between them, and the head is about as wide as the body. He is one flat green with a round yellow belly. Along his back he has exactly five round yellow spots, all the same size: on top of his head, on the back of his head, between his shoulders, in the middle of his back and just above his tail. He has two huge white eyes with a small black dot pupil in each, short legs with exactly three short, rounded toes on every foot, and a short stubby tail that is just a small rounded nub. He is the size of a horse, but he is only bigger and keeps exactly the same shape and proportions as on the sheet, with the same round ball body, the same big round head and no neck."
+
+(The horse-size sentence is for that shot only. For the look book, the size line is "He keeps exactly the same shape and proportions as on the sheet" without "horse".)
+
+**3. The three shots**
+
+- Theo opens the shoebox: "a medium shot at eye level" (your words). No point of view or camera move was ever discussed for this shot, and I haven't seen your prompt.
+- Pickles the size of a horse, with Ms. Pemberton: "Medium wide two-shot at eye level, Pickles on the left of the frame and Ms. Pemberton on the right, both fully visible from head to knees." No point of view or camera move was chosen for this shot.
+- Pickles as big as a bus, with his head through the roof: "Wide full shot, low angle from a seated kid's point of view at desk height, looking up across the edge of a small wooden desk in the foreground." The camera move: "The camera tilts up slowly from the frozen kids at their desks, rising up Pickles' huge body to end on his head and the patch of sky showing through the hole in the roof."
+
+**Said two ways, for you to decide**
+
+1. **Style words, three versions.**
+   - Bus-size prompt: "Handmade clay stop-motion style with visible fingerprints in the clay, soft miniature-set lighting, bright saturated kids' comedy colors, shallow depth of field, a small cramped classroom set that looks too small for him."
+   - Horse-size prompt: the one in section 1 above.
+   - Character sheet: "Handmade clay stop-motion style with visible fingerprints in the clay and a matte finish, bright saturated kids' comedy colours."
+   - The versions differ in the matte finish, shallow depth of field and the "soft miniature-set lighting" in the bus prompt (which was written before the look line). The spelling also differs: "colors" in the first two and "colours" in the sheet.
+2. **Lighting on the sheet.** The sheet uses "Lighting: high-key and bright with low contrast, soft even light from all sides with plenty of soft fill and no hard shadows." That is the look line with "warm daylight streaming in through the classroom windows" swapped for "light from all sides", because the background was plain.
+3. **The bus shot's framing.** You chose option 2, which I first called a "medium close-up". You then asked for it wider, and the final prompt says "Wide full shot". The look book should use the final one unless you tell me otherwise.
+4. **Points of view.** The horse-size shot and the shoebox shot have none named, so the page can't give "whose point of view" for them unless you say. Strictly, a two-shot at eye level is objective, but we never wrote that.
+5. **The bus prompt's Pickles.** It was written before the anchors and describes him only as "a round green clay dinosaur with yellow spots". It has no belly, no neck rule and no spot places, so it should be redone with the anchors before it goes in the book.

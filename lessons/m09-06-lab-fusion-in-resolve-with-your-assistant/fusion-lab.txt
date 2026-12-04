@@ -1,0 +1,41 @@
+FUSION LAB
+Learn AI Filmmaking, lesson 9.6: Lab: Fusion in Resolve with your assistant
+
+THE PAGE
+- Node editor (bottom): each box is a node; the picture flows left to right, from MediaIn to MediaOut.
+- Viewers (top): each shows whichever node you load into it.
+- Inspector (right): the controls of the selected node.
+- Time ruler (under the viewers): the frames of the shot.
+
+SIX NODES (AND MASKS)
+- MediaIn: your clip coming in.
+- Merge: a foreground over a background; apply mode (Normal, Screen, Add...) and Blend. Order matters (9.4).
+- A keyer: a matte from colour or brightness (Luma Keyer, Ultra Keyer; 9.4, 9.5).
+- Transform: move, scale, rotate. Set its pivot where the thing is.
+- Tracker: follows a pattern, frame by frame; its path can drive other nodes.
+- MediaOut: back to the edit page.
+- Masks (Ellipse, Rectangle, Polygon...): shape any node.
+
+READING A TREE
+- The main line carries the plate. Branches above feed foregrounds into Merges.
+- A tracker on a side branch only watches; it changes nothing in the picture.
+- Expressions are links you don't see as wires: look in the Inspector.
+
+WHO DOES WHAT
+- Your assistant (Resolve Studio): builds, wires, sets numbers, renders, measures.
+- You: press Track, draw Magic Mask strokes, judge. In our tests (Resolve Studio 21.1.1), a Track pressed by script stuck at frame 0 until a person clicked Stop.
+- Free Resolve: the same nodes by hand. Shift+Space opens Select Tool; type part of a name; drag output to input.
+
+A GOOD TRACK
+- Track something rigid, with good contrast, visible through the whole shot. Not a flame, not something that leaves the frame.
+- Start on the frame where the pattern is set.
+- Make the search area bigger than the move between frames.
+- Scrub the result. Look at your layer against the plate, frame by frame.
+
+YOUR FILM: STEPS
+[ ] Open your composite on the Fusion page; name every node, left to right.
+[ ] Find anything that must stick to the plate.
+[ ] Ask your assistant for a tracker on something rigid; you press Track.
+[ ] Playhead on frame 0, then press Track Forward.
+[ ] Render, and scrub the last second: does your layer stay put?
+[ ] Measure it: your layer against what it's pinned to, first and last frame.

@@ -1,0 +1,519 @@
+1
+00:00:00,600 --> 00:00:03,000
+Burnout is this lesson's example film.
+
+2
+00:00:03,040 --> 00:00:05,109
+Lesson six point six found its breaks:
+
+3
+00:00:05,161 --> 00:00:08,052
+Vic's face and the car change
+from one shot to the next.
+
+4
+00:00:08,096 --> 00:00:11,620
+This lesson re-shoots three stretches,
+rows nine to twenty-nine,
+
+5
+00:00:11,680 --> 00:00:14,250
+a better way: several shots in one prompt.
+
+6
+00:00:14,295 --> 00:00:17,768
+We do it on Burnout first,
+then you do it on yours.
+
+7
+00:00:22,901 --> 00:00:26,835
+Here are rows nine to fifteen,
+as six point five shot them.
+
+8
+00:00:26,889 --> 00:00:29,027
+Seven rows, seven generations.
+
+9
+00:00:29,069 --> 00:00:31,880
+Each one was made on its own,
+from its own board frame,
+
+10
+00:00:31,928 --> 00:00:34,480
+so nothing carried Vic's
+face from one to the next.
+
+11
+00:00:34,520 --> 00:00:36,076
+And each row is a second and a half,
+
+12
+00:00:36,116 --> 00:00:38,647
+but a model makes three
+or four seconds at least.
+
+13
+00:00:38,696 --> 00:00:42,183
+So we paid for twenty-four
+seconds of footage to keep twelve.
+
+14
+00:00:44,902 --> 00:00:48,280
+The fix: describe all
+seven shots in one prompt,
+
+15
+00:00:48,320 --> 00:00:50,035
+and let the model make the cuts.
+
+16
+00:00:50,089 --> 00:00:52,000
+It's one generation, so the same Vic,
+
+17
+00:00:52,050 --> 00:00:55,566
+the same Rosa and the same
+car carry through every cut.
+
+18
+00:00:55,608 --> 00:00:57,031
+The prompt has three parts.
+
+19
+00:00:57,071 --> 00:01:00,264
+A header, that names each character
+and the picture that shows them.
+
+20
+00:01:00,304 --> 00:01:02,180
+The look, said once for every shot.
+
+21
+00:01:02,232 --> 00:01:05,560
+And a timeline: one line
+per shot, with its seconds,
+
+22
+00:01:05,600 --> 00:01:09,147
+its framing and one action,
+and a cut between each.
+
+23
+00:01:12,341 --> 00:01:14,636
+The header points at reference images.
+
+24
+00:01:14,676 --> 00:01:17,321
+These are the character sheets
+from lesson five point two:
+
+25
+00:01:17,361 --> 00:01:20,202
+Vic, Rosa and the car, from every side.
+
+26
+00:01:20,242 --> 00:01:22,525
+Attach them in the same order every time.
+
+27
+00:01:22,565 --> 00:01:24,182
+The model calls them at image one,
+
+28
+00:01:24,222 --> 00:01:27,453
+at image two and at image
+three, in that order.
+
+29
+00:01:27,498 --> 00:01:31,530
+So the header says which picture
+is who: at image one is Vic.
+
+30
+00:01:34,260 --> 00:01:36,346
+You don't write the timeline yourself.
+
+31
+00:01:36,386 --> 00:01:38,667
+Give your assistant the rows
+from your shot table.
+
+32
+00:01:38,707 --> 00:01:42,140
+We sent a fresh chat this message,
+word for word: the problem,
+
+33
+00:01:42,198 --> 00:01:45,887
+the three pictures, the characters,
+the look, and the rows of three runs.
+
+34
+00:01:45,929 --> 00:01:47,594
+And this came back.
+
+35
+00:01:50,219 --> 00:01:54,287
+It checked the totals first:
+twelve seconds, twelve, and fifteen.
+
+36
+00:01:54,327 --> 00:01:56,828
+It told us what it chose
+for us, like who sits where.
+
+37
+00:01:56,868 --> 00:01:59,980
+Then three prompts, one for each run:
+the look, the header,
+
+38
+00:02:00,032 --> 00:02:01,880
+and a timeline of seven shots,
+
+39
+00:02:01,936 --> 00:02:04,593
+each with its seconds,
+and a cut between them.
+
+40
+00:02:04,633 --> 00:02:08,650
+And in run three, it says everything
+travels from left to right.
+
+41
+00:02:11,280 --> 00:02:15,260
+Run one goes to Seedance two point five,
+the best model we can use,
+
+42
+00:02:15,300 --> 00:02:20,005
+at seven twenty p, for twelve seconds:
+three hundred and sixty credits.
+
+43
+00:02:20,058 --> 00:02:21,409
+Here it is.
+
+44
+00:02:29,560 --> 00:02:31,958
+VIC: Pull over. I'm taking the car.
+
+45
+00:02:35,401 --> 00:02:38,231
+Seven shots, in our order.
+
+46
+00:02:38,327 --> 00:02:41,189
+Vic is the same man in every one,
+and it spoke his line.
+
+47
+00:02:41,229 --> 00:02:42,565
+But look where they sit.
+
+48
+00:02:42,607 --> 00:02:46,053
+The prompt put Rosa on the left,
+and shot five keeps her there.
+
+49
+00:02:46,094 --> 00:02:49,214
+Shots three, four, six
+and seven come from the other side,
+
+50
+00:02:49,262 --> 00:02:50,900
+so she's on the right.
+
+51
+00:02:50,940 --> 00:02:52,360
+Flip those four in the edit,
+
+52
+00:02:52,400 --> 00:02:55,713
+and run one agrees with itself,
+and with run two.
+
+53
+00:02:55,752 --> 00:02:57,440
+A flip mirrors everything,
+
+54
+00:02:57,480 --> 00:03:00,694
+so check what could give it away,
+like a ring or a scar.
+
+55
+00:03:00,734 --> 00:03:02,687
+Here's run one, flipped.
+
+56
+00:03:07,203 --> 00:03:09,583
+VIC: Pull over. I'm taking the car.
+
+57
+00:03:11,960 --> 00:03:15,515
+Now look at the same stretch
+from six point five, next to it.
+
+58
+00:03:15,555 --> 00:03:18,949
+Before: seven generations,
+three hundred and fifty-two credits.
+
+59
+00:03:19,001 --> 00:03:21,281
+Now: one, for three hundred and sixty.
+
+60
+00:03:21,321 --> 00:03:24,246
+About the same money, and one Vic.
+
+61
+00:03:26,981 --> 00:03:28,837
+Why the best model?
+
+62
+00:03:28,881 --> 00:03:33,763
+We made these runs first on Seedance
+two point five Flash, the cheaper tier.
+
+63
+00:03:33,806 --> 00:03:36,861
+Its run three broke
+direction in four shots.
+
+64
+00:03:36,904 --> 00:03:39,700
+On Kling four, the night
+turned to grey daylight,
+
+65
+00:03:39,740 --> 00:03:42,356
+and the gun ended up in Rosa's sleeve.
+
+66
+00:03:42,404 --> 00:03:45,709
+The best model broke run one,
+so each broke once,
+
+67
+00:03:45,751 --> 00:03:47,572
+and both flip out in the edit.
+
+68
+00:03:47,612 --> 00:03:51,940
+What decided it was the picture:
+the best model's shots look better.
+
+69
+00:03:51,983 --> 00:03:56,440
+And a run is a long clip: redo one,
+and you pay for all of it.
+
+70
+00:03:56,480 --> 00:04:00,330
+So spend here, even at half
+as much again a second.
+
+71
+00:04:03,080 --> 00:04:06,367
+Run two holds both faces
+through the fight for the gun,
+
+72
+00:04:06,407 --> 00:04:08,497
+and Rosa says her line.
+
+73
+00:04:10,720 --> 00:04:12,520
+ROSA: You can have it when it stops.
+
+74
+00:04:23,440 --> 00:04:24,806
+Run three is the jump.
+
+75
+00:04:24,848 --> 00:04:26,568
+Watch the direction.
+
+76
+00:04:42,460 --> 00:04:44,632
+Nothing runs the wrong way.
+
+77
+00:04:44,680 --> 00:04:48,992
+Every shot that crosses the frame goes
+left to right, as the prompt said.
+
+78
+00:04:49,033 --> 00:04:51,900
+The same three-door,
+from the car park to the roof.
+
+79
+00:04:51,940 --> 00:04:54,187
+The bikes ride at us and stop at the wall,
+
+80
+00:04:54,229 --> 00:04:56,578
+and the car pulls away to the bags.
+
+81
+00:04:56,625 --> 00:05:00,520
+Still, watch every run
+in order, like any dailies.
+
+82
+00:05:00,560 --> 00:05:03,170
+That's how we found the sides in run one.
+
+83
+00:05:05,860 --> 00:05:09,388
+Here's the bill for rows
+nine to twenty-nine.
+
+84
+00:05:09,430 --> 00:05:11,176
+First, the takes in the cut.
+
+85
+00:05:11,227 --> 00:05:15,454
+Six point five used twenty-one of them:
+seventy-five seconds of footage,
+
+86
+00:05:15,515 --> 00:05:19,001
+one thousand one hundred
+and sixty-four credits.
+
+87
+00:05:19,078 --> 00:05:21,984
+This lesson used three:
+thirty-nine seconds,
+
+88
+00:05:22,030 --> 00:05:25,251
+the length of the cut,
+one thousand one hundred and seventy.
+
+89
+00:05:25,292 --> 00:05:26,725
+About the same money.
+
+90
+00:05:26,767 --> 00:05:28,603
+Then what we threw away.
+
+91
+00:05:28,652 --> 00:05:32,340
+Six point five's failed tests
+cost one hundred and sixty-eight.
+
+92
+00:05:32,380 --> 00:05:36,048
+Our first try on Flash and Kling
+cost nine hundred and twenty-two.
+
+93
+00:05:36,097 --> 00:05:38,450
+So the way of shooting cost the same;
+
+94
+00:05:38,499 --> 00:05:40,647
+finding the right model cost more.
+
+95
+00:05:40,692 --> 00:05:42,010
+And it bought one Vic,
+
+96
+00:05:42,050 --> 00:05:45,466
+and thirty-nine seconds shot
+for thirty-nine in the cut.
+
+97
+00:05:48,201 --> 00:05:52,032
+So use it for a run of short shots
+in one place, with the same people.
+
+98
+00:05:52,076 --> 00:05:54,955
+Keep each run inside the longest
+clip your model makes.
+
+99
+00:05:55,009 --> 00:05:58,880
+Use the best model you can, because
+a run costs more to redo than a shot.
+
+100
+00:05:58,920 --> 00:06:01,560
+And for one hard shot that must be exact,
+
+101
+00:06:01,618 --> 00:06:05,210
+a single shot from a start frame
+still gives you the most control.
+
+102
+00:06:08,200 --> 00:06:12,066
+Every prompt in this lesson is
+in your resources, as a template.
+
+103
+00:06:12,106 --> 00:06:13,925
+One is the message to your assistant.
+
+104
+00:06:13,965 --> 00:06:16,652
+The other is the shape
+of a several-shot prompt.
+
+105
+00:06:16,696 --> 00:06:21,137
+Copy them, fill in the blanks for your
+film, and check yours against ours.
+
+106
+00:06:24,198 --> 00:06:25,095
+Now yours.
+
+107
+00:06:25,142 --> 00:06:28,020
+Take one stretch from your
+fix list in six point six:
+
+108
+00:06:28,084 --> 00:06:30,878
+a run of short shots in one place.
+
+109
+00:06:30,918 --> 00:06:34,067
+Attach your character sheets in order,
+and name each in the header.
+
+110
+00:06:34,108 --> 00:06:37,747
+Give your assistant the rows,
+and ask for one several-shot prompt.
+
+111
+00:06:37,789 --> 00:06:38,720
+Generate it once.
+
+112
+00:06:38,778 --> 00:06:42,224
+Then put it in order beside your
+old takes, and check every cut.
+
+113
+00:06:42,264 --> 00:06:46,580
+You're done when you have one re-shot run,
+and its cost beside the old one.
+
+114
+00:06:46,620 --> 00:06:49,550
+Next: dialogue and sound in the shot.

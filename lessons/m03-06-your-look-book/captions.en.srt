@@ -1,0 +1,213 @@
+1
+00:00:00,600 --> 00:00:04,203
+At the end of the last module,
+you had a page of words.
+
+2
+00:00:04,344 --> 00:00:10,066
+Now you have pictures: three shots,
+a look line, and a character sheet.
+
+3
+00:00:10,374 --> 00:00:12,041
+Put them on one page.
+
+4
+00:00:12,084 --> 00:00:14,528
+That page is your look book.
+
+5
+00:00:20,061 --> 00:00:22,049
+First, build it.
+
+6
+00:00:22,089 --> 00:00:24,066
+One page, three parts.
+
+7
+00:00:24,111 --> 00:00:27,478
+Your look: the style words
+and the look line.
+
+8
+00:00:27,704 --> 00:00:31,507
+Your cast: the character
+sheet, with its anchors.
+
+9
+00:00:31,729 --> 00:00:35,182
+And your three shots,
+each with its shot words.
+
+10
+00:00:37,536 --> 00:00:40,129
+For the words, ask your chat.
+
+11
+00:00:40,169 --> 00:00:44,935
+Have it gather them without rewriting,
+and list anything you said two ways.
+
+12
+00:00:45,672 --> 00:00:47,398
+Ours listed five.
+
+13
+00:00:48,704 --> 00:00:52,369
+The biggest: our style words,
+in three versions.
+
+14
+00:00:52,914 --> 00:00:54,370
+We chose one.
+
+15
+00:00:54,460 --> 00:00:58,410
+It goes on the page,
+and in every prompt from now on.
+
+16
+00:01:00,580 --> 00:01:03,112
+Now look at your three stills together.
+
+17
+00:01:03,433 --> 00:01:07,595
+Any still made before your sheet,
+make again with it attached.
+
+18
+00:01:09,992 --> 00:01:13,494
+Side by side, ours show something
+we let through last lesson:
+
+19
+00:01:13,534 --> 00:01:16,451
+the teacher in the bus
+shot isn't Ms. Pemberton.
+
+20
+00:01:16,966 --> 00:01:20,234
+Its prompt said only: their teacher.
+
+21
+00:01:21,013 --> 00:01:22,863
+One edit fixed it.
+
+22
+00:01:25,822 --> 00:01:29,163
+Then post it, with three short lines.
+
+23
+00:01:29,206 --> 00:01:31,398
+The model that made your stills.
+
+24
+00:01:31,442 --> 00:01:33,940
+The anchor that was hardest to keep.
+
+25
+00:01:33,980 --> 00:01:36,516
+And one question for whoever looks.
+
+26
+00:01:37,106 --> 00:01:40,093
+Ours: GPT Image.
+
+27
+00:01:40,137 --> 00:01:41,750
+Five spots.
+
+28
+00:01:41,798 --> 00:01:44,254
+And: is this one room?
+
+29
+00:01:44,606 --> 00:01:48,587
+The desks are blue in one shot,
+and wooden in another.
+
+30
+00:01:49,295 --> 00:01:51,504
+Then answer someone else's question,
+
+31
+00:01:51,544 --> 00:01:56,970
+and save your page and your sheet
+in your references folder, as version one.
+
+32
+00:01:59,060 --> 00:02:00,782
+One more look.
+
+33
+00:02:00,996 --> 00:02:06,141
+Put your stills in script order:
+the shoebox, the horse, the bus.
+
+34
+00:02:06,457 --> 00:02:09,277
+Between the first two,
+our script has a crayon,
+
+35
+00:02:09,317 --> 00:02:13,360
+a pop, and a dinosaur the size of a dog.
+
+36
+00:02:13,877 --> 00:02:15,470
+No pictures yet.
+
+37
+00:02:15,720 --> 00:02:17,808
+Three shots aren't a film.
+
+38
+00:02:18,368 --> 00:02:23,030
+Seeing the whole film, before you pay
+for any of it, is Module five.
+
+39
+00:02:23,070 --> 00:02:25,154
+First, you'll learn the editor.
+
+40
+00:02:27,239 --> 00:02:31,730
+Every prompt in this lesson is
+in your resources, as a template.
+
+41
+00:02:31,980 --> 00:02:36,677
+Copy it, fill in the blanks for your film,
+and check it against ours.
+
+42
+00:02:39,598 --> 00:02:43,110
+You're done when your look book
+is posted with its three lines,
+
+43
+00:02:43,155 --> 00:02:45,919
+and version one is saved.
+
+44
+00:02:46,457 --> 00:02:50,484
+Our page, and the request we
+typed, are in the resources.
+
+45
+00:02:51,210 --> 00:02:54,028
+This module asked how
+to describe the shot in your head,
+
+46
+00:02:54,077 --> 00:02:56,127
+so a model shoots it.
+
+47
+00:02:56,453 --> 00:03:01,908
+In film words, in five parts,
+with one look line and one sheet.
+
+48
+00:03:02,448 --> 00:03:05,370
+Next: Resolve's edit page.

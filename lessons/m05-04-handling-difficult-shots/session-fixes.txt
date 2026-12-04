@@ -1,0 +1,234 @@
+HANDLING DIFFICULT SHOTS: THE CHAT
+Learn AI Filmmaking, lesson 5.4. Example film: Burnout.
+
+One plain chat with Claude Sonnet, 13 November 2026, started for this lesson. Our messages and its replies, word for word. Its row prompts were sent to the picture model word for word, once each.
+
+
+======================================================================
+MESSAGE 1
+
+WE SENT
+
+I'm boarding my 90-second action film, Burnout, from a shot table. Each row has a first frame written as a picture prompt, and an action cell that says what moves and which way. I drew one picture per row and read the board pair by pair. These frames fail:
+
+Row 8 (reading 7 to 8): the car faces left. In rows 6 and 7 it travels left to right, and row 8's action says left to right.
+Row 20 (20 to 21): the cut out of 20 is a jump cut, which keeps the framing. But Vic is on the right in 20 and on the left in 21, with the window on the other side.
+Rows 25 to 27 (24 to 28): the car park doesn't keep its shape. 25: a deck over the open top level. 26: the far car park isn't a level down. 27: the landing is under a deck.
+Row 28 (27 to 28): the motorbikes face left, towards the camera. Row 28's action has them braking at the edge on the right.
+Rows 32 and 33 (29 to 32): the car arrives at the corner facing right and is parked facing left.
+Row 36 (35 to 37): the car flies off the ferry towards the dock, facing left. In 35 and 37 it travels right, onto the ferry.
+Row 38 (37 to 38): the camera is behind the car, looking through it, so the police lights are ahead of the car. The script puts them on the dock, behind.
+Row 39 (37 to 39): the car faces left on the deck. Row 39's action says it rolls left to right.
+Rows 41 to 45 (39 to 46): the ferry is gone. Through the car's windows there's a city street with traffic and neon signs. None of these rows names the ferry, and the look line says "street lamps mirrored in the wet road". Row 46 is back on the deck.
+
+I don't want to just generate them again. For each one, pick the cheapest of these four fixes that will work, and say why in one line:
+- Alter the shot: change the row's words (what's in the frame, where, which way) and draw it again.
+- Stage it: pose real people or things in the shot's layout, photograph them, and have the picture model repaint the photo.
+- Composite it: cut and paste pieces of pictures together, then blend them in with one edit.
+- Grey-box it: build plain blocks in a 3D app, put a camera where the shot is, render it, and repaint the render.
+
+Then tell me what most of these failures have in common.
+
+CLAUDE REPLIED
+
+Most of these are cheap word fixes. Only rows 25 to 27 need a shared layout.
+
+**Fixes**
+
+- **Row 8: Alter the shot.** Write "car faces right, nose pointing right, travelling left to right" into the first-frame prompt. The action cell was right and the picture prompt never said which way the car faces.
+- **Row 20 to 21: Alter the shot.** Put Vic's side and the window's side into row 21's words, matching row 20 (Vic on the right, window on the left). A jump cut only works if both rows name the same layout.
+- **Rows 25 to 27: Grey-box it.** Three frames that must share one car park (the deck over the top level, the far car park a level down, the landing under a deck) won't hold from words alone. One block model with three cameras fixes the geometry for all three rows, and you repaint each render.
+- **Row 28: Alter the shot.** Say "motorbikes seen side-on, facing right, braking at the right edge". The prompt currently has them facing left, towards the camera, which contradicts the action.
+- **Rows 32 and 33: Alter the shot.** Say "parked facing right" in row 33, since the car arrives facing right. This is the same missing-direction problem as row 8.
+- **Row 36: Alter the shot.** Say "car in the air, facing right, ferry on the right, dock behind it". It has to travel right in 35, 36 and 37.
+- **Row 38: Alter the shot.** Move the camera in the words. Put it in front of the car, looking back through the windscreen at the police lights on the dock behind it. If the model still puts the lights ahead of the car, composite the lights onto the dock plate.
+- **Row 39: Alter the shot.** Say "car faces right on the deck, rolling left to right".
+- **Rows 41 to 45: Alter the shot.** Name the ferry deck in each row: car deck, rails, wet steel. Change the look line to "deck lights mirrored in the wet steel". "Street lamps" and "wet road" are what pulled in the city street, so removing them matters as much as adding the ferry.
+
+**What most of them have in common**
+
+Eight of these nine are the same mistake: the picture prompt never states which way things face or where they are. The model fills that gap differently on each row, because it draws each frame alone and nothing carries the layout from row to row. That covers rows 8, 28, 32 to 33, 36 and 39 (which way the car or bikes face), row 20 to 21 (which side Vic and the window are on) and rows 41 to 45 (which place we're in).
+
+The action cell says the direction, but the picture prompt doesn't, so the two disagree. The cheap fix is to give every row a fixed line for facing, screen side and location, and copy it from the row before unless the shot changes it. Reading pair by pair caught these. Adding that line stops them being drawn in the first place.
+
+Rows 25 to 27 are the exception: three rows share one physical space, and words can't hold a space steady, so that one needs a model.
+
+======================================================================
+MESSAGE 2
+
+WE SENT
+
+Good picks, with one I'd change. Row 20 to 21 can't be altered. A new drawing doesn't keep the framing, even when the words match: I tried that on another film, and the framing changed. A jump cut needs the same frame, so I'll composite it: keep row 20's frame, and paste in row 21's change, Vic's hand with the gun at the window.
+
+Now write rows 8 and 42 your way. Keep the descriptions in square brackets word for word. Rows 40 to 45 are inside the car, parked on the ferry [a small white car ferry with a steel ramp at its stern], where it stopped in row 39. Here are both rows as they are:
+
+ROW 8
+First frame: Low-angle wide tracking shot of a wet city street. The hatchback [a battered orange 1980s three-door hatchback with a dented bonnet, round headlights and black bumpers] is at the left of the frame, with two trucks [plain white box trucks] ahead of it, one in each lane, under neon signs and orange sodium lamps. Photoreal action film still, shot at night in the rain on a modern digital cinema camera, with natural sensor grain, motion blur and spray. Lighting: low-key and hard with high contrast and deep blacks, from magenta and teal neon and orange sodium street lamps mirrored in the wet road. No text anywhere.
+Action: The hatchback weaves through the gap between the two trucks, travelling from the left of the frame to the right. The camera tracks right with it.
+
+ROW 42
+First frame: Close-up from inside the hatchback [a battered orange 1980s three-door hatchback with a dented bonnet, round headlights and black bumpers] of the windscreen, rain beads on the glass catching soft neon light. Photoreal action film still, shot at night in the rain on a modern digital cinema camera, with natural sensor grain, motion blur and spray. Lighting: low-key and hard with high contrast and deep blacks, from magenta and teal neon and orange sodium street lamps mirrored in the wet road. No text anywhere.
+Action: Raindrops tap on the glass. The camera holds still.
+
+CLAUDE REPLIED
+
+Agreed on row 20 to 21. I'm leaving it as a composite: keep row 20's frame and paste in Vic's hand with the gun at the window. Below are rows 8 and 42 my way, with the bracketed descriptions word for word.
+
+**ROW 8**
+First frame: Low-angle wide tracking shot of a wet city street, seen side-on. The hatchback [a battered orange 1980s three-door hatchback with a dented bonnet, round headlights and black bumpers] is at the left of the frame, facing right, its nose pointing towards the right edge, with two trucks [plain white box trucks] ahead of it to its right, one in each lane, under neon signs and orange sodium lamps. Photoreal action film still, shot at night in the rain on a modern digital cinema camera, with natural sensor grain, motion blur and spray. Lighting: low-key and hard with high contrast and deep blacks, from magenta and teal neon and orange sodium street lamps mirrored in the wet road. No text anywhere.
+Action: The hatchback weaves through the gap between the two trucks, travelling from the left of the frame to the right. The camera tracks right with it.
+
+The only change is the facing and the "to its right" placement, so the picture prompt now agrees with the action. The look line stays, because this row really is a city street.
+
+**ROW 42**
+First frame: Close-up from inside the hatchback [a battered orange 1980s three-door hatchback with a dented bonnet, round headlights and black bumpers] of the windscreen, parked on the car deck of a small white car ferry [a small white car ferry with a steel ramp at its stern], rain beads on the glass catching cold deck light. Through the glass, out of focus, the wet steel deck ahead, a white rail and the dark sea beyond. Photoreal action film still, shot at night in the rain on a modern digital cinema camera, with natural sensor grain, motion blur and spray. Lighting: low-key and hard with high contrast and deep blacks, from cold white deck floodlights and one orange lamp on the ferry's mast mirrored in the wet steel deck. No text anywhere.
+Action: Raindrops tap on the glass. The camera holds still.
+
+Three changes:
+- **Ferry named:** the ferry is now in the first frame.
+- **Look line replaced:** "neon" and "street lamps mirrored in the wet road" are gone, and the lights are now deck lights on wet steel. Those two phrases were what pulled in the city street.
+- **Ramp behind the car:** the car rolled left to right onto the ferry and stopped facing right, so the ramp at the stern is behind it. I show only the deck, rail and sea ahead through the windscreen. The ramp is named but not visible, so the model has nothing to put in the wrong place.
+
+The same look-line swap and ferry sentence should go into every row from 40 to 45, so the setting stays fixed across the run.
+
+======================================================================
+MESSAGE 3
+
+WE SENT
+
+Both redraws came back right first time: in row 8 the car faces right, and row 42 is on the ferry's deck.
+
+Now the composite. I cut Vic's hand with the gun out of row 21's picture, flipped it so it points left, and pasted it onto row 20's frame, at the half-open window on the left. Row 20 is a close-up of Vic on the right of the frame, his left hand at his collar with the gold ring on it. It looks pasted: the hand floats with no arm behind it, its edge is soft and blotchy, and now there's a ring on both hands.
+
+Write the prompt I give the picture model with the pasted frame, so it blends the hand in and keeps everything else exactly as it is in row 20.
+
+CLAUDE REPLIED
+
+Here is the prompt for the pasted frame. Attach only that one image.
+
+```
+Edit this image. It is a film still with a pasted hand that needs blending in. Change only the pasted hand and the arm that connects it to Vic. Keep every other pixel of the image exactly as it is: Vic's face, hair, expression, pose and clothes, the hand at his collar with the gold ring, the window, the background, the framing, the crop, the colour grade, the grain and the lighting.
+
+Do these things:
+
+1. Give the pasted hand an arm. The hand holding the gun comes from Vic's other arm, so draw that arm running back from the wrist to his shoulder. Use the same jacket sleeve as the one on his body, with the same fabric, colour, folds and wet sheen. Let it reach across to the half-open window on the left, with the gun pointing left through the gap. Keep the hand and the gun the same size, grip and angle as pasted.
+
+2. Remove the blotchy, soft edge. Redraw the outline of the hand, wrist and gun with a clean edge, as if it had been photographed in this scene. The sharpness at the edge should match the sharpness of Vic's face and collar hand. Do not leave a halo or a cut-out outline.
+
+3. Match the light. The hand, gun and sleeve must take the same light direction, colour, contrast and wet highlights as the rest of the frame. Add the shadows they would cast on Vic, the window frame and the glass, and let the window frame overlap the hand, glass and gun where the geometry requires it. Add the same film grain across the new area so it does not look cleaner than its surroundings.
+
+4. Ring check. The gold ring belongs on the hand at Vic's collar only. The gun hand has no ring, no jewellery and no marks. Make sure the collar hand still has its ring, unchanged.
+
+5. Do not add anything else: no extra people, no text, no new objects, and do not move or resize anything that is already in the frame.
+```
+
+If the model still changes Vic or the background, add a mask over the hand, the arm path and the window gap, and say that only the masked area may change. If the ring keeps appearing, paint it out of the gun hand in your own edit before you send the frame, because models tend to copy a detail across both hands.
+
+======================================================================
+MESSAGE 4
+
+WE SENT
+
+The blend worked first time: same face and framing as row 20, an arm behind the hand, and the ring only on his collar hand.
+
+Now the rest of the marked rows, the same way you wrote rows 8 and 42. Keep the descriptions in square brackets word for word. For rows 41, 43, 44 and 45, use the same ferry sentence and lighting as your row 42. Here they are as they are:
+
+ROW 28
+Script: The two motorbikes brake at the edge of the gap.
+First frame: Wide low-angle shot at the edge of the gap on the top level of the car park [an open concrete multi-storey car park], rain falling over the drop. Two police motorbikes [dark blue motorbikes, each with a rider in a black helmet and a yellow jacket] are at the left of the frame with their headlights blazing. Photoreal action film still, shot at night in the rain on a modern digital cinema camera, with natural sensor grain, motion blur and spray. Lighting: low-key and hard with high contrast and deep blacks, from magenta and teal neon and orange sodium street lamps mirrored in the wet road. No text anywhere.
+Action: The two police motorbikes brake hard and stop at the edge of the gap at the right of the frame. The camera holds still.
+
+ROW 32
+Script: EXT. NARROW CORNER - NIGHT. Vic lands in the rubbish bags, which burst up around him.
+First frame: Locked-off wide shot at street level of the tight wet corner. A heap of black rubbish bags fills the centre of the frame and the open passenger door of the hatchback [a battered orange 1980s three-door hatchback with a dented bonnet, round headlights and black bumpers] is at the left edge. Photoreal action film still, shot at night in the rain on a modern digital cinema camera, with natural sensor grain, motion blur and spray. Lighting: low-key and hard with high contrast and deep blacks, from magenta and teal neon and orange sodium street lamps mirrored in the wet road. No text anywhere.
+Action: Vic [a big man in his fifties in a rumpled dark suit, with grey stubble and a gold signet ring] lands in the rubbish bags and they burst up around him. The camera holds still.
+
+ROW 33
+Script: The open door swings shut as the hatchback drives away.
+First frame: Locked-off wide shot of the tight wet corner. The hatchback [a battered orange 1980s three-door hatchback with a dented bonnet, round headlights and black bumpers] is at the left of the frame with its passenger door hanging open. Vic [a big man in his fifties in a rumpled dark suit, with grey stubble and a gold signet ring] lies in the burst rubbish bags in the right foreground. Photoreal action film still, shot at night in the rain on a modern digital cinema camera, with natural sensor grain, motion blur and spray. Lighting: low-key and hard with high contrast and deep blacks, from magenta and teal neon and orange sodium street lamps mirrored in the wet road. No text anywhere.
+Action: The open door swings shut as the hatchback drives away from left to right, out of the frame. The camera holds still.
+
+ROW 36
+Script: The hatchback lands on the deck
+First frame: Wide low-angle shot at the top of the ramp of the ferry [a small white car ferry with a steel ramp at its stern], with the hatchback [a battered orange 1980s three-door hatchback with a dented bonnet, round headlights and black bumpers] airborne at the left of the frame above the deck, rain streaking past. Photoreal action film still, shot at night in the rain on a modern digital cinema camera, with natural sensor grain, motion blur and spray. Lighting: low-key and hard with high contrast and deep blacks, from magenta and teal neon and orange sodium street lamps mirrored in the wet road. No text anywhere.
+Action: The hatchback lands on the deck, travelling from left to right. The camera holds still.
+
+ROW 38
+Script: Police lights shrink to specks on the dock in the rear window.
+First frame: Close-up of the rear window of the hatchback [a battered orange 1980s three-door hatchback with a dented bonnet, round headlights and black bumpers], rain beading on the glass, with blue and red flashing lights on the dock visible through it. Photoreal action film still, shot at night in the rain on a modern digital cinema camera, with natural sensor grain, motion blur and spray. Lighting: low-key and hard with high contrast and deep blacks, from magenta and teal neon and orange sodium street lamps mirrored in the wet road. No text anywhere.
+Action: The blue and red lights shrink to specks on the dock. The camera holds still.
+
+ROW 39
+Script: EXT. FERRY DECK - NIGHT. The hatchback rolls to a stop on an empty deck.
+First frame: Wide low-angle shot of the empty wet steel deck of the ferry [a small white car ferry with a steel ramp at its stern] at night, with the hatchback [a battered orange 1980s three-door hatchback with a dented bonnet, round headlights and black bumpers] at the left of the frame. Photoreal action film still, shot at night in the rain on a modern digital cinema camera, with natural sensor grain, motion blur and spray. Lighting: low-key and hard with high contrast and deep blacks, from magenta and teal neon and orange sodium street lamps mirrored in the wet road. No text anywhere.
+Action: The hatchback rolls from left to right across the empty deck and comes to a stop. The camera tracks right, slowing with it.
+
+ROW 41
+Script: and the engine dies.
+First frame: Close-up of the dashboard gauges of the hatchback [a battered orange 1980s three-door hatchback with a dented bonnet, round headlights and black bumpers], the needles lit and trembling. Photoreal action film still, shot at night in the rain on a modern digital cinema camera, with natural sensor grain, motion blur and spray. Lighting: low-key and hard with high contrast and deep blacks, from magenta and teal neon and orange sodium street lamps mirrored in the wet road. No text anywhere.
+Action: The needles fall and the dashboard lights go dark. The camera holds still.
+
+ROW 43
+Script: Rosa puts both hands back on the wheel
+First frame: Close-up of the steering wheel in the hatchback [a battered orange 1980s three-door hatchback with a dented bonnet, round headlights and black bumpers], with no hands on it. Rosa's [a Latina woman in her thirties with short dark hair, a scar through her left eyebrow, a scuffed brown leather jacket and black driving gloves] black-gloved hands are low at the bottom of the frame. Photoreal action film still, shot at night in the rain on a modern digital cinema camera, with natural sensor grain, motion blur and spray. Lighting: low-key and hard with high contrast and deep blacks, from magenta and teal neon and orange sodium street lamps mirrored in the wet road. No text anywhere.
+Action: Rosa puts both gloved hands back on the wheel. The camera holds still.
+
+ROW 44
+Script: and breathes out.
+First frame: Close-up of Rosa's [a Latina woman in her thirties with short dark hair, a scar through her left eyebrow, a scuffed brown leather jacket and black driving gloves] face at the wheel of the hatchback [a battered orange 1980s three-door hatchback with a dented bonnet, round headlights and black bumpers], her shoulders raised and her eyes on the windscreen. Photoreal action film still, shot at night in the rain on a modern digital cinema camera, with natural sensor grain, motion blur and spray. Lighting: low-key and hard with high contrast and deep blacks, from magenta and teal neon and orange sodium street lamps mirrored in the wet road. No text anywhere.
+Action: Rosa breathes out and her shoulders drop. The camera pushes in slowly.
+
+ROW 45
+Script: The bag sits on the back seat, untouched.
+First frame: Medium close-up of the back seat of the hatchback [a battered orange 1980s three-door hatchback with a dented bonnet, round headlights and black bumpers], with the bag [a black canvas holdall] on the seat in dim neon light. Photoreal action film still, shot at night in the rain on a modern digital cinema camera, with natural sensor grain, motion blur and spray. Lighting: low-key and hard with high contrast and deep blacks, from magenta and teal neon and orange sodium street lamps mirrored in the wet road. No text anywhere.
+Action: The bag sits untouched. The camera holds still.
+
+CLAUDE REPLIED
+
+Rows 41 to 45 and rows 36, 38 and 39 are set on the ferry, so they all use the row 42 ferry sentence and lighting. Rows 28, 32 and 33 stay on the street and keep the street lighting. The scripts and actions are unchanged except where noted.
+
+**ROW 28**
+First frame: Wide low-angle shot, seen side-on, at the edge of the gap on the top level of the car park [an open concrete multi-storey car park], rain falling over the drop, with the edge of the gap at the right of the frame. Two police motorbikes [dark blue motorbikes, each with a rider in a black helmet and a yellow jacket] are at the left of the frame, both facing right towards the gap, side-on to the camera, their headlights blazing to the right. Photoreal action film still, shot at night in the rain on a modern digital cinema camera, with natural sensor grain, motion blur and spray. Lighting: low-key and hard with high contrast and deep blacks, from magenta and teal neon and orange sodium street lamps mirrored in the wet road. No text anywhere.
+Action: The two police motorbikes brake hard and stop at the edge of the gap at the right of the frame. The camera holds still.
+
+**ROW 32**
+First frame: Locked-off wide shot at street level of the tight wet corner. A heap of black rubbish bags fills the centre of the frame. The hatchback [a battered orange 1980s three-door hatchback with a dented bonnet, round headlights and black bumpers] is at the left edge, facing right, nose pointing towards the bags, with its passenger door open. Photoreal action film still, shot at night in the rain on a modern digital cinema camera, with natural sensor grain, motion blur and spray. Lighting: low-key and hard with high contrast and deep blacks, from magenta and teal neon and orange sodium street lamps mirrored in the wet road. No text anywhere.
+Action: Vic [a big man in his fifties in a rumpled dark suit, with grey stubble and a gold signet ring] lands in the rubbish bags and they burst up around him. The camera holds still.
+
+**ROW 33**
+First frame: Locked-off wide shot of the tight wet corner. The hatchback [a battered orange 1980s three-door hatchback with a dented bonnet, round headlights and black bumpers] is at the left of the frame, facing right, nose pointing towards the right edge, with its passenger door hanging open. Vic [a big man in his fifties in a rumpled dark suit, with grey stubble and a gold signet ring] lies in the burst rubbish bags in the right foreground. Photoreal action film still, shot at night in the rain on a modern digital cinema camera, with natural sensor grain, motion blur and spray. Lighting: low-key and hard with high contrast and deep blacks, from magenta and teal neon and orange sodium street lamps mirrored in the wet road. No text anywhere.
+Action: The open door swings shut as the hatchback drives away from left to right, out of the frame. The camera holds still.
+
+**ROW 36**
+First frame: Wide low-angle shot at the top of the ramp of the ferry [a small white car ferry with a steel ramp at its stern], with the ferry's deck stretching away to the right. The hatchback [a battered orange 1980s three-door hatchback with a dented bonnet, round headlights and black bumpers] is airborne at the left of the frame above the ramp, facing right, nose pointing towards the deck, rain streaking past. Photoreal action film still, shot at night in the rain on a modern digital cinema camera, with natural sensor grain, motion blur and spray. Lighting: low-key and hard with high contrast and deep blacks, from cold white deck floodlights and one orange lamp on the ferry's mast mirrored in the wet steel deck. No text anywhere.
+Action: The hatchback lands on the deck, travelling from left to right. The camera holds still.
+
+**ROW 38**
+First frame: Close-up from inside the hatchback [a battered orange 1980s three-door hatchback with a dented bonnet, round headlights and black bumpers], from the front seats looking backwards through the rear window, rain beading on the glass. Behind the car, through the glass, the stern ramp of the ferry [a small white car ferry with a steel ramp at its stern] and the dock beyond it, with blue and red flashing police lights on the dock. Photoreal action film still, shot at night in the rain on a modern digital cinema camera, with natural sensor grain, motion blur and spray. Lighting: low-key and hard with high contrast and deep blacks, from flashing blue and red police lights on the dock and cold white deck floodlights mirrored in the wet steel deck. No text anywhere.
+Action: The blue and red lights shrink to specks on the dock. The camera holds still.
+
+**ROW 39**
+First frame: Wide low-angle shot of the empty wet steel deck of the ferry [a small white car ferry with a steel ramp at its stern] at night, with the hatchback [a battered orange 1980s three-door hatchback with a dented bonnet, round headlights and black bumpers] at the left of the frame, facing right, nose pointing along the deck. Photoreal action film still, shot at night in the rain on a modern digital cinema camera, with natural sensor grain, motion blur and spray. Lighting: low-key and hard with high contrast and deep blacks, from cold white deck floodlights and one orange lamp on the ferry's mast mirrored in the wet steel deck. No text anywhere.
+Action: The hatchback rolls from left to right across the empty deck and comes to a stop. The camera tracks right, slowing with it.
+
+**ROW 41**
+First frame: Close-up of the dashboard gauges of the hatchback [a battered orange 1980s three-door hatchback with a dented bonnet, round headlights and black bumpers], parked on the car deck of a small white car ferry [a small white car ferry with a steel ramp at its stern], the needles lit and trembling. Through the windscreen, out of focus, the wet steel deck. Photoreal action film still, shot at night in the rain on a modern digital cinema camera, with natural sensor grain, motion blur and spray. Lighting: low-key and hard with high contrast and deep blacks, from cold white deck floodlights and one orange lamp on the ferry's mast mirrored in the wet steel deck. No text anywhere.
+Action: The needles fall and the dashboard lights go dark. The camera holds still.
+
+**ROW 43**
+First frame: Close-up of the steering wheel in the hatchback [a battered orange 1980s three-door hatchback with a dented bonnet, round headlights and black bumpers], parked on the car deck of a small white car ferry [a small white car ferry with a steel ramp at its stern], with no hands on it. Rosa's [a Latina woman in her thirties with short dark hair, a scar through her left eyebrow, a scuffed brown leather jacket and black driving gloves] black-gloved hands are low at the bottom of the frame. Through the windscreen, out of focus, the wet steel deck. Photoreal action film still, shot at night in the rain on a modern digital cinema camera, with natural sensor grain, motion blur and spray. Lighting: low-key and hard with high contrast and deep blacks, from cold white deck floodlights and one orange lamp on the ferry's mast mirrored in the wet steel deck. No text anywhere.
+Action: Rosa puts both gloved hands back on the wheel. The camera holds still.
+
+**ROW 44**
+First frame: Close-up of Rosa's [a Latina woman in her thirties with short dark hair, a scar through her left eyebrow, a scuffed brown leather jacket and black driving gloves] face at the wheel of the hatchback [a battered orange 1980s three-door hatchback with a dented bonnet, round headlights and black bumpers], parked on the car deck of a small white car ferry [a small white car ferry with a steel ramp at its stern], her shoulders raised and her eyes on the windscreen, where the wet steel deck shows out of focus. Photoreal action film still, shot at night in the rain on a modern digital cinema camera, with natural sensor grain, motion blur and spray. Lighting: low-key and hard with high contrast and deep blacks, from cold white deck floodlights and one orange lamp on the ferry's mast mirrored in the wet steel deck. No text anywhere.
+Action: Rosa breathes out and her shoulders drop. The camera pushes in slowly.
+
+**ROW 45**
+First frame: Medium close-up of the back seat of the hatchback [a battered orange 1980s three-door hatchback with a dented bonnet, round headlights and black bumpers], parked on the car deck of a small white car ferry [a small white car ferry with a steel ramp at its stern], with the bag [a black canvas holdall] on the seat in dim cold deck light. Through the rear window, out of focus, the wet steel deck and the stern ramp. Photoreal action film still, shot at night in the rain on a modern digital cinema camera, with natural sensor grain, motion blur and spray. Lighting: low-key and hard with high contrast and deep blacks, from cold white deck floodlights and one orange lamp on the ferry's mast mirrored in the wet steel deck. No text anywhere.
+Action: The bag sits untouched. The camera holds still.
+
+Choices worth checking:
+- **Row 38:** the camera now sits inside the car, looking back, so the lights are behind the car as the script says. The stern ramp is visible there because it is behind the car.
+- **Row 36:** I used the ferry lighting, since the car is landing on the deck. If you want the dock's neon at the ramp, restore the street look line for that row only.
+- **Rows 41, 43 and 44:** the deck shows only through the windscreen, out of focus. The ferry is named without competing with the close-up.
+- **Row 45:** the ramp is the one visible ferry feature, and it is behind the car where it belongs.

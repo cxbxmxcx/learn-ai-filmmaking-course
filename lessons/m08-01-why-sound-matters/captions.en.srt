@@ -1,0 +1,650 @@
+1
+00:00:00,800 --> 00:00:03,540
+Point Last Seen is this
+lesson's example film:
+
+2
+00:00:03,580 --> 00:00:06,030
+a night search for a missing hiker.
+
+3
+00:00:06,080 --> 00:00:09,240
+We plan its sound first,
+then you plan yours.
+
+4
+00:00:09,280 --> 00:00:11,480
+Here's part of the film, as it was cut.
+
+5
+00:00:11,520 --> 00:00:12,870
+No sound.
+
+6
+00:00:12,970 --> 00:00:26,358
+[no sound]
+
+7
+00:00:29,840 --> 00:00:32,949
+And here's the whole film, with sound.
+
+8
+00:00:33,237 --> 00:00:37,797
+[footsteps on wet leaves;
+far calls; a helicopter]
+
+9
+00:00:37,937 --> 00:00:39,897
+[his breath; a twig cracks, left]
+
+10
+00:00:40,537 --> 00:00:43,797
+[the line fades; his breath]
+
+11
+00:00:44,037 --> 00:00:49,097
+[his footsteps, going off alone]
+
+12
+00:00:49,237 --> 00:00:54,097
+[rain; the helicopter passes over]
+
+13
+00:00:54,292 --> 00:00:59,417
+RADIO: [a squelch] All teams, the subject
+is at base. He's safe. Stand down.
+
+14
+00:01:00,217 --> 00:01:02,417
+VOICE: Help... over here...
+
+15
+00:01:02,487 --> 00:01:04,897
+[a low drone; a creak]
+
+16
+00:01:05,000 --> 00:01:06,050
+VOICE: Daniel.
+
+17
+00:01:06,337 --> 00:01:08,097
+[drone out; breath, forest, rain]
+
+18
+00:01:08,237 --> 00:01:10,097
+[bark peeling]
+
+19
+00:01:10,237 --> 00:01:12,597
+[wood groans; his breath]
+
+20
+00:01:13,637 --> 00:01:14,897
+[a thin tone rises]
+
+21
+00:01:15,037 --> 00:01:16,897
+[he spins; breath]
+
+22
+00:01:17,037 --> 00:01:19,997
+[running; a pulse]
+
+23
+00:01:20,137 --> 00:01:26,197
+[breath; the line, muffled]
+
+24
+00:01:26,337 --> 00:01:27,997
+[a radio squelch, on the lamp]
+
+25
+00:01:28,137 --> 00:01:30,897
+[a swell; the drone rises]
+
+26
+00:01:31,037 --> 00:01:33,197
+[silence]
+
+27
+00:01:34,060 --> 00:01:36,220
+Nothing in the picture changed.
+
+28
+00:01:36,260 --> 00:01:39,400
+It's locked, but not
+yet repaired or graded.
+
+29
+00:01:39,440 --> 00:01:41,810
+That comes in Modules 9 and 10.
+
+30
+00:01:43,900 --> 00:01:46,040
+Film sound has three pillars.
+
+31
+00:01:46,080 --> 00:01:48,360
+Dialogue: every voice.
+
+32
+00:01:48,400 --> 00:01:49,627
+Here, the radio,
+
+33
+00:01:49,667 --> 00:01:51,357
+RADIO: All teams, the subject...
+
+34
+00:01:51,397 --> 00:01:52,960
+and the voice in the trees.
+
+35
+00:01:53,050 --> 00:01:54,500
+VOICE: Help...
+
+36
+00:01:54,660 --> 00:01:57,300
+Effects: everything else
+we hear in the world.
+
+37
+00:01:57,340 --> 00:01:58,550
+Footsteps and breath,
+
+38
+00:01:58,590 --> 00:01:59,938
+made to match the picture,
+
+39
+00:01:59,978 --> 00:02:01,438
+[footsteps]
+
+40
+00:02:01,538 --> 00:02:03,730
+are called Foley.
+
+41
+00:02:03,800 --> 00:02:05,710
+Rain and the forest are ambience.
+
+42
+00:02:05,770 --> 00:02:07,230
+[rain; a helicopter]
+
+43
+00:02:07,500 --> 00:02:09,502
+Single sounds, like the radio's click,
+
+44
+00:02:09,562 --> 00:02:10,562
+[a radio squelch]
+
+45
+00:02:10,622 --> 00:02:12,220
+are hard effects.
+
+46
+00:02:12,260 --> 00:02:14,002
+And music: the score.
+
+47
+00:02:14,062 --> 00:02:15,522
+[a low drone]
+
+48
+00:02:15,680 --> 00:02:18,460
+A fourth tool sits beside them: silence.
+
+49
+00:02:18,500 --> 00:02:21,280
+Our book sorts every sound one more way.
+
+50
+00:02:21,320 --> 00:02:24,710
+Diegetic sounds are heard in the
+world: Daniel can hear the rain.
+
+51
+00:02:24,770 --> 00:02:26,230
+[rain]
+
+52
+00:02:26,400 --> 00:02:30,418
+Non-diegetic sounds are heard only by
+the audience: he can't hear the score.
+
+53
+00:02:30,478 --> 00:02:31,938
+[a pulse]
+
+54
+00:02:33,780 --> 00:02:35,300
+Why does it work?
+
+55
+00:02:35,340 --> 00:02:39,918
+Sound tells you where you are and what
+to feel, without your having to look.
+
+56
+00:02:39,978 --> 00:02:42,438
+[rain; a helicopter overhead]
+
+57
+00:02:43,200 --> 00:02:45,340
+It carries what the picture never shows.
+
+58
+00:02:45,380 --> 00:02:47,240
+We barely see the thing in the trees.
+
+59
+00:02:47,280 --> 00:02:48,420
+We hear it.
+
+60
+00:02:48,460 --> 00:02:51,440
+And silence makes the next sound land.
+
+61
+00:02:51,480 --> 00:02:56,070
+As our book puts it, sound is
+the invisible half of cinema.
+
+62
+00:02:58,720 --> 00:03:01,120
+Films lean on each pillar.
+
+63
+00:03:01,160 --> 00:03:04,540
+Jaws uses music: two notes
+tell you the shark is near,
+
+64
+00:03:04,580 --> 00:03:07,140
+long before you see it. In Star Wars,
+
+65
+00:03:07,180 --> 00:03:09,610
+Ben Burtt built
+the lightsaber's hum from an old
+
+66
+00:03:09,650 --> 00:03:12,580
+projector motor and the buzz
+of a television set,
+
+67
+00:03:12,620 --> 00:03:14,740
+a sound nobody had heard before.
+
+68
+00:03:14,780 --> 00:03:16,540
+And in The Shawshank Redemption,
+
+69
+00:03:16,580 --> 00:03:20,270
+Red's voice-over tells us how
+to feel about everything we see.
+
+70
+00:03:23,040 --> 00:03:27,380
+Filmmakers plan sound shot by shot,
+before they make any.
+
+71
+00:03:27,420 --> 00:03:30,180
+Our book adds sound columns
+to the shot list.
+
+72
+00:03:30,220 --> 00:03:32,960
+The common mistakes:
+leaving sound until last;
+
+73
+00:03:33,000 --> 00:03:36,840
+leaving out a sound the picture promises,
+like a door with no creak;
+
+74
+00:03:36,880 --> 00:03:40,920
+keeping the sound the video model
+made just as it came, music and all;
+
+75
+00:03:40,960 --> 00:03:44,740
+and playing every layer
+at full, all the time.
+
+76
+00:03:44,780 --> 00:03:47,300
+Here's that last mistake, on our film.
+
+77
+00:03:47,340 --> 00:03:50,293
+The music never stops,
+so nothing stands out.
+
+78
+00:03:50,842 --> 00:03:53,042
+VOICE: Help... over here...
+
+79
+00:03:53,112 --> 00:03:55,522
+[rain, helicopter and
+music under everything]
+
+80
+00:03:55,625 --> 00:03:56,675
+VOICE: Daniel.
+
+81
+00:03:56,962 --> 00:03:58,772
+[the music doesn't stop]
+
+82
+00:03:59,842 --> 00:04:02,042
+VOICE: Help... over here...
+
+83
+00:04:02,112 --> 00:04:04,522
+[a low drone; a creak]
+
+84
+00:04:04,625 --> 00:04:05,675
+VOICE: Daniel.
+
+85
+00:04:05,962 --> 00:04:07,722
+[drone out; breath, forest, rain]
+
+86
+00:04:08,540 --> 00:04:10,730
+Not even the moment he freezes.
+
+87
+00:04:13,440 --> 00:04:15,240
+Here's how we planned ours.
+
+88
+00:04:15,280 --> 00:04:19,440
+We gave a fresh chat the whole film,
+shot by shot, with the three lines.
+
+89
+00:04:19,480 --> 00:04:21,890
+Here's our message, word for word.
+
+90
+00:04:26,000 --> 00:04:29,300
+Its answer: a table, shot by shot.
+
+91
+00:04:29,340 --> 00:04:31,160
+It put the radio before the voice,
+
+92
+00:04:31,200 --> 00:04:34,030
+so we hear he's safe
+before the voice calls.
+
+93
+00:04:35,360 --> 00:04:38,210
+It brought the radio's squelch
+back on the eleventh lamp.
+
+94
+00:04:38,270 --> 00:04:39,270
+[a squelch]
+
+95
+00:04:39,340 --> 00:04:40,340
+[the same squelch]
+
+96
+00:04:40,380 --> 00:04:44,180
+And it named the sound that does
+the most work: the radio line.
+
+97
+00:04:44,220 --> 00:04:46,400
+Only sound can tell us he's been found,
+
+98
+00:04:46,440 --> 00:04:49,850
+so the voice in the trees
+becomes impossible.
+
+99
+00:04:50,160 --> 00:04:51,540
+We changed two things.
+
+100
+00:04:51,580 --> 00:04:53,700
+It started the rain at 16 seconds,
+
+101
+00:04:53,740 --> 00:04:57,470
+because our message first
+mentioned rain in shot 6.
+
+102
+00:04:57,520 --> 00:04:59,720
+The picture shows it from shot 2.
+
+103
+00:04:59,760 --> 00:05:01,780
+A plan is only as good as the message.
+
+104
+00:05:01,820 --> 00:05:04,960
+And we moved his name earlier,
+so his freeze answers it.
+
+105
+00:05:05,000 --> 00:05:07,580
+We placed it all with
+24 of our sounds.
+
+106
+00:05:07,620 --> 00:05:09,660
+Under them sits each take's own sound,
+
+107
+00:05:09,700 --> 00:05:12,520
+from the video model,
+with its music taken out.
+
+108
+00:05:12,560 --> 00:05:15,520
+Lesson 8.6 shows how we built the mix.
+
+109
+00:05:15,560 --> 00:05:17,040
+Listen to the layers build.
+
+110
+00:05:17,080 --> 00:05:18,710
+Dialogue only.
+
+111
+00:05:19,008 --> 00:05:21,188
+VOICE: Help... over here...
+
+112
+00:05:21,228 --> 00:05:23,688
+[no sound]
+
+113
+00:05:23,791 --> 00:05:24,841
+VOICE: Daniel.
+
+114
+00:05:25,128 --> 00:05:31,480
+[no sound]
+
+115
+00:05:32,280 --> 00:05:33,793
+Add the effects.
+
+116
+00:05:34,175 --> 00:05:36,375
+VOICE: Help... over here...
+
+117
+00:05:36,445 --> 00:05:38,855
+[rain; a creak]
+
+118
+00:05:38,958 --> 00:05:40,008
+VOICE: Daniel.
+
+119
+00:05:40,295 --> 00:05:42,055
+[his breath; the forest, the rain]
+
+120
+00:05:42,195 --> 00:05:44,055
+[bark peeling]
+
+121
+00:05:44,195 --> 00:05:46,555
+[wood groans; his breath]
+
+122
+00:05:47,460 --> 00:05:49,043
+Add the music.
+
+123
+00:05:49,425 --> 00:05:51,625
+VOICE: Help... over here...
+
+124
+00:05:51,695 --> 00:05:54,105
+[a low drone; a creak]
+
+125
+00:05:54,208 --> 00:05:55,258
+VOICE: Daniel.
+
+126
+00:05:55,545 --> 00:05:57,305
+[drone out; breath, forest, rain]
+
+127
+00:05:57,445 --> 00:05:59,305
+[bark peeling]
+
+128
+00:05:59,445 --> 00:06:01,805
+[wood groans; his breath]
+
+129
+00:06:03,780 --> 00:06:07,000
+Listen for where it stops:
+the drone comes in with the shape,
+
+130
+00:06:07,040 --> 00:06:09,420
+and cuts out the moment he freezes.
+
+131
+00:06:09,460 --> 00:06:14,085
+For 2 seconds, there's only his
+breath and the forest in the rain.
+
+132
+00:06:14,708 --> 00:06:15,758
+VOICE: Daniel.
+
+133
+00:06:16,045 --> 00:06:17,805
+[drone out; breath, forest, rain]
+
+134
+00:06:17,945 --> 00:06:18,945
+[bark peeling]
+
+135
+00:06:20,940 --> 00:06:22,900
+What sound saved.
+
+136
+00:06:22,940 --> 00:06:25,920
+We never show the creature whole:
+a shape in the trunks,
+
+137
+00:06:25,960 --> 00:06:31,040
+its fingers, its head, a hand:
+about fourteen seconds, in pieces.
+
+138
+00:06:31,080 --> 00:06:33,020
+The sound does the rest.
+
+139
+00:06:33,060 --> 00:06:35,400
+A new shot of it costs
+about 90 credits,
+
+140
+00:06:35,440 --> 00:06:37,140
+and the model struggles with it:
+
+141
+00:06:37,180 --> 00:06:39,920
+one take showed its face,
+and we made it again.
+
+142
+00:06:39,960 --> 00:06:44,680
+The whole film's picture
+cost 2,261 credits.
+
+143
+00:06:44,720 --> 00:06:48,240
+The 24 sounds in the mix
+cost 231,
+
+144
+00:06:48,280 --> 00:06:51,290
+and each take's own sound
+came with the picture.
+
+145
+00:06:53,860 --> 00:06:58,790
+The message, the plan and the checklist
+are in your resources, as templates.
+
+146
+00:07:01,000 --> 00:07:02,480
+Now yours.
+
+147
+00:07:02,520 --> 00:07:04,740
+Watch your rough cut with the sound off,
+
+148
+00:07:04,780 --> 00:07:07,240
+and write what each
+shot should sound like:
+
+149
+00:07:07,280 --> 00:07:10,980
+dialogue, effects, music,
+and where silence would work.
+
+150
+00:07:11,020 --> 00:07:12,520
+Ask a chat for its plan.
+
+151
+00:07:12,560 --> 00:07:14,830
+Then listen with your eyes closed.
+
+152
+00:07:14,940 --> 00:07:17,430
+Next: sound you can't see.

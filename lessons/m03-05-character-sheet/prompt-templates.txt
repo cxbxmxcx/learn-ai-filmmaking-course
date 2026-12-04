@@ -1,0 +1,74 @@
+PROMPT TEMPLATES
+Learn AI Filmmaking, lesson 3.5: Character sheet
+
+Every prompt this lesson shows, in the order you use them, ready to copy. Replace each {blank in curly brackets} with your own film's details and leave the rest word for word. Under each template is ours, for Pickles, so you can see one filled in.
+
+The four steps, a checklist for every picture of your character, what came back for us and the whole conversation are in character-sheet-steps.txt, beside this file.
+
+
+1. THE ANCHORS (step 1)
+   In the chat you've been using for your film.
+
+    Next job: a character sheet for {your character}, so every later picture can use it as a reference. {What went wrong without one.}
+
+    Here's everything my notes say about {them}: {everything your notes say}.
+
+    Before I make the sheet, I want a short list of anchors: the features I'll check on every picture of {them} from now on. Which of my details will an image model find hard to keep the same from one picture to the next, and what would you change or add so that each anchor can be checked at a glance? Five anchors at most. Don't write the prompt yet.
+
+   Ours, word for word:
+
+    Next job: a character sheet for Pickles, so every later picture can use it as a reference. The five-part prompt gave me the same dinosaur three times, but with a long neck, and my Pickles doesn't have one.
+
+    Here's everything my notes say about him: round and green, five yellow spots along his spine, huge white eyes, three toes on each foot, a stubby tail. He keeps the same proportions at every size, from a shoebox to a bus.
+
+    Before I make the sheet, I want a short list of anchors: the features I'll check on every picture of him from now on. Which of my details will an image model find hard to keep the same from one picture to the next, and what would you change or add so that each anchor can be checked at a glance? Five anchors at most. Don't write the prompt yet.
+
+
+2. YOUR DECISIONS, THEN THE SHEET PROMPT (steps 2 and 3)
+   In the same chat, after its anchors. Check your best picture against them first, and decide.
+
+    Good. I'll take {which anchors}, with {number} decisions of my own.
+
+    {Each decision, in your own words.}
+
+    Now write the image prompt for the sheet. I'll attach one picture of {them} as the reference. I want one picture with four views of {them} side by side: front, three-quarter, side and back. Full body, standing, on a plain background, with nothing else in the picture. Put the anchors into the prompt in words, and end with: No text anywhere.
+
+   Ours, word for word:
+
+    Good. I'll take all five, with three decisions of my own.
+
+    One: the spots are all the same size, so a child can count them. Five, in one row, from the top of his head to the base of his tail.
+
+    Two: the picture I'm using as a reference gives him a round yellow belly that my notes never mentioned. I like it, so it goes into the first anchor.
+
+    Three: no ratios. I can't measure a third of a body at a glance, and in my picture his head is big, about as wide as his body. Say it in shapes: a body like a ball, a big round head sitting straight on it, no neck.
+
+    Now write the image prompt for the sheet. I'll attach one picture of him as the reference. I want one picture with four views of him side by side: front, three-quarter, side and back. Full body, standing, on a plain background, with nothing else in the picture. Put the anchors into the prompt in words, and end with: No text anywhere.
+
+
+3. THE FIX: AN EDIT THAT NAMES PLACES (step 3)
+   Use your image tool's edit on the sheet, not a new take. If a count comes back wrong, name the places instead of the number.
+
+    {What to change}. In {which views or which part of the picture}, {the thing} must {be in these places only}: {each place, named one by one}. {The count, said again}, and nowhere else. Keep {it the same shape, size and colour} as now. Keep everything else exactly as it is: {everything that was right, listed}. No text anywhere.
+
+   Ours, word for word (the edit that worked, after "exactly five" failed twice):
+
+    Change the yellow spots in two of the four views. In the second view from the left (three-quarter) and in the third view from the left (side), the dinosaur must have yellow spots in these five places only: one on top of his head, one on the back of his head, one between his shoulders, one in the middle of his back, and one just above his tail. Five spots, one in each of those five places, and nowhere else. Keep the spots round, the same size and the same yellow as now. Keep everything else exactly as it is: the four views, their positions and sizes, the dinosaur's shape, face, eyes, belly, feet, toes and tail, the green and yellow colours, the clay texture, the plain light grey background and the lighting. No text anywhere.
+
+
+4. THE TEST: REWRITE THE SUBJECT (step 4)
+   In the same chat, after you have tried one of your shots with the sheet attached.
+
+    The sheet worked{, after the fixes it took}.
+
+    Then I attached the sheet to your {shot} prompt from before, the one that begins "{its first words}", and ran it twice without changing a word. {What came across}. {What came back wrong}.
+
+    Rewrite only the Subject part of that prompt, so the model uses the attached sheet and my anchors for {your character}. {Anything this shot changes, such as their size}. Keep {the other characters' sentences} as {they are}. Give me the new Subject part and nothing else.
+
+   Ours, word for word:
+
+    The sheet worked, after one fix: the side views came back with six spots until I named the five places (top of his head, back of his head, between his shoulders, middle of his back, just above his tail).
+
+    Then I attached the sheet to your horse-size prompt from before, the one that begins "Camera: Medium wide two-shot at eye level", and ran it twice without changing a word. His yellow belly came across. His long neck came back, both times.
+
+    Rewrite only the Subject part of that prompt, so the model uses the attached sheet and my anchors for Pickles. He is the size of a horse in this shot. Keep Ms. Pemberton's sentence as it is. Give me the new Subject part and nothing else.

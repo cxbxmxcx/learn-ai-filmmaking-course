@@ -1,0 +1,27 @@
+THE LEAN-FORWARD MOMENT
+Learn AI Filmmaking, lesson 7.3
+
+Norman Hollyn's three questions, for any scene:
+1. Whose scene is it? (lesson 7.2)
+2. How does that character change?
+3. Where, exactly, does the change happen?
+The answer to 3 is the scene's lean-forward moment: the point where the audience sits up and pays closer attention.
+
+Why it works: attention locks onto change. Everything before the moment sets it up; everything after pays it off.
+How to use it: find the moment, cut it first, then work outward in both directions so nothing upstages it.
+
+When the reveal comes steers the audience's eye (the book's briefcase, chapter 6):
+- early: they lean forward early, and watch everything after with that knowledge (dread, suspense);
+- in the middle: they lean in for the rest of the scene;
+- at the end: a surprise; give them time to take it in before you move on.
+
+The common mistakes: cutting a scene front to back with every beat at the same weight, so nothing lands; showing everything at once.
+
+A film example: Jaws (1975). The mechanical shark kept breaking, so the film was cut around it (the water, the yellow barrels, the faces watching).
+The shark appears late, and only briefly.
+
+Ours, on Burnout: the change is Rosa's clamp. The late cut shows the gun only as her eyes drop to it, on the last word of Vic's line, and
+the clamp follows six seconds later. Three timings cost 0 credits; a new run with the gun moved would have cost 360.
+
+Yours: pick a scene with a reveal. Ask a fresh chat how your character changes, and where. Have the assistant in Resolve cut the reveal two
+or three ways; check every join; watch them back to back; keep the one where the audience leans forward at the right moment.

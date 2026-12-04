@@ -1,0 +1,131 @@
+BURNOUT: THE THREE SEVERAL-SHOT PROMPTS
+Learn AI Filmmaking, lesson 6.7.
+
+We sent a fresh chat (Claude Sonnet) this message, word for word (it is template 1 in prompt-templates.txt, filled in):
+
+    I'm re-shooting three runs of my short film, Burnout, a car chase at night in the rain. I shot it one storyboard row at a time, and the shots don't match each other: the passenger, Vic, looks like a different man in some rows, and the car changes colour and grows extra doors. Most rows are only 1.5 seconds, shorter than the video model's 4-second minimum, so I paid for a lot of footage I cut.
+
+    This time I want each run made as one generation: several shots in one prompt, with the model making the cuts. I'll attach three reference images to every generation, in this order: a character sheet for Vic, one for Rosa, and one for the car. The model calls them @image1, @image2 and @image3, in the order they're attached.
+
+    The characters:
+    - Vic: a big man in his fifties in a rumpled dark suit, with grey stubble and a gold signet ring.
+    - Rosa: a Latina woman in her thirties with short dark hair, a scar through her left eyebrow, a scuffed brown leather jacket and black driving gloves.
+    - The hatchback: a battered orange 1980s three-door hatchback with a dented bonnet, round headlights and black bumpers.
+
+    The look of every shot: photoreal action film, at night in the rain, low-key hard light from magenta and teal neon and orange sodium street lamps mirrored in the wet road.
+
+    Here are the three runs: row, seconds in the cut, and the action.
+
+    Run 1, inside the car:
+    9 | 1.5 | Rosa's eyes flick up toward the rear-view mirror. The camera holds still.
+    10 | 1.5 | Blue and red police lights flash in the mirror and fill it. The camera holds still.
+    11 | 1.5 | Rain blows in through the half-open window and spatters Vic's shoulder and face. The camera holds still.
+    12 | 1.5 | Vic draws the gun [a small black pistol] from inside his jacket. The camera holds still.
+    13 | 1.5 | Vic raises the gun and aims it at Rosa. The camera pushes in slowly.
+    14 | 3 | Vic says "Pull over. I'm taking the car." The camera holds still.
+    15 | 1.5 | Rosa's eyes drop to the gun. The camera holds still.
+
+    Run 2, inside the car:
+    16 | 1.5 | Rosa looks back up at the road through the rain-streaked windscreen. The camera holds still.
+    17 | 2.5 | Rosa says "You can have it when it stops." The camera pushes in slowly.
+    18 | 1.5 | Rosa's right hand snaps across and clamps Vic's gun hand against the dashboard. The camera holds still.
+    19 | 1.5 | Rosa steers the wheel through a turn with her left hand alone. The camera holds still.
+    20 | 1.5 | Vic wrenches his arm against the grip, teeth gritted. The camera shakes slightly.
+    21 | 1.5 | The gun flies out of the window into the rain. The camera holds still.
+    22 | 2 | Vic stares at his empty hand. The camera pushes in slowly.
+
+    Run 3, outside:
+    23 | 2.5 | The two police motorbikes close in behind the hatchback, all travelling from the left of the frame to the right. The camera tracks right.
+    24 | 2.5 | The hatchback climbs the ramp from left to right, tyres squealing. The camera tilts up and pans right with it.
+    25 | 1.5 | The hatchback launches off the edge of the top level, travelling from the left of the frame to the right. The camera holds still.
+    26 | 2.5 | The hatchback flies across the gap from left to right with rain streaking past. The camera pans right, following it.
+    27 | 1.5 | The hatchback slams onto the concrete roof, sparks flying from its black bumper. The camera holds still.
+    28 | 2 | The two police motorbikes brake hard and stop at the edge of the gap at the right of the frame. The camera holds still.
+    29 | 2.5 | The hatchback slows as it reaches the corner beside the rubbish bags, travelling from left to right. The camera holds still.
+
+    Write me one video prompt for each run. Start each with a short header that names the characters and which reference image is which. Then give a timeline: one line per row, with its time range, the camera framing, and the action, and mark each cut. Keep one action per shot, and keep the timings close to my seconds. Round each run up to a whole number of seconds, and tell me the total for each.
+
+And this came back, word for word. We sent each run's prompt to Seedance 2.5 at 720p, with the three character sheets attached in
+order (Vic, Rosa, the car: @image1, @image2, @image3), all three on every run.
+
+    Runs 1 and 2 add up to exactly 12 seconds each, and Run 3 to exactly 15 seconds, so none of them needed rounding. Each run is one generation, so the 4-second minimum no longer applies to individual shots. Run 3 sits at 15 seconds, so check that your model's maximum clip length allows that.
+
+    Some details I filled in or chose:
+    - Framing: you gave camera moves but no sizes, so I chose framings.
+    - Seating: Rosa drives on the left of frame and Vic sits on the right, because her right hand reaches across to him. Vic's window is the half-open one on the right.
+    - Props not on your sheets: I described the pistol and the police motorbikes in the prompt, since the references don't cover them. There are always exactly two bikes.
+    - Run 3: it names @image3 only and tells the model that Vic and Rosa are not visible. Screen direction is left to right throughout.
+
+    ---
+
+    RUN 1 (12 seconds)
+
+    Photoreal action film, night, rain. Low-key hard light from magenta and teal neon and orange sodium street lamps mirrored in the wet road. Inside the orange hatchback. @image1 is Vic, the passenger on the right of frame: a big man in his fifties, rumpled dark suit, grey stubble, gold signet ring. @image2 is Rosa, the driver on the left of frame: a Latina woman in her thirties, short dark hair, scar through her left eyebrow, scuffed brown leather jacket, black driving gloves. @image3 is the car, a battered orange 1980s three-door hatchback. Keep both faces and the interior consistent in every shot. Vic's pistol is small and black. Vic's window is half open.
+
+    Timeline, 6 hard cuts:
+    - 0.0-1.5s | Close-up on Rosa's eyes. Her eyes flick up toward the rear-view mirror. Camera holds still.
+    - CUT
+    - 1.5-3.0s | Close-up on the rear-view mirror. Blue and red police lights flash and fill it. Camera holds still.
+    - CUT
+    - 3.0-4.5s | Medium close-up on Vic. Rain blows through the half-open window and spatters his shoulder and face. Camera holds still.
+    - CUT
+    - 4.5-6.0s | Medium shot of Vic. He draws the small black pistol from inside his jacket. Camera holds still.
+    - CUT
+    - 6.0-7.5s | Medium close-up on Vic. He raises the pistol and aims it at Rosa. Camera pushes in slowly.
+    - CUT
+    - 7.5-10.5s | Close-up on Vic. He says: "Pull over. I'm taking the car." Camera holds still.
+    - CUT
+    - 10.5-12.0s | Close-up on Rosa's eyes. They drop to the gun. Camera holds still.
+
+    ---
+
+    RUN 2 (12 seconds)
+
+    Photoreal action film, night, rain. Low-key hard light from magenta and teal neon and orange sodium street lamps mirrored in the wet road. Inside the orange hatchback. @image1 is Vic, the passenger on the right of frame: a big man in his fifties, rumpled dark suit, grey stubble, gold signet ring. @image2 is Rosa, the driver on the left of frame: a Latina woman in her thirties, short dark hair, scar through her left eyebrow, scuffed brown leather jacket, black driving gloves. @image3 is the car, a battered orange 1980s three-door hatchback. Keep both faces and the interior consistent in every shot. Vic holds a small black pistol. His window is half open.
+
+    Timeline, 6 hard cuts:
+    - 0.0-1.5s | Over-the-shoulder shot from behind Rosa, looking through the rain-streaked windscreen. She looks back up at the road. Camera holds still.
+    - CUT
+    - 1.5-4.0s | Close-up on Rosa. She says: "You can have it when it stops." Camera pushes in slowly.
+    - CUT
+    - 4.0-5.5s | Medium two-shot across the dashboard. Rosa's right hand snaps across and clamps Vic's gun hand against the dashboard. Camera holds still.
+    - CUT
+    - 5.5-7.0s | Medium shot of Rosa. She steers through a turn with her left hand alone. Camera holds still.
+    - CUT
+    - 7.0-8.5s | Close-up on Vic. He wrenches his arm against the grip, teeth gritted. Camera shakes slightly.
+    - CUT
+    - 8.5-10.0s | Medium shot at Vic's window. The gun flies out of the window into the rain. Camera holds still.
+    - CUT
+    - 10.0-12.0s | Close-up on Vic. He stares at his empty hand. Camera pushes in slowly.
+
+    ---
+
+    RUN 3 (15 seconds)
+
+    Photoreal action film, night, rain. Low-key hard light from magenta and teal neon and orange sodium street lamps mirrored in the wet road. Outside, a multi-storey car park and its roof. @image3 is the hatchback in every shot: a battered orange 1980s three-door hatchback with a dented bonnet, round headlights and black bumpers. @image1 (Vic) and @image2 (Rosa) are inside the car and are not visible in this run. Two police motorbikes with blue and red lights chase it, and there are always exactly two. Everything travels from the left of the frame to the right.
+
+    Timeline, 6 hard cuts:
+    - 0.0-2.5s | Wide low tracking shot. The two police motorbikes close in behind the hatchback, all moving left to right. Camera tracks right.
+    - CUT
+    - 2.5-5.0s | Medium-wide shot at the ramp. The hatchback climbs the ramp from left to right, tyres squealing. Camera tilts up and pans right with it.
+    - CUT
+    - 5.0-6.5s | Wide shot at the top level. The hatchback launches off the edge, moving left to right. Camera holds still.
+    - CUT
+    - 6.5-9.0s | Wide shot in the air. The hatchback flies across the gap from left to right, rain streaking past. Camera pans right, following it.
+    - CUT
+    - 9.0-10.5s | Low wide shot on the roof. The hatchback slams onto the concrete, sparks flying from its black bumper. Camera holds still.
+    - CUT
+    - 10.5-12.5s | Wide shot at the gap edge, on the right of frame. The two police motorbikes brake hard and stop. Camera holds still.
+    - CUT
+    - 12.5-15.0s | Wide shot. The hatchback slows as it reaches the corner beside the rubbish bags, moving left to right. Camera holds still.
+
+    Totals: Run 1 is 12 s, Run 2 is 12 s and Run 3 is 15 s, so 39 s of footage in total.
+
+HOW EACH RUN CAME OUT
+- M1-F1 (seedance-2.5-flash, run 1): keeper: seven shots in order; Vic the same man in every shot, Rosa with a scar, but over her right brow (her sheet has it through the left; review 2); night neon look; we hear 'Pull over. I'm taking the car' (8.74-10.4 s). Last shot frames her eyes with the pistol beside her head.
+- M1-K1 (kling-4, run 1): fail: makes the cuts and holds both faces and the three-door car, but the look goes to grey daylight, one shot cuts outside the car, and Rosa holds the gun (5.6-6.4 s). Says the line (7.38-9.8 s).
+- M2-F1 (seedance-2.5-flash, run 2): keeper: seven shots in the prompt's order; Rosa and Vic the same people in every shot; we hear 'You can have it when it stops.' (3.04-4.22 s) in her close-up. Weak spot: the window shot (8.2-10.2 s) shows an arm at the glass, then rain outside; the pistol is hard to see leaving.
+- M3-F1 (seedance-2.5-flash, run 3): keeper with breaks: the same three-door orange hatchback in every shot and the bikes pursue then stop at the gap; but screen direction runs right to left in shots 1 (0-2.5 s), 3 (4.6-6.3 s), 6 (the bikes, 10.7-12.2 s) and 7 (the car driving away, 12.2-15.1 s), though the prompt says left to right six times (header and five shots); and the last shot ends on a covered deck, not the roof corner (kept: the bags are there). Fix in the edit: flop shots 1, 3, 6 and 7 (found in review round 1).
+- M3-S1 (seedance-2.5, run 3): keeper: the same three-door orange hatchback in every shot; shots 1-4 run left to right as asked (car ahead of the bikes, up the ramp, off the edge, across the gap); 5 lands toward the lens with sparks; 6 the two bikes ride toward the lens and stop at the wall; 7 the car slows toward the rubbish bags, driving away. No direction breaks (the Flash take had four).
+- M1-S1 (seedance-2.5, run 1): keeper with the sides swapped in four shots: seven shots in order, Vic the same man throughout, his line word for word at 8.24-10.22 s. Shots 3, 4, 6 and 7 (3.67-6.38 s, 7.88-12.06 s) are shot from the front, with Vic frame left and Rosa right; shot 5 (6.38-7.88 s) is from behind, with Rosa left, as the prompt's seating and run 2. Fix in the edit: flip shots 3, 4, 6 and 7. A flip mirrors Vic's ring (shot 4) and Rosa's scar (shot 7); neither reads at speed.
+- M2-S1 (seedance-2.5, run 2): keeper: the shots in order (the wrench and the window share one detected span, 6.79-9.96 s), both faces held through the fight, Rosa's line word for word at 2.34-3.46 s; Vic ends staring at his empty hand, the ring on it.

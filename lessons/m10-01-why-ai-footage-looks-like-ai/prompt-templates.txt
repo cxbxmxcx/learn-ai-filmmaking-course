@@ -1,0 +1,27 @@
+PROMPT TEMPLATES
+Learn AI Filmmaking, lesson 10.1: Why AI footage looks like AI
+
+1. THE HONEST LOOK (to an assistant that can open your film)
+
+My short film is cut and mixed, but it still looks like AI. Watch every shot and log what gives it away.
+
+The film: {your film's file} ({length} seconds, {number} shots, {fps} fps). The cut list with each shot's first and last frame is in
+{your cut list}.
+
+For each problem, give me:
+- the shot and its frames
+- what's wrong, in one line
+- which kind it is: flicker, morphing, softness, physics, edges, or drift between shots
+- how bad: minor, moderate or severe
+- the fix: in post, or a new take
+
+Measure what you can, brightness and colour per shot, and the jump at each cut. Look at the frames before you call anything a problem.
+Don't guess: if you can't tell, say so.
+
+   Ours: sent word for word with No Quarter (no-quarter.mp4, 15 seconds, 6 shots, 24 fps; cutplan.json). The reply, also
+   word for word, is in the lesson. We checked each line on the frames: checked-log.txt.
+
+2. CHECK THE LOG (you, on the frames)
+
+For each line: open the frames it names. Is it there? Is it the model's, or something you did in the edit (a flip, a reframe)? Is it the
+story (a light that's meant to come on)? Then add what it missed.

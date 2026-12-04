@@ -1,0 +1,120 @@
+THE ANIMATIC: THE CHAT AND THE ASSISTANT
+Learn AI Filmmaking, lesson 5.5. Example film: Burnout.
+
+13 November 2026. Our messages and the replies, word for word. The music chat was a fresh Claude Sonnet plain chat. The assistant was a fresh Claude Sonnet agent in Claude Code with DaVinci Resolve Studio 21.1.1's MCP connected; what it did in Resolve is in its replies.
+
+
+======================================================================
+THE MUSIC PROMPT
+
+WE SENT
+
+I'm cutting an animatic for my 90-second action film, Burnout, and I need one temp music track to time it against. The animatic runs 91 seconds.
+
+The film in one line: Rosa, a getaway driver, outruns the police through a rainy city at night with an armed passenger, Vic, jumps a gap between two car parks, dumps Vic in a heap of rubbish bags, and makes a closing ferry.
+
+The look: Photoreal action film still, shot at night in the rain on a modern digital cinema camera, with natural sensor grain, motion blur and spray. Lighting: low-key and hard with high contrast and deep blacks, from magenta and teal neon and orange sodium street lamps mirrored in the wet road.
+
+The key moments, in seconds:
+0: rain and an alarm bell, before anyone moves.
+9.5: the car slides out of the alley and the chase starts.
+45: the car launches off the top of the car park.
+49: it lands on the next roof.
+58: Vic is dumped in the bags.
+67.5: the car lands on the ferry's deck.
+79: the engine dies, and everything goes silent except the rain.
+88 to 91: fade out.
+
+Write me one prompt for a music generator: the instruments, the tempo, and what the music does at those moments. It must stop dead at 79 seconds. One paragraph, no lyrics.
+
+CAME BACK
+
+Here is the prompt, as one paragraph you can paste in:
+
+Instrumental cinematic action score for a night chase in the rain, 140 BPM in 4/4, minor key, 79 seconds long with no lyrics. From 0 to 9.5 seconds there is no beat and no melody, only a low sustained sub-bass drone with a faint, cold synth pad and a sparse, distant metallic pulse. At 9.5 seconds the full chase kicks in with a hard downbeat: driving, tight kick and snare, a pulsing analog synth bass in eighth notes, a distorted low-string ostinato, and a rhythmic electronic hi-hat and percussion layer. Tension rises steadily from 9.5 to 45 seconds with added layers, rising filtered synth sweeps, and brass stabs on the off-beats. At 45 seconds, as the car launches, everything drops out for one beat in a sharp riser-and-suspend, then a huge impact hit lands exactly on 49 seconds with full orchestra, taiko drums and a surge of low brass. From 49 to 58 seconds the energy stays at its peak, then eases slightly into a punchy, darker groove with a short low-brass stinger at 58 seconds. It then builds again to a final, triumphant surge at 67.5 seconds, with a big cymbal crash and an open, heroic brass-and-strings swell that resolves on a sustained chord, with the drums thinning out. From 67.5 to 79 seconds the music holds and decays into one long, held chord, and at exactly 79.0 seconds it STOPS DEAD: a hard, instant cut to complete silence with no reverb tail, no ring-out, no fade and no final note, and nothing after that point.
+
+Two practical notes:
+
+- Hitting the cues. Music generators rarely land on exact seconds. At 140 BPM a bar is about 1.71 seconds, so 9.5 seconds is close to the start of bar 6 and 49 seconds is close to bar 29. If the first generation drifts, nudge the cues or cut and slide the track in your edit.
+- The ending. Ask for a 79-second track and make the hard stop in your timeline, not in the generator. Put the rain on its own track so it carries 79 to 88 seconds, then fade it out from 88 to 91. This also guarantees the silence at 79 seconds.
+
+======================================================================
+THE ASSISTANT, MESSAGE 1
+
+WE SENT
+
+I'm cutting the animatic for my 90-second action film, Burnout, in DaVinci Resolve. Everything is in one folder: G:\My Drive\Courses\Learn_AI_Filmmaking\videos\m04-05-the-animatic\assets\frames. It has one picture per shot, row-01.png to row-46.png, and table.csv, which gives each shot's row, seconds and cut.
+
+Please build it:
+1. A new project called "Burnout animatic", 1920 by 1080 at 24 frames a second.
+2. A timeline called "Animatic v1" with the 46 pictures in row order, each held for exactly its seconds from the table.
+3. Where the cut column says FADE IN, fade up from black over the first second; where it says FADE OUT, fade down to black over the last second. Every other cut is a straight cut for now.
+4. Then tell me the timeline's total length and how many clips are on it, so I can check them against the table.
+
+CAME BACK
+
+The animatic is built in a new project, "Burnout animatic", at 1920x1080 and 24 fps. Its timeline "Animatic v1" has 46 clips and runs 2,184 frames, which is 91 seconds (1:31:00). The sum of the seconds column in table.csv is also 2,184 frames, so the two match. I read the frame count back from the timeline and haven't played it through.
+
+- **Clips:** the 46 pictures are on video track 1 in row order (row-01 to row-46), with no gaps. I checked every clip's length against its seconds in the table and all 46 match exactly. The timeline starts at 00:00:00:00.
+- **Fades:** row-01 (FADE IN) has a 24-frame fade up from black, and row-46 (FADE OUT) has a 24-frame fade down to black. Both read back correctly. All other cuts are straight cuts, including the rows the table marks MATCH CUT, J-CUT, L-CUT and JUMP CUT.
+- **One workaround:** Resolve's scripting would not trim stills below its 5-second default, so a direct append gave 5 seconds per clip. I built the timeline by importing an FCPXML file I wrote from table.csv into the new project. It is at <a temp folder> and nothing was written to your frames folder.
+- **Project saving:** the scripting call to save the project isn't available in this setup, so the project exists in the open Resolve session but I couldn't save it explicitly. Press Ctrl+S in Resolve to be safe.
+
+I did not touch any other project.
+
+======================================================================
+THE ASSISTANT, MESSAGE 2
+
+WE SENT
+
+That matches the table: 46 clips, 91 seconds. Thank you.
+
+Now the temp sound. The files are in G:\My Drive\Courses\Learn_AI_Filmmaking\videos\m04-05-the-animatic\assets.
+1. temp-voice\VIC.mp3 is Vic's line. Put it on audio track 1 at the start of row 14.
+2. temp-voice\ROSA.mp3 is Rosa's line, in row 17. Row 16's cut is a J-cut, so start her line half a second before row 17 begins.
+3. temp-music\music.mp3 is a temp score. Put it on audio track 2 from the very start. It goes quiet at about 67 seconds and comes back at about 74; end it at 73 seconds, so nothing plays after the quiet.
+4. Then render the whole timeline as an H.264 MP4, 1920 by 1080, to G:\My Drive\Courses\Learn_AI_Filmmaking\videos\m04-05-the-animatic\renders\animatic-v1.mp4, and tell me where each sound landed, in seconds.
+
+CAME BACK
+
+The temp sound is on the timeline and the render is finished. It's at G:\My Drive\Courses\Learn_AI_Filmmaking\videos\m04-05-the-animatic\renders\animatic-v1.mp4. The render job reported Complete and the file is on disk at about 64 MB; I haven't played it back or probed it.
+
+Where each sound landed:
+- **Vic (audio track 1):** starts at 24.0 s (frame 576, the start of row 14) and ends at 26.5 s. It runs 2.5 s.
+- **Rosa (audio track 1):** starts at 29.0 s (frame 696). Row 17 begins at 29.5 s (frame 708), so she comes in half a second early for the J-cut. She ends at 30.625 s and runs 1.625 s. Vic finishes well before she starts, so the two don't overlap.
+- **Music (audio track 2):** starts at 0.0 s and ends at exactly 73.0 s (1,752 frames). The source file is 79 s long, so I cut it at 73 s, so nothing plays after the quiet section.
+
+The render covers the whole timeline: H.264 MP4, 1920 by 1080, 24 fps, with audio. The timeline is still 2,184 frames, 91 s, with 46 picture clips and the first and last fades in place.
+
+I added the second audio track myself, because the timeline started with only one.
+
+======================================================================
+THE ASSISTANT, MESSAGE 3
+
+WE SENT
+
+I've watched it through once, without stopping. Three changes:
+1. Vic's line fills all of row 14, so Rosa's glance cuts in on his last word. I've changed row 14 to 3 seconds in table.csv. Make row 14 three seconds long and move everything after it along, sound included.
+2. The music drowns the lines. Lower it by 10 dB under each line, from half a second before it to half a second after.
+3. The music goes quiet at about 67 seconds, while the car lands on the ferry, so the engine dying has nothing to cut. Start the music where the chase starts, at row 6, and keep the same 73 seconds of it.
+Then render it as animatic-v2.mp4 next to v1, and tell me its new length and where the music now starts and ends.
+
+CAME BACK
+
+All three changes are in, and animatic-v2.mp4 is rendered next to v1 at G:\My Drive\Courses\Learn_AI_Filmmaking\videos\m04-05-the-animatic\renders\animatic-v2.mp4. I haven't played it back. v1 is untouched, and so is the original "Animatic v1" timeline. I built a new timeline, "Animatic v2", in the same project.
+
+**New length:** 2,196 frames, which is 91.5 seconds. Row 14 is now 3 s (72 frames), so everything after it moved 0.5 s later. All 46 clips match the table's seconds, and the fade in and fade out are still in place.
+
+**Music:** it now starts at 9.5 s (frame 228, the start of row 6) and ends at 82.5 s (frame 1980). That is the same 73 seconds of the track, so it plays to the end of what was the quiet section, now at about 76.5 s on the timeline.
+
+**Voices:**
+- **Vic:** 24.0 to 26.5 s, unchanged. He still starts with row 14, which now runs to 27.0 s.
+- **Rosa:** now 29.5 s to 31.125 s. Row 17 starts at 30.0 s, so she still comes in half a second early for the J-cut.
+
+**Ducking:** the music is 10 dB lower in two windows, each from half a second before the line to half a second after.
+- Under Vic: 23.5 to 27.0 s.
+- Under Rosa: 29.0 to 31.625 s.
+
+I did the ducking by cutting the music into five pieces on audio track 2 and setting two of them to -10 dB. The ducks are hard steps with no ramps, so you may hear them, and a short fade at each end would smooth it.
+
+Nothing else on the timeline changed.

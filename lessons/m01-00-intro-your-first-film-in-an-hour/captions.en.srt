@@ -1,0 +1,184 @@
+1
+00:00:15,740 --> 00:00:17,155
+That's a finished film.
+
+2
+00:00:17,199 --> 00:00:21,005
+Three shots, cut to music,
+15 seconds long.
+
+3
+00:00:21,048 --> 00:00:24,866
+It's called No Quarter,
+and it's this module's example film.
+
+4
+00:00:24,906 --> 00:00:27,815
+We make it first, then you make yours.
+
+5
+00:00:32,579 --> 00:00:36,734
+Module 1 asks one question:
+can I make a film today?
+
+6
+00:00:36,775 --> 00:00:40,420
+Before the craft modules,
+you go once around the loop, fast.
+
+7
+00:00:40,460 --> 00:00:42,836
+An idea. The shots. The cut.
+
+8
+00:00:42,876 --> 00:00:44,835
+And a film you can post.
+
+9
+00:00:44,879 --> 00:00:47,350
+It'll be rough, and that's the point.
+
+10
+00:00:47,390 --> 00:00:50,470
+Each of these stages gets
+its own module later.
+
+11
+00:00:52,780 --> 00:00:54,694
+There are four lessons.
+
+12
+00:00:54,745 --> 00:00:58,700
+In the first, you turn one line
+of idea into three shot prompts,
+
+13
+00:00:58,740 --> 00:00:59,960
+from a template.
+
+14
+00:01:00,000 --> 00:01:02,426
+In the second,
+you generate the three shots,
+
+15
+00:01:02,471 --> 00:01:06,917
+judge every take, and write
+down what each one really cost.
+
+16
+00:01:07,052 --> 00:01:10,013
+In the third, you cut them
+to music in DaVinci Resolve.
+
+17
+00:01:10,053 --> 00:01:13,230
+We show an assistant building
+the timeline in Resolve Studio,
+
+18
+00:01:13,271 --> 00:01:16,344
+and the same steps by hand
+in the free version.
+
+19
+00:01:16,460 --> 00:01:19,806
+And in the fourth,
+you post your first film.
+
+20
+00:01:22,121 --> 00:01:23,766
+Here's how the work splits.
+
+21
+00:01:23,808 --> 00:01:26,263
+Your assistant drafts
+the prompts with you.
+
+22
+00:01:26,306 --> 00:01:28,314
+A video model makes the shots.
+
+23
+00:01:28,359 --> 00:01:31,554
+In Resolve Studio,
+the assistant can build the cut.
+
+24
+00:01:31,594 --> 00:01:33,974
+In the free version, you build it by hand.
+
+25
+00:01:34,015 --> 00:01:35,964
+Either way, you choose the idea,
+
+26
+00:01:36,013 --> 00:01:39,743
+judge every take,
+and decide where each cut goes.
+
+27
+00:01:39,786 --> 00:01:41,432
+The AI does the work.
+
+28
+00:01:41,473 --> 00:01:43,530
+The choices are yours.
+
+29
+00:01:45,820 --> 00:01:50,060
+What it costs: about an hour,
+and a $15 monthly plan,
+
+30
+00:01:50,100 --> 00:01:52,554
+with 625 credits.
+
+31
+00:01:52,598 --> 00:01:55,823
+Our film used 185,
+with the music.
+
+32
+00:01:55,866 --> 00:01:58,853
+A retake for each shot
+makes it 365.
+
+33
+00:01:58,893 --> 00:02:01,700
+You'll need the studio you
+set up in the last lesson.
+
+34
+00:02:01,740 --> 00:02:04,334
+The free version of Resolve is enough.
+
+35
+00:02:06,679 --> 00:02:10,907
+At the end, you post a film
+of 15 to 20 seconds.
+
+36
+00:02:11,129 --> 00:02:12,795
+It doesn't have to be good.
+
+37
+00:02:12,839 --> 00:02:14,890
+It has to be finished.
+
+38
+00:02:15,120 --> 00:02:16,683
+Then keep it.
+
+39
+00:02:16,816 --> 00:02:20,958
+In the last lesson of the course,
+you'll play it beside your finished film.
+
+40
+00:02:23,217 --> 00:02:24,976
+That's Module 1.
+
+41
+00:02:25,024 --> 00:02:28,030
+Next: idea to three shots.

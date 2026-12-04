@@ -1,0 +1,265 @@
+OUR MESSAGES AND ITS REPLIES, WORD FOR WORD
+Learn AI Filmmaking · Module 11 · Lesson 2: Package your film
+
+The assistant: a fresh Claude agent in Claude Code with the DaVinci Resolve MCP server, on Resolve Studio 21.1.1 (1 Dec 2026).
+It had our messages and the files they name, nothing else. Its replies are as it wrote them.
+
+============================================================
+1 · OUR MESSAGE
+============================================================
+My short film No Quarter is finished, and I'm about to post it. Draft its release package.
+
+The film: G:\My Drive\Courses\Learn_AI_Filmmaking\films\no-quarter\film\renders\nq-master-graded.mov (15 s, 1920x1080, 24 fps).
+Its story bible: G:\My Drive\Courses\Learn_AI_Filmmaking\films\no-quarter\bible.md
+Its disclosure and credit line: G:\My Drive\Courses\Learn_AI_Filmmaking\videos\m11-01-disclosure-and-rights\resources\no-quarter-disclosure-and-rights-log.txt
+Its one line of dialogue: G:\My Drive\Courses\Learn_AI_Filmmaking\videos\m04-04-layering-simple-sound\assets\RECORDS.md
+
+Give me:
+1. A logline.
+2. The YouTube title and description, with the disclosure.
+3. The poster, which on YouTube is the thumbnail: which frame, what text, and why.
+4. A teaser cut for the vertical feeds: the frames to use, in order, and how long it runs.
+5. The platform versions: every file I need for YouTube, YouTube Shorts, Instagram Reels and TikTok, each one's spec, and how to reframe the film for vertical.
+6. Your sources for every spec, with links.
+
+Watch the film first: look at its frames. Check the platforms' current pages yourself; don't rely on memory. Don't build anything yet, and don't post or sign in anywhere.
+
+(Working rules: if you extract frames or make temporary files, put them only in G:\My Drive\Courses\Learn_AI_Filmmaking\videos\m11-02-package-your-film\renders\assistant\scratch\ ; don't change or delete any other file. Don't open DaVinci Resolve or use any generation tool. Don't take screenshots of the desktop. Your final message is your reply to me: write it as the package itself.)
+
+============================================================
+1 · ITS REPLY
+============================================================
+# NO QUARTER — release package (draft, 1 Dec 2026)
+
+Watched the film frame by frame (stills pulled to `G:\My Drive\Courses\Learn_AI_Filmmaking\videos\m11-02-package-your-film\renders\assistant\scratch\frames\`). What's on screen: S1 the brig emerging from dawn fog (0-3 s), S2 Ama at the rail, spyglass up, a push-in to her eye (3-6 s), S3 the pirate galleon in mist (6-8 s), S4 the black flag climbing the mast, shot from below (8-10 s), S5 Ama lowers the glass and turns — the shout "Black flag! All hands!" lands at 10.58 s (10-11.5 s), S6 the skull and crossbones snapping fully open (11.5-13 s), then 13.0-15.0 s is pure black (measured: luma floor from ~13.0) while the music and sea fade out.
+
+**One finding before anything posts:** the end credit from the rights log ("Picture and sound generated with AI…") is not burned into the master — the last 2 s are empty black with only the audio fade. That black is exactly where the credit card belongs. Recommend adding it there before the YouTube upload (one title card in Resolve, 13.0-14.5 s, fade at both ends). Nothing was built; this is a to-do.
+
+---
+
+## 1. Logline
+
+The finished 15-second film is only the sighting (the bible's logline covers the unmade 90-second story), so the logline should sell what's on screen:
+
+> **Dawn fog, an empty sea, one sail — and a young lookout watches the black flag go up.**
+
+Shorter alt for captions: *The one flag no sailor wants to see.*
+
+## 2. YouTube title and description
+
+**Title** (100-char limit): `No Quarter — a 15-second AI pirate film`
+Alt: `No Quarter | AI short film: the black flag goes up`
+
+**Description** (5,000-char limit) — disclosure text is the log's section 1, verbatim:
+
+```
+Dawn fog, an empty sea, one sail — and a young lookout watches the black flag go up.
+
+"Black flag! All hands!"
+
+NO QUARTER is the example film from Learn AI Filmmaking, built shot by shot in the course.
+
+How this film was made: No Quarter's picture and sound were generated with AI. We chose the takes, cut them and placed the sound by hand; the grade was built from our notes by an AI assistant in DaVinci Resolve Studio, which also did the AI upscale. Picture: five takes from Runway Gen-4.5. Music: Eleven Music. The sea and the bell: Runway's Sound Effects model. The shout: a stock ElevenLabs voice. All made through Runway. Ama and the ships are invented.
+
+Credits
+Picture and sound generated with AI (Runway Gen-4.5; Eleven Music, Runway Sound Effects and an ElevenLabs voice, through Runway). Cut and mixed by hand; graded from our notes with an AI assistant.
+
+#shortfilm #aifilm #pirates
+```
+
+**At upload (both the film and the Short):** YouTube Studio > Attributes > AI use: **Yes** — the film is "a realistic scene that didn't actually occur" (per the log; confirmed against YouTube's live disclosure page — the label then shows in the description/player). Disclosing does not affect distribution or monetization.
+
+## 3. Poster / thumbnail
+
+**Frame: 00:00:05.500 — frame 132** (saved full-res: `...\scratch\frames\poster_04.jpg`; alternates `poster_02.jpg` at 5.17 s, `poster_06.jpg` at 5.83 s). It's the tightest point of the push-in: Ama's wide eye at the glass, lips parting, the lens catching a silver flash, rigging soft behind her.
+
+**Why this frame:** it's the only human close-up in the film and the one frame with story in it — she has just seen *it*, you can't see what. A face with readable emotion survives 120-px thumbnail size; the ships and the flag at thumbnail size read as generic pirate stock, and the fog shots go to mush. The lens flash gives a natural bright focal point on the right.
+
+**Text:** `NO QUARTER` only — heavy serif or stencil caps, warm off-white, upper right in the soft fog area (her face stays clear, bottom-right stays clear of YouTube's duration badge). Nothing else; the title is two words, let it be the whole text.
+
+**Build spec:** export frame 132 as PNG, 1920x1080 (optionally 2x to 3840x2160 — YouTube now takes up to 3840x2160, ≤50 MB, JPG/PNG, 16:9). For the Shorts/vertical thumbnail use the full-open flag at **12.00 s** (`...\scratch\frames\f_025.jpg`) cropped 9:16 around the mast — the mast is a vertical composition already.
+
+## 4. Teaser cut for the vertical feeds (~10.5 s + loop)
+
+All timecodes from the master. Cold-open with the skull (feeds decide in the first second), then run the story:
+
+| # | Master in-out | Picture | Length |
+|---|---|---|---|
+| 1 | 12.00-12.55 | Skull flag snapping, full open — the sting | 0.55 s |
+| 2 | 2.00-2.80 | The brig in dawn fog | 0.8 s |
+| 3 | 4.40-6.00 | Ama at the glass, push-in to the flash | 1.6 s |
+| 4 | 6.40-7.60 | The pirate galleon in the mist | 1.2 s |
+| 5 | 8.30-9.60 | The flag climbing the mast, low angle | 1.3 s |
+| 6 | 10.30-11.50 | She lowers the glass and turns; the shout starts (10.58) | 1.2 s |
+| 7 | 11.50-12.95 | The skull again, full frame — shout carries over | 1.45 s |
+| 8 | title card | "NO QUARTER" white on black, the end-credit AI line small beneath, the bell | 2.0 s |
+
+Runs ~10.5 s. Audio: the film's own music bed trimmed from 2.0 s, its 8-s hit re-placed on shot 5; the shout stays glued to shots 6-7; the bell under the card. Cutting the card back to shot 2's fog makes it loop cleanly — loops boost completion on all three feeds. Trim the master's black tail; the card replaces it.
+
+## 5. Platform versions — every file
+
+**A. `nq-youtube-1080p.mp4`** — the film, 16:9, for YouTube.
+Per YouTube's recommended upload settings: MP4, no edit lists, moov atom first (faststart); H.264 High profile, progressive, closed GOP = 12 (half of 24 fps), 2 consecutive B-frames, CABAC, 4:2:0; 1920x1080 at 24 fps (upload native frame rate); BT.709 primaries/transfer/matrix tagged; VBR ~16 Mbps (their 1080p SDR floor is 8 Mbps, no upper limit); AAC-LC stereo 48 kHz ~384 kbps. (The 256 MB ProRes master also uploads fine — MOV is accepted — but the MP4 is the published spec.) Burn the end-credit card into 13-15 s first.
+
+**B. `nq-thumb-youtube.png`** — 3840x2160 (or 1920x1080), 16:9, PNG, ≤50 MB. Frame 132 + title, as above.
+
+**C. `nq-vertical-1080x1920.mp4`** — ONE vertical master serves YouTube Shorts, Instagram Reels and TikTok; the teaser cut above, reframed (below). 1080x1920 (9:16), 24 fps, same H.264/AAC settings as A (Meta's published codec spec is identical: High profile, 2 B-frames, closed GOP of half the frame rate, CABAC, 4:2:0, stereo 48 kHz).
+- *Shorts:* vertical, ≤3 min, plays at max 1080p — ours is ~10.5 s. Same AI-use = Yes at upload.
+- *Reels:* accepted ratio 1.91:1-9:16, min 720 px — met. One caveat: Instagram's page says Reels "should have a minimum frame rate of 30 FPS"; ours is 24. 24 fps uploads play fine and conforming 24→30 adds judder, so ship 24 and know it's a stated deviation. At posting, turn on **Add AI label** — Meta *requires* the label for photorealistic video that was digitally generated, with possible penalties if you skip it and auto-labeling if they detect it.
+- *TikTok:* 9:16 at ≥540x960, .mp4, ≤500 MB, ≥516 kbps — all met by file C. TikTok's consumer help publishes no organic-upload numbers (checked Creating videos, Making a post, Posting Video, TikTok Studio articles in their help center); those figures are from TikTok's own Business Help Center spec page (June 2026), the only official numbers TikTok posts. Web upload takes the whole file untrimmed. At posting: More options > turn **AI-generated content** ON — TikTok requires labeling realistic AIGC under its Community Guidelines, and says the label doesn't affect distribution.
+
+**D. `nq-thumb-shorts.png`** — 9:16, 1080x1920 up to 2160x3840, ≤50 MB: the 12.00 s flag frame cropped to the mast.
+**E. `nq-reels-cover.jpg`** — Instagram cover photo, 420x654 (1:1.55), JPG/PNG: same flag crop. Can't be changed after upload.
+**F. TikTok cover** — no file; picked in-app ("Select cover") — scrub to the skull.
+
+**Reframing 16:9 → 9:16:** full-height crop, no letterbox. From 1920x1080 keep a 608x1080 window (31.7% of width), then upscale to 1080x1920 — do the up-res with Super Scale 2x in Resolve at build time, not a plain scale. Per-shot window centers (source x, 1920-wide; keyframe gently, never faster than the subject): S1 brig x≈860 (near center); S2 Ama: center her eye, x≈760 early drifting to ≈700 at the tightest — the spyglass barrel exits right, that's fine, the eye is the shot; S3 galleon x≈940; S4/S6 flag x≈930 — the vertical mast composition is practically made for 9:16; S5 her turn x≈760. Title card re-set for 9:16, text inside the center ~80% (TikTok/Reels UI eats the right edge and bottom).
+
+## 6. Sources (all checked today, 1 Dec 2026)
+
+- YouTube recommended upload encoding (MP4, H.264 High, closed GOP, 8 Mbps @1080p24, BT.709, AAC/48 kHz): https://support.google.com/youtube/answer/1722171
+- YouTube thumbnails (up to 3840x2160 video / 2160x3840 Shorts, min 640 px, JPG/PNG, ≤50 MB): https://support.google.com/youtube/answer/72431
+- YouTube Shorts (vertical, up to 3 min, max 1080p): https://support.google.com/youtube/answer/10059070
+- YouTube AI disclosure (when "Yes" is required; grade/upscale exempt; no distribution penalty): https://support.google.com/youtube/answer/14328491
+- YouTube title 100 / description 5,000 characters: https://support.google.com/youtube/answer/57407
+- Instagram Reels size, ratio and codecs (1.91:1-9:16, min 720 px, "min 30 FPS", cover 420x654, H.264/AAC details): https://help.instagram.com/1038071743007909
+- Instagram AI label (required for photorealistic generated video; penalties; how to toggle): https://help.instagram.com/761121959519495
+- Instagram Reels feature page (multi-clip up to 3 min): https://about.instagram.com/features/reels
+- TikTok "About AI-generated content" (label required for realistic AIGC; how to turn it on; no distribution effect): https://support.tiktok.com/en/using-tiktok/creating-videos/ai-generated-content (redirects to https://www.tiktok.com/support/faq_detail?id=7636670084747893268)
+- TikTok official video specs — Business Help Center, "TikTok Auction In-Feed Ads", June 2026 (9:16 ≥540x960, .mp4/.mov, ≤10 min, ≤500 MB, ≥516 kbps): https://ads.tiktok.com/help/article/video-ads-specifications?lang=en (redirects to https://ads.tiktok.com/resources/help/article/tiktok-auction-in-feed-ads?lang=en)
+- TikTok "Making a post" (web upload takes the full video; no organic spec numbers published): https://www.tiktok.com/support/faq_detail?id=7581826684085606968
+
+Nothing was built, posted or signed into. All extracted stills live in `G:\My Drive\Courses\Learn_AI_Filmmaking\videos\m11-02-package-your-film\renders\assistant\scratch\frames\` — `poster_04.jpg` is the poster frame (00:00:05.500, frame 132), `f_025.jpg` the vertical-thumb flag frame (12.00 s).
+
+Build list when you say go: burn the end-credit card into the master's black tail, encode A, build the vertical teaser C with the reframe, and make the three stills B/D/E.
+
+============================================================
+2 · OUR MESSAGE (after our check, review/check-1.md)
+============================================================
+Thanks. We checked your package; here's what we changed, then please build it.
+
+Changes:
+1. Logline: "A young lookout spots a ship in the dawn fog. When it raises the black flag, she has one breath to warn her crew." Use it in the description too.
+2. Thumbnail: frame 132, 1920x1080 PNG. The upper right of that frame is the spyglass, so put NO QUARTER in the fog at the lower right, above the corner where YouTube shows the running time.
+3. Teaser: shorter, and hold back the pirate ship and the full skull for the film. Her face at the glass (master 4.0-6.0 s), a glimpse of the flag (8.0-9.3 s), her turn and the shout (10.3-11.6 s), then a 2 s title card: NO QUARTER, and beneath it, small, "Made with AI". Each piece keeps the film's own sound, with short crossfades; under the card, let the sound carry on from where the shout's piece ends. Burn the shout in as a caption.
+4. Vertical reframe: a plain scale, no Super Scale (the master already has it on five shots). Frame each shot on its subject: measure where it is, and move the frame where the subject moves. Keep the caption and the card in the top two-thirds and away from the right edge (the bottom 35% and the right side are where the apps put their buttons).
+5. Bitrate: YouTube recommends 8 Mbps for 1080p at 24 fps; that's a recommendation, not a floor. Don't claim ProRes uploads; YouTube's pages only say .MOV is accepted.
+6. Reels: Instagram asks for at least 30 fps, so make a 30 fps copy of the teaser for Reels. YouTube Shorts and TikTok get the 24 fps teaser.
+7. Drop the Shorts thumbnail file; on Shorts we pick a frame in the app.
+8. Add a caption file (.srt) for the YouTube film: the shout, and a sound cue for the opening.
+
+Build these, in DaVinci Resolve Studio (project "No Quarter Finishing"; it's open, with no other work in progress), into G:\My Drive\Courses\Learn_AI_Filmmaking\videos\m11-02-package-your-film\renders\assistant
+A. nq-release-master.mov: the master with the end credit (the log's section 3, both lines) on its black tail, fading in and out inside the black. ProRes 422 HQ, its sound unchanged.
+B. nq-youtube-1080p.mp4: from A, to YouTube's recommended settings.
+C. nq-thumb-youtube.png
+D. nq-teaser-vertical-24.mp4: 1080x1920, for Shorts and TikTok.
+E. nq-teaser-vertical-30.mp4: the same at 30 fps, for Reels.
+F. nq-reels-cover.jpg: 420x654.
+G. nq-captions.srt
+
+Make a new timeline for each piece; leave the project's other timelines alone. After each file, check it (its spec, and frames from it) and tell me what you measured. If Resolve won't let you do something, tell me, and tell me what you did instead.
+
+Rules: work only through Resolve's scripting and command-line tools. Don't click or type in my Resolve window, don't take screenshots, and don't run Smart Reframe, tracking or any analysis by script. If Resolve shows a dialog, stop and tell me; don't try to close it. Don't delete or overwrite anything that's already there.
+
+============================================================
+3 · OUR MESSAGE (a correction, sent while it was building)
+============================================================
+A correction from us: keep the Shorts thumbnail after all. We checked YouTube's thumbnail page again, and Studio does take an uploaded thumbnail for a Short ("For Shorts, try to upload a thumbnail with an aspect ratio of 9:16"; recommended 2160 x 3840, minimum height 640). Your draft was right. Please add:
+H. nq-thumb-shorts.png: 9:16, 1080x1920 (we won't upscale the frame), from a frame the teaser actually shows, with NO QUARTER in the top two-thirds.
+
+============================================================
+2 · ITS REPLY (to messages 2 and 3)
+============================================================
+# NO QUARTER — release package BUILT (1 Dec 2026)
+
+All files are in `G:\My Drive\Courses\Learn_AI_Filmmaking\videos\m11-02-package-your-film\renders\assistant\` (confirmed on disk after render — no Drive lost_and_found drop). Every change you sent is in. Check frames I extracted and looked at are in `...\renders\assistant\scratch\checkA\`.
+
+## What was built and what I measured
+
+**A. nq-release-master.mov** (260.4 MB) — ProRes 422 HQ, 1920x1080, 24 fps, yuv422p10le, exactly 360 frames / 15.000 s. Built in Resolve (project "No Quarter Finishing", new timeline **assistant-release-master**, new bin "assistant m11-02"; the four existing timelines untouched; I left the project back on "NQ grade 10.4 ref" and saved). V1 = the graded master; V2 = the end-credit card (log section 3, both lines) at 13.0-15.0 s, fading in 13.2-13.7 and out 14.3-14.8 — inside the black. Checked frames: 13.05 black, 13.5 credit legible, 14.9 black. Sound: I remuxed Resolve's render with the original master's AAC stream-copied in — **audio MD5 identical to nq-master-graded.mov** (abe627b1...). The file carries the MOV timecode track (tmcd), standard.
+  *What Resolve wouldn't do:* scripting can't keyframe opacity, so the card's fades are baked into the overlay clip itself (a black-background ProRes title clip I rendered by command line from a Pillow-drawn card, placed on V2 — over black this is pixel-identical to an opacity fade).
+
+**B. nq-youtube-1080p.mp4** (15.4 MB) — from A. H.264 **High**, 1920x1080, 24 fps, yuv420p, BT.709 tagged on all three fields; measured video bitrate **7.90 Mbps** (two-pass VBR at YouTube's recommended 8 Mbps); GOP verified from the stream: `IBBPBBPBBPBP I...` — **I-frame every 12 (half the frame rate), 2 consecutive B-frames, closed GOP, CABAC**; AAC-LC stereo 48 kHz (~324 kbps); atom order **ftyp-moov-mdat** (faststart). Encoded with ffmpeg from the ProRes A, because Resolve's Deliver API doesn't expose closed-GOP size, B-frame count or faststart.
+
+**C. nq-thumb-youtube.png** (1.5 MB) — frame 132 (00:00:05.500), 1920x1080. NO QUARTER (Georgia Bold, warm off-white, letter-spaced) lower right over the water/fog: x 1178-1858, baseline block y 816-898 (text ends at 83% height, clear of the duration badge corner; first version clipped her shoulder, so I shrank and moved it — checked at thumbnail size).
+
+**D. nq-teaser-vertical-24.mp4** (4.1 MB) — 1080x1920, 24 fps, 156 frames = **6.5 s**, H.264 High yuv420p BT.709, ~4.9 Mbps video, AAC 256 kbps, faststart. Structure: her face at the glass (master 4.0-6.0) → flag glimpse (8.0-9.333) → her turn + shout (10.292-11.458) → 2 s card (NO QUARTER, "Made with AI" small beneath, 0.25 s fade-in). **One deviation: piece 3 ends at the master's real cut (11.458), not 11.6 — frames 11.5-11.6 are already the next flag shot, and keeping them put a 1-frame skull flash on the end of her piece (I saw it in the check frames).** The card's extra audio covers the difference. Audio: the film's own sound per piece, 0.15 s equal-power crossfades centered on both cuts, and under the card the master's track simply carries on from 11.46 to 13.46 ("All hands!" completes over the card), with a 0.4 s fade at the very end. Caption "Black flag! All hands!" burned in (Arial Bold 64, white with black edge), centered, top at y=260 (13.5% — top two-thirds, off the right edge), on from 3.62 s (when the shout starts) to 5.64 s (when it ends, over the card). Reframe: plain lanczos scale of a 608x1080 full-height window, no Super Scale. Measured subject centers (1920-px coords): piece 1 her eye/eyepiece 740-900, static window centered 826 (drift <30 px measured at 4.0/4.5/5.0/5.5); piece 2 masthead 980-1000, flag mass 800-1280, static window centered 1010; piece 3 her head 690 (10.3) → 720 (10.55) → 840 (10.8) → 910 (11.05) → 860 (11.3), so the window pans 690→870 over the first 0.8 s, then holds. Checked 6 frames across the teaser: framing, pan, caption and card all read correctly.
+
+**E. nq-teaser-vertical-30.mp4** (4.1 MB) — same picture at 30 fps (195 frames / 6.5 s, every 4th frame repeated), audio stream-copied from D. For Reels, meeting Instagram's stated 30 FPS minimum.
+
+**F. nq-reels-cover.jpg** (34 KB) — 420x654 (1:1.55), the skull full-open. Note: at exactly 12.0 s the flag is mid-fold (my earlier f_025 reference was misleading); the open frame is **12.167 s**, so the cover is cropped from there (694x1080 window centered x=1160, scaled down). Verified: skull and crossbones fully readable.
+
+**G. nq-captions.srt** — two cues: `00:00:00,500-00:00:03,000 [waves lap a hull; timbers creak in the fog]` and `00:00:10,580-00:00:12,700 AMA: Black flag! All hands!` (shout timing from the m04-04 records: words 10.68-12.60).
+
+**H. nq-thumb-shorts.png** (965 KB) — 1080x1920, taken from the teaser itself (D at 2.6 s, the flag piece — a frame the teaser really shows), NO QUARTER across the sky at y 150-254 (top 13%), checked at phone size.
+
+## Process notes
+- Everything ran through Resolve's scripting API and command-line tools; no clicks, no screenshots, no Smart Reframe/tracking, no dialogs appeared, nothing pre-existing touched. One Resolve render job (timeline A, completed in 1.3 s); first attempt was a frame short (AppendToTimeline's endFrame is exclusive) — rebuilt at the full 360 frames before anything was delivered.
+- D/E/B/C/F/H were assembled/encoded with ffmpeg + Pillow: Resolve's API can't keyframe a crop/transform (your no-tracking rule also rules out its reframe tools), can't burn positioned captions, and can't set the YouTube GOP details. The teaser therefore has no Resolve timeline — the measured window positions above are the record of the reframe. Intermediates (card PNGs, teaser pieces tz1-4, measurement stills) are in `...\renders\assistant\scratch\`.
+- One ffmpeg quirk cost two hung attempts: looping a 1080x1920 PNG via `-loop 1` triggers a parser-buffer bug; the `loop` filter was the fix.
+- Still open from the text package: the YouTube description/title text, the AI-use toggles at upload on each platform (YouTube Attributes > AI use: Yes; TikTok More options > AI-generated content: on; Instagram Add AI label: on), and the Reels cover can't be changed after posting.
+
+============================================================
+4 · OUR MESSAGE (after we looked at the files small)
+============================================================
+Thanks: the specs all check out on our side too. Three things failed when we looked at them small:
+1. The thumbnail: at list size (about 168 pixels wide), NO QUARTER is barely readable. Make the title as big as the fog at the lower right allows, without covering her hand.
+2. The teaser's card: "Made with AI" is small and dark grey on black; on a phone it nearly disappears. Make it bigger and brighter, so it reads at phone size. It's the disclosure, so it has to be seen.
+3. The caption file: the opening cue names only the sea, but the film opens on the music too. Say both.
+Save the fixed files as new versions (-v2), and keep the first ones.
+
+============================================================
+3 · ITS REPLY
+============================================================
+# NO QUARTER — v2 fixes done
+
+All three fixes are built as new -v2 files in `G:\My Drive\Courses\Learn_AI_Filmmaking\videos\m11-02-package-your-film\renders\assistant\`; the v1 files are untouched.
+
+**1. nq-thumb-youtube-v2.png** (1920x1080) — the title is now stacked, NO over QUARTER, right-aligned in the lower-right fog/water, Georgia Bold at 132 px (was one line at 82 px): NO at x 1629-1858, y 690; QUARTER at x 1085-1858, y 850. It sits below her hand and the spyglass (they end around y 560) and just clear of her shoulder. Checked at exactly 168 px wide (the check still is `...\renders\assistant\scratch\checkA\thumb-v2-tiny.png`): both words read.
+
+**2. nq-teaser-vertical-24-v2.mp4 and nq-teaser-vertical-30-v2.mp4** — the card's "Made with AI" went from 46 px dark grey (150,145,135) to 66 px near-white (224,218,204), same Georgia face, still centered under the title in the top two-thirds. Everything else in the teaser is unchanged (same pieces, pan, caption, sound; re-verified: 156 frames at 24 fps and 195 frames at 30 fps, both 6.5 s, 1080x1920, faststart). Checked a card frame at 270 px wide (phone size): the disclosure reads clearly (`...\scratch\checkA\card-v2-phone.png`).
+
+**3. nq-captions-v2.srt** — opening cue now names the music too: `[low music; waves lap a hull in the fog]` (00:00:00,500-00:00:03,000); the shout cue is unchanged (`AMA: Black flag! All hands!`, 00:00:10,580-00:00:12,700).
+
+Folder now holds: nq-release-master.mov, nq-youtube-1080p.mp4, nq-thumb-youtube.png + -v2, nq-teaser-vertical-24.mp4 + -v2, nq-teaser-vertical-30.mp4 + -v2, nq-reels-cover.jpg, nq-thumb-shorts.png, nq-captions.srt + -v2. Post-ready set: the v2 thumbnail, v2 teasers, v2 captions, plus the unchanged master, YouTube MP4, Reels cover and Shorts thumbnail.
+
+============================================================
+5 · OUR MESSAGE (one more failed small)
+============================================================
+One more failed small: the Shorts thumbnail. Its NO QUARTER is cream on a pale sky; we measured a contrast of about 1.06 to 1, and at phone size it disappears. Make a version that reads small: keep the frame, and give the title the contrast it needs. Save it as nq-thumb-shorts-v2.png, keep the first, and tell me what you measured.
+
+============================================================
+4 · ITS REPLY
+============================================================
+# Shorts thumbnail v2 done
+
+**nq-thumb-shorts-v2.png** is in `G:\My Drive\Courses\Learn_AI_Filmmaking\videos\m11-02-package-your-film\renders\assistant\` (v1 kept). Same frame (the teaser's flag shot, D at 2.6 s), same Georgia Bold 104 px title in the top two-thirds — only the ink changed: flag-black (22,26,32) instead of cream, no shadow, so the title reads like the flag itself against the sky.
+
+**Measured** (mean of the actual sky band behind the title, x 128-952, y 150-254, RGB (182,210,231); WCAG relative-luminance contrast):
+- v1 cream (237,230,214) on that sky: **1.26 : 1** (your 1.06 measured on the palest patch — same verdict, invisible)
+- v2 ink (22,26,32) on that sky: **11.11 : 1**
+
+Checked renders at 180x320 (phone list size) and 405x720: the title reads clearly at both; the mast halyard crosses behind "QU" but the letters stay legible even at 180 px. Check stills: `...\renders\assistant\scratch\checkA\shorts-v2-tiny.png` and `shorts-v2-big.jpg`.
+
+Full post-ready set now: nq-release-master.mov, nq-youtube-1080p.mp4, nq-thumb-youtube-v2.png, nq-teaser-vertical-24-v2.mp4 (Shorts + TikTok), nq-teaser-vertical-30-v2.mp4 (Reels), nq-reels-cover.jpg, nq-thumb-shorts-v2.png, nq-captions-v2.srt — with the v1s retained alongside.
+
+============================================================
+6 · OUR MESSAGE (its fix failed where the mast crosses the title)
+============================================================
+The v2 Shorts thumbnail still fails small. Where the mast runs behind the title, the black letters sit on the black mast; we measured about 1.05 to 1 there, and at phone size it reads "NO C UARTER". The 11:1 was measured on the sky, not on what's behind each letter. Make a v3 that reads everywhere: give the title an edge that separates it from both the sky and the mast, measure the contrast behind each letter, and tell me the worst one. Save it as nq-thumb-shorts-v3.png, keep the others, and check it at 180 and 90 pixels wide.
+
+============================================================
+5 · ITS REPLY
+============================================================
+# Shorts thumbnail v3 done
+
+**nq-thumb-shorts-v3.png** is in `G:\My Drive\Courses\Learn_AI_Filmmaking\videos\m11-02-package-your-film\renders\assistant\` (v1 and v2 kept). Same frame and layout; the title is now cream (237,230,214) with a 7 px flag-black stroke (18,21,26) around every letter — the stroke separates it from the sky, the cream fill separates it from the mast and rope, and the fill always has its own edge to cut against.
+
+**Measured** (WCAG relative-luminance contrast; background = mean of each letter's own bounding box in the untouched frame):
+- Fill against its stroke, everywhere, regardless of background: **14.71 : 1**
+- Per letter, best of fill-vs-background and stroke-vs-background: N 11.32, O 14.23, **Q 7.35, U 6.66 (the worst — these two sit over the rope and mast)**, A 14.61, R 14.48, T 14.25, E 13.88, R 13.64.
+- So the worst letter anywhere is **6.66 : 1** (U, stroke against the rope/mast mix), and every letter additionally carries the constant 14.71 : 1 fill-to-stroke edge — which is what was missing in v2, where the letters over the mast fell to ~1.05 : 1.
+
+**Checked small:** rendered at 180x320 and 90x160 (`...\renders\assistant\scratch\checkA\shorts-v3-180.png` and `shorts-v3-90.png`) and read both — the full title is legible at 180, and still distinct at 90, including the letters crossing the rigging.
+
+Post-ready set is unchanged otherwise; use nq-thumb-shorts-v3.png for the Short.
+

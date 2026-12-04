@@ -1,0 +1,25 @@
+FINISHING LOG
+Learn AI Filmmaking, lesson 10.1: Why AI footage looks like AI
+
+One line per problem. Fill it in after you've checked the assistant's log on the frames.
+
+SHOT | FRAMES | WHAT'S WRONG | KIND | SEVERITY | STAGE | DECISION
+
+KIND: flicker, morphing, softness, physics, edges, drift between shots
+SEVERITY: minor (fix in post), moderate (often fixable), severe (often a new take)
+STAGE, in order: 1 assess and select, 2 fix artifacts, 3 upscale, 4 grade, 5 sound, 6 finish
+DECISION: fix (which lesson), cut away, keep with a reason, or new take (with its cost)
+
+Ours, No Quarter (five of the lines):
+S4, S6 | 192-311     | the flag melts into a blob with streamers   | morphing | severe   | 1   | a new take (~60 credits), your call first
+S5     | 240-275     | the spyglass turns upright, then it's gone  | morphing | severe   | 1   | a new take (~60 credits), your call first
+S1>S3  | 0-191       | one sail, then three masts                  | drift    | severe   | 1   | keep or re-prompt: our S1 prompt asked for one
+all    | 0-311       | made at 720p, stretched to 1080 in the cut  | softness | minor    | 3   | upscale and check for invented detail (10.2)
+cuts   | 72,144,...  | brightness jumps 21-42 at every cut         | drift    | moderate | 4   | grade: match the cuts, one cold dawn (10.3-10.4)
+
+YOUR FILM: STEPS
+[ ] Send the honest-look prompt with your film and its cut list.
+[ ] Open the frames for every line of the reply.
+[ ] Cross out what isn't there, and mark what's yours (the edit) or the story's.
+[ ] Add what it missed: watch the film once more, start to end.
+[ ] Give each line a kind, a severity, a stage and a decision.

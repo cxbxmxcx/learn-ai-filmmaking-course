@@ -1,0 +1,662 @@
+1
+00:00:00,800 --> 00:00:03,320
+Here's one shot from Point Last Seen,
+
+2
+00:00:03,360 --> 00:00:05,990
+with the sound the video
+model made for it.
+
+3
+00:00:06,203 --> 00:00:09,983
+[rain; a low beat and a held chord]
+
+4
+00:00:11,500 --> 00:00:15,470
+Under the rain,
+there's a beat and a chord.
+
+5
+00:00:15,600 --> 00:00:17,240
+Nobody wanted music.
+
+6
+00:00:17,280 --> 00:00:19,970
+Here's the same shot as
+it plays in the film.
+
+7
+00:00:20,745 --> 00:00:24,025
+[the search line moves off; his breath]
+
+8
+00:00:25,480 --> 00:00:28,300
+Point Last Seen is this
+lesson's example film.
+
+9
+00:00:28,340 --> 00:00:33,120
+Every sound in it was made with AI:
+the voices, the effects and the music.
+
+10
+00:00:33,160 --> 00:00:36,360
+We'll make each one,
+with the exact words we typed.
+
+11
+00:00:36,400 --> 00:00:38,050
+Then you make yours.
+
+12
+00:00:41,740 --> 00:00:43,540
+There are two routes.
+
+13
+00:00:43,580 --> 00:00:46,680
+Route one: the video model makes
+the sound with the picture,
+
+14
+00:00:46,720 --> 00:00:49,830
+the voices and the world, in sync.
+
+15
+00:00:49,880 --> 00:00:52,400
+Lesson 6.8 did it on Burnout.
+
+16
+00:00:52,440 --> 00:00:56,760
+But if your prompt says nothing
+about sound, the model has to guess.
+
+17
+00:00:56,800 --> 00:01:00,600
+Our prompts for this film said nothing
+about it, and it guessed music.
+
+18
+00:01:00,640 --> 00:01:03,140
+The fix is one sentence
+of sound in the prompt:
+
+19
+00:01:03,180 --> 00:01:06,080
+what we want to hear, and what we don't.
+
+20
+00:01:06,120 --> 00:01:08,280
+Same shot, from the same first frame.
+
+21
+00:01:08,320 --> 00:01:10,110
+71 credits.
+
+22
+00:01:10,328 --> 00:01:14,108
+[rain; no steady beat, no held chord]
+
+23
+00:01:18,880 --> 00:01:21,440
+Route two: a simple voice-over.
+
+24
+00:01:21,480 --> 00:01:24,360
+With no mouth on screen,
+there's nothing to sync.
+
+25
+00:01:24,400 --> 00:01:28,180
+Any voice will do,
+and a rewrite costs one credit.
+
+26
+00:01:28,220 --> 00:01:31,450
+Here's our film's opening,
+with a voice-over added.
+
+27
+00:01:32,445 --> 00:01:35,925
+NARRATOR: We searched those
+woods for three nights.
+
+28
+00:01:36,045 --> 00:01:39,825
+NARRATOR: On the third, someone
+called for help from the trees.
+
+29
+00:01:39,945 --> 00:01:42,225
+NARRATOR: I counted
+our lamps. We were ten.
+
+30
+00:01:42,345 --> 00:01:44,525
+NARRATOR: There were eleven.
+
+31
+00:01:45,920 --> 00:01:48,140
+Our film mixes the two.
+
+32
+00:01:48,180 --> 00:01:51,700
+Each take's own sound
+sits under everything.
+
+33
+00:01:51,740 --> 00:01:56,260
+On top go voices, effects
+and music we made ourselves,
+
+34
+00:01:56,300 --> 00:01:58,460
+with the same tools as route two.
+
+35
+00:01:58,500 --> 00:02:00,150
+Here's how we made them.
+
+36
+00:02:02,460 --> 00:02:04,040
+Voice first.
+
+37
+00:02:04,080 --> 00:02:08,260
+In Runway, open Tool, then Audio,
+and pick a voice model.
+
+38
+00:02:08,300 --> 00:02:12,220
+We used ElevenLabs Eleven v4,
+about one credit a line.
+
+39
+00:02:12,260 --> 00:02:17,010
+Choose a voice the way you'd cast
+an actor: age, accent, manner.
+
+40
+00:02:17,080 --> 00:02:19,860
+The radio is Tom, a British news voice.
+
+41
+00:02:19,900 --> 00:02:23,680
+The voice in the trees is
+Elliot, listed as anxious.
+
+42
+00:02:23,720 --> 00:02:25,420
+Everything you type is spoken.
+
+43
+00:02:25,460 --> 00:02:27,800
+How it's spoken goes in square brackets.
+
+44
+00:02:27,840 --> 00:02:29,752
+Here's the line with no tags.
+
+45
+00:02:29,812 --> 00:02:31,892
+VOICE: Help! Over here!
+
+46
+00:02:32,900 --> 00:02:33,960
+A shout.
+
+47
+00:02:34,000 --> 00:02:36,470
+Here it is with a whisper and a pause.
+
+48
+00:02:36,603 --> 00:02:39,033
+VOICE: [whispers] Help... over here...
+
+49
+00:02:40,300 --> 00:02:43,440
+A direction typed as
+plain words is a gamble.
+
+50
+00:02:43,480 --> 00:02:46,043
+We tried whispering, scared,
+in front of the line.
+
+51
+00:02:46,103 --> 00:02:49,383
+VOICE: [whispers] Help. Help. Over here
+
+52
+00:02:49,700 --> 00:02:52,550
+It whispered, but it said help twice.
+
+53
+00:02:52,680 --> 00:02:54,520
+Some of the work comes after.
+
+54
+00:02:54,560 --> 00:02:56,293
+The radio line came out clean,
+
+55
+00:02:56,353 --> 00:03:00,833
+RADIO (AS IT CAME): All teams, the
+subject is at base. He's safe. Stand down.
+
+56
+00:03:01,540 --> 00:03:03,710
+and the mix made it a radio.
+
+57
+00:03:03,870 --> 00:03:08,550
+RADIO (FILTERED): All teams, the subject
+is at base. He's safe. Stand down.
+
+58
+00:03:09,360 --> 00:03:13,670
+Our book adds one rule:
+keep voice tracks mono.
+
+59
+00:03:16,040 --> 00:03:20,080
+Every voice we used is a stock
+voice, made to be used.
+
+60
+00:03:20,120 --> 00:03:23,880
+A clone copies a real person,
+and that needs their yes.
+
+61
+00:03:23,920 --> 00:03:27,840
+ElevenLabs makes its best clones only
+of your own voice, after a check.
+
+62
+00:03:27,880 --> 00:03:31,920
+Its quick clone asks you to confirm
+you have the right and the consent.
+
+63
+00:03:31,960 --> 00:03:33,140
+The law is catching up.
+
+64
+00:03:33,180 --> 00:03:37,200
+Tennessee's ELVIS Act,
+which took effect in July 2024,
+
+65
+00:03:37,240 --> 00:03:40,980
+protects a person's voice,
+real or simulated.
+
+66
+00:03:41,020 --> 00:03:46,600
+A federal bill, the NO FAKES Act,
+cleared a Senate committee in June 2026.
+
+67
+00:03:46,640 --> 00:03:49,180
+As of November 2026, it isn't law.
+
+68
+00:03:49,220 --> 00:03:53,000
+Our rule: use a real person's voice
+only with their written permission,
+
+69
+00:03:53,040 --> 00:03:54,360
+for this film.
+
+70
+00:03:54,400 --> 00:03:56,120
+Never use a famous voice.
+
+71
+00:03:56,160 --> 00:03:58,250
+And say so in your credits.
+
+72
+00:04:00,580 --> 00:04:03,200
+Effects next: Text to SFX,
+
+73
+00:04:03,240 --> 00:04:06,220
+one credit a second, up to 30 seconds.
+
+74
+00:04:06,260 --> 00:04:08,260
+Our book splits effects in two.
+
+75
+00:04:08,300 --> 00:04:12,540
+Event sounds are short and land
+on a moment: a step, a click.
+
+76
+00:04:12,580 --> 00:04:16,599
+Beds run under a whole scene,
+like rain, so switch on loop.
+
+77
+00:04:16,639 --> 00:04:20,159
+A good prompt names the source,
+the action, the material,
+
+78
+00:04:20,199 --> 00:04:23,520
+the distance and the space,
+and what to leave out.
+
+79
+00:04:23,560 --> 00:04:25,627
+Here's our first prompt for his steps.
+
+80
+00:04:25,787 --> 00:04:30,567
+[footsteps on wet leaves]
+
+81
+00:04:31,200 --> 00:04:36,040
+It asks for two sounds in one:
+the steps and a jacket.
+
+82
+00:04:36,080 --> 00:04:37,880
+And close, with no space around it.
+
+83
+00:04:37,920 --> 00:04:41,460
+In the film, the steps sounded
+as if they were inside his head.
+
+84
+00:04:41,500 --> 00:04:45,980
+So we tried again: one person,
+one step a second, silence between,
+
+85
+00:04:46,020 --> 00:04:48,500
+a dry recording, and no rain,
+
+86
+00:04:48,540 --> 00:04:51,990
+no wind, no music, no voices.
+
+87
+00:04:52,245 --> 00:04:57,025
+[single footsteps on the forest floor]
+
+88
+00:04:58,620 --> 00:05:01,180
+Now it's one sound on its own,
+
+89
+00:05:01,220 --> 00:05:04,480
+and lesson 8.6 puts it under his feet.
+
+90
+00:05:04,520 --> 00:05:06,240
+The rain went the same way.
+
+91
+00:05:06,280 --> 00:05:10,100
+One bed became three: near,
+far, and the forest's air.
+
+92
+00:05:10,140 --> 00:05:12,860
+The mistake is everything in one sound.
+
+93
+00:05:12,900 --> 00:05:16,100
+You can't move it, place it,
+or turn part of it down.
+
+94
+00:05:16,140 --> 00:05:17,240
+There's one more way:
+
+95
+00:05:17,280 --> 00:05:20,460
+a model that watches your cut
+and makes the effects for it.
+
+96
+00:05:20,500 --> 00:05:22,600
+Ours cost 120 credits
+
+97
+00:05:22,640 --> 00:05:26,002
+and invented a voice
+at 49 seconds. Listen.
+
+98
+00:05:26,062 --> 00:05:28,292
+VOICE (INVENTED): [unclear words]
+
+99
+00:05:28,600 --> 00:05:30,040
+We didn't use it.
+
+100
+00:05:30,080 --> 00:05:32,050
+Try it, with your ears on.
+
+101
+00:05:34,380 --> 00:05:38,700
+Music: Lyria 3 Clip,
+
+102
+00:05:38,740 --> 00:05:40,680
+four credits for about 30 seconds.
+
+103
+00:05:40,720 --> 00:05:43,600
+The prompt: the genre
+and mood, the instruments,
+
+104
+00:05:43,640 --> 00:05:46,290
+how it moves, and what to leave out.
+
+105
+00:05:46,360 --> 00:05:49,480
+Our book says keep it short,
+under 200 characters.
+
+106
+00:05:49,520 --> 00:05:51,740
+Ours is 174.
+
+107
+00:05:51,780 --> 00:05:54,190
+Here's scary music, and nothing else.
+
+108
+00:05:54,653 --> 00:05:56,833
+VOICE: Help... over here...
+
+109
+00:05:56,953 --> 00:05:59,333
+["scary music" under everything]
+
+110
+00:05:59,433 --> 00:06:00,463
+VOICE: Daniel.
+
+111
+00:06:00,753 --> 00:06:02,533
+[he freezes; the music plays on]
+
+112
+00:06:04,084 --> 00:06:08,104
+It starts at once, and it never lets up,
+not even when he freezes.
+
+113
+00:06:08,144 --> 00:06:09,514
+Here's ours.
+
+114
+00:06:09,945 --> 00:06:12,125
+VOICE: Help... over here...
+
+115
+00:06:12,245 --> 00:06:14,625
+[a low drone; a creak]
+
+116
+00:06:14,725 --> 00:06:15,755
+VOICE: Daniel.
+
+117
+00:06:16,045 --> 00:06:17,825
+[drone out; breath, forest, rain]
+
+118
+00:06:19,264 --> 00:06:21,944
+Ours waits for the shape in the trees.
+
+119
+00:06:21,984 --> 00:06:26,354
+Then the edit makes it a score:
+we cut it dead the moment he freezes.
+
+120
+00:06:28,644 --> 00:06:30,124
+So who owns it?
+
+121
+00:06:30,164 --> 00:06:32,404
+First, the service's terms.
+
+122
+00:06:32,444 --> 00:06:37,234
+Runway says what you make is
+yours to use, on any plan.
+
+123
+00:06:37,284 --> 00:06:39,844
+Second, copyright. In the US,
+
+124
+00:06:39,884 --> 00:06:43,284
+the Copyright Office says prompts
+alone don't make you the author,
+
+125
+00:06:43,324 --> 00:06:45,924
+so the music on its own
+may not be protected.
+
+126
+00:06:45,964 --> 00:06:49,064
+Your film, and your choices in it, can be.
+
+127
+00:06:49,104 --> 00:06:52,874
+You can use the track, but you may not
+be able to stop someone copying it.
+
+128
+00:06:52,924 --> 00:06:58,004
+Lyria marks every track with SynthID,
+a watermark you can't hear.
+
+129
+00:06:58,044 --> 00:06:59,564
+And the law is still moving.
+
+130
+00:06:59,604 --> 00:07:04,564
+The big record labels sued
+Suno and Udio in 2024.
+
+131
+00:07:04,604 --> 00:07:06,684
+Some have settled and signed licences;
+
+132
+00:07:06,724 --> 00:07:08,484
+not every case is over.
+
+133
+00:07:08,524 --> 00:07:12,224
+Our rule: never name an artist
+or a song in a prompt.
+
+134
+00:07:12,264 --> 00:07:14,624
+Keep a record of each
+prompt, date and tool.
+
+135
+00:07:14,664 --> 00:07:17,554
+And read your plan's
+terms before you publish.
+
+136
+00:07:19,844 --> 00:07:21,074
+The bill.
+
+137
+00:07:21,184 --> 00:07:23,324
+Three voice lines, three credits.
+
+138
+00:07:23,364 --> 00:07:27,228
+26 effects and music clips, 269.
+
+139
+00:07:27,268 --> 00:07:28,704
+272 in all,
+
+140
+00:07:28,744 --> 00:07:32,024
+against 2,261 for the picture.
+
+141
+00:07:32,064 --> 00:07:34,794
+This lesson's tests added 78.
+
+142
+00:07:37,184 --> 00:07:40,504
+Every prompt in this lesson is
+in your resources, as a template,
+
+143
+00:07:40,544 --> 00:07:44,574
+with the consent checklist
+and a record sheet for your music.
+
+144
+00:07:46,744 --> 00:07:47,824
+Now yours.
+
+145
+00:07:47,864 --> 00:07:49,064
+Pick your route.
+
+146
+00:07:49,104 --> 00:07:52,064
+Take the sound shot list you wrote in 8.1.
+
+147
+00:07:52,104 --> 00:07:53,764
+Write each line with its tags,
+
+148
+00:07:53,804 --> 00:07:57,184
+each effect with what
+to leave out, and one music cue.
+
+149
+00:07:57,224 --> 00:08:00,434
+Make them, and listen
+to each one alone before you mix.
+
+150
+00:08:00,544 --> 00:08:04,394
+Next: lesson 8.6, mixing them.

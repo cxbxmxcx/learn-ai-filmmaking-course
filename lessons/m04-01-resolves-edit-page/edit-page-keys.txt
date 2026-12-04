@@ -1,0 +1,47 @@
+THE EDIT PAGE: THE KEYS
+Learn AI Filmmaking, lesson 4.1: Resolve's edit page. Example film: No Quarter.
+
+Every key this lesson uses, in DaVinci Resolve 21 (the free version has all of them).
+
+WHAT IT DOES                                                           WINDOWS                    MAC
+------------------------------------------------------------------------------------------------------------------------------
+Fit the whole film on screen                                           Shift+Z                    Shift+Z
+Marker (on the selected clip; with nothing selected, on the timeline)  M                          M
+Play backward / stop / play forward (press J or L again to go faster)  J / K / L                  J / K / L
+One frame back / forward                                               Left / Right arrow         Left / Right arrow
+Mark the in point / the out point                                      I / O                      I / O
+Insert: push everything after the playhead along                       F9                         F9 (Fn+F9 on some keyboards)
+Overwrite: cover what's there, nothing moves                           F10                        F10 (Fn+F10 on some keyboards)
+Lock a track                                                           the padlock in its header  the padlock in its header
+Split the clip at the playhead                                         Ctrl+\                     Command+\
+Blade: click to cut / back to the arrow                                B / A                      B / A
+Delete and leave a gap (lift)                                          Backspace                  Delete
+Delete and close the gap (ripple delete)                               Delete                     Forward Delete (Fn+Delete)
+Undo                                                                   Ctrl+Z                     Command+Z
+Trim mode (lesson 1.3)                                                 T                          T
+
+Two things that catch people out:
+- An insert pushes every track along, and cuts any clip in its way on the other tracks. Lock the music first.
+- A marker on the timeline can slide when the film moves (Timeline > Ripple Timeline Markers). A marker on the music clip stays with the music.
+
+
+THE RE-CUT, IN ORDER (ours, on No Quarter)
+
+1. Mark what mustn't move. Click the music clip, put the playhead on the hit (ours: 8 s, on the flag), press M.
+2. Find the piece. Double-click a take you didn't use (ours: the assistant's draft from lesson 1.1, the whole ship). Play it with J K L.
+   Press I at the start of the piece and O at its end (ours: from 2 s to 4 s, two seconds).
+   Resolve shows time as hours:minutes:seconds:frames, so 2 s reads 00:00:02:00, and 1.5 s reads 00:00:01:12 (12 frames of 24).
+3. Lock the music: the padlock on A1.
+4. Put the playhead on the cut where it goes (ours: between the lookout and the flag, 8 s). Press F9 to insert it.
+   Everything after it moves along (ours: 2 s later; the hit now lands on the ship).
+5. Take the same time back. Put the playhead where the cut goes (ours: 2 s into the lookout) and press Ctrl+\ (Mac: Command+\).
+   Click the piece to lose and press Delete (Mac: Forward Delete) to close the gap. Backspace would leave a gap, which plays as black.
+   (Ours: the flag is back on the hit.)
+6. Lay a cutaway on V2. Mark the piece in the source viewer (ours: her second take, 1.5 s to 3 s, lowering the spyglass and turning)
+   and drag it onto V2 (or into the empty space above V1, and Resolve makes V2). The top track is what plays; the shot underneath keeps running.
+7. Watch it from the start, stepping over every cut with the arrow keys. No black between shots.
+8. Render it from the Deliver page under a new name (ours: no-quarter-v2), so your first film stays as it was.
+
+Done when: it plays with no black between shots (the music may ring out over black at the very end), what was on your marker is
+still on it, and it's saved under a new name.
+Keep it: it's version two of your first film. You'll add to it in this module and post it at the end.

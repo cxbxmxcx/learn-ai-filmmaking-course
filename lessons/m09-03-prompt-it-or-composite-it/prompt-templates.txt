@@ -1,0 +1,80 @@
+PROMPT TEMPLATES
+Learn AI Filmmaking, lesson 9.3: Prompt it, or composite it?
+
+Every prompt and message this lesson shows, in the order it shows them, ready to copy. Replace each {blank in curly brackets} with your own film's details and leave the rest word for word. Under each is ours, for Seventh in Line.
+
+The three takes went to Seedance 2.5 on Runway, 5 s, 720p, 16:9, silent, 150 credits each. P and the plate start from the same first frame (the army in the valley); the element is text to video, with no first frame.
+
+
+1. THE WHOLE EFFECT, PROMPTED (ONE TAKE)
+   Use it when one take will do, and when the effect has to touch the world.
+
+    0–1s: {Camera}. {The scene before the effect: who and what is where}.
+    1–3s: {The effect, where it comes from, how it moves, how it catches the light}.
+    3–5s: {How the world reacts}. {Speed}.
+
+   Ours (take P), word for word:
+
+    0–1s: Locked-off camera. The army stands in the misty valley below the castle; on the battlements at right, the beekeeper in a veiled hat looks down.
+    1–3s: A huge golden swarm of bees pours over the castle wall from the right, a living cloud catching the grey dawn light, and streams down into the valley onto the army.
+    3–5s: The soldiers in the front ranks break and run to the left, dropping banners and spears, as the swarm spreads over them. Real-time speed.
+
+   What came back: the swarm pours in over the right and down onto the front ranks. At frame size it reads as an amber haze, and under it you can't tell whether the army runs.
+
+
+2. THE PLATE: THE SHOT WITHOUT THE EFFECT
+   Made for the composite: the world reacts to something that isn't there yet, and the space where the effect will go stays empty.
+
+    0–1s: {Camera}. {The scene before the effect}.
+    1–5s: {How the world reacts, toward where the effect will be}, as if {the effect} is coming. Nothing else enters the frame; {the space the effect will fill} stays empty. {Speed}.
+
+   Ours, word for word:
+
+    0–1s: Locked-off camera. The army stands in the misty valley below the castle; on the battlements at right, the beekeeper in a veiled hat looks down.
+    1–5s: The soldiers in the front ranks look up toward the right of the frame in alarm, then break and run to the left, dropping banners and spears, as if something is coming at them from the castle. Nothing else enters the frame; the sky stays empty. Real-time speed.
+
+   What came back: no swarm, an empty sky, and from about frame 48 the front ranks break and run left.
+
+
+3. THE ELEMENT: THE EFFECT ALONE, ON BLACK
+   Text to video, no first frame. Only the effect, lit, on pure black, moving the way it will in the plate.
+
+    {The effect, its size and look}, {where it enters the frame and where it goes}, {its shape: thick or thin, edges}. Isolated on a pure black background: nothing else in the frame, no ground, no sky, no light except on {the effect}. Locked-off camera, real-time speed.
+
+   Ours, word for word:
+
+    A dense swarm of golden honeybees, seen from a distance, pours in from the upper right of the frame and streams down to the lower left like a living cloud, thick at its head and thinning into scattered bees at its edges. Isolated on a pure black background: nothing else in the frame, no ground, no sky, no light except on the bees. Locked-off camera, real-time speed.
+
+   What came back: only bees on black, entering at the upper right and streaming to the lower left.
+
+
+4. THE MESSAGE TO YOUR ASSISTANT IN RESOLVE: LAYER THEM
+   To an assistant with the Resolve MCP (the standing instruction from 4.2: work only in the project named; no mouse, keyboard or screenshots).
+
+    In Resolve, make a new project called "{project name}". Bring in these two clips:
+
+    {path to your plate} ({what it is})
+    {path to your element} ({what it is, on black})
+
+    Layer {the effect} over {the plate} in Fusion, so the black drops out and only {the effect} shows. Render the result as an MP4, {width x height}, into {folder}, named {name}. Then switch Resolve back to the project "{your working project}".
+
+   Ours, word for word (paths as sent):
+
+    In Resolve, make a new project called "SIL Swarm Comp". Bring in these two clips:
+    
+    G:\My Drive\Courses\Learn_AI_Filmmaking\videos\m09-03-prompt-or-composite\assets\clips\take-plate.mp4 (the army, no swarm)
+    G:\My Drive\Courses\Learn_AI_Filmmaking\videos\m09-03-prompt-or-composite\assets\clips\take-element.mp4 (a swarm of bees on black)
+    
+    Layer the swarm over the army in Fusion, so the black drops out and only the bees show. Render the result as an MP4, 1280x720, into the same folder, named comp-assistant-v1. Then switch Resolve back to the project "Point Last Seen Sound".
+
+   What came back: it keyed the black out with a Luma Keyer (Low 0.08) and rendered it. The bees show over the sky and army, faint: the keyer made the dark bees partly see-through.
+
+
+5. THE MESSAGE: CHANGE IT
+    Now make {the effect} {smaller / bigger / denser}, as if {reason}, and {hold it back / bring it forward} {time} so it arrives {later / earlier}. Keep it {coming in from where}. Render it as {name}, in the same folder. Switch back to "{your working project}" when you're done.
+
+   Ours, word for word:
+
+    Now make the swarm smaller, as if it were farther away, and hold it back half a second so it arrives later. Keep it coming in from the top right. Render it as comp-assistant-v2, in the same folder. Switch back to "Point Last Seen Sound" when you're done.
+
+   What came back: a Transform at 0.6 size, centre (0.7, 0.7), and the swarm clip moved 12 frames later. The swarm now shows from frame 26 (it was 5) and covers less than half the area, in the top right. No credits.

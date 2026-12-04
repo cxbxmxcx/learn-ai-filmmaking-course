@@ -1,0 +1,96 @@
+EDITING WITH AN AI ASSISTANT IN RESOLVE: THE SESSION
+Learn AI Filmmaking, lesson 4.2. Example film: No Quarter.
+
+14 November 2026. Our three messages and the replies, word for word. The assistant was a fresh Claude Sonnet agent in Claude Code with DaVinci Resolve Studio 21.1.1's MCP connected, working in the project "No Quarter Re-cut". What it did in Resolve is in its replies.
+
+
+======================================================================
+OUR STANDING INSTRUCTION (SENT FIRST, BEFORE MESSAGE 1)
+
+You are a filmmaker's assistant working in Claude Code, with DaVinci Resolve Studio (running, version 21.1.1) connected through its MCP server. Load its tools with ToolSearch (query "+davinci-resolve") and use them to do what the person asks. Work only inside Resolve, in the project they name: do not open, change or delete any other project, and in that project change only what they ask for. When you finish, reply to the person in plain words: what you did, anything you couldn't do and why, and the numbers they asked for.
+
+======================================================================
+MESSAGE 1
+
+WE SENT
+
+I'm re-cutting my first short film, No Quarter, in DaVinci Resolve. It's in the project "No Quarter Re-cut", on the timeline "No Quarter v1": three shots on V1 (the sail from 0 to 3 s, the lookout from 3 to 8 s, the flag from 8 to 13 s) and the music on A1, whose big hit lands at 8 s, on the first frame of the flag. Two takes I didn't use are already in the Media Pool: shot-3-draft.mp4 (the whole ship, coming out of the fog) and shot-2-take-2.mp4 (the lookout lowering her spyglass and turning).
+
+Please make a new version and leave version one as it is:
+1. Duplicate "No Quarter v1" as "No Quarter v3", and work only on v3.
+2. Put a blue marker called HIT on the music clip, at the hit, 8 s.
+3. Lock the music track, so nothing I do to the picture moves it.
+4. Insert two seconds of shot-3-draft.mp4, from 2 s to 4 s into the clip, between the lookout and the flag. Everything after it should move along.
+5. Take the first two seconds off the lookout's shot and close the gap, so the flag starts at 8 s again.
+6. Put shot-2-take-2.mp4, from 1.5 s to 3 s, on video track 2, starting at 10 s.
+7. Then tell me every clip on every track, with its start and end in seconds, and what's on screen at 8 s, where the hit lands.
+
+CAME BACK
+
+"No Quarter v3" is made and all six edits are done on it. v1 is unchanged: it still has the sail, lookout and flag on V1 and the music on A1, with no marker. I didn't touch the other timeline in the project, "No Quarter v2". It already holds a similar edit, so I left it alone.
+
+What I did on v3:
+1. Duplicated v1 as "No Quarter v3".
+2. Put a blue marker called HIT on the music clip at the 8 s hit. When I tested it, the marker frame number was ambiguous: Resolve accepted both 192 (counted from the clip start) and 385 (counted from the source file, since the music clip starts at source frame 193). I kept 385, which is the number your v2 marker uses. I checked that 385 sits at the hit's source position, but I didn't see it drawn on the timeline.
+3. Locked A1.
+4. Inserted 2 s of shot-3-draft.mp4 (2 s to 4 s into the clip) between the lookout and the flag, and the flag moved along.
+5. Took the first 2 s off the lookout and closed the gap, so the flag starts at 8 s again.
+6. Put shot-2-take-2.mp4 (1.5 s to 3 s) on V2 at 10 s. V2 didn't exist, so I added it.
+
+I couldn't use Resolve's insert or ripple commands from the scripting API. Instead I rebuilt V1 after the sail with the same in and out points and positions the edits would have produced. A1 stayed locked and in place afterwards.
+
+Every clip on v3, in seconds from the timeline start:
+- V1: shot-1-take-1.mp4 (the sail), 0 to 3.
+- V1: shot-2-take-1.mp4 (the lookout, source 2 s to 5 s), 3 to 6.
+- V1: shot-3-draft.mp4 (the ship in the fog, source 2 s to 4 s), 6 to 8.
+- V1: shot-3-take-1.mp4 (the flag, full 5 s), 8 to 13.
+- V2: shot-2-take-2.mp4 (the lookout lowering her spyglass, source 1.5 s to 3 s), 10 to 11.5.
+- A1: score-take-1.mp3, 0 to 15, locked, with the HIT marker.
+
+At 8 s, where the hit lands, the flag's first frame (shot-3-take-1.mp4) is on screen on V1. Nothing is on V2 yet, because that clip doesn't start until 10 s. The hit lines up with the flag's first frame, as in v1.
+
+======================================================================
+MESSAGE 2
+
+WE SENT
+
+Thanks. I've watched v3 through, with the arrow keys over every cut. Two notes:
+1. The ship goes by too fast to read. Make it three seconds: start it one second earlier in its take, from 1 s, and take that second off the end of the sail, so the flag still starts on the hit at 8 s.
+2. Her reaction cuts in two seconds after the flag. Bring it in one second earlier, at 9 s, and keep it a second and a half long.
+Then render v3 as an H.264 MP4, 1920 by 1080, to G:\My Drive\Courses\Learn_AI_Filmmaking\videos\m04-02-editing-with-an-assistant\renders\no-quarter-v3.mp4, and tell me where every cut now falls, in seconds.
+One question too: does the cut from her reaction back to the flag work?
+
+CAME BACK
+
+Both changes are made on "No Quarter v3", and I rendered it. v1 is untouched, and so is v2, which I did not edit or render. The music is still locked on A1 with the HIT marker at 8 s.
+
+The render is G:\My Drive\Courses\Learn_AI_Filmmaking\videos\m04-02-editing-with-an-assistant\renders\no-quarter-v3.mp4. ffprobe reports H.264, 1920 by 1080, 15.0 s, with AAC audio. I didn't play it back.
+
+Where every cut falls now, in seconds:
+- 0 to 2: the sail, shortened by a second from the end. This is the first shot, so nothing cuts in at 0.
+- 2: cut from the sail to the lookout, who runs 2 to 5 (source 2 s to 5 s, unchanged).
+- 5: cut from the lookout to the ship in the fog. The ship now runs 5 to 8 and plays from 1 s to 4 s into its take.
+- 8: cut from the ship to the flag, on the hit. The flag runs 8 to 13.
+- 9: her reaction (shot-2-take-2, source 1.5 s to 3 s) cuts in on V2 over the flag.
+- 10.5: the reaction ends, and the cut goes back to the flag, which plays on to 13.
+- 13: end of the picture. The music runs to 15.
+
+Does the cut from her reaction back to the flag work? It is clean on paper and I think it works. The flag carries on underneath, so you come back to it where it already is rather than seeing it restart. It lands 2.5 s after the hit, so nothing is competing with the hit itself. The reaction is short, 1.5 s, so it reads as a quick glance at the flag.
+
+The one risk is her motion. The take is 5 s and you use 1.5 s to 3 s of it. She is lowering the spyglass and turning, so the cut at 10.5 s may land mid-turn. That can feel abrupt, or it can read as a snap away from her. I did not check the frame at the cut, so scrub the last frames of V2. If it looks unfinished, ending the reaction on a settled pose or a few frames later would help. I would only change that if it bothers you in playback.
+
+======================================================================
+MESSAGE 3
+
+WE SENT
+
+I scrubbed it, as you said. At 10.4 s she's halfway through turning away, arm out, so the cut back to the flag lands in the middle of her move. End her on her look instead: use 0.8 s to 2 s of the take, so she lowers the spyglass and looks straight at us, and the cut comes before she turns. Keep her starting at 9 s. Then render it again to the same file and tell me when she now ends.
+
+CAME BACK
+
+Her reaction now ends at 10.21 s (10 s 5 frames). It still starts at 9 s on V2 and runs about 1.2 s.
+
+- **Source range:** I used frame 19 to frame 48 of shot-2-take-2.mp4. That is 0.79 s to 2.0 s, because 0.8 s falls between frames at 24 fps and I took the nearer one. The cut back to the flag comes at 2 s into the take, before she turns.
+- **Re-render:** I deleted the old file and rendered v3 again to G:\My Drive\Courses\Learn_AI_Filmmaking\videos\m04-02-editing-with-an-assistant\renders\no-quarter-v3.mp4. ffprobe reports H.264, 1920 by 1080, 15.0 s, with AAC audio. I did not play it back.
+- **Cuts:** Everything else is unchanged. The cuts fall at 2 s (sail to lookout), 5 s (lookout to ship), 8 s (ship to flag, on the hit), 9 s (her reaction cuts in) and 10.21 s (cut back to the flag). The picture ends at 13 s.
+- **Other files:** The locked music track and the HIT marker are untouched. The renders folder also holds a file I didn't create, no-quarter-v3-before-note3.mp4. I left it alone.

@@ -1,0 +1,152 @@
+THE BUDGET CHAT, WORD FOR WORD
+Learn AI Filmmaking, lesson 6.5. A fresh Claude Sonnet chat, 16 Nov 2026.
+One line went with the message and isn't shown: answer from what's written only, use no tools, reply as in a chat.
+
+SENT
+
+I'm about to shoot my short film, Burnout: a 91-second car chase at night in the rain, photoreal. My storyboard has 46 rows, and every row already has a finished first frame. I'll turn each row into an image-to-video clip on Runway at 720p, with the row's action line as the prompt.
+
+Here is the table: row, seconds in the cut, and the action.
+
+1 | 3 | Rain pours onto the wet alley. The camera holds still.
+2 | 2 | Vic runs out of the doorway toward the right of the frame carrying the bag. The camera tracks right with him.
+3 | 1.5 | Vic [a big man in his fifties in a rumpled dark suit, with grey stubble and a gold signet ring] dives into the passenger seat on the right, carrying the bag [a black canvas holdall]. The camera holds still.
+4 | 1.5 | Vic throws the bag back over the seat toward the camera and it lands on the back seat. The camera holds still.
+5 | 1.5 | Rosa's boot stamps down hard on the accelerator. The camera holds still.
+6 | 2.5 | The hatchback slides sideways out of the alley mouth, travelling from the left of the frame to the right, throwing up spray. The camera pans right with it.
+7 | 2.5 | The two police cars swing in behind the hatchback, travelling from the left of the frame to the right with their lights flashing. The camera pans right.
+8 | 2 | The hatchback weaves through the gap between the two trucks, travelling from the left of the frame to the right. The camera tracks right with it.
+9 | 1.5 | Rosa's eyes flick up toward the rear-view mirror. The camera holds still.
+10 | 1.5 | Blue and red police lights flash in the mirror and fill it. The camera holds still.
+11 | 1.5 | Rain blows in through the half-open window and spatters Vic's shoulder and face. The camera holds still.
+12 | 1.5 | Vic draws the gun [a small black pistol] from inside his jacket. The camera holds still.
+13 | 1.5 | Vic raises the gun and aims it at Rosa. The camera pushes in slowly.
+14 | 3 | Vic says "Pull over. I'm taking the car." The camera holds still.
+15 | 1.5 | Rosa's eyes drop to the gun. The camera holds still.
+16 | 1.5 | Rosa looks back up at the road through the rain-streaked windscreen. The camera holds still.
+17 | 2.5 | Rosa says "You can have it when it stops." The camera pushes in slowly.
+18 | 1.5 | Rosa's right hand snaps across and clamps Vic's gun hand against the dashboard. The camera holds still.
+19 | 1.5 | Rosa steers the wheel through a turn with her left hand alone. The camera holds still.
+20 | 1.5 | Vic wrenches his arm against the grip, teeth gritted. The camera shakes slightly.
+21 | 1.5 | The gun flies out of the window into the rain. The camera holds still.
+22 | 2 | Vic stares at his empty hand. The camera pushes in slowly.
+23 | 2.5 | The two police motorbikes close in behind the hatchback, all travelling from the left of the frame to the right. The camera tracks right.
+24 | 2.5 | The hatchback climbs the ramp from left to right, tyres squealing. The camera tilts up and pans right with it.
+25 | 1.5 | The hatchback launches off the edge of the top level, travelling from the left of the frame to the right. The camera holds still.
+26 | 2.5 | The hatchback flies across the gap from left to right with rain streaking past. The camera pans right, following it.
+27 | 1.5 | The hatchback slams onto the concrete roof, sparks flying from its black bumper. The camera holds still.
+28 | 2 | The two police motorbikes brake hard and stop at the edge of the gap at the right of the frame. The camera holds still.
+29 | 2.5 | The hatchback slows as it reaches the corner beside the rubbish bags, travelling from left to right. The camera holds still.
+30 | 1.5 | Rosa reaches across and pulls Vic's door open. The camera holds still.
+31 | 1.5 | Rosa shoves Vic out of the open door with both hands. The camera holds still.
+32 | 2 | Vic [a big man in his fifties in a rumpled dark suit, with grey stubble and a gold signet ring] lands in the rubbish bags and they burst up around him. The camera holds still.
+33 | 2.5 | The open door swings shut as the hatchback drives away from left to right, out of the frame. The camera holds still.
+34 | 2.5 | The ramp of the ferry begins to lift, with its lights flashing. The camera holds still.
+35 | 2.5 | The hatchback speeds up the rising ramp from left to right. The camera pans right with it.
+36 | 1.5 | The hatchback lands on the deck, travelling from left to right. The camera holds still.
+37 | 1.5 | The ramp closes behind the hatchback. The camera holds still.
+38 | 2.5 | The blue and red lights shrink to specks on the dock. The camera holds still.
+39 | 3 | The hatchback rolls from left to right across the empty deck and comes to a stop. The camera tracks right, slowing with it.
+40 | 1.5 | Rosa's hand turns the key. The camera holds still.
+41 | 1.5 | The needles fall and the dashboard lights go dark. The camera holds still.
+42 | 2.5 | Raindrops tap on the glass. The camera holds still.
+43 | 1.5 | Rosa puts both gloved hands back on the wheel. The camera holds still.
+44 | 2.5 | Rosa breathes out and her shoulders drop. The camera pushes in slowly.
+45 | 2.5 | The bag sits untouched. The camera holds still.
+46 | 3 | Rain drips off the dented bonnet. The camera holds still.
+
+I pay for every second the model generates, including the parts I trim off. Rates per second at 720p: Gen-4.5, 12 credits (clips 2 to 10 seconds, no sound); Kling 4, 12 credits (3 to 30 seconds, always makes sound); Seedance 2.5 Flash, 20 credits (4 to 30 seconds); Seedance 2.5, 30 credits (4 to 30 seconds). My limit is 1,000 credits a film.
+
+Give me:
+1. A table: row, seconds kept, seconds to generate (with at least half a second to trim at each end), model, and credits for one take. Use the cheapest model each row can stand.
+2. The total for one take of every row, and the total with a 25% reserve for retakes.
+3. The three hardest rows to test first, and which models to test them on.
+4. If it's over my limit, what you'd cut.
+
+
+REPLY
+
+**Assumptions.** Clips are generated in whole seconds. Generate seconds = kept + 1 (0.5 s trimmed at each end), rounded up. Gen-4.5 is the cheapest model that works for every silent row (12 credits/s, same rate as Kling 4, but silent). Rows 14 and 17 have spoken lines, so they go on Kling 4 (12 credits/s, makes sound). Your table adds up to 91.5 s, not 91 s.
+
+**1. One take of every row**
+
+| Row | Kept (s) | Generate (s) | Model | Credits |
+|---|---|---|---|---|
+| 1 | 3 | 4 | Gen-4.5 | 48 |
+| 2 | 2 | 3 | Gen-4.5 | 36 |
+| 3 | 1.5 | 3 | Gen-4.5 | 36 |
+| 4 | 1.5 | 3 | Gen-4.5 | 36 |
+| 5 | 1.5 | 3 | Gen-4.5 | 36 |
+| 6 | 2.5 | 4 | Gen-4.5 | 48 |
+| 7 | 2.5 | 4 | Gen-4.5 | 48 |
+| 8 | 2 | 3 | Gen-4.5 | 36 |
+| 9 | 1.5 | 3 | Gen-4.5 | 36 |
+| 10 | 1.5 | 3 | Gen-4.5 | 36 |
+| 11 | 1.5 | 3 | Gen-4.5 | 36 |
+| 12 | 1.5 | 3 | Gen-4.5 | 36 |
+| 13 | 1.5 | 3 | Gen-4.5 | 36 |
+| 14 | 3 | 4 | Kling 4 (dialogue) | 48 |
+| 15 | 1.5 | 3 | Gen-4.5 | 36 |
+| 16 | 1.5 | 3 | Gen-4.5 | 36 |
+| 17 | 2.5 | 4 | Kling 4 (dialogue) | 48 |
+| 18 | 1.5 | 3 | Gen-4.5 | 36 |
+| 19 | 1.5 | 3 | Gen-4.5 | 36 |
+| 20 | 1.5 | 3 | Gen-4.5 | 36 |
+| 21 | 1.5 | 3 | Gen-4.5 | 36 |
+| 22 | 2 | 3 | Gen-4.5 | 36 |
+| 23 | 2.5 | 4 | Gen-4.5 | 48 |
+| 24 | 2.5 | 4 | Gen-4.5 | 48 |
+| 25 | 1.5 | 3 | Gen-4.5 | 36 |
+| 26 | 2.5 | 4 | Gen-4.5 | 48 |
+| 27 | 1.5 | 3 | Gen-4.5 | 36 |
+| 28 | 2 | 3 | Gen-4.5 | 36 |
+| 29 | 2.5 | 4 | Gen-4.5 | 48 |
+| 30 | 1.5 | 3 | Gen-4.5 | 36 |
+| 31 | 1.5 | 3 | Gen-4.5 | 36 |
+| 32 | 2 | 3 | Gen-4.5 | 36 |
+| 33 | 2.5 | 4 | Gen-4.5 | 48 |
+| 34 | 2.5 | 4 | Gen-4.5 | 48 |
+| 35 | 2.5 | 4 | Gen-4.5 | 48 |
+| 36 | 1.5 | 3 | Gen-4.5 | 36 |
+| 37 | 1.5 | 3 | Gen-4.5 | 36 |
+| 38 | 2.5 | 4 | Gen-4.5 | 48 |
+| 39 | 3 | 4 | Gen-4.5 | 48 |
+| 40 | 1.5 | 3 | Gen-4.5 | 36 |
+| 41 | 1.5 | 3 | Gen-4.5 | 36 |
+| 42 | 2.5 | 4 | Gen-4.5 | 48 |
+| 43 | 1.5 | 3 | Gen-4.5 | 36 |
+| 44 | 2.5 | 4 | Gen-4.5 | 48 |
+| 45 | 2.5 | 4 | Gen-4.5 | 48 |
+| 46 | 3 | 4 | Gen-4.5 | 48 |
+
+**2. Totals**
+- One take of every row: 156 generated seconds x 12 = **1,872 credits**.
+- With a 25% reserve for retakes: **2,340 credits**.
+- Both are over your 1,000 limit, and no model choice fixes that. Even with zero trim, 91 s x 12 = 1,092 credits.
+
+**3. Three hardest rows to test first**
+1. **Row 26, the hatchback flying across the gap.** It combines fast motion, rain streaks, a following pan and car physics. Test it on Gen-4.5 (48 credits) and Seedance 2.5 (120 credits). If Seedance 2.5 fixes it, use it only on this row.
+2. **Row 14, Vic's spoken line with the gun aimed.** It needs sound and lip sync, which Gen-4.5 can't do. Test it on Kling 4 (48 credits) and Seedance 2.5 Flash (80 credits). Row 17 will behave the same way.
+3. **Row 18, Rosa's hand clamping Vic's gun hand against the dashboard.** Overlapping hands and a gun are where models tangle limbs. Test it on Gen-4.5 (36 credits) and Seedance 2.5 Flash (80 credits).
+
+Run the cheap model first and move up only if it fails. The Gen-4.5 and Kling takes can count as real takes if they pass.
+
+**4. What I'd cut, to fit the limit**
+
+Aim for one take of about 800 credits or less, so that take plus the 25% reserve stays at or under 1,000. Two cuts:
+
+- **Use the finished first frames as held stills (0 credits).** Add a slow push-in, rain overlay, flashing-light animation and sound design in Resolve. This works for rows with little or no real motion:
+  - 1, 3, 4, 5, 7, 9, 10, 11, 15, 16, 19, 22, 23, 28, 29, 34, 37, 38, 40, 41, 42, 43, 44, 45, 46. That is 25 rows.
+- **Merge pairs from the same camera setup into one clip.** Each merge saves 24 credits and costs 48 credits.
+  - 12+13, 20+21 and 30+31 each become one 4 s clip.
+  - The risk is that the second action must happen on its own after the first row's frame. If a merge fails, hold row 13, 21 or 31's still instead.
+
+**Generated rows after the cuts (21 rows, 780 credits for one take)**
+- 36 credits each (3 s generated), 7 rows: 2, 8, 18, 25, 27, 32, 36 = 252.
+- 48 credits each (4 s generated), 11 clips: 6, 12+13, 14, 17, 20+21, 24, 26, 30+31, 33, 35, 39 = 528.
+- Total: **780 credits for one take, 975 with the 25% reserve.** That leaves 25 credits spare.
+
+**Caveats**
+- If rows 26, 14 and 18 all need Seedance 2.5 Flash, the cost goes up by about 70 credits. The reserve absorbs most of that.
+- If Seedance 2.5 is needed on any row, drop one more still-eligible row to pay for it. Rows 6, 24 and 35 are candidates.
+- Cut rows 4 and 7 first if you need more room. Those are the least essential beats, and both are covered by stills.

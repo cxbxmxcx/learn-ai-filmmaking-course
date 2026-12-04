@@ -1,0 +1,56 @@
+CUTS AND TRANSITIONS: WHAT EACH LOOKS LIKE ON THE TRACKS, AND HOW TO MAKE IT
+Learn AI Filmmaking, lesson 4.3. DaVinci Resolve 21, the edit page.
+
+Keys are Windows first, then Mac. Checked against the manual that ships with Resolve (Help > Documentation).
+Three things change from one cut to the next: where the sound cuts against the picture; what's in the frames on either side; and whether the shots overlap, or pass through black.
+When and why to use each one is Module 7.
+
+1. STRAIGHT CUT
+   On the tracks: one line, straight down through picture and sound.
+   Make it: any cut you've made so far (lesson 1.3, 4.1).
+
+2. L-CUT (a split edit: the sound runs on)
+   On the tracks: the picture cuts first; the outgoing clip's sound runs on under the next shot. The sound cut is to the right of the picture cut.
+   Make it: Alt-click the middle of the cut on the picture track (Mac: Option-click), so only the picture's edit is selected and both sides roll, and drag it left. Or tap comma (,) to move it a frame at a time, period (.) the other way.
+   Practise on practice-clips/ (each clip has its own sound, at 24 fps). A roll needs spare frames on the incoming clip, so trim first, as our timeline did:
+     - liability-okafor.mp4: In 00:00:00:12, Out 00:00:03:13 (0.50 to 3.58 s; her "Good morning" is in it). Put it on the timeline.
+     - liability-faceplate.mp4: In 00:00:01:04 (1.17 s), Out at its end. Put it right after Okafor. That's a straight cut at 3.08 s.
+     - Now Alt-click the middle of the picture's cut and drag it left, by as much as 1.17 s (28 frames, the faceplate's spare frames). Drag it the whole way, to 1.92 s, and most of "morning" plays over the android.
+
+3. J-CUT (a split edit: the sound comes first)
+   On the tracks: the next clip's sound starts under the shot before it. The sound cut is to the left of the picture cut.
+   Make it: Alt-click the middle of the cut on the sound track (Mac: Option-click), and drag it left.
+   Practise on practice-clips/, trimmed first:
+     - liability-faceplate.mp4: In 00:00:00:00, Out 00:00:01:23 (0 to 2.00 s). Put it on the timeline.
+     - liability-okafor.mp4: In 00:00:02:18, Out 00:00:04:13 (2.75 to 4.58 s). Put it right after. A straight cut at 2 s. Before the roll, her line starts clipped, mid-"Good morning"; the roll brings back its start.
+     - Alt-click the middle of the sound's cut and drag it left about 0.75 s (18 frames). Her "Good morning" now starts under the android, before we see her. (Okafor has 2.75 s of spare frames before her In, so the roll has room.)
+   Or turn Linked Selection off with the chain-link button on the toolbar, drag the edit, and turn it back on.
+
+4. CUTAWAY
+   On the tracks: a clip on V2 over the clip on V1; the sound underneath never cuts.
+   Make it: drag the clip onto V2 (lesson 4.1). The top track wins.
+
+5. MATCH CUT
+   On the tracks: a plain line. The match is in the frames: two shots sharing a shape, a movement or a position in the frame.
+   Make it: step through both clips with the left and right arrow keys, find the two frames that match, and cut there.
+
+6. JUMP CUT
+   On the tracks: the same clip twice, its source time skipping.
+   Make it: split the shot twice (Ctrl+\, Mac: Cmd+\), then ripple delete the middle (Delete; Mac: Fn+Delete) (lesson 4.1).
+
+7. SMASH CUT
+   On the tracks: a plain line; the waveform jumps from quiet to loud.
+   Make it: a plain cut between a quiet shot and a loud one.
+
+8. DISSOLVE
+   On the tracks: a block across the cut. Both clips run on under it, so each needs spare frames (handles) past the cut: half the dissolve on each side.
+   Make it: click the cut, then Ctrl+T (Mac: Cmd+T). That adds the standard transition, a one second cross dissolve unless you've changed it. Right-click a cut to pick a quarter, half, one or two seconds.
+
+9. FADE (down to black, or up from it; through black on a cut is one of each)
+   On the tracks: no block; a slope in the clip's top corner, where the fader handle has been dragged in. Through black: a slope at the end of one clip, and one at the start of the next.
+   Make it: hover over the clip and drag the small white handle at its top left (fade in) or top right (fade out) corner; the handles only show on hover. Sound clips have the same handles.
+
+10. WIPE
+   The next shot comes in behind a moving edge. (Push is a different transition.)
+   On the tracks: a block across the cut, like a dissolve, with its own name.
+   Make it: open Effects, find Edge Wipe under Video Transitions, and drag it onto the cut. Needs handles, like a dissolve.

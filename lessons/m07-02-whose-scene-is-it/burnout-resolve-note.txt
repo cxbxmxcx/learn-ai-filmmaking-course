@@ -1,0 +1,60 @@
+BURNOUT: THE NOTE TO THE ASSISTANT IN RESOLVE, WORD FOR WORD
+Learn AI Filmmaking, lesson 7.2. A fresh Claude Sonnet in Claude Code, with DaVinci Resolve Studio 21.1.1's MCP, 16 Nov 2026.
+
+SENT (lesson 4.2's standing instruction, then the note)
+
+You are a filmmaker's assistant working in Claude Code, with DaVinci Resolve Studio (running, version 21.1.1) connected through its MCP server. Load its tools with ToolSearch (query "+davinci-resolve") and use them to do what the person asks. Work only inside Resolve, in the project they name: do not open, change or delete any other project, and in that project change only what they ask for. When you finish, reply to the person in plain words: what you did, anything you couldn't do and why, and the numbers they asked for.
+
+I'm cutting one moment of my short film, Burnout, in DaVinci Resolve: Vic pulls a gun on Rosa and says his line, and she answers. I want to cut it two ways and compare them.
+
+Please make a new project called "Burnout Exchange" (1280x720, 24 fps) and import this clip into its Media Pool:
+- G:\My Drive\Courses\Learn_AI_Filmmaking\videos\m06-08-dialogue-and-sound-in-the-shot\assets\clips\e2-s1-seedance25.mp4
+
+It's one generation with four shots and its own sound:
+1. 0 to 2.792 s: from the back seat, Vic in profile says "Pull over. I'm taking the car."
+2. 2.792 to 4.375 s: Rosa, close, her eyes drop to the gun.
+3. 4.375 to 5.875 s: through the windscreen, both of them.
+4. 5.875 to 9.0 s: Rosa says "You can have it when it stops."
+
+Build two timelines from it, picture on V1 and each shot's own sound under it on A1.
+
+Timeline "On the speaker": the clip as the model cut it, 0 to 9.0 s, from 0 s on the timeline.
+
+Timeline "Around Rosa": we hear Vic's line, but we watch Rosa while he says most of it.
+1. On V1, in a row from 0 s: the clip from 0 to 1.375 s (Vic says "Pull over"), then shots 2, 3 and 4 (2.792 to 9.0 s). Each piece has its own sound under it on A1.
+2. Put the rest of Vic's line on A2 as sound only: the clip's sound from 1.375 to 2.792 s, starting at 1.375 s on the timeline, so his line runs on unbroken over Rosa's eyes.
+
+Then render both timelines as H.264 MP4 files, 1280x720, with sound, into G:\My Drive\Courses\Learn_AI_Filmmaking\videos\m07-01-the-editing-mindset\renders, named on-the-speaker.mp4 and around-rosa.mp4. Tell me every clip on every track of both timelines, with its start and end in seconds, and, in each timeline, whose face is on screen when Vic says "car".
+
+
+REPLY
+
+Both timelines are built in the new project "Burnout Exchange" and both are rendered. I did not play the renders or listen to them. I checked them only with ffprobe: both are H.264, 1280x720, 24 fps, with AAC sound.
+
+**Project:** 1280x720 at 24 fps, with e2-s1-seedance25.mp4 in the Media Pool. The clip is 217 frames (9.04 s). I used 9.0 s, and cut points are at 24 fps frames (2.792 s = frame 67, 4.375 s = 105, 5.875 s = 141, 9.0 s = 216). I didn't open or change any other project.
+
+**On the speaker** (0 to 9.0 s)
+- V1: whole clip shots, source time equals timeline time.
+  - 0.000 to 2.792: shot 1, Vic in profile
+  - 2.792 to 4.375: shot 2, Rosa close
+  - 4.375 to 5.875: shot 3, through the windscreen
+  - 5.875 to 9.000: shot 4, Rosa
+- A1: the same four pieces with their own sound, at identical times.
+- A2: empty.
+
+**Around Rosa** (0 to 7.583 s)
+- V1:
+  - 0.000 to 1.375: source 0 to 1.375 (Vic, "Pull over")
+  - 1.375 to 2.958: source 2.792 to 4.375 (shot 2, Rosa's eyes)
+  - 2.958 to 4.458: source 4.375 to 5.875 (shot 3, windscreen)
+  - 4.458 to 7.583: source 5.875 to 9.0 (shot 4, Rosa)
+- A1: the same four pieces and times as V1, each with its own sound.
+- A2: one sound-only piece from 1.375 to 2.792 on the timeline, taken from source 1.375 to 2.792. Vic's line runs on unbroken over Rosa's eyes.
+
+**Renders:** the files are on-the-speaker.mp4 (9.000 s) and around-rosa.mp4 (7.583 s), in G:\My Drive\Courses\Learn_AI_Filmmaking\videos\m07-01-the-editing-mindset\renders. That folder also holds a 0-byte file named "flash". It isn't one of mine; I didn't touch it.
+
+**Whose face is on screen when Vic says "car":**
+- On the speaker: Vic's. "Car" comes at the end of his line, before 2.792 s, and shot 1 (Vic) is on screen until then.
+- Around Rosa: Rosa's. His line continues on A2 after 1.375 s, and shot 2 (Rosa) is on screen from 1.375 s. "Car" falls in that stretch.
+
+I placed "car" by the line's structure ("Pull over" ends at 1.375 s, and the rest of the line follows). I did not listen to find the exact moment of the word.

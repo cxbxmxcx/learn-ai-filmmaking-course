@@ -1,0 +1,27 @@
+REPAIRING SHOTS WITHOUT REGENERATING
+Learn AI Filmmaking, lesson 9.7
+
+REPAIR OR REGENERATE?
+- Repair when most of the shot is right: the motion, the timing, the performance, the sound you liked.
+- Regenerate when the shot is wrong at its core. Making it again rolls the dice on everything (our E2 got a different chandelier).
+
+TWO KINDS OF NEAR-MISS
+- Wrong content in a good shot: a video editor (Runway's Aleph 2.0, 28 credits a second; FLUX Video Edit, 3 credits a second).
+- Wrong motion: a stutter, a flicker, a judder. Frame interpolation and retiming (Runway Enhance Frame Rate; Resolve's optical flow), or a deflicker in the edit.
+
+A GOOD EDIT INSTRUCTION
+- An action verb, the change, and what to keep, named.
+- Check the keyframe preview before paying for the video. Look for anything it changed besides what you asked.
+- Then check every frame of the result, not just one.
+
+THE ORDER (the book, ch. 13)
+- Fix motion and artefacts first, then upscale, then grade.
+- Interpolated frames can look too smooth (the soap opera effect). Use them to fix, not to restyle.
+
+YOUR FILM: STEPS
+[ ] Pick one near-miss in your film.
+[ ] Decide: content or motion? Repair or regenerate?
+[ ] Write the edit: the change, and what to keep, named.
+[ ] Check the preview; refine it until only your change is made.
+[ ] Run the repair, then check every frame against the original.
+[ ] Note the cost, and what the repair kept that a remake wouldn't.

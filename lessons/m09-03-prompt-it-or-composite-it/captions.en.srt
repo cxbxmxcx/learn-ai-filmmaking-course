@@ -1,0 +1,385 @@
+1
+00:00:00,780 --> 00:00:03,779
+Seventh in Line is this
+lesson's example film.
+
+2
+00:00:03,819 --> 00:00:07,320
+The army fills the valley,
+and Wren is on the wall.
+
+3
+00:00:07,360 --> 00:00:09,580
+One prompt asked for the whole swarm.
+
+4
+00:00:09,620 --> 00:00:10,810
+Watch.
+
+5
+00:00:14,725 --> 00:00:19,567
+[TAKE P PLAYS · SILENT]
+
+6
+00:00:21,260 --> 00:00:23,180
+It's all there in one take.
+
+7
+00:00:23,220 --> 00:00:27,260
+Now say you want the swarm smaller,
+and half a second later.
+
+8
+00:00:27,300 --> 00:00:31,360
+With one prompt, that's a new take,
+and everything in it changes.
+
+9
+00:00:31,400 --> 00:00:33,520
+Or you build the effect from layers.
+
+10
+00:00:33,560 --> 00:00:36,120
+This lesson: prompt it, or composite it?
+
+11
+00:00:36,160 --> 00:00:38,480
+What each one is, why you'd choose it,
+
+12
+00:00:38,520 --> 00:00:40,640
+a film that built its effect from layers,
+
+13
+00:00:40,680 --> 00:00:43,880
+the common mistake,
+and our swarm, both ways.
+
+14
+00:00:43,920 --> 00:00:45,310
+Then yours.
+
+15
+00:00:48,780 --> 00:00:51,980
+Prompting an effect means one
+generation makes everything:
+
+16
+00:00:52,020 --> 00:00:55,120
+the effect, the world around it,
+and how they meet.
+
+17
+00:00:55,160 --> 00:00:57,500
+Compositing means you
+make the parts apart.
+
+18
+00:00:57,540 --> 00:00:59,620
+A plate, the shot without the effect.
+
+19
+00:00:59,660 --> 00:01:03,100
+And an element, the effect
+on its own, here on black.
+
+20
+00:01:03,140 --> 00:01:05,910
+Then you layer them,
+and the black drops out.
+
+21
+00:01:07,860 --> 00:01:08,800
+Why choose one?
+
+22
+00:01:08,840 --> 00:01:09,800
+Four things.
+
+23
+00:01:09,840 --> 00:01:12,400
+Control: in a composite,
+where the effect sits,
+
+24
+00:01:12,440 --> 00:01:16,160
+how big it is and when it arrives
+are settings, not a new take.
+
+25
+00:01:16,200 --> 00:01:20,120
+Consistency: the plate stays
+the same while you change the effect.
+
+26
+00:01:20,160 --> 00:01:23,340
+Retakes: you redo only
+the part that's wrong.
+
+27
+00:01:23,380 --> 00:01:27,480
+And cost: a change
+in the composite costs no credits.
+
+28
+00:01:27,520 --> 00:01:29,820
+But prompting wins when
+one take is enough,
+
+29
+00:01:29,860 --> 00:01:32,080
+and when the effect has
+to touch the world,
+
+30
+00:01:32,120 --> 00:01:34,990
+because the model lights
+and blends it for you.
+
+31
+00:01:37,900 --> 00:01:39,760
+Compositing is old.
+
+32
+00:01:39,800 --> 00:01:44,860
+For The Birds, in 1963, Hitchcock
+brought in Ub Iwerks from Disney.
+
+33
+00:01:44,900 --> 00:01:48,060
+The actors were filmed in front
+of a screen lit by sodium lamps,
+
+34
+00:01:48,100 --> 00:01:49,760
+and the birds were filmed separately.
+
+35
+00:01:49,800 --> 00:01:51,180
+Then the two were combined.
+
+36
+00:01:51,220 --> 00:01:54,760
+The sodium process gave cleaner
+edges than a blue screen did.
+
+37
+00:01:54,800 --> 00:01:58,660
+Live birds, mechanical birds,
+and cut-outs for long shots,
+
+38
+00:01:58,700 --> 00:02:01,850
+each made apart, so each could be placed.
+
+39
+00:02:03,820 --> 00:02:06,280
+The common mistake is choosing by habit.
+
+40
+00:02:06,320 --> 00:02:08,899
+Prompting an effect you
+know you'll need to change,
+
+41
+00:02:08,939 --> 00:02:10,820
+and paying for take after take.
+
+42
+00:02:10,860 --> 00:02:13,580
+Or compositing what one
+take would have done.
+
+43
+00:02:13,620 --> 00:02:16,640
+And a composite only works
+if the plate was made for it:
+
+44
+00:02:16,680 --> 00:02:20,030
+the army has to run from something
+that isn't there yet.
+
+45
+00:02:23,000 --> 00:02:24,290
+Ours.
+
+46
+00:02:24,460 --> 00:02:27,140
+Take P was the whole swarm in one prompt.
+
+47
+00:02:27,180 --> 00:02:29,260
+At this size it's an amber haze,
+
+48
+00:02:29,300 --> 00:02:31,860
+and under it you can't
+tell whether the army runs.
+
+49
+00:02:31,900 --> 00:02:32,940
+Now the layers.
+
+50
+00:02:32,980 --> 00:02:37,140
+The plate: the same first frame,
+the army runs, and nothing enters the sky.
+
+51
+00:02:37,180 --> 00:02:38,150
+Watch.
+
+52
+00:02:39,600 --> 00:02:44,442
+[THE PLATE PLAYS · SILENT]
+
+53
+00:02:46,140 --> 00:02:49,000
+The element: the swarm alone, on black.
+
+54
+00:02:49,040 --> 00:02:50,190
+Watch.
+
+55
+00:02:53,600 --> 00:02:58,442
+[THE ELEMENT PLAYS · SILENT]
+
+56
+00:03:00,160 --> 00:03:03,200
+Then we asked the assistant
+in Resolve to layer them.
+
+57
+00:03:03,240 --> 00:03:07,110
+This is what we sent,
+and its reply, word for word.
+
+58
+00:03:18,260 --> 00:03:20,300
+It put the swarm over the army,
+
+59
+00:03:20,340 --> 00:03:23,960
+and keyed out the black by its
+brightness, with a Luma Keyer.
+
+60
+00:03:24,000 --> 00:03:25,130
+Watch.
+
+61
+00:03:26,558 --> 00:03:31,400
+[THE ASSISTANT'S COMPOSITE V1 PLAYS · SILENT]
+
+62
+00:03:33,100 --> 00:03:36,120
+The bees are there,
+over the sky and the army.
+
+63
+00:03:36,160 --> 00:03:40,020
+They're faint: the keyer made
+the dark bees partly see-through.
+
+64
+00:03:40,060 --> 00:03:42,920
+That's a matte question,
+and it's next lesson's.
+
+65
+00:03:42,960 --> 00:03:44,240
+Now the change.
+
+66
+00:03:44,280 --> 00:03:48,210
+Smaller, as if farther away,
+and half a second later.
+
+67
+00:04:05,260 --> 00:04:08,880
+It added a transform,
+at six tenths the size,
+
+68
+00:04:08,920 --> 00:04:12,820
+moved up and to the right,
+and slid the swarm twelve frames later.
+
+69
+00:04:12,860 --> 00:04:16,300
+Its first try made the swarm vanish,
+and it fixed that itself.
+
+70
+00:04:16,340 --> 00:04:17,510
+Watch.
+
+71
+00:04:18,975 --> 00:04:23,775
+[THE ASSISTANT'S COMPOSITE V2 PLAYS · SILENT]
+
+72
+00:04:25,460 --> 00:04:29,400
+The swarm now shows
+from frame 26, not 5,
+
+73
+00:04:29,440 --> 00:04:34,060
+and at frame 100 it covers less than
+half the area, in the top right.
+
+74
+00:04:34,100 --> 00:04:36,580
+No credits, and the plate didn't move.
+
+75
+00:04:36,620 --> 00:04:40,860
+A new prompted take would have
+cost 150, and changed everything.
+
+76
+00:04:40,900 --> 00:04:42,700
+It doesn't sit in the shot yet.
+
+77
+00:04:42,740 --> 00:04:46,150
+Making a layer sit is
+the next two lessons.
+
+78
+00:04:49,500 --> 00:04:53,650
+Every prompt in this lesson is
+in your resources, as a template.
+
+79
+00:04:53,860 --> 00:04:57,910
+Copy it, fill in the blanks for your film,
+and check it against ours.
+
+80
+00:04:59,860 --> 00:05:01,340
+Now yours.
+
+81
+00:05:01,380 --> 00:05:02,880
+Take your film's effect.
+
+82
+00:05:02,920 --> 00:05:06,880
+Will you need to change where it sits,
+when it arrives, or how big it is?
+
+83
+00:05:06,920 --> 00:05:11,060
+Then composite it: a plate made
+for it, and the element on black.
+
+84
+00:05:11,100 --> 00:05:12,920
+If one take will do, prompt it.
+
+85
+00:05:12,960 --> 00:05:16,290
+Next: layers, mattes and merges.

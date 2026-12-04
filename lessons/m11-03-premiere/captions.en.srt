@@ -1,0 +1,429 @@
+1
+00:00:00,380 --> 00:00:03,320
+The Traveler is
+this lesson's example film:
+
+2
+00:00:03,360 --> 00:00:06,360
+a short time-travel film, made twice.
+
+3
+00:00:06,400 --> 00:00:08,680
+The first version was made in 2024,
+
+4
+00:00:08,720 --> 00:00:11,520
+before this course,
+with the tools of the day.
+
+5
+00:00:11,560 --> 00:00:13,120
+This lesson premieres both.
+
+6
+00:00:13,160 --> 00:00:15,819
+The original first: 80 seconds.
+
+7
+00:00:15,859 --> 00:00:17,835
+Watch, and listen.
+
+8
+00:00:18,400 --> 00:00:21,106
+[2024 film] It all started
+with a simple walk in the park.
+
+9
+00:00:22,840 --> 00:00:25,660
+One accidental touch changed everything.
+
+10
+00:00:26,480 --> 00:00:29,620
+Suddenly, I was falling
+through time and space.
+
+11
+00:00:35,800 --> 00:00:36,860
+What in the world?
+
+12
+00:00:36,980 --> 00:00:38,080
+Is that a camel?
+
+13
+00:00:40,860 --> 00:00:42,331
+How do I get out of here?
+
+14
+00:00:43,700 --> 00:00:46,600
+Each touch of the watch
+opened a new doorway.
+
+15
+00:00:56,120 --> 00:00:56,820
+No way.
+
+16
+00:00:57,000 --> 00:00:57,880
+Dinosaurs?
+
+17
+00:01:01,200 --> 00:01:02,671
+How does this thing work?
+
+18
+00:01:06,060 --> 00:01:08,119
+And each journey was more wondrous.
+
+19
+00:01:10,280 --> 00:01:12,520
+Is that a knight?
+
+20
+00:01:15,900 --> 00:01:18,959
+I was bouncing through time,
+space, and imagination.
+
+21
+00:01:22,260 --> 00:01:23,613
+I did a lot of running.
+
+22
+00:01:25,980 --> 00:01:27,804
+I mean an awful lot of running.
+
+23
+00:01:28,860 --> 00:01:30,580
+And trying to find my way
+
+24
+00:01:33,680 --> 00:01:34,300
+home.
+
+25
+00:01:35,700 --> 00:01:36,440
+I'm home.
+
+26
+00:01:37,360 --> 00:01:38,333
+Where to next?
+
+27
+00:01:40,440 --> 00:01:41,560
+Now the remake.
+
+28
+00:01:41,600 --> 00:01:44,980
+The same idea, made with
+every module of this course:
+
+29
+00:01:45,020 --> 00:01:48,940
+a story with a cost and a twist,
+a shot list and boards,
+
+30
+00:01:48,980 --> 00:01:52,920
+keyframes and references,
+a cut, a layered mix,
+
+31
+00:01:52,960 --> 00:01:57,140
+prompted effects and a composite,
+a grade, and its package.
+
+32
+00:01:57,180 --> 00:01:58,835
+Watch, and listen.
+
+33
+00:01:59,435 --> 00:02:00,305
+[2026 film] That's me.
+
+34
+00:02:00,855 --> 00:02:02,745
+Done with this stupid watch.
+
+35
+00:02:05,835 --> 00:02:07,045
+Don't pick it up.
+
+36
+00:02:07,515 --> 00:02:08,425
+Look at him.
+
+37
+00:02:08,635 --> 00:02:10,345
+Thinks it's his lucky day.
+
+38
+00:02:10,415 --> 00:02:12,125
+Nobody ever listens.
+
+39
+00:02:12,575 --> 00:02:13,375
+Sand.
+
+40
+00:02:13,635 --> 00:02:14,505
+Wonderful.
+
+41
+00:02:14,655 --> 00:02:15,865
+I hate sand.
+
+42
+00:02:15,915 --> 00:02:18,645
+Nobody mentions it charges by the year.
+
+43
+00:02:18,695 --> 00:02:20,945
+Ah, then the weather turned.
+
+44
+00:02:20,995 --> 00:02:23,505
+Second jump, five more years.
+
+45
+00:02:23,715 --> 00:02:24,515
+Lovely.
+
+46
+00:02:26,075 --> 00:02:29,045
+Can you believe I got chased by a T-rex?
+
+47
+00:02:33,495 --> 00:02:34,295
+Come on,
+
+48
+00:02:34,595 --> 00:02:35,395
+take me home.
+
+49
+00:02:35,415 --> 00:02:36,525
+Not home.
+
+50
+00:02:36,895 --> 00:02:38,205
+Angry knights.
+
+51
+00:02:40,775 --> 00:02:42,605
+Well, that's broken.
+
+52
+00:02:44,595 --> 00:02:46,725
+Mammoths, not friendly.
+
+53
+00:02:50,595 --> 00:02:51,545
+Then home,
+
+54
+00:02:51,975 --> 00:02:53,825
+only sixty years late.
+
+55
+00:02:54,415 --> 00:02:55,605
+And there's me.
+
+56
+00:02:56,135 --> 00:02:57,045
+Nice hair.
+
+57
+00:02:57,095 --> 00:02:58,385
+I could warn him.
+
+58
+00:02:58,955 --> 00:03:01,285
+Nah, I never listened either.
+
+59
+00:03:01,715 --> 00:03:03,604
+Enjoy the walk, kid.
+
+60
+00:03:12,540 --> 00:03:13,760
+That's the checkpoint.
+
+61
+00:03:13,800 --> 00:03:17,620
+Your finished film, premiered:
+posted where anyone can watch it,
+
+62
+00:03:17,660 --> 00:03:21,620
+with its package from lesson two,
+and its disclosure from lesson one.
+
+63
+00:03:21,660 --> 00:03:23,660
+Then you tell the community where it is.
+
+64
+00:03:23,700 --> 00:03:26,770
+We show ours first, then you post yours.
+
+65
+00:03:28,120 --> 00:03:30,180
+Here is ours, at upload.
+
+66
+00:03:30,220 --> 00:03:32,360
+Every file comes from the one master:
+
+67
+00:03:32,400 --> 00:03:35,480
+the upload, a smaller copy,
+and the teaser.
+
+68
+00:03:35,520 --> 00:03:39,460
+The description says how it was made:
+the picture from Seedance,
+
+69
+00:03:39,500 --> 00:03:42,000
+the narrator's voice
+designed in ElevenLabs,
+
+70
+00:03:42,040 --> 00:03:46,400
+and the cut, the mix and the finish made
+with an assistant from our notes.
+
+71
+00:03:46,440 --> 00:03:49,500
+AI use is ticked,
+on the film and on the Short.
+
+72
+00:03:49,540 --> 00:03:51,840
+The captions and the thumbnail
+go up with it,
+
+73
+00:03:51,860 --> 00:03:54,710
+and the vertical teaser
+goes out as a Short.
+
+74
+00:03:55,940 --> 00:03:59,220
+Then post it to the community
+with three short lines.
+
+75
+00:03:59,260 --> 00:04:00,260
+What it is.
+
+76
+00:04:00,300 --> 00:04:01,160
+Where to look.
+
+77
+00:04:01,200 --> 00:04:02,890
+And one question.
+
+78
+00:04:03,100 --> 00:04:06,820
+Ours: The Traveler, remade:
+a young man picks up
+
+79
+00:04:06,860 --> 00:04:10,500
+a stranger's pocket watch,
+and every jump costs him years.
+
+80
+00:04:10,540 --> 00:04:15,000
+Watch his hand from 45 seconds,
+then who he meets in the park at 55.
+
+81
+00:04:15,040 --> 00:04:19,350
+And our question: did you see
+the ending coming, and when?
+
+82
+00:04:20,660 --> 00:04:23,560
+When the answers come in,
+sort them three ways.
+
+83
+00:04:23,600 --> 00:04:24,940
+What you can fix now.
+
+84
+00:04:24,980 --> 00:04:26,820
+What you keep, for a reason.
+
+85
+00:04:26,860 --> 00:04:28,360
+And what comes next.
+
+86
+00:04:28,400 --> 00:04:30,270
+One note is ours already.
+
+87
+00:04:30,360 --> 00:04:32,980
+In the city, his hand
+still reads a little plum:
+
+88
+00:04:33,020 --> 00:04:37,460
+the neon kept that fix gentle,
+so it's the one to try again.
+
+89
+00:04:37,500 --> 00:04:39,360
+On the Moon, he has no suit.
+
+90
+00:04:39,400 --> 00:04:43,940
+We keep it: the film is a fable,
+and the watch is its only rule.
+
+91
+00:04:43,980 --> 00:04:47,870
+And next, lesson four sets
+the two films side by side.
+
+92
+00:04:49,320 --> 00:04:51,100
+The checklist for your premiere,
+
+93
+00:04:51,140 --> 00:04:54,710
+and our release package,
+are in your resources.
+
+94
+00:04:55,940 --> 00:04:57,340
+Now yours.
+
+95
+00:04:57,380 --> 00:05:01,460
+You're done when your film is posted
+where anyone can watch it,
+
+96
+00:05:01,500 --> 00:05:03,460
+every file made from the one master,
+
+97
+00:05:03,500 --> 00:05:05,660
+with its package and its disclosure,
+
+98
+00:05:05,700 --> 00:05:08,560
+and the link is in the community
+with three lines.
+
+99
+00:05:08,600 --> 00:05:13,290
+Next, lesson four:
+your first film beside your finished one.
+

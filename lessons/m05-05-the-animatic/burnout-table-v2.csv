@@ -1,0 +1,47 @@
+row,seconds,cut,frame
+1,3,FADE IN,row-01.png
+2,2,MATCH CUT,row-02.png
+3,1.5,CUT,row-03.png
+4,1.5,CUT,row-04.png
+5,1.5,CUT,row-05.png
+6,2.5,CUT,row-06.png
+7,2.5,CUT,row-07.png
+8,2,CUT,row-08.png
+9,1.5,CUT,row-09.png
+10,1.5,CUT,row-10.png
+11,1.5,CUT,row-11.png
+12,1.5,CUT,row-12.png
+13,1.5,CUT,row-13.png
+14,3,CUT,row-14.png
+15,1.5,CUT,row-15.png
+16,1.5,J-CUT,row-16.png
+17,2.5,CUT,row-17.png
+18,1.5,CUT,row-18.png
+19,1.5,CUT,row-19.png
+20,1.5,JUMP CUT,row-20.png
+21,1.5,CUT,row-21.png
+22,2,CUT,row-22.png
+23,2.5,CUT,row-23.png
+24,2.5,CUT,row-24.png
+25,1.5,MATCH CUT,row-25.png
+26,2.5,CUT,row-26.png
+27,1.5,CUT,row-27.png
+28,2,CUT,row-28.png
+29,2.5,CUT,row-29.png
+30,1.5,CUT,row-30.png
+31,1.5,MATCH CUT,row-31.png
+32,2,CUT,row-32.png
+33,2.5,CUT,row-33.png
+34,2.5,CUT,row-34.png
+35,2.5,CUT,row-35.png
+36,1.5,CUT,row-36.png
+37,1.5,CUT,row-37.png
+38,2.5,CUT,row-38.png
+39,3,CUT,row-39.png
+40,1.5,CUT,row-40.png
+41,1.5,L-CUT,row-41.png
+42,2.5,CUT,row-42.png
+43,1.5,CUT,row-43.png
+44,2.5,CUT,row-44.png
+45,2.5,CUT,row-45.png
+46,3,FADE OUT,row-46.png

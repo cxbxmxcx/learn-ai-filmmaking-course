@@ -1,0 +1,172 @@
+FILM LANGUAGE FOR PROMPTS
+Learn AI Filmmaking, lesson 3.1. One sheet of every term in the lesson, the request we typed, and the whole conversation.
+
+Every shot is three decisions. Make all three, then put the shot words at the front of your prompt.
+
+1. HOW FAR (framing)
+
+  Extreme wide shot
+    What it is: the place is the subject. People are specks, or missing.
+    What it does: tells the audience where we are. Films often open on one, so it is also called an establishing shot.
+    Our prompt started: "Extreme wide shot. ..."
+
+  Wide shot
+    What it is: the whole room, and everyone in it from head to toe.
+    What it does: shows who is here and where they stand. Use it when the audience needs the layout, or when something big has to be seen whole.
+    Our prompt started: "Wide shot ..."
+
+  Medium shot
+    What it is: one person from about the waist up.
+    What it does: the everyday shot. Close enough to read a face, wide enough to see the hands. People talking are often in medium shots.
+    Our prompt started: "Medium shot, eye level ..."
+
+  Close-up
+    What it is: a face fills the frame.
+    What it does: feeling. There is nowhere else to look.
+    Our prompt started: "Close-up, eye level. ..."
+
+  Extreme close-up
+    What it is: one detail fills the screen: an eye, a hand, a key.
+    Our prompt started: "Extreme close-up. ..."
+
+  Insert
+    What it is: a close shot of one object, not a person.
+    What it does: tells the audience this object matters to the story.
+    Our prompt started: "Insert shot: ..."
+
+  Every step closer trades place for feeling.
+
+2. HOW HIGH (angle)
+
+  Eye level
+    The camera sits at the height of the character's eyes. We meet them as equals. Most shots are at eye level.
+    Our prompt started: "Eye-level two-shot ..."
+
+  High angle
+    The camera is above, looking down. The subject looks small.
+    Our prompt started: "High angle shot ..."
+
+  Low angle
+    The camera is low, looking up. The subject towers over us.
+    Our prompt started: "Low angle shot ..."
+
+  Bird's-eye view
+    Straight down from high above. A scene becomes a map. Good for patterns and for scale. Use it rarely.
+    Our prompt started: "Bird's-eye view ..."
+
+  Dutch angle
+    The whole camera is tipped sideways, so the floor slopes. It says something has gone wrong. Use it rarely.
+    Our prompt started: "Dutch angle: ..."
+
+3. WHOSE EYES (point of view)
+
+  Nobody's
+    The camera is a visitor in the room. Most shots.
+
+  Two-shot
+    Two characters share the frame. We watch what is between them.
+
+  Over-the-shoulder shot
+    The camera is behind one character's shoulder. We stand with them and see what they see.
+    Our prompt started: "Over-the-shoulder shot. ..."
+
+  Point-of-view shot
+    Exactly what one character sees. We are that character.
+    Our prompt started: "Point-of-view shot ..."
+
+WORDS YOUR ASSISTANT MAY USE INSTEAD
+
+  Long shot = wide shot. Extreme long shot = extreme wide shot.
+  Medium close-up = between a medium shot and a close-up, about chest up.
+  Full shot = the whole body, head to toe. A wide shot of one person.
+  Objective = nobody's view. Subjective = one character's view.
+  Overhead = bird's-eye view.
+
+YOUR TURN
+
+  1. Pick three lines of your script that matter.
+  2. For each line, decide: how far, how high, whose eyes. Write down why, in a few words.
+  3. If you are stuck, give the line to your assistant with the request below.
+  4. Put the shot words at the front of a prompt, and make one still for each line.
+
+  You are done when three lines each have a framing, an angle and a point of view, each with a reason, and you have made a still of each one.
+
+THE REQUEST WE TYPED (change the parts in square brackets)
+It is also in prompt-templates.txt, beside this file, as a template with blanks, with the message we sent next.
+
+  I'm making [a one-minute clay stop-motion kids' comedy]. The logline: [a boy brings his pet dinosaur to show-and-tell, and it grows every time it eats something].
+
+  Here's one line from my script:
+
+  "[Pickles eats the class globe. Pop: he's the size of a bus, and his head goes through the roof.]"
+
+  [Two sentences on who and what is in the scene.]
+
+  Give me five different ways to shoot that line as one shot. For each one, name the framing, the camera angle and whose point of view it is, in standard film terms, and say in one sentence what it makes the audience feel. Make them as different from each other as you can. Don't pick one.
+
+WHAT TO DO WITH ITS ANSWER
+
+  Choose one yourself. Say why, say what you would change, and ask for it as one image prompt that starts with the shot words. Our second message, in the conversation below, is an example.
+
+WHAT WE TESTED, AND WHAT WE DIDN'T
+
+  - We typed the scene once with no camera words at all, and with no reference picture. The model chose a medium shot at eye level. That is one test, not a rule.
+  - The over-the-shoulder still took two tries. The first time, the dinosaur came back with a long neck. Keeping a character the same is lesson 3.5.
+  - The low-angle still took three tries before the dinosaur was the same size against the desk as in the high-angle one.
+  - Our stills were made with GPT Image on a ChatGPT plan. The three moving shots in the lesson are Kling 3.0 Pro, 60 credits each.
+  - The picture made from the assistant's prompt used its words unchanged, with three of our own pictures as references.
+
+THE WHOLE CONVERSATION
+
+ONE LINE, FIVE SHOTS
+One conversation with a fresh Claude Sonnet, 10 November 2026, no other context. Unedited.
+
+YOU:
+I'm making a one-minute clay stop-motion kids' comedy. The logline: a boy brings his pet dinosaur to show-and-tell, and it grows every time it eats something.
+
+Here's one line from my script:
+
+"Pickles eats the class globe. Pop: he's the size of a bus, and his head goes through the roof."
+
+Pickles is a round green dinosaur with yellow spots. The class is ten clay kids and their teacher, Ms. Pemberton, in a small classroom.
+
+Give me five different ways to shoot that line as one shot. For each one, name the framing, the camera angle and whose point of view it is, in standard film terms, and say in one sentence what it makes the audience feel. Make them as different from each other as you can. Don't pick one.
+
+CLAUDE:
+Here are five ways to shoot that line as a single shot.
+
+1. **Full classroom cutaway**
+   - Framing: long shot (wide), showing the whole room.
+   - Angle: eye-level, straight on, like a dollhouse cross-section.
+   - POV: objective (omniscient), with no character's viewpoint.
+   - Feel: you can see every kid and the whole gag at once, so the pop reads as clean, delighted slapstick.
+
+2. **Looking up from the desks**
+   - Framing: medium close-up on Pickles, with the ceiling above him.
+   - Angle: low angle, with the camera near desk height and tilted up.
+   - POV: subjective, from a seated kid's point of view.
+   - Feel: Pickles towers over you, so you get a small person's awe and a little panic.
+
+3. **From the ceiling down**
+   - Framing: long shot, with the whole room below.
+   - Angle: high angle, or bird's-eye (overhead) if you point it straight down.
+   - POV: subjective, from the roof's point of view, as if the ceiling is watching him rise toward it.
+   - Feel: the room shrinks around him, so you get a sense of crowding and of the room being about to lose.
+
+4. **Ms. Pemberton's frozen face**
+   - Framing: over-the-shoulder medium shot, with her head and shoulder big in the foreground and Pickles swelling soft behind.
+   - Angle: eye-level, a touch high, so she looks small.
+   - POV: semi-subjective, close to hers.
+   - Feel: her deadpan dread makes the audience laugh at her reaction as much as at the dinosaur.
+
+5. **Outside the schoolhouse**
+   - Framing: extreme long shot of the whole little building in its yard.
+   - Angle: low angle, looking up from the ground.
+   - POV: objective, from a passerby's point of view.
+   - Feel: the head punching through the roof plays like a big-budget monster movie, and the absurd scale becomes the joke.
+
+YOU:
+Number 2, because it puts the audience in a kid's seat, and this film is for kids. But a medium close-up is too tight: I want to see his head go through the ceiling. Keep the low angle and the kid's point of view, and make it wider. Then write it as one image prompt that starts with the shot words.
+
+CLAUDE:
+Wide full shot, low angle from a seated kid's point of view at desk height, looking up across the edge of a small wooden desk in the foreground. A round green clay dinosaur with yellow spots, Pickles, now the size of a bus, fills the classroom, and his head has just burst up through the ceiling. The broken roof is a ragged hole with clay plaster chunks, splintered rafters and ceiling tiles flying, and a patch of sky shows through. Ten clay kids sit frozen at their desks, mouths open, and the clay teacher Ms. Pemberton stands rigid beside the blackboard. A crumpled, half-eaten globe lies on the floor by his huge feet. Handmade clay stop-motion style with visible fingerprints in the clay, soft miniature-set lighting, bright saturated kids' comedy colors, shallow depth of field, a small cramped classroom set that looks too small for him.

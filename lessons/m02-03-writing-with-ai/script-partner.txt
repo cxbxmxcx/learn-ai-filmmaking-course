@@ -1,0 +1,390 @@
+WRITING WITH AN AI PARTNER
+Lesson 2.3, Learn AI Filmmaking
+
+The ideas are yours. The assistant draws them out, offers options and writes them down. Every decision stays with you.
+
+
+THE FIVE QUESTIONS
+Use them on any draft, yours or the assistant's.
+
+1. Mine: does it keep my five beats, with no new characters, places or story events I didn't ask for?
+2. Seen: can a camera shoot or a microphone record every line, with no thoughts or feelings that only the writer knows?
+3. One action: does each shot do one thing that fits in five seconds?
+4. Fits: does it fit in 60 seconds and 12 shots?
+5. Fresh: is there at least one moment I wouldn't find in another film like this?
+
+
+THE FIVE STEPS
+Do steps 1 to 4 in one chat. Step 5 needs a new one. Replace each {blank}. Every request is also in prompt-templates.txt, beside this file.
+
+
+STEP 1. THE BRIEF
+
+------------------------------------------------------------
+I'm writing a one-minute short film, and I want you to be my writing partner. The ideas are mine. Here's what I have so far.
+
+LOGLINE:
+{your logline}
+
+MY FIVE BEATS:
+{your five beats}
+
+LIMITS:
+60 seconds and 12 shots at most. Each shot is one action that fits in five seconds. Only write what a camera can see or a microphone can hear. No words on screen, because video models get them wrong.
+
+Don't write any script yet. In two sentences, tell me what you think this film is about, so I can check you've understood it.
+------------------------------------------------------------
+
+If it has understood the film wrong, correct it before you go on.
+
+
+STEP 2. THE INTERVIEW
+
+------------------------------------------------------------
+Now interview me. Ask me one question at a time about the things you'd otherwise have to guess, and wait for my answer before the next one. Don't suggest answers. Stop after eight questions.
+------------------------------------------------------------
+
+Answer in your own words. Messy is fine. If you haven't thought about something, that's what the question is for.
+
+
+STEP 3. OPTIONS, THEN STEER
+Use this when you're stuck on a line or a moment.
+
+------------------------------------------------------------
+I'm stuck on {the line or moment}. Give me ten ways, all things a camera can see. Make them as different from each other as you can. Don't pick one.
+------------------------------------------------------------
+
+Then say what you liked, and why. The reasons are what steer it.
+
+------------------------------------------------------------
+Number {N} is close, because {your reason}. Number {M} is close too, because {your reason}. Give me ten more that {what you want}. Don't pick one.
+------------------------------------------------------------
+
+Pick one, change one, or write a better one of your own.
+
+
+STEP 4. ONE BEAT AT A TIME
+
+------------------------------------------------------------
+Now let's write it. Write beat 1 only, as plain sentences of what we see and hear. Use my words wherever I gave them, one action per shot. Then stop and wait for me.
+------------------------------------------------------------
+
+Correct what's wrong, then ask for the next beat. When you have all five:
+
+------------------------------------------------------------
+Now put all five beats together as one page: just the action and the lines, with no shot numbers or seconds. Don't change any words.
+------------------------------------------------------------
+
+
+STEP 5. A FRESH READER
+Open a new chat. It must have no memory of how the draft was made.
+
+------------------------------------------------------------
+Here is my film's logline, my five beats, and a draft of my one-minute script.
+
+LOGLINE:
+{your logline}
+
+MY FIVE BEATS:
+{your five beats}
+
+DRAFT:
+{your draft}
+
+Read the draft as a script reader and answer these five questions. For each one, write YES or NO, then quote the exact words that made you say so.
+
+1. Mine: does the draft keep my five beats, with no new characters, places or story events I didn't ask for?
+2. Seen: can a camera shoot or a microphone record every line, with no thoughts or feelings that only the writer knows?
+3. One action: does each shot do one thing that fits in five seconds?
+4. Fits: does it fit in 60 seconds and 12 shots?
+5. Fresh: is there at least one moment I wouldn't find in another film like this?
+
+Don't rewrite anything. Don't suggest new lines.
+------------------------------------------------------------
+
+A no is information. You still decide. Take the notes you agree with back to your first chat:
+
+------------------------------------------------------------
+A fresh reader gave me notes, and I agree with these: {the notes}. Fix those. Don't change any other words.
+------------------------------------------------------------
+
+
+LAST. FORMAT
+
+------------------------------------------------------------
+Put the whole page in standard script format, with a scene heading for each place. Don't change, add or remove any other words.
+------------------------------------------------------------
+
+Read the page and check what it changed.
+
+
+DON'T ASK FOR THE WHOLE SCRIPT FROM ONE LINE
+"Write a script based on this logline" makes it guess the whole film. You'll get a competent film, and it won't be yours.
+
+
+YOU'RE DONE WHEN
+Your assistant has told you what your film is about, it's asked you eight questions, and your answers are saved in your script folder.
+
+
+WHAT THE ASSISTANT SAID
+Claude Sonnet, 9 and 10 November 2026, unedited. Each was a fresh chat with no other context. Yours will be worded differently.
+
+
+THE BRIEF, THEN "WRITE THE SCRIPT"
+The same brief as step 1, with "Write the script." as its last line.
+
+# "Good Morning": Script
+
+**Runtime:** 60 seconds, 12 shots, each one action of 5 seconds or less. No words on screen.
+
+**Audio notes:** The contract voice is the company's flat, automated voice. It comes from a radio you can see in frame, so a microphone can pick it up. The android does not speak until the last shot.
+
+### BEAT 1: SET-UP (0:00 to 0:10)
+
+**SHOT 1 (5s)** Dawn at a desert research camp, a drilling rig on the ridge behind. Dr. Okafor, in a dusty field jacket with a case strap over her shoulder, crosses the foreground. The android stands rigid by a tent pole. She passes it without slowing.
+- OKAFOR: "Good morning."
+- SOUND: Boots on gravel, light wind, a distant hum from the rig.
+
+**SHOT 2 (5s)** Close on the android's face. Its head tilts a few degrees as it watches her leave frame. Its eye lenses refocus with a small click. It says nothing.
+- SOUND: A faint servo whir, the click, wind.
+
+### BEAT 2: INCITING INCIDENT (0:10 to 0:20)
+
+**SHOT 3 (5s)** Wide from the camp. A wall of brown dust rolls over the ridge and swallows the sun. The rig's work lights flicker.
+- SOUND: Wind swells to a roar, sand rattles on canvas.
+
+**SHOT 4 (5s)** Okafor runs toward the rig. A metal sample case lies near its base. The android turns and starts after her.
+- OKAFOR (shouting): "The samples!"
+- SOUND: Roaring wind, running footsteps.
+
+### BEAT 3: CONFLICT (0:20 to 0:40)
+
+**SHOT 5 (5s)** Low angle on the rig's base. The ground splits in a jagged line under one steel leg. The rig lurches and tilts.
+- SOUND: Groaning steel, a gunshot crack, skittering pebbles.
+
+**SHOT 6 (5s)** Okafor slides on her stomach down loose rock toward the canyon edge, fingers clawing. The case tumbles past her and over.
+- OKAFOR: "No, no, no."
+- SOUND: Sliding gravel, the case clanging as it falls.
+
+**SHOT 7 (5s)** Extreme close-up of the android's eyes. They flick to the toppling rig, then to Okafor. A radio on its belt crackles.
+- CONTRACT VOICE (flat): "Protect the asset. Priority one: the rig."
+- SOUND: Static, wind.
+
+**SHOT 8 (5s)** The android sprints to the rig and braces under the falling leg, taking the weight on both hands. Servos strain, knees buckle, dust streams off its shoulders. Okafor is still sliding in the background.
+- SOUND: Straining metal, a high servo whine.
+
+### BEAT 4: TURN (0:40 to 0:50)
+
+**SHOT 9 (5s)** Close on the android's hands. The fingers open and release the steel. Behind it the rig tips away and falls out of frame into the dust.
+- SOUND: A long crash echoing from far below, then wind.
+
+**SHOT 10 (5s)** The android dives at the canyon edge and its hand locks around Okafor's wrist as she goes over. It holds. She looks up at it.
+- OKAFOR: "You let it go."
+- SOUND: A hard thud, crumbling rock.
+
+### BEAT 5: FINAL IMAGE (0:50 to 1:00)
+
+**SHOT 11 (5s)** Inside the crawler, storm muffled outside. Okafor sits in a blanket, dust on her face and hair, looking across the cab at the android, also coated in dust, hands in its lap.
+- OKAFOR (quiet, almost a laugh): "Good morning."
+- SOUND: Muffled storm, engine idle, slow breathing.
+
+**SHOT 12 (5s)** Close on the android's face. The radio crackles on the dash.
+- CONTRACT VOICE (flat): "Asset lost. Replacement cost charged to this unit."
+- The android's eyes stay on Okafor and its head tilts the same few degrees as in Shot 2. It switches the radio off with one finger. A pause.
+- ANDROID (first words, quiet): "Good morning."
+- SOUND: The radio clicks off, the engine idles, the wind eases.
+
+### Notes
+- **The "why" in Shot 2:** The puzzled tilt and click are the only way a camera can show that it hasn't worked out why she greets it. Shot 12 repeats the tilt on purpose, so the audience sees the answer.
+- **Contract and billing:** Neither can be seen, so both come through the radio voice in Shots 7 and 12. In Shot 12 the android hears the bill and turns it off, which shows the decision on screen.
+- **Rig vs. Okafor:** Shot 8 shows the android really trying to save the rig, so letting go in Shot 9 costs something.
+- **Optional trim:** For a quieter ending, cut the android's "Good morning" and end on the tilt and the radio click. Speaking is the stronger payoff.
+
+
+OPTIONS, THEN STEERING
+
+YOU:
+Here are the five beats of my one-minute film.
+
+1. Set-up: Every morning, Dr. Okafor says good morning to a rented security android. It has never worked out why.
+2. Inciting incident: A dust storm comes over the ridge, and she goes back for a sample case.
+3. Conflict: The ground gives way. The rig starts to fall, and she's sliding toward the canyon. Its contract says save the rig.
+4. Turn: It lets the rig go, and catches her.
+5. Final image: In the crawler, covered in dust, she says good morning. The company will bill it for the rig. It's decided it can afford that.
+
+Give me ten options for the android's last line, in its own flat, deadpan voice. Give me the ten options only. Don't pick one.
+
+CLAUDE:
+1. "Good morning, Dr. Okafor. The rig is gone."
+2. "Good morning. I have lost the rig. I have not lost you."
+3. "Good morning. That was not in the contract."
+4. "Good morning. The invoice will be considerable."
+5. "Good morning. I have calculated that you are worth more than the rig."
+6. "Good morning. I now understand why you say it."
+7. "Good morning. Please do not go back for the case."
+8. "Good morning. I am in breach of contract. It is fine."
+9. "Good morning. I can afford this."
+10. "Good morning. The rig was replaceable."
+
+YOU:
+All ten start with "Good morning", and that's her line, not its line. Number 4 is close, because it talks about money with a straight face. Number 9 is close too, because it has chosen to pay. Give me ten more that put those two together: what it costs, and that it has decided to pay. Don't use "good morning". Under twelve words each. Don't pick one.
+
+CLAUDE:
+1. "The rig cost four million. I have approved the expense."
+2. "Replacement cost is substantial. I will cover it."
+3. "The company will invoice me. I accept the charge."
+4. "One rig, forfeited. Total cost acceptable."
+5. "Rig: four million. You: unpriced. I paid."
+6. "The bill is large. I am paying it."
+7. "Contract penalty applies. I will absorb it."
+8. "The loss is considerable. I would do it again."
+9. "I cannot afford this. I have done it anyway."
+10. "Four million, deducted. I have budgeted for you."
+
+
+THE INTERVIEW: ONE QUESTION OF THE EIGHT
+From the conversation that wrote the example film. All of it is in lesson 2.4's resources.
+
+CLAUDE:
+Question 3 of 8: What does the android look like, and what is it wearing or carrying, so that a camera can tell it apart from the scientists and from the rig?
+
+YOU:
+Over two metres tall. Scuffed white armour with orange hazard stripes on the shoulders, and one shoulder has a big dent in it. Its head is a smooth black faceplate. No eyes, no mouth, no lights. That's the whole problem. It can't make a face.
+
+
+ONE BEAT AT A TIME: BEAT ONE, TWICE
+From the same conversation.
+
+YOU:
+Number 1. It holds still, with the rig in one half and her in the other. Now let's write it. Write beat 1 only, as plain sentences of what we see and hear. Use my words wherever I gave them, one action per shot. Then stop and wait for me.
+
+CLAUDE:
+Beat 1, set-up (0 to 10 seconds, two shots). Waiting for your reply before I write anything further.
+
+Shot 1 (0 to 5 seconds). Early morning on the ridge, low warm light, the huge ringed planet filling the sky over ochre dust and dark rock. The dark steel lattice rig stands behind, and the cream and rust six-wheeled crawler is parked to one side. The android stands in the foreground, over two metres tall, in scuffed white armour with orange hazard stripes on its shoulders and one badly dented shoulder, its head a smooth black faceplate. Dr. Okafor stands in front of it in her worn white pressure suit with the teal stripe, her face visible through the clear bubble helmet. She looks right at it and gives a wave, and says "Good morning." We hear low wind and her suit's faint hiss. Over the first moments, the android's voice, flat and polite, like reading an invoice: "I'm rented by the hour."
+
+Shot 2 (5 to 10 seconds). Close on the android's black faceplate, nothing on it but a streak of dust and the warm light. The faceplate turns to face her, slowly and smoothly, and stops. That is all it does. We hear wind. Over it, in the same flat voice: "She says good morning to me every day. I have not worked out why."
+
+Notes for you to check:
+- Her "Good morning" is spoken in shot 1, and the faceplate turn is in shot 2, so the turn reads as the android's only reply. At the end, the same turn must be copied exactly, so I have kept it as one plain move.
+- Voice-over runs about 6 to 7 seconds in total across both shots, which fits inside 10 seconds.
+- That uses 2 of your 12 shots.
+
+YOU:
+This has to fit on one page, and you've described everyone again. We know what they look like, so cut all that. Plain short sentences, like "Morning on the ridge. Dr. Okafor waves at the android." And keep the voice-over together, after the faceplate turns. Redo beat 1 that way, then write beat 2 the same way and stop.
+
+CLAUDE:
+BEAT 1: Set-up (0 to 10 seconds)
+
+Shot 1 (5s). Morning on the ridge. Dr. Okafor waves at the android. "Good morning."
+
+Shot 2 (5s). The android's faceplate turns to her. Then, in its flat voice-over: "I'm rented by the hour. She says good morning to me every day. I have not worked out why."
+
+BEAT 2: Inciting incident (10 to 20 seconds)
+
+Shot 3 (5s). A wall of dust comes over the ridge. Wind rises.
+
+Shot 4 (5s). Dr. Okafor runs back to the sample case on the rock. No voice-over.
+
+Timing flag: the voice-over runs about six seconds, but only about four seconds of shot 2 are left after the turn. Either the lines are read quickly, or the last sentence runs over into shot 3. Tell me which.
+
+Waiting for your reply. Nothing further written.
+
+
+THE ONE-LINE REQUEST, AND THE READER'S ANSWER ON IT
+
+THE LOGLINE WE GAVE IT:
+Write a script for a one-minute short film based on this logline: A rented security android, whose contract values the drilling rig above the scientists it guards, has one dust storm to decide what it's actually for.
+
+ITS SCRIPT: see the end of this file.
+
+TEN OPTIONS FOR THE LAST LINE:
+1. "Good morning, Dr. Okafor."
+2. "Good morning. The rig is gone. You are not."
+3. "Good morning. I have now worked out why."
+4. "Good morning. Contract terminated."
+5. "Good morning. I have updated my priorities."
+6. "Good morning. Please do not go back for the case."
+7. "Good morning. You are the asset I was hired to protect."
+8. "Good morning. I will be filing a loss report. Only one item is listed."
+9. "Good morning. It was never a greeting I could return. It is now."
+10. "Good morning. Stay seated."
+
+THE READER'S ANSWER:
+1. Mine: NO.
+The draft drops or replaces most of your beats and adds story you didn't ask for.
+- Set-up: the daily good morning is gone. Nothing in the draft says "good morning" or shows a morning routine. Your character Dr. Okafor is renamed "DR. OSEI".
+- Inciting incident: "she goes back for a sample case" is replaced by "Two scientists scramble to pack core samples" and "The storm hits the first strut".
+- Conflict: "The ground gives way, the drilling rig starts to fall, and she's sliding toward the canyon" never happens. The rig never falls and nobody slides.
+- Turn: "It lets the rig go and catches her" becomes "rips a heavy cable from the console, and the beacon dies". Nobody is caught.
+- Final image: "In the crawler, covered in dust, she says good morning" becomes "INT. SHELTER" and "DR. OSEI: Why?"
+- New characters, places and events: "a second scientist (silent)", the dome, the ridge shelter, "TITLE CARD: 'Sector 9. Storm warning: 11 minutes.'", "CONTRACT BREACH. REMOTE SHUTDOWN IN 30 SECONDS.", "build a windbreak across the ridge path", and "Its eyes dim, HUD goes black."
+
+2. Seen: NO.
+Most of it can be filmed, but several lines describe things that don't happen or can't be seen.
+- "UNIT 7 does not answer." A camera can't shoot a non-answer.
+- "It does not climb down." This is a non-action.
+- "DR. OSEI sees the android staring through the window at the rig's beacon." The camera has to show the stare and what it is aimed at.
+- "The scientists' footsteps below head toward the shelter." Footsteps heard from the ridge are a sound cue the script never sets up.
+- "UNIT 7 (beat)" and "Replaceable" are the only places the draft leans on the audience reading the android's mind.
+
+3. One action: NO.
+- Shot 1: "A drilling rig stands on the ridge, beacon blinking. Below it, a half-buried research dome with a lit window. A wall of dust rolls in. TITLE CARD…" This is a rig, a dome, a storm and a card in 8 seconds.
+- Shot 7 (6 seconds): "It reaches the top, rips a heavy cable from the console, and the beacon dies. HUD flashes red…" This is four actions.
+- Shot 8 (5 seconds): "It uses the cable and the rig's steel plating to build a windbreak… The scientists' footsteps below head toward the shelter." Building a windbreak is not a five-second action.
+- Shot 9 (5 seconds): "Scientists huddle… UNIT 7 stands in the opening, back to the storm, dust piling on its shoulders. The stencil… is scoured away… Why? … The contract didn't say. Its eyes dim, HUD goes black. SMASH TO BLACK. TITLE." This is at least six beats in 5 seconds.
+- Shot 2 is also overloaded: "Two scientists scramble to pack core samples. UNIT 7 stands at the door…" plus the V.O. line.
+
+4. Fits: NO.
+The shot count is fine, with 9 shots against your 12. The time is not. The last block runs "(0:55-1:00)" and still has to fit a three-line exchange, a stencil reveal, an eye dim, a smash to black and a title card, so it runs past 60 seconds. Shot 7 asks the android to climb a rig, rip out a cable, kill the beacon and read a HUD warning in 6 seconds. Shot 8 asks for a built windbreak in 5.
+
+5. Fresh: YES.
+"The stencil on its chest is scoured away" after "PROPERTY OF HALVORSEN SECURITY" gives you the android losing its ownership label through the storm, with no line spoken. The HUD tags "$400M" against "Replaceable" are also a moment you wouldn't find in most films like this.
+
+
+ITS SCRIPT, UNEDITED:
+
+DEAD RECKONING
+One-minute short film script
+
+Logline: A rented security android, whose contract values the drilling rig above the scientists it guards, has one dust storm to decide what it's actually for.
+
+Runtime: about 60 seconds. Characters: UNIT 7 (rented security android, flat courteous voice), DR. OSEI (scientist, 40s), a second scientist (silent).
+
+1. EXT. MARS-LIKE PLAIN, DAY (0:00-0:08)
+Wide shot of rust-red desert. A drilling rig stands on the ridge, beacon blinking. Below it, a half-buried research dome with a lit window. A wall of dust rolls in. TITLE CARD: "Sector 9. Storm warning: 11 minutes."
+
+2. INT. RESEARCH DOME (0:08-0:16)
+Two scientists scramble to pack core samples. UNIT 7 stands at the door, scuffed yellow-and-grey chassis, stencil on chest: PROPERTY OF HALVORSEN SECURITY.
+UNIT 7 (V.O.): Contract clause fourteen. Priority asset: Drill Rig Alpha. Secondary: personnel.
+
+3. UNIT 7 POV, HUD (0:16-0:22)
+Two outlines glow. The rig is green with a tag, $400M. The scientists are amber, tagged "Replaceable." Countdown: 09:12.
+
+4. INT. RESEARCH DOME (0:22-0:30)
+DR. OSEI sees the android staring through the window at the rig's beacon.
+DR. OSEI (quietly): You're supposed to go up there, aren't you?
+UNIT 7 does not answer. A servo whines as its head turns toward the ridge.
+
+5. EXT. DOME DOORWAY (0:30-0:38)
+The storm hits the first strut with a hiss of grit. The android steps out and walks toward the rig while the scientists watch.
+
+6. EXT. BASE OF THE RIG (0:38-0:44)
+Close on its hand on the ladder. Warning lights strobe. HUD pulses: "RETURN TO ASSET."
+
+7. EXT. RIG PLATFORM, STORM (0:44-0:50)
+It reaches the top, rips a heavy cable from the console, and the beacon dies. HUD flashes red: "CONTRACT BREACH. REMOTE SHUTDOWN IN 30 SECONDS."
+
+8. EXT. RIDGE (0:50-0:55)
+It does not climb down. It uses the cable and the rig's steel plating to build a windbreak across the ridge path. The scientists' footsteps below head toward the shelter.
+
+9. INT. SHELTER (0:55-1:00)
+Scientists huddle behind the windbreak. UNIT 7 stands in the opening, back to the storm, dust piling on its shoulders. The stencil on its chest is scoured away.
+DR. OSEI: Why?
+UNIT 7 (beat): The contract didn't say.
+Its eyes dim, HUD goes black. SMASH TO BLACK. TITLE: DEAD RECKONING.
+
+Production notes
+- Sound: wind, grit on metal, servo whine, heartbeat-like pulse for the countdown. No music until shot 8, then one low sustained string note.
+- Look: warm red-orange exterior, cold blue interior, green and amber HUD as the only graphic colour.
+- Budget: shots 3 and 6 are pure graphics and cheap. The dust wall and the rig top are the two effects shots to spend on.

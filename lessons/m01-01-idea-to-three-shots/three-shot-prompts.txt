@@ -1,0 +1,49 @@
+THREE SHOT PROMPTS
+Lesson 1.1, Learn AI Filmmaking
+
+STEP 1. WRITE ONE LINE
+Shape: Someone notices something, and it changes things.
+Our line: A lookout sees a sail in the fog, and it's flying the black flag.
+
+My line:
+
+
+STEP 2. PASTE THIS REQUEST INTO YOUR AI ASSISTANT
+Replace {your one line} with your own line. This request is also in prompt-templates.txt, with every other prompt in this lesson.
+
+------------------------------------------------------------
+I'm making a 15-second film with three shots, five seconds each. Here's my idea in one line: {your one line}
+
+Write three video prompts using this template:
+[SHOT SIZE] of [WHO OR WHAT, DOING ONE THING]. [CAMERA MOVE]. [LIGHT AND LOOK].
+
+Shot 1 shows the place. Shot 2 shows the person. Shot 3 shows what changes.
+Use the same LIGHT AND LOOK words in all three shots. One action per shot. No text on screen. The person is invented, not a real person.
+------------------------------------------------------------
+
+
+STEP 3. EDIT THE DRAFT YOURSELF
+Ask of every prompt: What does this shot have to show, and will it be big enough to see?
+
+Check all three:
+[ ] One action per shot
+[ ] The same light and look in all three
+[ ] The thing that matters is big enough to see
+
+End every prompt with: No text.
+
+
+OUR THREE PROMPTS (No Quarter)
+
+Shot 1, the place:
+Wide shot of a single patched grey sail emerging from thick fog on a flat calm sea at dawn. Slow push in. Cold blue dawn light, haze, real ocean water, 35mm film look, fine grain. No text.
+
+Shot 2, the person:
+Medium shot of a young Black woman with cropped hair and a torn cream linen shirt, standing at the rail of a wooden ship, raising a brass spyglass to her eye. Slow push in. Cold blue dawn light, fog behind her, 35mm film look, fine grain. No text.
+
+Shot 3, what changes:
+Low angle shot of a black flag with a white skull and crossed bones unfurling and snapping in the wind at the top of a ship's mast. Static camera. Cold blue dawn light, fog, 35mm film look, fine grain. No text.
+
+
+STEP 4. SAVE
+Save each prompt as a text file in your film's takes folder: shot-1-prompt.txt, shot-2-prompt.txt, shot-3-prompt.txt.

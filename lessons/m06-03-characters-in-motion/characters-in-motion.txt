@@ -1,0 +1,24 @@
+CHARACTERS IN MOTION
+Learn AI Filmmaking, lesson 6.3. Example film: Seventh in Line.
+
+WHAT YOU NEED
+- Your main character's sheet (lesson 3.5) and one row where they turn or move (your animatic, lesson 5.5).
+
+WHAT HOLDS WHAT
+- A first frame holds the scene: the place, the light, the costume. Faces drift when the character turns to an angle the still never showed.
+- A reference picture (the sheet) holds the face. Without a first frame, the model makes its own scene.
+- Both together, on a model that takes both, is no guarantee. Ours (Kling 4) kept the garden, but the first frame won on the face. Test it on your character.
+- A crowd holds with a wide first frame and a small action. Seven held in ours.
+- References carry people into a new angle, not the set. Make the new angle's first frame as a still first, with the sheets attached.
+
+YOUR TURN
+1. Make the shot twice: from the first frame, and with the sheet as a reference (or both, if your model takes both).
+2. From each, take a frame where they face the camera with the same expression as your sheet, and put them side by side: face, hair, costume, props.
+3. Keep the one that's still your character. If none: try the sheet instead of a first frame and test it, keep the turn small, cut before it, or cut around it.
+4. Log the take, with the reason.
+
+DONE WHEN
+- You've kept the take that's still your character, and its line is in your cost log.
+
+OURS
+- Five takes, 660 credits: four on Seedance 2.5 (150 each), one on Kling 4 (60).

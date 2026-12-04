@@ -1,0 +1,52 @@
+BURNOUT: WHOSE SCENE IS IT? THE CHAT, WORD FOR WORD
+Learn AI Filmmaking, lesson 7.2. A fresh Claude Sonnet chat, 16 Nov 2026.
+
+SENT
+
+This is a scene from my short film, Burnout, a car chase at night in the rain. I'm about to edit it.
+
+INT. CAR - NIGHT
+
+Rosa's eyes flick to the mirror, police lights flashing in it.
+
+Rain blows in through Vic's half-open window.
+
+Vic draws a gun and aims it at Rosa.
+
+                    VIC
+          Pull over. I'm taking the car.
+
+Rosa glances at the gun, then looks back at the road.
+
+                    ROSA
+          You can have it when it stops.
+
+Rosa clamps Vic's gun hand against the dashboard with her right hand.
+
+Rosa steers with her left hand alone.
+
+Vic wrenches against her grip, teeth gritted.
+
+The gun flies out of Vic's window.
+
+Vic stares at his empty hand.
+
+Whose scene is it: Vic's or Rosa's? Tell me in two or three sentences why. Then tell me what that means for the cut: when each line is spoken, whose face should we be watching, and why?
+
+
+REPLY
+
+**Whose scene is it?** It's Rosa's. She wants to keep driving, she makes the decisions, and she changes the situation by disarming Vic while steering. Vic acts first by drawing the gun, but his actions are demands. Everything that resolves the scene comes from her, and the scene ends on his reaction to what she did.
+
+**What that means for the cut:** the audience should mostly be watching Rosa. Vic gets the shots where he is the cause or the proof, not the shots where the story is being decided.
+
+- **Eyes to the mirror, police lights:** Rosa. Her eyes establish her point of view and the pressure she is under.
+- **Rain through Vic's window:** a short insert of the window and rain. It sets the weather and shows where the gun will later go, but it is not a character beat.
+- **Vic draws the gun:** Show Vic and the gun briefly, because this is the threat. Cut to Rosa quickly, because the threat only matters through how she takes it.
+- **"Pull over. I'm taking the car.":** Start on Vic or the gun as he begins the line, then move to Rosa before he finishes. We learn nothing new from his face, but we need to see whether she is scared. An over-the-shoulder shot with the gun in frame works well.
+- **Rosa glances at the gun, then back at the road:** Rosa, close on her eyes. The glance and the return to the road are her decision, so don't cut away from them.
+- **"You can have it when it stops.":** Rosa, with her eyes on the road, not on Vic. Not looking at him is what makes the line defiant. You can cut to Vic for half a second after the line to show him not knowing what to do, but hold on her for the line itself.
+- **Rosa clamps his hand, steers left-handed:** Use a frame that shows both hands, her right on his gun hand and her left on the wheel, so the audience believes she can do both. Then cut to her face. This is the key action, so give it room.
+- **Vic wrenches, teeth gritted:** Vic's face is right here. His effort and failure show how strong her grip is. Keep Rosa visible or cut straight back to her, calm and eyes forward.
+- **The gun flies out of the window:** A wide or insert shot of the hand and the window, kept quick and clear.
+- **Vic stares at his empty hand:** Vic, held a beat longer than feels comfortable. This is the payoff, and his shock confirms she won. If you want a button, one last cut to Rosa's eyes on the road would bring the scene back to her.

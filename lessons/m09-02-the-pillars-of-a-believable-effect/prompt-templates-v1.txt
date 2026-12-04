@@ -1,0 +1,74 @@
+PROMPT TEMPLATES
+Learn AI Filmmaking, lesson 9.2: The pillars of a believable effect
+
+Every prompt this lesson shows, in the order it shows them, ready to copy. Replace each {blank in curly brackets} with your own film's details and leave the rest word for word. Under each is ours, for Seventh in Line, or the book's.
+
+Ours all went to the same video model with the same first frame as lesson 9.1: Seedance 2.5 on Runway, image to video, 5 s, 720p, 16:9, 150 credits each. The first frame was the great hall with the seven heirs. D was silent; E and E2 had sound on.
+
+
+1. THE BOOK'S FIRST PROMPT (A TEST)
+   The effect named, in a place. The book's starting point for its lightning strike (chapter 11, prompt 11.3). Its take in the lesson is the book's own, on Veo 3.1.
+
+    {The place, the weather}. {The effect} {hits / happens to} {the thing}.
+
+   The book's, word for word:
+
+    Open sea during a storm. Lightning hits a ship's mast in heavy rain.
+
+
+2. THE BOOK'S LAST PROMPT, ALL TEN PILLARS
+   A header for length, light and camera, then a timeline, then the sound (chapter 11, prompt 11.8). Its take in the lesson is the book's own, on Veo 3.1, 8 s. Shown for its shape; it is long, and the book warns that as detail piles up, parts of a take can get worse.
+
+   The book's, word for word (305 words):
+
+    [Duration: 5s | Aspect: 16:9]
+    [Lighting: stormy twilight, dark clouds with breaks of dying sunlight]
+    [Camera: ARRI Alexa Mini LF (24fps), 35mm prime at T1.8; Color Grade: desaturated cool tones, warm amber in sunset breaks, high contrast, Kodak 2383 print emulation]
+    0–1s: Wide establishing shot of tall-masted sailing ship on churning sea; rigging crosses foreground for parallax; storm haze creates depth layers; rain streaks catch dying light; lens carries water droplets; deck surfaces gleam wet, reflecting the amber sky; rope coils cast soft shadows; a crew silhouette provides scale.
+    2–3s: Lightning strikes the main mast; volumetric light shafts through rain; camera micro-shake from thunder, settling 0.8s; anamorphic flare from the bolt; the strike leaves an immediate scorch mark on the mast, blackened and smoking; wood grain splinters realistically along its structure; fast debris carries motion blur; sparks reflect in wet deck surfaces; brass fittings strobe with the flash.
+    3–4s: The mast falls with physical weight; its impact on the deck leaves visible damage—cracked planking, scattered splinters embedded in wood; wet surfaces now carry debris and sawdust; flames at the strike point hiss against rain but persist, their light reflecting in water pooled on deck; residual electrical glow fades from metal fixtures.
+    4–5s: Camera stabilizes on the aftermath; smoke rises, picking up warm tones from the flames and cool tones from the storm light; scorch patterns visible on the mast stump and surrounding deck; wet footprints from fleeing crew; the ship's damage reads as permanent alteration of the environment, not a passing event.
+    Audio: Ambient storm bed throughout; lightning transient (sharp crack) to body (rolling thunder) to tail (ocean reverb, 3+ seconds); wood destruction layers (crack, splinter, groan); deck impact thud with structural resonance; flame crackle; rain intensifying; crew shouts distant; brass fixtures ring briefly from electrical discharge; final tail of thunder fading into storm ambience.
+
+
+3. TWO PILLARS, AIMED AT ONE FAILURE
+   Pillar 1 (cause, effect, aftermath) as a timeline, and pillar 5 (physics, weight). Use it when a take fails on one thing, here a bounce.
+
+    0–1s: {Camera} on {the place}. {The cause, made visible: what happens just before}; {who notices}.
+    1–2s: {The thing, with its weight} {does the effect} {at the exact place}. {How it lands or stops, and that it stays}; {what it does to what it hits}.
+    2–5s: {The aftermath: what settles, smokes, rolls or burns}. {Who reacts, and how}; {who doesn't, if your story needs it}. {Speed}.
+
+   Ours (take D), word for word:
+
+    0–1s: Locked-off camera on the feast table. A trickle of plaster dust falls from above onto the table in front of the prince in blue; the heirs glance up.
+    1–2s: A heavy iron chandelier, its candles lit, drops from above the top of the frame and hits the table hard. It lands once and stays down, dead still, its full weight pinning the table; the tabletop cracks and the table legs buckle.
+    2–5s: Its candles go out and thin smoke curls up; the dust settles slowly over the table; a goblet rolls to the edge. The heirs flinch and lean back; the red-haired young woman in the middle keeps her chin on her hand, unbothered. Real-time speed.
+
+   What came back: dust trickled down first; it landed, rose about an eighth of the frame, then settled and stayed. Take C in 9.1 had gone back up to the heirs' heads. Wren ended up behind it.
+
+
+4. ALL TEN PILLARS, AS A TIMELINE (THE TEMPLATE TO KEEP)
+   The same timeline, with each pillar's words where it happens: 1 cause and aftermath, 2 light, 3 shadow and depth, 4 scale, 5 physics, 6 particles, 7 atmosphere, 8 camera, 9 surfaces, 10 sound. Then read every noun against your first frame.
+
+    0–1s: {Camera} on {the place}. {A sound before it (10)}; {the visible cause (1)}, {catching the light (2)}, and {who notices}. {A shadow or sign that it's coming (3)}.
+    1–2s: {The thing, with its weight and state} {does the effect}; {what its light does to faces and walls (2)}. It {lands / hits} {and stays (5)}: {what breaks (9)}, {debris at different sizes (6)}. {The camera's response (8)}.
+    2–5s: {What goes out, smokes or burns, into the light (7)}; {what settles (1)}; {marks left on surfaces you can see in the frame (9)}; {one small thing moving}. {Who reacts, beside the thing for scale (4)}; {who doesn't}. {Speed}.
+    Audio: {the sound before}; {the hit: a sharp crack, a body}, then {the tail: the room's echo dying away}; {a small after-sound}.
+
+   Ours (take E), word for word, the mistake:
+
+    0–1s: Locked-off camera on the feast table. Above, a chain creaks; a trickle of plaster dust falls onto the table in front of the prince in blue, catching the warm candlelight, and the heirs glance up. A dark round shadow grows on the tablecloth.
+    1–2s: A heavy iron chandelier, its candles lit, drops from above the top of the frame; its flames sweep moving light across the heirs' faces. It hits the table hard, lands once and stays down, its full weight pinning the table: the tabletop cracks, splinters and drops of hot wax scatter, large pieces falling short and small ones flying farther. The camera jolts once on impact and settles.
+    2–5s: Its candles go out and grey smoke curls up into the hall's warm light; dust drifts down and settles on the table; spattered wax hardens on the white cloth; a goblet rolls to the edge. The heirs flinch and lean back, small beside the iron ring; the red-haired young woman in the middle keeps her chin on her hand, unbothered. Real-time speed.
+    Audio: a creak and the snap of a chain above; a deep iron crash with a sharp crack of wood, then ringing metal and the stone hall's echo dying away; the goblet rolling; one gasp.
+
+   What came back: it rose higher than D, and at frame 37 the red cloth turned white and the feast disappeared. The prompt said "the white cloth"; the hall's cloth is red. The model followed the word.
+
+   Ours (take E2), word for word, one word changed ("white" to "red"):
+
+    0–1s: Locked-off camera on the feast table. Above, a chain creaks; a trickle of plaster dust falls onto the table in front of the prince in blue, catching the warm candlelight, and the heirs glance up. A dark round shadow grows on the tablecloth.
+    1–2s: A heavy iron chandelier, its candles lit, drops from above the top of the frame; its flames sweep moving light across the heirs' faces. It hits the table hard, lands once and stays down, its full weight pinning the table: the tabletop cracks, splinters and drops of hot wax scatter, large pieces falling short and small ones flying farther. The camera jolts once on impact and settles.
+    2–5s: Its candles go out and grey smoke curls up into the hall's warm light; dust drifts down and settles on the table; spattered wax hardens on the red cloth; a goblet rolls to the edge. The heirs flinch and lean back, small beside the iron ring; the red-haired young woman in the middle keeps her chin on her hand, unbothered. Real-time speed.
+    Audio: a creak and the snap of a chain above; a deep iron crash with a sharp crack of wood, then ringing metal and the stone hall's echo dying away; the goblet rolling; one gasp.
+
+   What came back: the cloth stayed red to the last frame. It lifted about a tenth of the frame, the smallest of the four takes, and stayed down. The loudest sound came as it landed. Wren sat in the middle, chin on her hand. It still lifts a little: when a prompt can't hold the physics, 9.3 asks whether to build the effect from layers instead.

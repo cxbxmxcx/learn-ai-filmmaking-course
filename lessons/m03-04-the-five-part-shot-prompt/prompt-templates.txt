@@ -1,0 +1,80 @@
+PROMPT TEMPLATES
+Learn AI Filmmaking, lesson 3.4: The five-part shot prompt
+
+Every prompt this lesson shows, ready to copy. Replace each {blank in curly brackets} with your own film's details and leave the rest word for word. Under each template is ours, for Show and Tell, so you can see one filled in.
+
+The five parts, the three rules, what came back for us and the whole conversation are in five-part-prompt-sheet.txt, beside this file.
+
+
+1. THE FIVE-PART PROMPT
+   For every still. Paste the same description of a character every time they appear, and only what this shot can see.
+
+    Camera: {framing, camera angle, point of view, and where each thing sits in the frame}
+
+    Subject: {who or what, described the same way, in the same words, every time}
+
+    Action: {the one moment this picture shows}
+
+    Setting: {where, and what is there}
+
+    Look: {your style words}. {your look line}
+
+    No text anywhere.
+
+   Ours, as the chat wrote it from our answers (prompt 3):
+
+    Camera: Medium wide two-shot at eye level, Pickles on the left of the frame and Ms. Pemberton on the right, both fully visible from head to knees.
+
+    Subject: Pickles, a round green clay dinosaur the size of a horse, with five yellow spots along his spine, huge white eyes, three toes on each foot and a stubby tail. Ms. Pemberton, a tall clay teacher with a brown beehive hairdo, cat-eye glasses on a chain, a red cardigan and a plaid skirt.
+
+    Action: Just after the pop, one frozen moment. Pickles stands there, newly horse-size, with the last sheet of homework hanging out of his mouth. Ms. Pemberton stares up at him in stunned silence, and her glasses are halfway down her nose.
+
+    Setting: A small, cramped clay classroom with desks, a blackboard and tall windows. Ten clay kids sit at their desks in the background, watching, and the horse-size Pickles fills most of the room beside them, so his size is easy to compare. The homework pile is gone, with only a few stray scraps of paper on the floor.
+
+    Look: Handmade clay stop-motion style with visible fingerprints in the clay, bright saturated kids' comedy colors, a miniature-set feel. Lighting: high-key and bright with low contrast, soft even warm daylight streaming in through the classroom windows with plenty of soft fill and no hard shadows.
+
+    No text anywhere.
+
+
+2. WHAT WOULD THE MODEL MAKE UP?
+   In the chat you've been using for your film. One script line at a time.
+
+    From now on I'm writing every image prompt in five parts, in this order: camera, subject, action, setting, look. Here's the next line of my script:
+
+    "{one line of your script}"
+
+    Suppose I pasted that line into an image model exactly as it is. Don't rewrite it yet. Go through the five parts and tell me, for each one, what the model would have to make up. Then list anything in the line that a camera can't show in one still picture.
+
+   Ours, word for word:
+
+    From now on I'm writing every image prompt in five parts, in this order: camera, subject, action, setting, look. Here's the next line of my script:
+
+    "Pickles eats the homework pile. Pop: he's the size of a horse, and Ms. Pemberton's glasses slide down her nose."
+
+    Suppose I pasted that line into an image model exactly as it is. Don't rewrite it yet. Go through the five parts and tell me, for each one, what the model would have to make up. Then list anything in the line that a camera can't show in one still picture.
+
+
+3. YOUR ANSWERS, THEN THE PROMPT
+   In the same chat, after its list. Answer in your own words; it writes the five parts.
+
+    Here are my answers.
+
+    One moment only: {the one moment the picture shows}.
+
+    Camera: {framing and angle, and where each character is}.
+
+    There are no reference pictures this time, so the words have to carry both characters. {Name}: {description}. {Name}: {description}.
+
+    Use what you already have from this chat for the setting and the look, and put our look line last. Write it as one image prompt in five labelled parts, in my order, and nothing else. End with: No text anywhere.
+
+   Ours, word for word:
+
+    Here are my answers.
+
+    One moment only: just after the pop. Pickles is the size of a horse, with the last sheet of homework hanging out of his mouth. Ms. Pemberton stares at him, and her glasses are halfway down her nose.
+
+    Camera: a medium wide two-shot at eye level, with Pickles on the left and Ms. Pemberton on the right.
+
+    There are no reference pictures this time, so the words have to carry both characters. Pickles: round and green, with five yellow spots along his spine, huge white eyes, three toes on each foot and a stubby tail. Ms. Pemberton: tall, with a brown beehive hairdo, cat-eye glasses on a chain, a red cardigan and a plaid skirt.
+
+    Use what you already have from this chat for the setting and the look, and put our look line last. Write it as one image prompt in five labelled parts, in my order, and nothing else. End with: No text anywhere.

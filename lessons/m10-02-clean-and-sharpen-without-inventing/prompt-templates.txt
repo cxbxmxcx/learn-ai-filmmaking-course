@@ -1,0 +1,23 @@
+PROMPT TEMPLATES
+Learn AI Filmmaking, lesson 10.2: Clean and sharpen without inventing
+
+1. UPSCALE AND CHECK (to an assistant that can drive Resolve Studio and open your renders)
+
+Our film was made at {the resolution your takes were made at}, and our cut just stretches it to {your delivery resolution}. In the Resolve
+project "{your project}", upscale it properly, then check what the upscaler made up.
+
+1. Set Super Scale 2x Enhanced on the {number} video takes: sharpness 0.5, noise reduction 0. Render the timeline "{your timeline}" at
+{your delivery resolution}.
+2. Do it again at sharpness 1.0.
+3. Compare both renders, and one with Super Scale off, against the takes themselves at 1:1. Look at faces, edges against the sky, rope
+and cloth.
+4. Tell me what each upscale added that isn't in the take, with the frames. Measure what you can. Don't guess: if you can't tell, say so.
+
+   Ours: sent word for word with No Quarter (project "No Quarter Finishing", timeline "NQ plain", five takes at 1280x720, delivered at
+   1920x1080). The reply, also word for word, is in the lesson. Swap "rope and cloth" for what your film has: hair, foliage, text, water.
+
+2. MEASURE BEFORE YOU DEFLICKER (to an assistant with ffmpeg)
+
+Here is my film, {your film's file}, and its cut list, {your cut list}. For each shot, measure the brightness of one patch of plain
+background (sky, wall) from frame to frame. Tell me which shots flicker fast (frame to frame), which drift slowly, and which change because
+something moves or the camera pushes in. Don't call anything flicker without the numbers and the frames.

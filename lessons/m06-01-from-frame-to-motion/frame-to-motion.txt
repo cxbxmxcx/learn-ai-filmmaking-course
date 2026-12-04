@@ -1,0 +1,26 @@
+FROM FRAME TO MOTION
+Learn AI Filmmaking, lesson 6.1. Example film: Liability.
+
+WHAT YOU NEED
+- Your animatic (lesson 5.5): a still for every row of your shot table, each row with one action and a length in seconds.
+
+ONE ROW, ONE CLIP
+1. The row's still is the first frame. It decides what's in the shot: the place, the light, who's there.
+2. The prompt is the action only: what moves, what must stay still, the camera, one line of style. Template 1.
+3. One action. Two actions in one clip share its seconds and both come out rushed. Make it two rows.
+4. In Runway: Video, then Keyframe. Still in First Video Frame, prompt below, length set to the row's seconds (it opens at 10 s).
+
+CHOOSING THE MODEL
+- Ask what the row needs. On our storm, with the same frame and prompt:
+  Seedance 2.5: big, slow movement; stayed one wall, and swallowed the sun.
+  Kling 3 Pro: churned, but hardly advanced; nearly a still.
+  Veo 3.1: moved most, and made up a second wall.
+- Price, per second, through our connector on 15 Nov 2026: Seedance 2.5 at 720p 30 credits; Kling 3 Pro at 1080p 12; Veo 3.1 at 720p 20. On 6 Nov (lesson 1.1) the same Seedance cost 43 to 45 a second and Kling 18. Prices change: check yours in the app before you generate.
+- Length: ask for the row's seconds, or the nearest the model offers (Veo: 4, 6 or 8).
+- Test a rule before you trust it. Lesson 1.1 sent Okafor's face to Kling because Seedance was said to refuse photoreal faces. We never tried it. On 15 Nov 2026 Seedance took the same frame and prompt, and the face held.
+
+HAVING A CHAT WRITE IT
+- Give a fresh chat the row and its still, and ask for the prompt in that shape (template 4). Send what comes back as it came, then check the clip.
+
+DONE WHEN
+- The clip does that one thing, starts on your still, and its line is in your cost log: the row, the model, the seconds, the credits, the take.

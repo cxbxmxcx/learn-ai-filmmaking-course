@@ -1,0 +1,43 @@
+LESSON 8.3 · SOUND ACROSS THE CUT
+Learn AI Filmmaking · Module 8 (Sound)
+
+This file is a copy of the shapes and questions from the video, so you can work from them. The teaching is in the video.
+
+THE FIVE SHAPES (picture on top, sound below)
+  HARD CUT    picture  [ A ][ B ]     sound and picture change together. A jolt: use it for shock.
+              sound    [ a ][ b ]
+  L-CUT       picture  [ A ][ B ]     A's sound runs on under B.
+              sound    [ a   ][b]
+  J-CUT       picture  [ A ][ B ]     B's sound starts early, under A: we hear it, then see it.
+              sound    [a][   b ]
+  BRIDGE      picture  [ A ][ B ]     one sound, c, laid across both shots.
+              sound    [ a ][ b ]
+                         [ c   ]
+  MATCH       picture  [ A ][ B ]     the same sound, or one like it, in both: it ties two moments.
+              sound    [s][a][s][b]
+
+WHY IT WORKS
+- The eye sees every cut; the ear can smooth it, so shots feel like one place and time.
+- A J-cut pulls us forward: we hear it, and we want to see it.
+- The ear expects sound to carry on, so a hard cut in sound is a shock.
+- In an AI film each take brings its own sound, and it stops at the cut: a hard cut by default, louder, quieter or a different tone. Keep it where you want it; elsewhere, carry the sound across.
+
+THE COMMON MISTAKES
+1. Cutting every sound with the picture, so every cut jolts.
+2. Chopping a line at the cut.
+3. A hole: a moment of nothing between two clips, which sounds like an accident, not silence.
+4. So many hard cuts that they stop being a shock.
+
+OURS · POINT LAST SEEN
+- L-cut: the radio line (21.6-26.3 s) runs on from shot 7 (the radio) under shot 8.
+- J-cut: "Help... over here..." (27.2 s) in shot 8, before we see the shape in shot 9 (29.3 s).
+- Hard cut: the music cut dead on the cut to his freeze (33.3 s), leaving breath, forest and rain.
+- Match: the same radio squelch on his radio (21.4 s) and on the eleventh lamp (53.4 s), 32 s apart.
+- The end: the lamp goes out and every sound cuts with it (58.0 s); two seconds of black and silence.
+
+QUESTIONS FOR YOUR CUT
+[ ] Which line or sound should run on over the next shot? (L)
+[ ] Which sound should start early, before its picture? (J)
+[ ] Which one sound could join two shots or scenes? (bridge, match)
+[ ] Where would a hard cut in sound shock, and only there?
+[ ] Any holes between clips? Fill them, or make them a choice.

@@ -1,0 +1,606 @@
+LIABILITY: THE ONE-PAGE SCRIPT, AND THE CONVERSATION THAT MADE IT
+Lesson 2.4, Learn AI Filmmaking
+
+The requests to copy are in prompt-templates.txt, beside this file, each with ours from the conversation below.
+
+
+THE ORDER
+1. The brief. Tell it not to write yet, and ask it what your film is about.
+2. The interview. Eight questions, one at a time.
+3. Options where you're stuck. Say why you like what you like.
+4. One beat at a time. Correct each one before the next.
+5. A fresh reader, in a new chat, with the five questions. Decide what each no means.
+Then format it, and read it out loud with a timer.
+
+You're done when your script fits on one page, every question has an answer you chose, and it reads in under a minute.
+
+
+THE PAGE
+
+EXT. RIDGE - MORNING
+
+Dr. Okafor waves at the android.
+
+                    OKAFOR
+          Good morning.
+
+The android's faceplate turns to her.
+
+                    ANDROID (V.O.)
+          I'm rented by the hour. She says good morning to me
+          every day.
+
+A wall of dust comes over the ridge.
+
+                    ANDROID (V.O.)
+          I have not worked out why.
+
+Dr. Okafor runs back to the sample case.
+
+EXT. CANYON EDGE - STORM
+
+The drilling rig tilts toward the canyon.
+
+                    ANDROID (V.O.)
+          My contract values the rig at nine hundred thousand credits.
+
+Dr. Okafor slides toward the edge.
+
+                    ANDROID (V.O.)
+          It values Dr. Okafor at forty-one thousand.
+
+Close on the android's faceplate. It holds still. It reflects them both, the rig in one half and Dr. Okafor in the other.
+
+The rig falls into the canyon.
+
+                    ANDROID (V.O.)
+          I'm going back for Dr. Okafor. I won't be explaining this.
+
+The android's hand closes on Dr. Okafor's wrist.
+
+INT. CRAWLER - LATER
+
+Dr. Okafor, covered in dust, looks at the android.
+
+                    OKAFOR
+          Good morning.
+
+The android's faceplate turns to her, the same move. The orange stripes on its shoulders are gone.
+
+                    ANDROID (V.O.)
+          The company will bill me for the rig. I've decided I can afford it.
+
+
+THE WHOLE CONVERSATION
+One chat with Claude Sonnet, 10 November 2026, with no other context. Yours will be worded differently. Its short recaps between interview questions are left out, and nothing else is changed.
+
+YOU:
+I'm writing a one-minute short film, and I want you to be my writing partner. The ideas are mine. Here's what I have so far.
+
+LOGLINE:
+A rented security android, whose contract values the drilling rig above the scientists it guards, has one dust storm to decide what it's actually for.
+
+MY FIVE BEATS:
+1. Set-up (10 seconds): Every morning, Dr. Okafor says good morning to the android. It has never worked out why.
+2. Inciting incident (10 seconds): A dust storm comes over the ridge, and she goes back for a sample case.
+3. Conflict (20 seconds): The ground gives way. The rig starts to fall, and she's sliding toward the canyon. Its contract says save the rig.
+4. Turn (10 seconds): It lets the rig go, and catches her.
+5. Final image (10 seconds): In the crawler, covered in dust, she says good morning. The company will bill it for the rig. It's decided it can afford that.
+
+LIMITS:
+60 seconds and 12 shots at most. Each shot is one action that fits in five seconds. Only write what a camera can see or a microphone can hear. No words on screen, because video models get them wrong.
+
+Don't write any script yet. In two sentences, tell me what you think this film is about, so I can check you've understood it.
+
+CLAUDE:
+This film is about a machine that has been told what it is worth and what it is for, and discovers through a small, repeated kindness (a daily "good morning") that it values a person more than its contract does. Its choice to save Dr. Okafor over the rig is its first act of self-definition, and the final good morning shows it accepting the cost of that choice.
+
+YOU:
+Yes, that's the film. Now interview me. Ask me one question at a time about the things you'd otherwise have to guess, and wait for my answer before the next one. Don't suggest answers. Stop after eight questions.
+
+CLAUDE:
+Question 1 of 8: In the set-up, when Dr. Okafor says good morning, what does the android do or say in response, and does that change by the final image?
+
+YOU:
+It never says it back. Its faceplate turns to her, and that's all. At the end she says it and the faceplate turns again, the exact same move. Nothing's changed on the outside. We only know what it's thinking from its voice-over.
+
+CLAUDE:
+Question 2 of 8: Whose voice is the voice-over, and does it speak in the present or look back on events later?
+
+YOU:
+It's the android's own voice. Flat and polite, like it's reading out an invoice. Present tense, as it happens. It doesn't know it's being funny.
+
+CLAUDE:
+Question 3 of 8: What does the android look like, and what is it wearing or carrying, so that a camera can tell it apart from the scientists and from the rig?
+
+YOU:
+Over two metres tall. Scuffed white armour with orange hazard stripes on the shoulders, and one shoulder has a big dent in it. Its head is a smooth black faceplate. No eyes, no mouth, no lights. That's the whole problem. It can't make a face.
+
+CLAUDE:
+Question 4 of 8: Who is Dr. Okafor on screen: how old is she, what is she wearing, and how does she say good morning (tone, and whether she looks at the android when she does)?
+
+YOU:
+She's a Nigerian geologist in her forties with short natural hair. Worn white pressure suit with a teal stripe and a clear bubble helmet, so we can see her face. She looks right at it, gives a wave, says good morning like she means it. She's the only one who ever talks to it.
+
+CLAUDE:
+Question 5 of 8: Where is this set, and what does the rig, the ridge and the canyon look like, including the time of day and the colour of the light before the storm arrives?
+
+YOU:
+A moon of ochre dust and dark rock, under a huge ringed planet. Early morning, low warm light. The rig is a dark steel lattice tower on a ridge above a deep canyon. There's a six-wheeled crawler, cream and rust. The storm is a wall of dust about a kilometre high.
+
+CLAUDE:
+Question 6 of 8: What is in the sample case, and what does it look like when she goes back for it?
+
+YOU:
+Honestly, I hadn't thought about it. Core samples, I suppose. Months of work. It's a beaten-up metal case about the size of carry-on luggage, left sitting on a rock. We never open it. It just has to look worth going back for.
+
+CLAUDE:
+Question 7 of 8: In the conflict and turn, how does the android physically save her, and what exactly do we see happen to the rig as it falls?
+
+YOU:
+The rig tilts toward the canyon first, then she slides after it. It's the choice in one moment. Then the rig goes over the edge and falls into the canyon. We see that. Its hand closes on her wrist. That's it. No big lift, no speech. It just holds on.
+
+CLAUDE:
+Question 8 of 8: In the final image, how do the contract and the bill reach the audience, given that nothing can appear as words on screen?
+
+YOU:
+All through its voice-over. I've been carrying these lines, so keep the words. At the start: "I'm rented by the hour. She says good morning to me every day. I have not worked out why." While she's sliding: "My contract values the rig at nine hundred thousand credits. It values Dr. Okafor at forty-one thousand." Then: "I'm going back for Dr. Okafor. I won't be explaining this." And the last line: "The company will bill me for the rig. I've decided I can afford it."
+
+CLAUDE:
+Interview complete (8 of 8 questions asked and answered). No script written yet, as instructed.
+
+Film understanding (confirmed by the user): a rented security android, whose contract values the rig above the scientists, makes its first act of self-definition by saving Dr. Okafor instead of the rig, and accepts the cost.
+
+Answers gathered:
+1. The android never speaks back. Its faceplate turns to her at the start, and the identical move repeats at the end. Nothing changes outwardly. Its thoughts come only through voice-over.
+2. The voice-over is the android's own voice: flat, polite, like reading out an invoice, present tense. It doesn't know it's being funny.
+3. The android is over 2 m tall, in scuffed white armour with orange hazard stripes on the shoulders and one big dent in a shoulder. Its head is a smooth black faceplate with no eyes, mouth or lights. It cannot make a face.
+4. Dr. Okafor is a Nigerian geologist in her forties with short natural hair. She wears a worn white pressure suit with a teal stripe and a clear bubble helmet, so her face is visible. She looks right at the android, waves and says good morning sincerely. She is the only one who ever talks to it.
+5. The setting is a moon of ochre dust and dark rock under a huge ringed planet, in early morning with low warm light. The rig is a dark steel lattice tower on a ridge above a deep canyon. The crawler is six-wheeled, cream and rust. The storm is a wall of dust about a kilometre high.
+6. The sample case is a beaten-up metal case the size of carry-on luggage, left on a rock. It holds core samples (months of work) but is never opened. It only has to look worth going back for.
+7. The rig tilts toward the canyon first, then she slides after it. That is the choice in one moment. The rig then goes over the edge and falls into the canyon, and we see it fall. The android's hand closes on her wrist. There is no big lift and no speech. It just holds on.
+8. The contract and the bill reach the audience only through the voice-over, and the user wants these exact lines kept:
+ - Start: "I'm rented by the hour. She says good morning to me every day. I have not worked out why."
+ - While she slides: "My contract values the rig at nine hundred thousand credits. It values Dr. Okafor at forty-one thousand."
+ - Turn: "I'm going back for Dr. Okafor. I won't be explaining this."
+ - Last line: "The company will bill me for the rig. I've decided I can afford it."
+
+Open points I noticed but did not raise (the interview is capped at eight questions): the final-beat line says "I've decided I can afford it" while the user's beat text says "It's decided"; the voice-over is in first person throughout. Nothing else is pending. Ready to move to the script when the user says so.
+
+YOU:
+I'm stuck on one moment. It has a blank faceplate, so how do we show it deciding, in the seconds before it goes back for her? Give me ten ways, all things a camera can see. Make them as different from each other as you can. Don't pick one.
+
+CLAUDE:
+Ten ways to show the android deciding, all visible on camera, none picked. The faceplate stays blank in every one.
+
+1. Stillness against motion. Everything in frame is moving: the dust wall, the tilting rig, her sliding. The android alone is dead still for a beat, then moves.
+
+2. Hand and wrist. Its gloved hand starts to reach toward the falling rig, stops mid-air, and the fingers curl open and turn toward her instead.
+
+3. The head turn. The faceplate swings to the rig, holds, then swings to her. Neither turn is hurried, and it is the same kind of move as the good-morning turn.
+
+4. Reflection. The glossy black faceplate mirrors the rig tipping over, then the mirrored image slides away and shows her instead.
+
+5. Feet. A close shot of its boots planted in the dust. One boot lifts and turns away from the rig, then drives forward in the other direction.
+
+6. Orange stripe as an anchor. A shoulder strap or tether linking the android to the rig pulls taut. Its hand unclips it, and the strap whips away into the canyon.
+
+7. Dropping the tool. It is holding or gripping something that belongs to the rig, such as a cable or a rail. It opens its hand and lets go, and the object falls out of frame.
+
+8. Her point of view. Through her bubble helmet, we see the android's black faceplate as she slides. It stays still, then it grows larger in her view as it lunges toward her.
+
+9. Dust on the faceplate. A gust of dust clears from the black faceplate in the same instant it moves, so the clearing and the decision happen together.
+
+10. Silhouette and shadow. The android's long shadow stretches across the ground toward the rig. As it moves, the shadow swings round to point at her.
+
+Note: ideas 4 and 9 use the faceplate itself, so they carry the most risk of reading as a face. Ideas 1, 5, 6 and 7 rely on body and objects only, and are the easiest for a video model to produce reliably.
+
+YOU:
+Number 4, because it's the only one that puts the rig and her in the same picture, which is what the voice-over is doing with the numbers. But a reflection that changes is two actions, and I've got five seconds. What if it shows both at once, the rig in one half and her in the other? Give me five ways to stage that as one five-second shot with one action. Don't pick one.
+
+CLAUDE:
+Five ways to stage the split reflection as one five-second shot with one action. None picked. In every one, the faceplate is a smooth, glossy black curve that shows two things at once, the falling rig and Dr. Okafor, with no eyes, mouth or lights.
+
+1. Left and right halves, android stands still. Extreme close-up of the faceplate, camera fixed. The rig tilts and falls in the left half of the curve, and she slides in the right half. The one action is the android holding perfectly still while both play out in it, and the shot ends when the rig drops out of the left half.
+
+2. Top and bottom halves, camera pushes in. The rig is reflected in the upper curve, and she is in the lower curve, sliding down. The one action is a slow push-in toward the faceplate until the two reflections fill it. This puts the rig above her, matching how the contract ranks them.
+
+3. Faceplate turns to the camera. The android starts side-on, with the faceplate catching the rig on its near edge and her on the far edge. The one action is a single turn toward camera, as in the good-morning move, so the two reflections slide across the curve and end up centred together.
+
+4. Dust wipes across the surface. The faceplate starts dust-covered and shows nothing. The one action is a gloved hand drawing straight across it in one pass. As the dust clears, the rig appears in the cleared half and her in the other, both visible by the end.
+
+5. Over-the-shoulder with no camera move. We shoot over the android's dented shoulder at the faceplate in profile, locked off. The one action is her sliding, so her reflection moves down the curve toward the rig's reflection, which is already tilting. The shot ends with her reflection about to meet the rig's reflection at the faceplate's edge.
+
+Risk note for video models: asking one curved surface to reflect two separate scenes can produce a smeared or invented image. Options 1 and 5 keep the camera still, which gives the model the least to get wrong. Option 3 moves the most.
+
+YOU:
+Number 1. It holds still, with the rig in one half and her in the other. Now let's write it. Write beat 1 only, as plain sentences of what we see and hear. Use my words wherever I gave them, one action per shot. Then stop and wait for me.
+
+CLAUDE:
+Beat 1, set-up (0 to 10 seconds, two shots). Waiting for your reply before I write anything further.
+
+Shot 1 (0 to 5 seconds). Early morning on the ridge, low warm light, the huge ringed planet filling the sky over ochre dust and dark rock. The dark steel lattice rig stands behind, and the cream and rust six-wheeled crawler is parked to one side. The android stands in the foreground, over two metres tall, in scuffed white armour with orange hazard stripes on its shoulders and one badly dented shoulder, its head a smooth black faceplate. Dr. Okafor stands in front of it in her worn white pressure suit with the teal stripe, her face visible through the clear bubble helmet. She looks right at it and gives a wave, and says "Good morning." We hear low wind and her suit's faint hiss. Over the first moments, the android's voice, flat and polite, like reading an invoice: "I'm rented by the hour."
+
+Shot 2 (5 to 10 seconds). Close on the android's black faceplate, nothing on it but a streak of dust and the warm light. The faceplate turns to face her, slowly and smoothly, and stops. That is all it does. We hear wind. Over it, in the same flat voice: "She says good morning to me every day. I have not worked out why."
+
+Notes for you to check:
+- Her "Good morning" is spoken in shot 1, and the faceplate turn is in shot 2, so the turn reads as the android's only reply. At the end, the same turn must be copied exactly, so I have kept it as one plain move.
+- Voice-over runs about 6 to 7 seconds in total across both shots, which fits inside 10 seconds.
+- That uses 2 of your 12 shots.
+
+YOU:
+This has to fit on one page, and you've described everyone again. We know what they look like, so cut all that. Plain short sentences, like "Morning on the ridge. Dr. Okafor waves at the android." And keep the voice-over together, after the faceplate turns. Redo beat 1 that way, then write beat 2 the same way and stop.
+
+CLAUDE:
+BEAT 1: Set-up (0 to 10 seconds)
+
+Shot 1 (5s). Morning on the ridge. Dr. Okafor waves at the android. "Good morning."
+
+Shot 2 (5s). The android's faceplate turns to her. Then, in its flat voice-over: "I'm rented by the hour. She says good morning to me every day. I have not worked out why."
+
+BEAT 2: Inciting incident (10 to 20 seconds)
+
+Shot 3 (5s). A wall of dust comes over the ridge. Wind rises.
+
+Shot 4 (5s). Dr. Okafor runs back to the sample case on the rock. No voice-over.
+
+Timing flag: the voice-over runs about six seconds, but only about four seconds of shot 2 are left after the turn. Either the lines are read quickly, or the last sentence runs over into shot 3. Tell me which.
+
+Waiting for your reply. Nothing further written.
+
+YOU:
+Good catch. Let it run over into shot 3, so the dust arrives under the last line. Now beat 3, same style. Use what I told you about the rig and the slide, and the reflection shot. Then stop.
+
+CLAUDE:
+Change to beats 1 and 2, as you decided: in shot 2 the voice-over is "I'm rented by the hour. She says good morning to me every day." and in shot 3 the dust arrives under "I have not worked out why."
+
+BEAT 3: Conflict (20 to 40 seconds)
+
+Shot 5 (5s). The ground gives way under the rig. Cracks run across the ridge.
+
+Shot 6 (5s). The rig tilts toward the canyon.
+
+Shot 7 (5s). Dr. Okafor slides after it, toward the canyon edge. Voice-over: "My contract values the rig at nine hundred thousand credits."
+
+Shot 8 (5s). Close on the android's faceplate. It holds perfectly still. The rig tilts in the left half of the black curve, and Dr. Okafor slides in the right half. The camera does not move. Voice-over: "It values Dr. Okafor at forty-one thousand."
+
+Shot tally: 8 of 12 used, leaving 4 for beats 4 and 5 (two each). The rig's fall into the canyon is held for beat 4, so beat 3 ends with the android still deciding.
+
+Stopping here and waiting for your reply.
+
+YOU:
+Shots 5 and 6 are one shot: "The drilling rig tilts toward the canyon." We'll see the ground go in that. Keep both contract lines together over her slide, so the two numbers land side by side, then the reflection with no voice over it. Redo beat 3, write beat 4 the same way, and stop.
+
+CLAUDE:
+BEAT 3: Conflict (20 to 40 seconds)
+
+Shot 5 (5s). The drilling rig tilts toward the canyon. The ground goes with it.
+
+Shot 6 (5s). Dr. Okafor slides toward the canyon edge. Voice-over: "My contract values the rig at nine hundred thousand credits. It values Dr. Okafor at forty-one thousand."
+
+Shot 7 (5s). Close on the android's faceplate. It holds perfectly still. The rig tilts in the left half of the black curve, and Dr. Okafor slides in the right half. The camera does not move. No voice-over.
+
+BEAT 4: Turn (40 to 50 seconds)
+
+Shot 8 (5s). The rig goes over the edge and falls into the canyon. Voice-over: "I'm going back for Dr. Okafor. I won't be explaining this."
+
+Shot 9 (5s). The android's hand closes on Dr. Okafor's wrist. She stops sliding. No voice-over, no lift.
+
+Flags:
+- The two contract lines run about six seconds, longer than the five-second slide. Either they are read briskly, or the first line starts at the end of shot 5.
+- Beat 3 is now three shots, 15 seconds, not 20. The film adds up to 55 seconds unless a shot is added or lengthened. Shots used: 9 of 12, so three are spare, and beat 5 needs two.
+
+Stopping here and waiting for your reply.
+
+YOU:
+Let the first line start at the end of shot 5. 55 seconds is fine, I want under a minute. I'd had "I'm going back" before the fall. Over the fall is better, so keep that. Now beat 5, same style. One thing to add: the storm has scoured the orange stripes off its shoulders, and nobody says so. Then stop.
+
+CLAUDE:
+Change to beat 3: the first contract line now starts at the end of shot 5, and the second line finishes over the slide in shot 6.
+
+BEAT 5: Final image (50 to 55 seconds, two shots)
+
+Shot 10 (5s). Inside the crawler, calm after the storm. Dr. Okafor, covered in dust, looks at the android and says "Good morning."
+
+Shot 11 (5s). The android's faceplate turns to her, the exact same move as shot 2. The orange stripes on its shoulders are gone, scoured down to bare white. Nobody mentions it. Then the voice-over: "The company will bill me for the rig. I've decided I can afford it."
+
+Running total: 11 shots, about 55 seconds, one shot spare. Voice-over runs about five seconds, which fits after the turn in shot 11.
+
+Two small things to check:
+- Shot 10 is inside the crawler, so the android needs to be in frame beside her, with the faceplate still. The shot is the greeting only.
+- The dented shoulder stays dented, so the missing stripes are the only change you can see between shots 2 and 11.
+
+Stopping here and waiting for your reply.
+
+YOU:
+That's it. Now put all five beats together as one page: just the action and the lines, with no shot numbers or seconds. Don't change any words.
+
+CLAUDE:
+BEAT 1: Set-up
+
+Morning on the ridge. Dr. Okafor waves at the android. "Good morning."
+
+The android's faceplate turns to her. Then, in its flat voice-over: "I'm rented by the hour. She says good morning to me every day."
+
+BEAT 2: Inciting incident
+
+A wall of dust comes over the ridge. Wind rises. Voice-over: "I have not worked out why."
+
+Dr. Okafor runs back to the sample case on the rock. No voice-over.
+
+BEAT 3: Conflict
+
+The drilling rig tilts toward the canyon. The ground goes with it. Voice-over: "My contract values the rig at nine hundred thousand credits."
+
+Dr. Okafor slides toward the canyon edge. Voice-over: "It values Dr. Okafor at forty-one thousand."
+
+Close on the android's faceplate. It holds perfectly still. The rig tilts in the left half of the black curve, and Dr. Okafor slides in the right half. The camera does not move. No voice-over.
+
+BEAT 4: Turn
+
+The rig goes over the edge and falls into the canyon. Voice-over: "I'm going back for Dr. Okafor. I won't be explaining this."
+
+The android's hand closes on Dr. Okafor's wrist. She stops sliding. No voice-over, no lift.
+
+BEAT 5: Final image
+
+Inside the crawler, calm after the storm. Dr. Okafor, covered in dust, looks at the android and says "Good morning."
+
+The android's faceplate turns to her, the exact same move as before. The orange stripes on its shoulders are gone, scoured down to bare white. Nobody mentions it. Then the voice-over: "The company will bill me for the rig. I've decided I can afford it."
+
+Note: where a line runs across two moments, I kept your placement. "I have not worked out why." is the end of the opening voice-over, and it plays as the dust arrives. The first contract line begins as the rig starts to tilt.
+
+YOU:
+A fresh reader gave me notes, and I agree with three of them. "Calm after the storm" and "Nobody mentions it." can't be shot, so cut them. "The black curve" is never set up, so change that sentence to: "Its faceplate reflects them both, the rig in one half and Dr. Okafor in the other." Also cut every "No voice-over" and "no lift", and cut the beat labels. Don't change any other words.
+
+CLAUDE:
+Morning on the ridge. Dr. Okafor waves at the android. "Good morning."
+
+The android's faceplate turns to her. Then, in its flat voice-over: "I'm rented by the hour. She says good morning to me every day."
+
+A wall of dust comes over the ridge. Wind rises. Voice-over: "I have not worked out why."
+
+Dr. Okafor runs back to the sample case on the rock.
+
+The drilling rig tilts toward the canyon. The ground goes with it. Voice-over: "My contract values the rig at nine hundred thousand credits."
+
+Dr. Okafor slides toward the canyon edge. Voice-over: "It values Dr. Okafor at forty-one thousand."
+
+Close on the android's faceplate. It holds perfectly still. Its faceplate reflects them both, the rig in one half and Dr. Okafor in the other. The camera does not move.
+
+The rig goes over the edge and falls into the canyon. Voice-over: "I'm going back for Dr. Okafor. I won't be explaining this."
+
+The android's hand closes on Dr. Okafor's wrist. She stops sliding.
+
+Inside the crawler. Dr. Okafor, covered in dust, looks at the android and says "Good morning."
+
+The android's faceplate turns to her, the exact same move as before. The orange stripes on its shoulders are gone, scoured down to bare white. Then the voice-over: "The company will bill me for the rig. I've decided I can afford it."
+
+Edits applied: cut "calm after the storm", "Nobody mentions it.", every "No voice-over" and "no lift", and the beat labels; replaced the black-curve sentence with your wording. Nothing else changed.
+
+One thing to check: the reflection paragraph now says "Its faceplate" right after "the android's faceplate", so "Its faceplate reflects them both" repeats the word. I left it exactly as you gave it.
+
+YOU:
+Good catch. Make it "It reflects them both, the rig in one half and Dr. Okafor in the other." Then put the whole page in standard script format, with a scene heading for each place. Don't change, add or remove any other words.
+
+CLAUDE:
+EXT. RIDGE - MORNING
+
+Morning on the ridge. Dr. Okafor waves at the android. "Good morning."
+
+The android's faceplate turns to her.
+
+                    ANDROID (V.O.)
+          I'm rented by the hour. She says good morning to me
+          every day.
+
+A wall of dust comes over the ridge. Wind rises.
+
+                    ANDROID (V.O.)
+          I have not worked out why.
+
+Dr. Okafor runs back to the sample case on the rock.
+
+The drilling rig tilts toward the canyon. The ground goes with it.
+
+                    ANDROID (V.O.)
+          My contract values the rig at nine hundred thousand credits.
+
+Dr. Okafor slides toward the canyon edge.
+
+                    ANDROID (V.O.)
+          It values Dr. Okafor at forty-one thousand.
+
+Close on the android's faceplate. It holds perfectly still. It reflects them both, the rig in one half and Dr. Okafor in the other. The camera does not move.
+
+The rig goes over the edge and falls into the canyon.
+
+                    ANDROID (V.O.)
+          I'm going back for Dr. Okafor. I won't be explaining this.
+
+The android's hand closes on Dr. Okafor's wrist. She stops sliding.
+
+INT. CRAWLER - DAY
+
+Inside the crawler. Dr. Okafor, covered in dust, looks at the android and says "Good morning."
+
+The android's faceplate turns to her, the exact same move as before. The orange stripes on its shoulders are gone, scoured down to bare white.
+
+                    ANDROID (V.O.)
+          The company will bill me for the rig. I've decided I can afford it.
+
+Changes made, and only these:
+- Reflection sentence now reads "It reflects them both, the rig in one half and Dr. Okafor in the other."
+- Two scene headings added: EXT. RIDGE - MORNING and INT. CRAWLER - DAY. The "DAY" is my wording; change it if you want a different time of day.
+- Each "Voice-over:" label, "Then, in its flat voice-over:" and "Then the voice-over:" is now a character cue, ANDROID (V.O.), above the line. The cue replaces those labels, so those lead-in words are gone.
+- Where a quote was inline in an action line ("Good morning."), I left it inline rather than inventing a DR. OKAFOR cue.
+- The first voice-over line is wrapped onto two lines for layout only.
+
+YOU:
+Two things. Put both "Good morning" lines under an OKAFOR cue, the same way as the voice-over. And add a heading, EXT. CANYON EDGE - STORM, before the rig tilts, and make the last heading INT. CRAWLER - LATER. Don't change anything else.
+
+CLAUDE:
+EXT. RIDGE - MORNING
+
+Morning on the ridge. Dr. Okafor waves at the android.
+
+                    OKAFOR
+          Good morning.
+
+The android's faceplate turns to her.
+
+                    ANDROID (V.O.)
+          I'm rented by the hour. She says good morning to me
+          every day.
+
+A wall of dust comes over the ridge. Wind rises.
+
+                    ANDROID (V.O.)
+          I have not worked out why.
+
+Dr. Okafor runs back to the sample case on the rock.
+
+EXT. CANYON EDGE - STORM
+
+The drilling rig tilts toward the canyon. The ground goes with it.
+
+                    ANDROID (V.O.)
+          My contract values the rig at nine hundred thousand credits.
+
+Dr. Okafor slides toward the canyon edge.
+
+                    ANDROID (V.O.)
+          It values Dr. Okafor at forty-one thousand.
+
+Close on the android's faceplate. It holds perfectly still. It reflects them both, the rig in one half and Dr. Okafor in the other. The camera does not move.
+
+The rig goes over the edge and falls into the canyon.
+
+                    ANDROID (V.O.)
+          I'm going back for Dr. Okafor. I won't be explaining this.
+
+The android's hand closes on Dr. Okafor's wrist. She stops sliding.
+
+INT. CRAWLER - LATER
+
+Inside the crawler. Dr. Okafor, covered in dust, looks at the android.
+
+                    OKAFOR
+          Good morning.
+
+The android's faceplate turns to her, the exact same move as before. The orange stripes on its shoulders are gone, scoured down to bare white.
+
+                    ANDROID (V.O.)
+          The company will bill me for the rig. I've decided I can afford it.
+
+Changes made, and only these:
+- Both "Good morning" lines now sit under an OKAFOR cue. In the crawler, that meant dropping "and says" and the inline quote marks from the action line, since the cue now carries the line.
+- Added EXT. CANYON EDGE - STORM before the rig tilts.
+- The last heading is now INT. CRAWLER - LATER.
+
+Note: the first heading is still EXT. RIDGE - MORNING, and the dust and the run back for the case stay under it.
+
+YOU:
+I read it out loud with a timer and it runs a minute eleven. It has to be under a minute. Cut about 45 words, all from the action lines. Don't touch the voice-over or Okafor's lines. Show me the page, then list what you cut.
+
+CLAUDE:
+EXT. RIDGE - MORNING
+
+Dr. Okafor waves at the android.
+
+                    OKAFOR
+          Good morning.
+
+The android's faceplate turns to her.
+
+                    ANDROID (V.O.)
+          I'm rented by the hour. She says good morning to me
+          every day.
+
+A wall of dust comes over the ridge.
+
+                    ANDROID (V.O.)
+          I have not worked out why.
+
+Dr. Okafor runs back to the sample case.
+
+EXT. CANYON EDGE - STORM
+
+The drilling rig tilts toward the canyon.
+
+                    ANDROID (V.O.)
+          My contract values the rig at nine hundred thousand credits.
+
+Dr. Okafor slides toward the edge.
+
+                    ANDROID (V.O.)
+          It values Dr. Okafor at forty-one thousand.
+
+Close on the android's faceplate. It holds still. It reflects them both, the rig in one half and Dr. Okafor in the other.
+
+The rig falls into the canyon.
+
+                    ANDROID (V.O.)
+          I'm going back for Dr. Okafor. I won't be explaining this.
+
+The android's hand closes on Dr. Okafor's wrist.
+
+INT. CRAWLER - LATER
+
+Dr. Okafor, covered in dust, looks at the android.
+
+                    OKAFOR
+          Good morning.
+
+The android's faceplate turns to her, the same move. The orange stripes on its shoulders are gone.
+
+                    ANDROID (V.O.)
+          The company will bill me for the rig. I've decided I can afford it.
+
+WHAT I CUT (40 words, all from action lines; voice-over, Okafor's lines and headings untouched)
+- "Morning on the ridge." (4; the heading already says it)
+- "Wind rises." (2)
+- "on the rock" after "sample case" (3)
+- "The ground goes with it." (5)
+- "canyon" in "slides toward the canyon edge" (1)
+- "perfectly" in "holds perfectly still" (1)
+- "The camera does not move." (5)
+- "goes over the edge and" in "The rig goes over the edge and falls into the canyon" (5)
+- "She stops sliding." (3)
+- "Inside the crawler." (3; the heading already says it)
+- "exact" and "as before" in "the exact same move as before" (3)
+- "scoured down to bare white" (5)
+
+Caveats:
+- 40 words is a little short of your 45. I stopped there because the next candidates cost something you chose: "It holds still." (3), "covered in dust" (3), and "to her" in the last faceplate line (2). Tell me if you want any of those cut.
+- Two cuts lose detail you set up. We no longer say the ground gives way or that the rig goes over the edge. The tilt and the fall carry it.
+- I haven't timed it. At the pace of your 71-second read, 40 fewer words should bring it to about 58 seconds, which is close to the limit. Please re-time it.
+
+
+THE FRESH READER'S ANSWER
+A new chat with no memory of the conversation above. It was given the logline, the five beats, the page as it stood before the notes, and the five questions.
+
+1. Mine: YES.
+All five beats are present and in your order. The only characters are Dr. Okafor and the android, and the only places are the ridge, the rig, the canyon and the crawler, which you named. The sample case and the crawler are both in your beats. The one addition is a visual detail: "The orange stripes on its shoulders are gone, scoured down to bare white." That is a new prop detail, not a new character, place or story event, but you didn't ask for it.
+
+2. Seen: NO.
+Most lines can be shot or recorded, but a few cannot:
+- "calm after the storm" is a mood, not something a camera sees.
+- "Nobody mentions it." is the absence of an action, so there is nothing to shoot.
+- "The rig tilts in the left half of the black curve, and Dr. Okafor slides in the right half." The "black curve" is never set up earlier, so a crew couldn't tell what to shoot.
+
+3. One action: NO.
+Several shots hold more than one action or thing to look at:
+- "The rig goes over the edge and falls into the canyon." plus "The android's hand closes on Dr. Okafor's wrist. She stops sliding." (the fall, the grab and the stop in a 10-second beat).
+- "Dr. Okafor, covered in dust, looks at the android and says 'Good morning.'" followed by "The android's faceplate turns to her... The orange stripes on its shoulders are gone... Then the voice-over: 'The company will bill me for the rig. I've decided I can afford it.'" (a line of dialogue, a turn, a visual reveal and a voice-over in one 10-second beat).
+- "The rig tilts in the left half... and Dr. Okafor slides in the right half." (two actions in one frame).
+- "Morning on the ridge. Dr. Okafor waves at the android. 'Good morning.'" together with the faceplate turn and the voice-over line, which is likely too much for 5 seconds.
+
+4. Fits: NO.
+The beats add up to 60 seconds, but the draft never numbers its shots or times them. By my count it implies about 11 shots as written. If each shot is cut down to one action (see question 3), beats 3, 4 and 5 each need extra shots, and the total goes past 12. Beats 4 and 5 are also tight for time. Beat 4's voice-over, "I'm going back for Dr. Okafor. I won't be explaining this.", has to fit over the rig falling and the catch. Beat 5 has to fit "Good morning", the turn, the stripes and two voice-over sentences in 10 seconds.
+
+5. Fresh: YES.
+These moments wouldn't turn up in another film like this:
+- "My contract values the rig at nine hundred thousand credits." followed by "It values Dr. Okafor at forty-one thousand." The android's choice is stated as a price list.
+- "The android's faceplate turns to her, the exact same move as before." The morning greeting comes back as the ending.
+- "The company will bill me for the rig. I've decided I can afford it." The rescue is turned into a bill the android agrees to pay.

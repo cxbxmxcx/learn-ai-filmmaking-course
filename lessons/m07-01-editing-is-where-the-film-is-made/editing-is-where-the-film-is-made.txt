@@ -1,0 +1,54 @@
+EDITING IS WHERE THE FILM IS MADE
+Learn AI Filmmaking, lesson 7.1. Example film: Burnout. (A copy of what the video teaches.)
+
+THE IDEAS
+- The edit is the final rewrite: a working editors' saying. A film is written on paper, again when it's shot, and again in the edit.
+  The edit decides what the audience sees, in what order and for how long, and so what they feel. Done well, nobody notices it.
+- The editing mindset (the book's chapter 6): three habits. Story first: every cut serves the story, or it goes. Time and emotion: the
+  edit stretches or squeezes a moment, and so sets how it feels. The invisible cut: most cuts are never noticed, so the audience
+  stays in the film.
+- Films remade in the edit: Annie Hall (shot at about two and a half hours with a murder-mystery strand; cut by Ralph Rosenblum
+  and Wendy Greene Bricmont to a love story of about 95 minutes; Best Picture). Star Wars (1977): the first cut didn't work; three new editors re-cut it and rebuilt the
+  final battle; they shared the editing Oscar. Jaws: the mechanical shark kept breaking, so the film was cut around it, the shark
+  shown late and briefly; Verna Fields won the editing Oscar.
+- A failed generation is a broken shark. Before you pay for a re-take, ask: can I cut around it? When a neighbouring shot carries
+  the beat, cut around it.
+- Story first, on Burnout: row 11 has a flaw, and the story runs straight from row 10 to row 12 without it, so it goes.
+- Two kinds of shot: the generated shot (what the model made) and the editing shot (whatever sits between two cuts). One generation
+  can hold several editing shots, and you can trim, split or drop them (7.4 drops two shots of 6.7's run 2, punches in on one
+  and trims it).
+- Emotion first. Walter Murch's Rule of Six (In the Blink of an Eye): emotion 51%, story 23%, rhythm 10%, eye-trace 7%, the 2D plane
+  of the screen 5%, the 3D space of action 4%. A cut that keeps the feeling is a good cut, even if it breaks a rule.
+
+WHAT YOU NEED
+- Your fix list from your dailies (lesson 6.6) and your take log with costs.
+
+STEPS
+1. Paste both into a fresh chat with the template, and ask it to price each fix as a re-take.
+2. Check its sums yourself. Ours came to 1,370 credits (the colour grade left out, as it isn't one take), and our own sum matched.
+   Of those priced fixes, three are made: row 30 in this lesson (cut straight from row 29 to row 31), and one each in 7.2 and
+   7.4. The rest come later in this module. Not one of them needs a credit.
+   Some faults no edit can hide: most of those were re-shot in 6.7.
+3. Remember a re-take can fail too: our row 30 failed twice. Its board frame already had both of them staring into the lens with
+   no door, and the model kept it. So before paying for a third take, we cut around it: row 31 carries the beat.
+
+YOU'RE DONE WHEN
+- You have the number: what your edit is worth before you've made a cut.
+
+NEXT
+- 7.2: whose scene is it?
+
+SOURCES
+- The editing mindset: the book (AI Filmmaking, 2nd ed.), chapter 6, adapted from Norman Hollyn's teaching.
+- "The edit is the final rewrite", said by working editors: Craig Wood (Eternals), https://blog.frame.io/2021/11/15/art-of-the-cut-eternals/ ;
+  the editors of Ad Astra, https://www.provideocoalition.com/art-of-the-cut-with-the-editors-of-ad-astra/
+- Annie Hall: https://www.tcm.com/articles/71589/behind-the-camera-annie-hall-1977 ;
+  https://cinemontage.org/wendy-greene-bricmont-annie-hall/ ; Ralph Rosenblum, When the Shooting Stops... the Cutting Begins.
+- Star Wars (1977): https://inverse.com/entertainment/marcia-lucas-most-important-star-wars-scene-death-star ;
+  https://slashfilm.com/2184197/marcia-lucas-star-wars-dead-obituary/
+- Jaws: https://catalog.afi.com/Catalog/MovieDetails/55193 ;
+  https://thedailyjaws.com/blog/2021/11/30/remembering-verna-fields-the-genius-editor-behind-jaws
+- Flags from the research: the Star Wars and Jaws credits are shared or disputed (said here as "three new editors" and "the film
+  was cut around it"); Murch's weights are from secondary summaries of his book.
+- Walter Murch, In the Blink of an Eye (1995), the Rule of Six; summary:
+  https://nofilmschool.com/2016/11/6-rules-good-cutting-according-oscar-winning-editor-walter-murch

@@ -1,0 +1,29 @@
+MATCHING CHECKLIST
+Learn AI Filmmaking · Module 10 · Lesson 3: Colour grading
+
+Matching isn't making shots identical. It's making the cuts invisible. Everything here works in Resolve's free version.
+
+BEFORE YOU TOUCH A WHEEL
+[ ] Correct and match first, then the look, then check every cut again.
+[ ] Judge on the scopes, not by eye. On the Color page, open the parade (RGB Parade).
+    Left to right is the frame. Height is brightness. One trace each for red, green and blue.
+
+COMPARE LIKE WITH LIKE
+[ ] Pick one thing that should be the same in every shot: a sky, a wall, the sea, a face.
+[ ] Measure it either side of every cut: its brightness and its colour (on the parade, or blue over red).
+[ ] Don't chase the whole frame's brightness. A face or dark clothes filling the frame is a jump in content, not a mismatch.
+[ ] Ask why a shot is different. Ours: S3's prompt asked for grey fog.
+
+MATCH
+[ ] Reference: the shots that already agree. Move the fewest shots the least distance.
+[ ] Primaries: lift for the darks, gain for the brights, per channel.
+[ ] Leave each shot its own light. Ours: S1's mist keeps its blacks above zero.
+[ ] Skin first (book, fig. 13.16): check skin on the vectorscope in every shot with people.
+[ ] Measure every cut again after the match.
+
+THE LOOK
+[ ] Take it from your own prompts.
+[ ] Try it three ways on one shot; say what each one feels like; keep the one the story needs.
+[ ] One recipe, the same on every shot, after the match.
+[ ] Check skin on the vectorscope after the look. If it's pulled to the centre, keep the skin out (a qualifier).
+[ ] Check every cut again.

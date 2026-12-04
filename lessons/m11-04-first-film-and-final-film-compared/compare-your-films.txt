@@ -1,0 +1,72 @@
+LEARN AI FILMMAKING · 11.4 · FIRST FILM AND FINAL FILM COMPARED
+
+Saying "the new one looks better" is true, and it teaches you nothing. Compare like an editor:
+the same moment in both, one stage at a time, and for every difference, one question:
+did a decision make it, or did the tool?
+
+YOUR FILMS: STEPS
+1. Find your first film (the one you kept in lesson 1.4) and your finished master (10.5).
+2. Pick three moments that match: the opening, the turn, the ending. Note the times in each.
+3. Play each pair side by side, or one straight after the other.
+4. Go stage by stage. Write one line for each difference, and mark it DECISION or TOOL.
+5. Listen to both, with your eyes closed, for the sound.
+6. Post the pair to the community with your three best lines.
+
+THE WORKSHEET
+Moment 1 · first film at ____ · final film at ____
+Moment 2 · first film at ____ · final film at ____
+Moment 3 · first film at ____ · final film at ____
+
+Story · first ____ · final ____ · decision or tool ____
+Shots · first ____ · final ____ · decision or tool ____
+The cut · first ____ · final ____ · decision or tool ____
+Sound · first ____ · final ____ · decision or tool ____
+Effects · first ____ · final ____ · decision or tool ____
+The look · first ____ · final ____ · decision or tool ____
+
+Useful measures (an assistant can run these for you):
+- The shots: count them the same way in both films (scene detection), and divide the running time by the count (seconds per shot).
+- The longest hold: which shot, and how long.
+- Repeats: any shot used twice, and whether it was on purpose.
+- The colour: the average colour of each world or scene. Measure it before the grade too, to see what the grade really changed.
+
+OURS: THE TRAVELER, 2024 AGAINST 2026 (MEASURED)
+
+Story
+  2024: he travels from world to world; nothing costs him; "Where to next?"
+  2026: every jump costs him years (his hand); the old man at the start is him
+  Decision (M2)
+
+Shots
+  2024: he stands and looks: the desert holds 6.2 s, the river 8.6 s; near the end he runs
+  2026: he runs, crouches into the storm, shields his face
+  Mostly decision (M3, M6); the new model moves better
+
+The cut
+  2024: 22 shots in 80.5 s, 3.7 s each; the same watch insert twice
+  2026: 34 shots in 65.3 s, 1.9 s each; 0.42-1.25 s in the cascade; one repeat, on purpose (the opening, to close the loop)
+  Decision (M7)
+
+Jumps
+  2024: four, each through a blue portal
+  2026: the jump changes as the film goes (grass into sand, trees out of the dunes, clothes mid-run, worlds on the watch face); embers composited in Fusion
+  Decision (M9); newer effects models helped
+
+The look
+  2024: 8 places, hue 77°-120°: one yellow-green band
+  2026: 12 worlds, hue 33°-279°, and 42°-277° before the grade: the spread came from the worlds we chose and the light we named
+  Decision (M3); the grade (M10) matched the shots and warmed his hand back to skin
+
+Tool
+  2026: cleaner pictures, better motion, the same man from shot to shot, a sharper finish, the cascade cut inside one take (because we asked)
+
+WHERE NEXT
+- Make another film. Remake your first, the way we remade The Traveler.
+- The Tool Desk page keeps the tools and prices current as the models change.
+- The book, AI Filmmaking (BPB), goes deeper on every stage.
+- Topics this course left out:
+  - directing a performance;
+  - training your own characters;
+  - the director's pass on rhythm and subtext;
+  - festivals and longer films;
+  - open models you run yourself.

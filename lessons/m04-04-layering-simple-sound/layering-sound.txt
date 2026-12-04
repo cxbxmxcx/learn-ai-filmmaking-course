@@ -1,0 +1,28 @@
+LAYERING SOUND BY HAND
+Learn AI Filmmaking, lesson 4.4. DaVinci Resolve 21 (the free version is fine), the Edit page. Windows keys; on a Mac, Alt is Option.
+
+A TRACK FOR EACH SOUND
+- Right-click an audio track's header and choose Add Track. The new audio track goes in just below the one you clicked.
+- Name it: click its name (Audio 2), type the new one, press Enter.
+- Drag the sound from the media pool onto the track, where it should start.
+
+A LEVEL FOR EACH CLIP
+- Each audio clip has a volume line across its waveform. Drag it down to make the clip quieter, up to make it louder. Hold Shift for small steps.
+- Watch the meters while it plays: open the Mixer (top right). Keep them out of the red.
+- Ours: the sea at -6 dB, so it sits under the music.
+
+FADES
+- Hover over the clip: a small handle appears at each top corner. Drag the left one in for a fade in, the right one in for a fade out.
+- Ours: the sea fades in over 1 second and out over 2.
+
+A DIP: THE MUSIC, LOWERED UNDER A VOICE
+- Hold Alt and click the music's volume line to make a keyframe. Make four: a little before the words, where the dip should be full, where it should end, and a little after.
+- Drag the middle two down. The line slopes down, holds, and slopes back up.
+- Ours: 0 dB at 10.25 s, -10 dB at 10.5 s and 12.75 s, 0 dB at 13.25 s, under her words at 10.68 to 12.6 s.
+- Measured on Resolve's renders: her line went from about 3 dB above everything under it to about 9.5 dB.
+
+CHECK IT
+- Play it. Point to the track, the level and the fades, and, for a voice, the dip.
+
+FOR LESSON 4.5
+- Pick a sound that belongs to one shot: a door, a splash, a line someone says. In 4.5 you'll start it before that shot's picture (a J-cut) or let it run on after (an L-cut). A sound under the whole film, like our sea, can't do that.

@@ -1,0 +1,33 @@
+BURNOUT: RE-SHOOTING ROWS 9-29
+Learn AI Filmmaking, lesson 6.7. The same 21 rows, 39 seconds of the cut.
+
+                         6.5: ONE ROW AT A TIME      6.7: ONE PROMPT A RUN, ON SEEDANCE 2.5
+TAKES IN THE CUT
+Takes                    21 (3 of them tests)        3
+Footage                  75 seconds                  39 seconds: the length of the cut
+Credits                  1,164                       1,170
+
+THROWN AWAY
+                         4 failed tests, 14 s, 168   4 first tries (Flash, Kling), 51 s, 922
+
+ALL IN
+                         25 takes, 89 s, 1,332       7 generations, 90 s, 2,092
+
+The takes in the cut cost about the same either way. Seedance 2.5 costs more a second (30 credits, against about 15.5 on average for
+6.5's takes, most of them Kling 4 at 12), but it made only the 39 seconds the cut needs, where 6.5 made 75. What cost more was finding
+the right model. What the one-prompt way bought is one Vic, one Rosa and one car through every cut, and 39 seconds shot for
+39 in the cut. Our first try on Seedance 2.5 Flash, with one Kling 4 test, cost 922 credits (4
+generations, 51 seconds). Each model broke one run (Flash run 3's direction, Seedance 2.5 run 1's sides) and both breaks flip out in
+the edit; we chose Seedance 2.5 for the picture, and because a run costs too much to redo.
+
+6.7, take by take (Runway, 720p):
+- M1-F1: run 1 (rows 9-15), seedance-2.5-flash, 12 s, 240 credits. keeper: seven shots in order; Vic the same man in every shot, Rosa with a scar, but over her right brow (her sheet has it through the left; review 2); night neon look; we hear 'Pull over. I'm taking the car' (8.74-10.4 s). Last shot frames her eyes with the pistol beside her head.
+- M1-K1: run 1 (rows 9-15), kling-4, 12 s, 142 credits. fail: makes the cuts and holds both faces and the three-door car, but the look goes to grey daylight, one shot cuts outside the car, and Rosa holds the gun (5.6-6.4 s). Says the line (7.38-9.8 s).
+- M2-F1: run 2 (rows 16-22), seedance-2.5-flash, 12 s, 240 credits. keeper: seven shots in the prompt's order; Rosa and Vic the same people in every shot; we hear 'You can have it when it stops.' (3.04-4.22 s) in her close-up. Weak spot: the window shot (8.2-10.2 s) shows an arm at the glass, then rain outside; the pistol is hard to see leaving.
+- M3-F1: run 3 (rows 23-29), seedance-2.5-flash, 15 s, 300 credits. keeper with breaks: the same three-door orange hatchback in every shot and the bikes pursue then stop at the gap; but screen direction runs right to left in shots 1 (0-2.5 s), 3 (4.6-6.3 s), 6 (the bikes, 10.7-12.2 s) and 7 (the car driving away, 12.2-15.1 s), though the prompt says left to right six times (header and five shots); and the last shot ends on a covered deck, not the roof corner (kept: the bags are there). Fix in the edit: flop shots 1, 3, 6 and 7 (found in review round 1).
+- M3-S1: run 3 (rows 23-29), seedance-2.5, 15 s, 450 credits. keeper: the same three-door orange hatchback in every shot; shots 1-4 run left to right as asked (car ahead of the bikes, up the ramp, off the edge, across the gap); 5 lands toward the lens with sparks; 6 the two bikes ride toward the lens and stop at the wall; 7 the car slows toward the rubbish bags, driving away. No direction breaks (the Flash take had four).
+- M1-S1: run 1 (rows 9-15), seedance-2.5, 12 s, 360 credits. keeper with the sides swapped in four shots: seven shots in order, Vic the same man throughout, his line word for word at 8.24-10.22 s. Shots 3, 4, 6 and 7 (3.67-6.38 s, 7.88-12.06 s) are shot from the front, with Vic frame left and Rosa right; shot 5 (6.38-7.88 s) is from behind, with Rosa left, as the prompt's seating and run 2. Fix in the edit: flip shots 3, 4, 6 and 7. A flip mirrors Vic's ring (shot 4) and Rosa's scar (shot 7); neither reads at speed.
+- M2-S1: run 2 (rows 16-22), seedance-2.5, 12 s, 360 credits. keeper: the shots in order (the wrench and the window share one detected span, 6.79-9.96 s), both faces held through the fight, Rosa's line word for word at 2.34-3.46 s; Vic ends staring at his empty hand, the ring on it.
+
+Rows 9-15 alone, in 6.5: seven generations, 24 seconds made for 12 in the cut, 352 credits. In 6.7: one generation, 12 seconds, 360 credits.
+Source: m06-05 take-log.json and m06-07 takes.json. Runway balance 18,576 before the Flash try, 15,857 after the Seedance 2.5 runs.

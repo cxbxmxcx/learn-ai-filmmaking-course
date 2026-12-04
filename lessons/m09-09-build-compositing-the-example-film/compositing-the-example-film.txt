@@ -1,0 +1,32 @@
+BUILD: COMPOSITING THE EXAMPLE FILM
+Learn AI Filmmaking, lesson 9.9
+
+THE LAYER PLAN (one layer per job)
+- Plate: the shot the effect sits in. If the effect must appear from nothing, make a clean plate first (an image edit), and check
+  it lines up with the real plate.
+- Element: the effect alone, on black or cut out.
+- Matte: what shows where.
+- Holdout: what stands in front of the effect (a keyer inside a shape that follows the object, not a box).
+- Look: colour, haze, softness, grain, matched to the plate.
+- Shadow: the element itself, blurred, darkened, laid faintly on the ground.
+- Sound: one layer per source, placed where it comes from.
+
+JUDGE EVERY RENDER IN THE SHOT
+- Play it, then look at stills at the moments that matter.
+- Measure what you can: how long something is see-through, the frame the effect arrives against the frame the reaction starts,
+  how much a held-out area changes, how much darker the ground is.
+- Check the ten pillars (lesson 9.2). A miss in a composite is usually a layer you didn't make.
+
+PROMPT, COMPOSITE, OR BOTH
+- Prompted takes are good at what's hard to build: scale, dust, interaction.
+- Composites are good at what's hard to say: occlusion, timing, shadow.
+- When a prompted take with a locked camera gets close, fix the rest in layers.
+- Every trick has a tell. Name it before you ship.
+
+YOUR FILM: STEPS
+[ ] Pick your effects beat and write its layer plan, one layer per job.
+[ ] Make a clean plate if you need one, and check it lines up.
+[ ] Send the assistant one step at a time, in plain words.
+[ ] Judge every render in the shot, with a number where you can.
+[ ] Check the ten pillars; add a layer for each miss.
+[ ] Build the sound as layers; post one prompted effect and one composite.

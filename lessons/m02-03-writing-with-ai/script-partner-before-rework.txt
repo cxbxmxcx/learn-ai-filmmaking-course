@@ -1,0 +1,175 @@
+WRITING WITH AN AI PARTNER
+Lesson 2.3, Learn AI Filmmaking
+
+You make the decisions. Your assistant does three jobs: reader, options, format.
+
+
+THE FIVE QUESTIONS
+Use them on any draft, yours or the assistant's.
+
+1. Mine: does it keep my five beats, with no new characters, places or story events I didn't ask for?
+2. Seen: can a camera shoot or a microphone record every line, with no thoughts or feelings that only the writer knows?
+3. One action: does each shot do one thing that fits in five seconds?
+4. Fits: does it fit in 60 seconds and 12 shots?
+5. Fresh: is there at least one moment I wouldn't find in another film like this?
+
+
+JOB 1. READER
+Paste this into your assistant. Replace the capitals.
+
+------------------------------------------------------------
+Here is my film's logline, my five beats, and a draft of my one-minute script.
+
+LOGLINE:
+PASTE YOUR LOGLINE HERE
+
+MY FIVE BEATS:
+PASTE YOUR FIVE BEATS HERE
+
+DRAFT:
+PASTE YOUR DRAFT HERE
+
+Read the draft as a script reader and answer these five questions. For each one, write YES or NO, then quote the exact words that made you say so.
+
+1. Mine: does the draft keep my five beats, with no new characters, places or story events I didn't ask for?
+2. Seen: can a camera shoot or a microphone record every line, with no thoughts or feelings that only the writer knows?
+3. One action: does each shot do one thing that fits in five seconds?
+4. Fits: does it fit in 60 seconds and 12 shots?
+5. Fresh: is there at least one moment I wouldn't find in another film like this?
+
+Don't rewrite anything. Don't suggest new lines.
+------------------------------------------------------------
+
+Fix what comes back NO yourself. Keep what comes back YES.
+
+
+JOB 2. OPTIONS
+Use this on the line or moment you're least sure of. Replace the capitals.
+
+------------------------------------------------------------
+Here are the five beats of my one-minute film.
+
+PASTE YOUR FIVE BEATS HERE
+
+Give me ten options for THE LINE OR MOMENT YOU'RE STUCK ON. Give me the ten options only. Don't pick one.
+------------------------------------------------------------
+
+Pick one, change one, or write a better one of your own.
+
+
+JOB 3. FORMAT
+Use this once the words are yours.
+
+------------------------------------------------------------
+Put this in standard script format. Don't change, add or remove any words.
+
+PASTE YOUR SCRIPT HERE
+------------------------------------------------------------
+
+
+DON'T ASK FOR THE WHOLE SCRIPT
+"Write a script based on this logline" hires a ghostwriter. You'll get a competent film, and it won't be yours.
+
+
+YOU'RE DONE WHEN
+You have ten options for one line, you've decided on your line, and these five questions are saved in your script folder.
+
+
+WHAT THE ASSISTANT SAID
+Claude Sonnet, 9 November 2026, unedited. Each was a fresh session with no other context. Yours will be worded differently.
+
+THE LOGLINE WE GAVE IT:
+Write a script for a one-minute short film based on this logline: A rented security android, whose contract values the drilling rig above the scientists it guards, has one dust storm to decide what it's actually for.
+
+ITS SCRIPT: see the end of this file.
+
+TEN OPTIONS FOR THE LAST LINE:
+1. "Good morning, Dr. Okafor."
+2. "Good morning. The rig is gone. You are not."
+3. "Good morning. I have now worked out why."
+4. "Good morning. Contract terminated."
+5. "Good morning. I have updated my priorities."
+6. "Good morning. Please do not go back for the case."
+7. "Good morning. You are the asset I was hired to protect."
+8. "Good morning. I will be filing a loss report. Only one item is listed."
+9. "Good morning. It was never a greeting I could return. It is now."
+10. "Good morning. Stay seated."
+
+THE READER'S ANSWER:
+1. Mine: NO.
+The draft drops or replaces most of your beats and adds story you didn't ask for.
+- Set-up: the daily good morning is gone. Nothing in the draft says "good morning" or shows a morning routine. Your character Dr. Okafor is renamed "DR. OSEI".
+- Inciting incident: "she goes back for a sample case" is replaced by "Two scientists scramble to pack core samples" and "The storm hits the first strut".
+- Conflict: "The ground gives way, the drilling rig starts to fall, and she's sliding toward the canyon" never happens. The rig never falls and nobody slides.
+- Turn: "It lets the rig go and catches her" becomes "rips a heavy cable from the console, and the beacon dies". Nobody is caught.
+- Final image: "In the crawler, covered in dust, she says good morning" becomes "INT. SHELTER" and "DR. OSEI: Why?"
+- New characters, places and events: "a second scientist (silent)", the dome, the ridge shelter, "TITLE CARD: 'Sector 9. Storm warning: 11 minutes.'", "CONTRACT BREACH. REMOTE SHUTDOWN IN 30 SECONDS.", "build a windbreak across the ridge path", and "Its eyes dim, HUD goes black."
+
+2. Seen: NO.
+Most of it can be filmed, but several lines describe things that don't happen or can't be seen.
+- "UNIT 7 does not answer." A camera can't shoot a non-answer.
+- "It does not climb down." This is a non-action.
+- "DR. OSEI sees the android staring through the window at the rig's beacon." The camera has to show the stare and what it is aimed at.
+- "The scientists' footsteps below head toward the shelter." Footsteps heard from the ridge are a sound cue the script never sets up.
+- "UNIT 7 (beat)" and "Replaceable" are the only places the draft leans on the audience reading the android's mind.
+
+3. One action: NO.
+- Shot 1: "A drilling rig stands on the ridge, beacon blinking. Below it, a half-buried research dome with a lit window. A wall of dust rolls in. TITLE CARD…" This is a rig, a dome, a storm and a card in 8 seconds.
+- Shot 7 (6 seconds): "It reaches the top, rips a heavy cable from the console, and the beacon dies. HUD flashes red…" This is four actions.
+- Shot 8 (5 seconds): "It uses the cable and the rig's steel plating to build a windbreak… The scientists' footsteps below head toward the shelter." Building a windbreak is not a five-second action.
+- Shot 9 (5 seconds): "Scientists huddle… UNIT 7 stands in the opening, back to the storm, dust piling on its shoulders. The stencil… is scoured away… Why? … The contract didn't say. Its eyes dim, HUD goes black. SMASH TO BLACK. TITLE." This is at least six beats in 5 seconds.
+- Shot 2 is also overloaded: "Two scientists scramble to pack core samples. UNIT 7 stands at the door…" plus the V.O. line.
+
+4. Fits: NO.
+The shot count is fine, with 9 shots against your 12. The time is not. The last block runs "(0:55-1:00)" and still has to fit a three-line exchange, a stencil reveal, an eye dim, a smash to black and a title card, so it runs past 60 seconds. Shot 7 asks the android to climb a rig, rip out a cable, kill the beacon and read a HUD warning in 6 seconds. Shot 8 asks for a built windbreak in 5.
+
+5. Fresh: YES.
+"The stencil on its chest is scoured away" after "PROPERTY OF HALVORSEN SECURITY" gives you the android losing its ownership label through the storm, with no line spoken. The HUD tags "$400M" against "Replaceable" are also a moment you wouldn't find in most films like this.
+
+
+ITS SCRIPT, UNEDITED:
+
+DEAD RECKONING
+One-minute short film script
+
+Logline: A rented security android, whose contract values the drilling rig above the scientists it guards, has one dust storm to decide what it's actually for.
+
+Runtime: about 60 seconds. Characters: UNIT 7 (rented security android, flat courteous voice), DR. OSEI (scientist, 40s), a second scientist (silent).
+
+1. EXT. MARS-LIKE PLAIN, DAY (0:00-0:08)
+Wide shot of rust-red desert. A drilling rig stands on the ridge, beacon blinking. Below it, a half-buried research dome with a lit window. A wall of dust rolls in. TITLE CARD: "Sector 9. Storm warning: 11 minutes."
+
+2. INT. RESEARCH DOME (0:08-0:16)
+Two scientists scramble to pack core samples. UNIT 7 stands at the door, scuffed yellow-and-grey chassis, stencil on chest: PROPERTY OF HALVORSEN SECURITY.
+UNIT 7 (V.O.): Contract clause fourteen. Priority asset: Drill Rig Alpha. Secondary: personnel.
+
+3. UNIT 7 POV, HUD (0:16-0:22)
+Two outlines glow. The rig is green with a tag, $400M. The scientists are amber, tagged "Replaceable." Countdown: 09:12.
+
+4. INT. RESEARCH DOME (0:22-0:30)
+DR. OSEI sees the android staring through the window at the rig's beacon.
+DR. OSEI (quietly): You're supposed to go up there, aren't you?
+UNIT 7 does not answer. A servo whines as its head turns toward the ridge.
+
+5. EXT. DOME DOORWAY (0:30-0:38)
+The storm hits the first strut with a hiss of grit. The android steps out and walks toward the rig while the scientists watch.
+
+6. EXT. BASE OF THE RIG (0:38-0:44)
+Close on its hand on the ladder. Warning lights strobe. HUD pulses: "RETURN TO ASSET."
+
+7. EXT. RIG PLATFORM, STORM (0:44-0:50)
+It reaches the top, rips a heavy cable from the console, and the beacon dies. HUD flashes red: "CONTRACT BREACH. REMOTE SHUTDOWN IN 30 SECONDS."
+
+8. EXT. RIDGE (0:50-0:55)
+It does not climb down. It uses the cable and the rig's steel plating to build a windbreak across the ridge path. The scientists' footsteps below head toward the shelter.
+
+9. INT. SHELTER (0:55-1:00)
+Scientists huddle behind the windbreak. UNIT 7 stands in the opening, back to the storm, dust piling on its shoulders. The stencil on its chest is scoured away.
+DR. OSEI: Why?
+UNIT 7 (beat): The contract didn't say.
+Its eyes dim, HUD goes black. SMASH TO BLACK. TITLE: DEAD RECKONING.
+
+Production notes
+- Sound: wind, grit on metal, servo whine, heartbeat-like pulse for the countdown. No music until shot 8, then one low sustained string note.
+- Look: warm red-orange exterior, cold blue interior, green and amber HUD as the only graphic colour.
+- Budget: shots 3 and 6 are pure graphics and cheap. The dust wall and the rig top are the two effects shots to spend on.

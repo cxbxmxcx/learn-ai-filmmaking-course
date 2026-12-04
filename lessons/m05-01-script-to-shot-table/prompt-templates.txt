@@ -1,0 +1,166 @@
+PROMPT TEMPLATES
+Learn AI Filmmaking, lesson 5.1: Script to shot table
+
+Every prompt this lesson shows, in the order it shows them, ready to copy. Replace each {blank in curly brackets} with your own film's details and leave the rest word for word. Under each template is ours, as we sent it for Burnout, so you can see one filled in. Send each one in a new chat unless it says otherwise.
+
+The steps around these prompts, and what our chat sent back each time, are in shot-table-steps.txt, beside this file.
+
+
+1. THE BARE REQUEST (optional: to see what a table leaves out)
+   The last paragraph of the book's Prompt 4.1. Paste your script, then this under it.
+
+    {paste your script here}
+
+    ## Given the above script create a table of visual descriptions for each shot that would be used to capture the scene. Be sure to keep the descriptions concise and only describe visual elements and what a camera would see, with no other commentary. Create as many descriptions as you need and number them accordingly.
+
+   What came back for us: 38 rows of about ten words each, with no cast and no look. Test one (prompt 4) to see what that costs.
+
+
+2. THE MASTER PROMPT
+   Built on the book's (chapter 4, Prompts 4.2, 4.4 and 4.5; chapter 5, Prompt 5.1). Ours: the blocks, the Script line and Seconds columns, the DECISIONS block, and "one action per shot". Fill in SCRIPT, CAST, LOOK and FEEL from your script and your look book. Leave DECISIONS empty until prompt 3 has been answered.
+
+    You are a storyboard creator. You review film scripts and break them into the shots needed to film them.
+
+    SCRIPT
+    {paste your script here}
+
+    CAST
+    {each character or key object, as: NAME [description from your look book]}
+
+    LOOK
+    {your style words and your look line}
+
+    DECISIONS
+    {anything every shot depends on that the script doesn't say}
+
+    FEEL
+    Mood: {one or two words}
+    Tone: {one or two words}
+    Pace: {fast or slow, in a few words}
+
+    TASK
+    Make a table of every shot needed to film this script, in order. Use these columns:
+    - Shot: the shot number.
+    - Script line: the words of the script that this shot covers, copied from the script.
+    - First frame: only what the camera sees at the moment the shot starts. Begin with the framing and the camera angle. Each time a name from CAST appears, put its description after it in square brackets. End with the LOOK.
+    - Action: the one thing that happens during the shot, and the camera move if there is one, in film terms.
+    - Cut: how this shot goes to the next one. Choose from: CUT, FADE IN, FADE OUT, DISSOLVE, WIPE, MATCH CUT, JUMP CUT, L-CUT, J-CUT, CROSS ZOOM.
+    - Seconds: how long the shot is on screen.
+
+    REMEMBER
+    - Only what is in the script. Don't add anything, and don't leave anything out.
+    - One action per shot. If a script line holds two actions, make two shots.
+    - Describe only what a camera would see. No commentary.
+    - Repeat the description in brackets in every row a character appears in. Each row will be read on its own by a picture model that never sees the other rows.
+    - Pay attention to the mood, tone and pace when you choose the shots and the cuts.
+
+    Give me the table as a Markdown table, and nothing else.
+
+   Ours, with our answers in it (the third chat):
+
+    You are a storyboard creator. You review film scripts and break them into the shots needed to film them.
+
+    SCRIPT
+    FADE IN:
+    EXT. ALLEY - NIGHT
+    Rain pours onto a wet alley as an alarm bell rings.
+    Vic runs out of a doorway carrying a bag.
+    [... the rest of our script, pasted whole; the whole prompt is at the end of shot-table-steps.txt ...]
+    FADE OUT.
+
+    CAST
+    ROSA [a Latina woman in her thirties with short dark hair, a scar through her left eyebrow, a scuffed brown leather jacket and black driving gloves]
+    VIC [a big man in his fifties in a rumpled dark suit, with grey stubble and a gold signet ring]
+    THE HATCHBACK [a battered orange 1980s three-door hatchback with a dented bonnet, round headlights and black bumpers]
+    THE BAG [a black canvas holdall]
+    THE GUN [a small black pistol]
+    POLICE CARS [dark blue saloon cars with blue and red roof lights]
+    POLICE MOTORBIKES [dark blue motorbikes, each with a rider in a black helmet and a yellow jacket]
+    TRUCKS [plain white box trucks]
+    THE FERRY [a small white car ferry with a steel ramp at its stern]
+    THE CAR PARK [an open concrete multi-storey car park]
+
+    LOOK
+    Photoreal action film still, shot at night in the rain on a modern digital cinema camera, with natural sensor grain, motion blur and spray. Lighting: low-key and hard with high contrast and deep blacks, from magenta and teal neon and orange sodium street lamps mirrored in the wet road. No text anywhere.
+
+    DECISIONS
+    - The film is 16:9, every shot.
+    - The whole film runs about 90 seconds. No shot is longer than 5 seconds.
+    - They drive on the right. THE HATCHBACK is left-hand drive: ROSA sits on the left and VIC on the right.
+    - In every outside shot THE HATCHBACK travels from the left of the frame to the right, and whoever is chasing it travels the same way.
+    - The comic beat is VIC landing in the rubbish bags. It is played straight, with no reaction shot.
+
+    FEEL
+    Mood: tense
+    Tone: dry, with one comic beat
+    Pace: fast, with lots of movement and cuts
+
+    TASK
+    Make a table of every shot needed to film this script, in order. Use these columns:
+    - Shot: the shot number.
+    - Script line: the words of the script that this shot covers, copied from the script.
+    - First frame: only what the camera sees at the moment the shot starts. Begin with the framing and the camera angle. Each time a name from CAST appears, put its description after it in square brackets. End with the LOOK.
+    - Action: the one thing that happens during the shot, and the camera move if there is one, in film terms.
+    - Cut: how this shot goes to the next one. Choose from: CUT, FADE IN, FADE OUT, DISSOLVE, WIPE, MATCH CUT, JUMP CUT, L-CUT, J-CUT, CROSS ZOOM.
+    - Seconds: how long the shot is on screen.
+
+    REMEMBER
+    - Only what is in the script. Don't add anything, and don't leave anything out.
+    - One action per shot. If a script line holds two actions, make two shots.
+    - Describe only what a camera would see. No commentary.
+    - Repeat the description in brackets in every row a character appears in. Each row will be read on its own by a picture model that never sees the other rows.
+    - Pay attention to the mood, tone and pace when you choose the shots and the cuts.
+
+    Give me the table as a Markdown table, and nothing else.
+
+
+3. ASK FIRST (before the table)
+   Put this in front of the master prompt, with DECISIONS still empty, and send both. Answer the questions that come back: a description of a thing goes under CAST, with its name; everything else goes under DECISIONS.
+
+    Below is the prompt I'm going to use to turn my script into a shot table. Don't make the table yet. Read the prompt, the script and my notes, then list the things you would have to make up to write that table: things every shot depends on that nothing here tells you. Give them as questions, at most six, in one list. Don't suggest answers. I'll answer them and put the answers under DECISIONS.
+
+
+4. TEST ONE ROW
+   No wording to add. Copy one row's First frame cell, word for word, and paste it on its own into your picture model. Then give your video model that picture and the row's Action cell, word for word. Ours, row 6:
+
+    First frame (to GPT Image): Wide low-angle shot from the street at the mouth of a narrow rain-soaked alley, with the hatchback [a battered orange 1980s three-door hatchback with a dented bonnet, round headlights and black bumpers] at the left of the frame just inside the alley, rain streaking through the lamplight. Photoreal action film still, shot at night in the rain on a modern digital cinema camera, with natural sensor grain, motion blur and spray. Lighting: low-key and hard with high contrast and deep blacks, from magenta and teal neon and orange sodium street lamps mirrored in the wet road. No text anywhere.
+
+    Action (to Kling 3.0 Pro, with the picture): The hatchback slides sideways out of the alley mouth, travelling from the left of the frame to the right, throwing up spray. The camera pans right with it.
+
+
+5. CHECK ONE ACTION PER ROW
+   In the same chat as the table.
+
+    Check your table against one rule: one action per shot. List every row whose Action column holds more than one action, with the row number and the two actions. Don't fix anything yet, and don't give me the table again.
+
+
+6. YOUR DECISIONS (in the same chat)
+   After its list comes back: take out what it added, split what should be two shots, keep what you want in one.
+
+    Good. Here are my decisions.
+
+    Rows {row numbers}: take out the action you added, so each row holds only what the script says.
+    Row {row number}: split it into two shots, {the first action} and then {the second}.
+    Rows {row numbers} stay as they are. Each one is a move and its result, and I want it in one shot.
+    Leave the borderline rows alone.
+
+    Give me only the rows that changed, as a Markdown table with the same six columns and their new shot numbers. Under the table, tell me the new number of rows and the new total of seconds. Don't give me the whole table again.
+
+   Ours:
+
+    Good. Here are my decisions.
+
+    Rows 27, 37 and 41: take out the action you added, so each row holds only what the script says.
+    Row 36: split it into two shots, the landing and then the ramp closing.
+    Rows 30, 32 and 33 stay as they are. Each one is a move and its result, and I want it in one shot.
+    Leave the borderline rows alone.
+
+    Give me only the rows that changed, as a Markdown table with the same six columns and their new shot numbers. Under the table, tell me the new number of rows and the new total of seconds. Don't give me the whole table again.
+
+
+7. ONE LINE CHANGED (optional: what we tried in run 3)
+   The master prompt again, in a new chat, with only the Pace line changed. Every run is a new table, so keep the one you like and change rows in its chat.
+
+    Pace: {fast or slow, in a few words}
+
+    Ours: Pace: slow, with long holds and few cuts

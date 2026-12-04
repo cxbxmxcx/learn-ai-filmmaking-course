@@ -1,0 +1,199 @@
+THE FIVE-PART SHOT PROMPT
+Learn AI Filmmaking, lesson 3.4. The five parts, the three rules, the prompts we used, what came back, the request we typed, and the whole conversation.
+
+A model takes what you say literally, and it makes up what you leave out. Five parts leave less out. Three rules keep what you say to what the camera can see.
+
+THE FIVE PARTS
+Write them in this order.
+
+  1. Camera
+    How we see it: the framing, the angle and the point of view (lesson 3.1). In a video prompt, the camera move goes here too (lesson 3.2).
+
+  2. Subject
+    Who or what, and what they look like. The model has never met your character, so describe them every time.
+
+  3. Action
+    What is happening. One thing. In a still, that means one moment.
+
+  4. Setting
+    Where and when: the place, what is in it, and who else is there.
+
+  5. Look
+    The style, then your look line (lesson 3.3), last.
+
+  Then "No text.", as you have written since your first film.
+
+WHERE THE SHAPE COMES FROM
+
+  Google's guide to prompting its video model, Veo 3.1, gives a five-part formula: [Cinematography] + [Subject] + [Action] + [Context] + [Style & Ambiance]. The book uses it in chapter 10. We shortened three of the names: cinematography is camera, context is setting, and style and ambiance is look.
+  The guide: https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-veo-3-1
+
+  The book also notes that another model's guide adds a sixth part, constraints: short phrases for what you don't want. "No text" is one.
+
+YOUR FIRST FILM'S PROMPT, IN FIVE PARTS
+Lesson 1.1, shot 1. You were already writing most of the shape.
+
+  Camera: "Wide shot" and "Slow push in."
+  Subject: "a single patched grey sail"
+  Action: "emerging from thick fog"
+  Setting: "on a flat calm sea at dawn"
+  Look: "Cold blue dawn light, haze, real ocean water, 35mm film look, fine grain."
+
+ONE PROMPT, A PART AT A TIME
+One prompt for our film, with one sentence added each time. No reference pictures. Each prompt ended "No text, letters, numbers, logos or watermarks anywhere."
+
+  1. Camera only
+    "Wide shot, low angle, from a seated child's point of view at desk height."
+    What came back: a photograph of an empty classroom, seen from a seat. The model chose the place and the style.
+
+  2. Add the subject
+    "A round green dinosaur with five yellow spots along his spine, huge white eyes with round black pupils, three toes on each foot and a stubby tail, as big as a bus."
+    What came back: the dinosaur, on the lawn outside a school, with a school bus beside him. We wrote "as big as a bus" and got a bus.
+
+  3. Add the action
+    "His head has just burst up through the ceiling, and broken plaster is falling around him."
+    What came back: he is indoors now, with his head through the ceiling. The room is empty.
+
+  4. Add the setting
+    "A small classroom: ten children sit frozen at small wooden desks with their mouths open, their teacher stands beside a blank green blackboard, bunting hangs along the wall, and a half-eaten globe lies on the floor."
+    What came back: the class, the teacher, the bunting and the globe, all in a glossy computer-animated look.
+
+  5. Add the look
+    "Stop-motion clay animation still: handmade plasticine characters with visible fingerprints and sculpting-tool marks, big expressive eyes and simple shapes, a handmade miniature school set of card, wood and fabric, bright cheerful primary colours (tomato red, sunflower yellow, sky blue, grass green), the shallow depth of field of a macro lens on a miniature set. Funny, warm and made for children; not CG, not glossy, no plastic sheen. Lighting: high-key and bright with low contrast, soft even warm daylight streaming in through the classroom windows with plenty of soft fill and no hard shadows."
+    What came back: the same scene in clay. Our film.
+
+  Every part you write is a decision you take back from the model.
+
+THE THREE RULES
+They are from the book, chapter 3. The first two names here are ours; the book's names are in brackets.
+
+  1. Write only what the camera sees ("Inclusive of the shot")
+    The book: "a prompt should only describe elements visible in the shot and nothing else."
+    Leave out the backstory, what people feel, and what happens next. Write what is in this frame.
+    Our test: we asked for a close-up of the teacher and added the story.
+      "Close-up of Ms. Pemberton, a tall clay teacher with a brown beehive hairdo, cat-eye glasses on a chain and a red cardigan. She is shocked, because her pupil Theo brought his pet dinosaur to show-and-tell, and it has just eaten the whole homework pile and grown to the size of a horse, and ten children are watching to see what she will do."
+    What came back: the boy, the dinosaur, the homework and the children. Not a close-up.
+    The close-up with only what is in the frame:
+      "Close-up, eye level. The face of Ms. Pemberton, a tall clay teacher with a brown beehive hairdo, cat-eye glasses on a chain and a red cardigan, fills the frame: her eyes are wide, her mouth is a small round O, and her glasses have slid halfway down her nose. Behind her, a blank green blackboard, out of focus. Nothing else in the frame."
+    If you mention it, expect to see it.
+
+  2. The same details, in the same words ("Include consistent details")
+    Every prompt starts from nothing. Keep one description of each character and paste it into every prompt, word for word.
+    Our test: three shots that say "Pickles, a pet dinosaur" gave three different dinosaurs: one with a yellow crest, one with a frill, one with red spikes. The same three shots with "Pickles, a round green dinosaur with five yellow spots along his spine, huge white eyes with round black pupils, three toes on each foot and a stubby tail" gave three that are much closer. They are not identical. Lesson 3.5 closes that gap with a character sheet.
+    The catch: in the close-up, the description listed his toes and his tail, and the model fitted his whole body into the frame to show them, in two takes out of two. With those words taken out, two takes out of two showed his head. So paste the details this shot can see. Rule 1 still applies.
+
+  3. Don't rely on luck
+    A retake is fine when a shot is nearly there, and the book notes that a retake can show you something you had not thought of. But when takes keep coming back wrong, or keep coming back different, the prompt is missing something. Change the prompt.
+    Our test: a line of our script, pasted in as a prompt, gave a horse-sized dog three times out of three. The line never says dinosaur.
+
+YOUR TURN
+
+  1. Take your three shots.
+  2. For each one, paste the script line into your chat with the request below.
+  3. Answer its list: choose one moment and one framing, and describe each character.
+  4. Have it write the prompt in five labelled parts, with your look line last and "No text" at the end.
+  5. Use the same words for the same character in all three prompts.
+  6. Generate each prompt twice. If the two takes disagree about something that matters, write it into the prompt.
+
+  You are done when you have three prompts in five parts, and two takes of each that agree.
+
+THE REQUEST WE TYPED (change the part in square brackets)
+It is also in prompt-templates.txt, beside this file, as a template with blanks, with our answers message and the five-part prompt.
+
+  From now on I'm writing every image prompt in five parts, in this order: camera, subject, action, setting, look. Here's the next line of my script:
+
+  [Pickles eats the homework pile. Pop: he's the size of a horse, and Ms. Pemberton's glasses slide down her nose.]
+
+  Suppose I pasted that line into an image model exactly as it is. Don't rewrite it yet. Go through the five parts and tell me, for each one, what the model would have to make up. Then list anything in the line that a camera can't show in one still picture.
+
+  We typed it into the same chat as lessons 3.1 to 3.3, so the assistant already knew the film and its look line. In a new chat, start with a sentence or two about your film, and paste your look line.
+
+WHAT TO DO WITH ITS ANSWER
+
+  Answer the list yourself. Choose the one moment. Choose the framing. Paste in your description of each character. Then ask for the prompt in five labelled parts, and say what goes last. Our second message, in the conversation below, is an example.
+
+A CHECK FOR ANY PROMPT
+
+  - Can you point to each of the five parts?
+  - Is there one action, or one moment?
+  - Is everything in it something the camera can see in this shot?
+  - Are the character's words the same as in your other prompts?
+  - Does it end with your look line and "No text"?
+
+WHAT WE TESTED, AND WHAT WE DIDN'T
+
+  - Words only. No picture in this lesson's tests had a reference picture, so none of the characters is on model. In the three takes of the assistant's prompt the dinosaur has a long neck, and our Pickles is round. The prompt says "round" and says nothing about his neck.
+  - Every test is small: one, two or three generations, on one image model (GPT Image, on a ChatGPT plan), on one day. The lesson gives the counts. Your model may behave differently, so run the test on yours.
+  - The close-up test. The two prompts differ by one clause: "three toes on each foot and a stubby tail". The head is about the same size in all four pictures, so the camera did not move back. With the clause, the model drew a body small enough to fit in the frame.
+  - Why the script line gave a dog, we don't know. The line names "Pickles" and never says what he is.
+  - The pasted script line has no "No text" in it, and the dog pictures have scribbles on the homework. In one take of the five-part prompt, which does end "No text anywhere.", the sheet of homework has small boxes and squiggles on it. Check for stray marks.
+  - The first picture of the cats and dogs is from a test made for an earlier lesson. Its prompt was "Photoreal film still: it's raining cats and dogs on the deck of a pirate ship, wide shot, 35mm anamorphic."
+  - "The shot we want" at the start of the part-by-part page is from lesson 3.1. It was made with reference pictures and a prompt the assistant wrote.
+  - This lesson spent no Runway credits. The one clip in it is the first shot of your first film, from lesson 1.1 (60 credits then).
+  - The five parts work for video prompts too. The camera move joins part 1, and the action becomes something that happens over the length of the clip. That is Module 6.
+
+THE WHOLE CONVERSATION
+
+WHAT WOULD THE MODEL MAKE UP?
+The same conversation as lessons 3.1, 3.2 and 3.3 (`../../m03-01-film-language-for-prompts/assets/session-shots.txt`, then `../../m03-02-moving-the-camera/assets/session-camera.txt`, then `../../m03-03-lighting/assets/session-light.txt`), carried on with the same Claude Sonnet on 11 November 2026. Unedited. Its last turn there was the look line that begins "Lighting: high-key and bright with low contrast".
+
+YOU:
+From now on I'm writing every image prompt in five parts, in this order: camera, subject, action, setting, look. Here's the next line of my script:
+
+"Pickles eats the homework pile. Pop: he's the size of a horse, and Ms. Pemberton's glasses slide down her nose."
+
+Suppose I pasted that line into an image model exactly as it is. Don't rewrite it yet. Go through the five parts and tell me, for each one, what the model would have to make up. Then list anything in the line that a camera can't show in one still picture.
+
+CLAUDE:
+If you pasted the line as it is, the model would have to invent most of every part.
+
+**1. Camera: everything.** The line has no framing, angle, point of view or lens. The model would pick its own, probably a generic medium shot at eye level. It wouldn't know whether you want the kid's low angle, a wide view of the room or a close-up of Ms. Pemberton's face. It also wouldn't know whether the glasses or the horse-size dinosaur is the main thing to see.
+
+**2. Subject: almost everything.** The line names Pickles and Ms. Pemberton, but gives no look for either of them.
+- Pickles: nothing says he is a round green dinosaur with yellow spots, or that he is clay.
+- Ms. Pemberton: nothing says she is a clay teacher, what she wears or how old she is. It doesn't even say she wears glasses before they slide.
+- The homework pile: nothing says how tall it is or what it looks like (loose sheets, a stack, a basket).
+- The kids: they aren't mentioned, so the model might leave them out or invent a different number.
+
+**3. Action: the order and the moment.** The line describes a sequence (he eats, pop, he grows, her glasses slide). The model has to choose which instant to draw. It also has to guess what Pickles is doing with his body and mouth, what Ms. Pemberton's face and hands are doing, and how far down her nose the glasses are.
+
+**4. Setting: the whole room.** The line gives no place at all.
+- The model would not know it's a small classroom, or where the teacher, desks, blackboard and windows are.
+- It would not know where the homework pile sits or how much room a horse-size Pickles has in there.
+- The scale reference is missing: "the size of a horse" only works if the model can compare him to the kids and furniture.
+
+**5. Look: the style, light and mood.** The line has none.
+- The model would pick its own medium, probably not handmade clay stop-motion with fingerprints.
+- It would pick its own lighting, instead of your bright, soft, warm window daylight.
+- It would pick its own colours and tone, so it might come out scary or realistic instead of a safe kids' comedy.
+
+**What a camera can't show in one still picture**
+- **"Eats the homework pile".** Eating takes time, so a still can show a mouth full of paper or a half-eaten pile, but not the act of eating.
+- **"Pop".** This is a sound and a sudden change, so a still can't show the pop itself, only the result (a bigger Pickles). The viewer can't see he was smaller a moment ago.
+- **"He's the size of a horse".** A still can show only the size he is now. The idea that he grows from small to horse size is a before-and-after that needs two pictures or motion.
+- **"Glasses slide down her nose".** The sliding is movement. A still can show the glasses halfway down her nose, but not that they are sliding.
+- **The cause and effect between the two actions.** That the glasses slide because he grew is a link across time, and a single picture can't show it. You would need to show it by putting the pile, the bigger Pickles and the slipping glasses in one frame.
+
+YOU:
+Here are my answers.
+
+One moment only: just after the pop. Pickles is the size of a horse, with the last sheet of homework hanging out of his mouth. Ms. Pemberton stares at him, and her glasses are halfway down her nose.
+
+Camera: a medium wide two-shot at eye level, with Pickles on the left and Ms. Pemberton on the right.
+
+There are no reference pictures this time, so the words have to carry both characters. Pickles: round and green, with five yellow spots along his spine, huge white eyes, three toes on each foot and a stubby tail. Ms. Pemberton: tall, with a brown beehive hairdo, cat-eye glasses on a chain, a red cardigan and a plaid skirt.
+
+Use what you already have from this chat for the setting and the look, and put our look line last. Write it as one image prompt in five labelled parts, in my order, and nothing else. End with: No text anywhere.
+
+CLAUDE:
+Camera: Medium wide two-shot at eye level, Pickles on the left of the frame and Ms. Pemberton on the right, both fully visible from head to knees.
+
+Subject: Pickles, a round green clay dinosaur the size of a horse, with five yellow spots along his spine, huge white eyes, three toes on each foot and a stubby tail. Ms. Pemberton, a tall clay teacher with a brown beehive hairdo, cat-eye glasses on a chain, a red cardigan and a plaid skirt.
+
+Action: Just after the pop, one frozen moment. Pickles stands there, newly horse-size, with the last sheet of homework hanging out of his mouth. Ms. Pemberton stares up at him in stunned silence, and her glasses are halfway down her nose.
+
+Setting: A small, cramped clay classroom with desks, a blackboard and tall windows. Ten clay kids sit at their desks in the background, watching, and the horse-size Pickles fills most of the room beside them, so his size is easy to compare. The homework pile is gone, with only a few stray scraps of paper on the floor.
+
+Look: Handmade clay stop-motion style with visible fingerprints in the clay, bright saturated kids' comedy colors, a miniature-set feel. Lighting: high-key and bright with low contrast, soft even warm daylight streaming in through the classroom windows with plenty of soft fill and no hard shadows.
+
+No text anywhere.

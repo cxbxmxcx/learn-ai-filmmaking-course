@@ -1,0 +1,69 @@
+BOARD CRAFT
+Learn AI Filmmaking, lesson 5.3: Storyboard craft
+
+Plan a scene before you draw it. Three rules a board follows, shot to shot, and how to mark them. Each frame can be good on its own and still break one of these.
+
+
+0. PLAN FIRST
+
+Ask your chat for two things before any picture: an overhead plan, in words (where everyone is, which way they move, which side the camera stays on), and a panel list (shot, facing, the cut into the next panel, a sound note, a first-frame prompt). The prompt is template 1 in prompt-templates.txt.
+
+
+1. KEEP THE DIRECTION (THE 180-DEGREE LINE)
+
+Picture your scene from above. Draw the path of the main action, and keep the camera on one side of it: that is the 180-degree line. On one side, everything keeps moving the same way across the screen from shot to shot. Cross it, and it turns round between cuts.
+
+If something really turns, show the turn on screen, in one shot.
+
+Write the direction into every first frame, as left or right of frame ("facing left", "at the right of frame"). A picture model reads words like "behind him" as far away, not as a side.
+
+
+2. KEEP THE PLACE
+
+Every new place opens wide, so the viewer knows where they are. Then every prompt names the place, with the same words each time, and every frame keeps an anchor in sight (ours: the helicopter's searchlight, in all eleven).
+
+
+3. GIVE EVERY CUT WHAT IT NEEDS
+
+Every transition asks something of the frames either side of it. The book's ten (chapter 4, Prompt 4.4):
+
+  CUT          The rules above: same direction, same place.
+  FADE IN      Opens a film or a scene from black.
+  FADE OUT     Closes it to black.
+  DISSOLVE     One shot melts into the next: time passing, or a link between them.
+  WIPE         One shot pushes the other off the screen: a bold change of place.
+  MATCH CUT    A shape, a position or a movement carries across the cut.
+  JUMP CUT     The same framing, with only time moved on.
+  L-CUT        The sound runs on past the cut.
+  J-CUT        The next shot's sound starts before the cut.
+  CROSS ZOOM   A fast zoom in, then out on the next shot: energy, a jolt.
+
+A jump cut needs the same frame. Don't prompt the second frame from scratch: send the first frame back with one change (template 2). Picture models don't count well, so if a number matters, the board's note carries it.
+
+The cut also sets the pace: hard cuts and short panels speed a scene up; a dissolve, an L-cut or a longer panel slows it down.
+
+
+MARK IT ON THE BOARD
+
+  A solid arrow      what moves in the frame, and which way.
+  An open arrow      what the camera does.
+  The cut            ringed, under each panel.
+  A dashed arrow     wherever sound crosses a cut: whose sound, and which way it runs (J: back under the shot before; L: on under the shot after).
+                     Dashed, so it never reads as a solid arrow for what moves.
+
+Then mark what still fails, with the rule it breaks: DIRECTION, PLACE or CUT. A frame that fails for another reason (it shows too much, or the model can't draw it) is a difficult shot: lesson 5.4.
+
+
+OURS, FROM POINT LAST SEEN (BEATS 5 TO 8, 11 PANELS)
+
+  Plan        The camera stays south, so west is always screen left. Daniel faces left in 1-4, the beam comes in from the right in 5 and 6, he turns on screen in 7, and he faces right in 8-11.
+  Place       Panel 1 is the wide. Every prompt opens with the same place words. The searchlight is in all eleven frames.
+  Cuts        1 J-CUT (the voice says "Daniel" over the wide), 3 MATCH CUT (a birch trunk at the left edge of 3 and of 4), 6 L-CUT (the voice runs on over the turn), 8 L-CUT (boots and breath), 9 JUMP CUT (10 made by editing 9), 11 FADE OUT.
+  DIRECTION   2: the searchers' lamps are on the left, where the voice should be. The prompt said "far behind".
+  5.4         5 and 6: show too much of the creature, in a film that keeps it half-seen.
+  Planned first, 3 of 11 frames still fail; the jump cut's frame was made by editing, not prompting.
+
+
+DONE WHEN
+
+The camera keeps one side, the place opens wide, and every cut has what it needs. Every frame has its arrows, every pair has its cut, and every failure has a rule.

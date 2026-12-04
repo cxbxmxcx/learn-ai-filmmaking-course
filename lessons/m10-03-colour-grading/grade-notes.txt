@@ -1,0 +1,66 @@
+GRADE NOTES
+Learn AI Filmmaking · Module 10 · Lesson 3: Colour grading
+
+Grade notes are what you decide before the grade is built. In 10.4 you hand them to an assistant, which builds the grade in Resolve and checks it on the scopes. Fill in yours under ours.
+
+==========================================================
+OURS: NO QUARTER
+(the clean master from 10.2: films/no-quarter/film/renders/nq-clean.mov)
+==========================================================
+
+THE LOOK, FROM THE FILM'S OWN WORDS
+  Our prompts said: "Cold blue dawn light" (five of six shots). S3 said: "Cold grey fog, desaturated teal and steel tones".
+  The look: cold blue dawn. A little less red, a little more blue, less saturation. No power curve: it crushed her face.
+  Not warm (it says safety). Not hard contrast (it says violence, too early in the story).
+
+WHAT WE MEASURED (Resolve's renders; the same corner of sky, x 1300-1900, y 0-150, 3 frames either side of each cut)
+  Sky, blue over red, at each cut:  S1|S2 1.45|1.19   S2|S3 1.16|1.15   S3|S4 1.15|1.22   S4|S5 1.23|1.23   S5|S6 1.20|1.22
+  Brightness jumps (whole frame):   -21  +43  +21  -40  +33   -> content (her face, the bright sky), not mismatch: they stay
+  S1's darkest 1%: 37 of 255 (mist). Every other shot reaches 0.
+  Her skin (S2, S5), on the vectorscope: 9.6 and 8.3 out from the centre (full scale about 128), near the skin-tone line, 3 degrees
+  apart: it already agrees. Skin first: check it before anything else.
+
+1. REFERENCE
+   S4, S5 and S6: they already agree (1.22-1.23). They stay as they are. Move the fewest shots the least distance.
+
+2. MATCH (primaries, one node per shot)
+   S1: the lavender out and the darks down (Resolve showed Lift -0.02 / -0.06 / -0.09, Gain 1.07 / 1.05 / 0.94).
+       Its darkest 1% from 37 to 17 (of 255), not to black: mist lifts the blacks. (A thin mast still touches 0.)
+   S2, S3: a touch more blue.
+   Check: every cut within 0.025 blue over red. (Ours: 1.255|1.243, 1.213|1.228, 1.227|1.217, 1.23|1.227, 1.20|1.224.)
+
+3. THE LOOK (one recipe, after the match, the same on every shot)
+   In Resolve's Primaries (as Resolve shows it): Gain R 0.91, G 0.99, B 1.08; Lift R -0.01, G 0.00, B +0.01; Saturation 41 (from 50).
+   (The same as an ASC CDL: slope 0.92 / 0.99 / 1.07, offset -0.01 / -0.002 / +0.012, saturation 0.82, power 1.)
+   Check: the sky reads 1.33-1.40 blue over red; then see note 6 (two cuts drift after the look).
+
+4. KEEP HER SKIN OUT OF THE LOOK  (the first job for 10.4)
+   The look on the whole frame pulls her skin to the centre of the vectorscope: from 9.6 to 2.8 (S2), 8.3 to 3.0 (S5). It goes grey.
+   A qualifier on her skin, so it keeps its own colour near the skin-tone line.
+
+5. S1'S PINKER HORIZON  (for 10.4)
+   The match takes the lavender out of the sky, but it turns the horizon clouds left of the sail pinker (blue over red 1.13 -> 0.96).
+   A secondary: a qualifier or a window on the horizon.
+   The match also clips red in the brightest pink clouds (about 0.4% of S1's pixels): bring them back in the same secondary.
+
+6. CHECK EVERY CUT AGAIN, AND ONE LAST MATCH  (for 10.4)
+   On the parade, and with the sky's blue over red. After the look, two cuts drift apart: S2|S3 0.029 and S5|S6 0.047 (more than 0.025).
+   Brightness jumps that are the shots themselves stay.
+
+==========================================================
+YOURS
+==========================================================
+
+THE LOOK, FROM YOUR OWN PROMPTS
+  Your prompts said: "{THE LIGHT AND COLOUR WORDS IN YOUR PROMPTS}"
+  The look: {ONE LINE}.   Not: {A LOOK THAT WOULD SAY THE WRONG THING, AND WHY}.
+
+WHAT YOU MEASURED
+  {THE SAME THING AT EVERY CUT: A SKY, A WALL, A SEA, A FACE. ITS BRIGHTNESS AND ITS COLOUR, EITHER SIDE OF EACH CUT}
+
+1. REFERENCE: {THE SHOTS THAT ALREADY AGREE}
+2. MATCH: {EACH SHOT THAT MOVES, AND WHICH WAY}. What stays: {WHAT IS THE SHOT'S OWN LIGHT, LIKE OUR MIST}
+3. THE LOOK: {ONE RECIPE, THE SAME ON EVERY SHOT}
+4. SKIN: {WHOSE SKIN, IN WHICH SHOTS; CHECKED ON THE VECTORSCOPE BEFORE AND AFTER THE LOOK}
+5. SECONDARIES: {ANYTHING THE PRIMARIES CAN'T FIX}
+6. CHECK EVERY CUT AGAIN

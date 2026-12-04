@@ -1,0 +1,421 @@
+1
+00:00:00,780 --> 00:00:03,779
+Point Last Seen is this
+lesson's example film.
+
+2
+00:00:03,819 --> 00:00:06,620
+The radio on his shoulder
+says the missing man is safe.
+
+3
+00:00:06,660 --> 00:00:08,620
+First, a version we changed.
+
+4
+00:00:08,660 --> 00:00:09,810
+Listen.
+
+5
+00:00:10,508 --> 00:00:13,958
+RADIO: [a squelch] All teams,
+the subject is at base. He's s-
+
+6
+00:00:14,058 --> 00:00:16,108
+[the line cut off at the picture cut]
+
+7
+00:00:16,960 --> 00:00:19,620
+The line stopped dead at the picture cut.
+
+8
+00:00:19,660 --> 00:00:21,570
+Here's how the film plays it.
+
+9
+00:00:22,300 --> 00:00:25,150
+RADIO: [a squelch] All teams,
+the subject is at base.
+
+10
+00:00:25,450 --> 00:00:27,150
+RADIO: He's safe. Stand down.
+
+11
+00:00:29,180 --> 00:00:33,269
+The line carries on over the next
+shot, a close shot of his face.
+
+12
+00:00:33,340 --> 00:00:35,060
+That's sound across the cut.
+
+13
+00:00:35,100 --> 00:00:39,470
+We'll learn the ways to do it on our
+film, then you use them on yours.
+
+14
+00:00:43,180 --> 00:00:45,460
+Every cut changes the picture.
+
+15
+00:00:45,500 --> 00:00:48,360
+The sound can change with it, or cross it.
+
+16
+00:00:48,400 --> 00:00:51,160
+A hard cut changes both at once.
+
+17
+00:00:51,200 --> 00:00:55,100
+An L-cut lets the first shot's
+sound run on under the next.
+
+18
+00:00:55,140 --> 00:00:58,840
+A J-cut starts the next shot's
+sound early, before we see it.
+
+19
+00:00:58,880 --> 00:01:02,160
+A sound bridge lays one
+sound across both shots.
+
+20
+00:01:02,200 --> 00:01:04,120
+And a sound match repeats a sound,
+
+21
+00:01:04,160 --> 00:01:07,430
+or one like it, to tie
+two moments together.
+
+22
+00:01:07,500 --> 00:01:10,020
+You met the L-cut for
+dialogue in Module 7.
+
+23
+00:01:10,060 --> 00:01:12,370
+Here it works for any sound.
+
+24
+00:01:14,700 --> 00:01:16,310
+Why does it work?
+
+25
+00:01:16,460 --> 00:01:20,120
+The eye sees every cut, and
+the ear can smooth it over,
+
+26
+00:01:20,160 --> 00:01:22,860
+so the shots feel like
+one place and one time.
+
+27
+00:01:22,900 --> 00:01:27,140
+A J-cut pulls us forward: we hear
+something, and we want to see it.
+
+28
+00:01:27,180 --> 00:01:29,740
+And because the ear
+expects sound to carry on,
+
+29
+00:01:29,780 --> 00:01:32,240
+a hard cut in sound is a shock.
+
+30
+00:01:32,280 --> 00:01:35,560
+In an AI film, every take
+comes with its own sound.
+
+31
+00:01:35,600 --> 00:01:39,140
+Here are our takes' own sounds
+alone, across four cuts.
+
+32
+00:01:39,180 --> 00:01:40,390
+Listen.
+
+33
+00:01:40,508 --> 00:01:43,108
+[shot 4: the takes' own sound, rain]
+
+34
+00:01:43,168 --> 00:01:45,608
+[shot 5: louder]
+
+35
+00:01:45,668 --> 00:01:50,108
+[shot 6: a different tone]
+
+36
+00:01:50,168 --> 00:01:54,158
+[shot 7: much quieter]
+
+37
+00:01:54,208 --> 00:01:55,608
+[shot 8: another tone]
+
+38
+00:01:57,080 --> 00:02:00,990
+Each take's sound stopped at
+its cut, and the next one began:
+
+39
+00:02:01,160 --> 00:02:04,680
+louder, quieter, or a different tone.
+
+40
+00:02:04,720 --> 00:02:08,060
+Each shot is a different place,
+and our mix keeps that on purpose.
+
+41
+00:02:08,100 --> 00:02:09,480
+But it's a choice.
+
+42
+00:02:09,520 --> 00:02:13,710
+Where the story runs across a
+cut, let the sound run across too.
+
+43
+00:02:16,060 --> 00:02:17,510
+Two films.
+
+44
+00:02:17,660 --> 00:02:22,120
+Early in Apocalypse Now, a ceiling
+fan turns over a hotel bed in Saigon,
+
+45
+00:02:22,160 --> 00:02:25,500
+and the helicopter blades from
+the jungle carry on over it.
+
+46
+00:02:25,540 --> 00:02:29,280
+That's a sound bridge: it
+carries the war into the room.
+
+47
+00:02:29,320 --> 00:02:31,480
+Walter Murch built the film's sound.
+
+48
+00:02:31,520 --> 00:02:35,080
+In The 39 Steps, a woman
+finds a body and screams,
+
+49
+00:02:35,120 --> 00:02:38,930
+and Hitchcock cuts to a train
+whistle shrieking out of a tunnel.
+
+50
+00:02:38,980 --> 00:02:42,220
+That's a sound match: the
+scream becomes the whistle,
+
+51
+00:02:42,260 --> 00:02:44,150
+and the story moves on.
+
+52
+00:02:46,420 --> 00:02:48,020
+The common mistakes.
+
+53
+00:02:48,060 --> 00:02:50,020
+Cutting every sound with the picture,
+
+54
+00:02:50,060 --> 00:02:53,420
+so every cut jolts, even
+where nothing should.
+
+55
+00:02:53,460 --> 00:02:56,000
+Chopping a line at the cut, like our demo.
+
+56
+00:02:56,040 --> 00:02:58,940
+Leaving a hole, a moment of
+nothing between two clips,
+
+57
+00:02:58,980 --> 00:03:01,340
+which sounds like an
+accident, not silence.
+
+58
+00:03:01,380 --> 00:03:05,570
+And using the hard cut so often
+that it stops being a shock.
+
+59
+00:03:07,920 --> 00:03:11,260
+Here's ours, as a timeline
+of shots and sounds.
+
+60
+00:03:11,300 --> 00:03:13,120
+The radio was our L-cut.
+
+61
+00:03:13,160 --> 00:03:14,480
+Now shots 8 and 9.
+
+62
+00:03:14,520 --> 00:03:15,530
+Listen.
+
+63
+00:03:15,875 --> 00:03:16,425
+[a squelch]
+
+64
+00:03:16,535 --> 00:03:18,625
+VOICE (FAR OFF, LEFT):
+Help... over here...
+
+65
+00:03:18,665 --> 00:03:20,275
+[a low drone]
+
+66
+00:03:20,620 --> 00:03:22,800
+The voice came before the shape.
+
+67
+00:03:22,840 --> 00:03:26,820
+That's a J-cut: we hear it,
+and then we see where it is.
+
+68
+00:03:26,860 --> 00:03:27,680
+Now his freeze.
+
+69
+00:03:27,720 --> 00:03:28,850
+Listen.
+
+70
+00:03:28,967 --> 00:03:29,757
+[a low drone]
+
+71
+00:03:29,797 --> 00:03:30,967
+VOICE (NEARER): Daniel.
+
+72
+00:03:31,067 --> 00:03:32,917
+[the drone cuts out]
+
+73
+00:03:33,260 --> 00:03:37,610
+The music stopped dead on the cut to
+his face, and left him in the rain.
+
+74
+00:03:37,680 --> 00:03:41,020
+A hard cut in sound, on a cut in picture.
+
+75
+00:03:41,060 --> 00:03:43,360
+Now two moments, 30 seconds apart.
+
+76
+00:03:43,400 --> 00:03:44,400
+Listen.
+
+77
+00:03:44,808 --> 00:03:46,147
+[squelch] RADIO: All teams,
+
+78
+00:03:47,017 --> 00:03:48,047
+[the same squelch]
+
+79
+00:03:49,100 --> 00:03:53,600
+The same radio squelch, first on his
+radio, then on the eleventh lamp.
+
+80
+00:03:53,640 --> 00:03:56,880
+That's a sound match: it
+ties the two shots together,
+
+81
+00:03:56,920 --> 00:03:59,760
+and the lamp sounds like
+one of the line's radios.
+
+82
+00:03:59,800 --> 00:04:00,940
+Last, the end.
+
+83
+00:04:00,980 --> 00:04:02,150
+Listen.
+
+84
+00:04:02,350 --> 00:04:05,100
+[a swell; the drone rises]
+
+85
+00:04:05,150 --> 00:04:07,400
+[silence]
+
+86
+00:04:08,260 --> 00:04:11,760
+The lamp goes out, and
+every sound cuts with it.
+
+87
+00:04:11,800 --> 00:04:14,880
+Then two seconds of black, and silence.
+
+88
+00:04:14,920 --> 00:04:17,450
+The film's last cut is in sound.
+
+89
+00:04:19,600 --> 00:04:23,210
+The five shapes and the
+questions are in your resources.
+
+90
+00:04:25,160 --> 00:04:26,660
+Now yours.
+
+91
+00:04:26,700 --> 00:04:31,160
+In your cut, find four places: a line
+or sound to run on over the next shot;
+
+92
+00:04:31,200 --> 00:04:33,540
+a sound to start early,
+before its picture;
+
+93
+00:04:33,580 --> 00:04:35,620
+one sound that could join two shots;
+
+94
+00:04:35,660 --> 00:04:38,790
+and one place where a hard
+cut in sound would shock.
+
+95
+00:04:38,920 --> 00:04:42,590
+Next: 8.4, music's job.

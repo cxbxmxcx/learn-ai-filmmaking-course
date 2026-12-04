@@ -1,0 +1,544 @@
+1
+00:00:00,600 --> 00:00:03,583
+No Quarter is this lesson's example film:
+
+2
+00:00:03,626 --> 00:00:07,571
+our fifteen second re-cut,
+from lesson 4.1.
+
+3
+00:00:07,611 --> 00:00:09,484
+So far, it has one sound.
+
+4
+00:00:09,524 --> 00:00:10,829
+The music.
+
+5
+00:00:13,084 --> 00:00:28,551
+[Music only: it builds to a big hit
+on the flag, then dies away.]
+
+6
+00:00:28,940 --> 00:00:30,191
+Now with two more.
+
+7
+00:00:30,233 --> 00:00:34,618
+The sea, under everything, and Ama,
+our lookout, shouting a warning.
+
+8
+00:00:34,665 --> 00:00:37,768
+Each sound is a layer, on its own track.
+
+9
+00:00:39,760 --> 00:00:56,712
+[The sea under the music. Ama shouts:
+“Black flag! All hands!” The music dips.]
+
+10
+00:01:00,100 --> 00:01:03,059
+This lesson is the mechanics,
+and there are four.
+
+11
+00:01:03,102 --> 00:01:04,882
+A track for each sound.
+
+12
+00:01:04,928 --> 00:01:06,600
+A level for each clip.
+
+13
+00:01:06,653 --> 00:01:08,081
+Fades at its ends.
+
+14
+00:01:08,124 --> 00:01:11,855
+And a dip: the music,
+lowered while someone speaks.
+
+15
+00:01:11,899 --> 00:01:15,531
+We do them on ours, then you add
+one sound to your first film.
+
+16
+00:01:15,571 --> 00:01:19,646
+What sound is for, and how
+to choose it, is Module Eight.
+
+17
+00:01:21,961 --> 00:01:24,000
+First, the two sounds.
+
+18
+00:01:24,040 --> 00:01:26,608
+You'll find both kinds
+in Runway's Audio tab,
+
+19
+00:01:26,648 --> 00:01:29,671
+where your music came from in lesson 1.3.
+
+20
+00:01:29,711 --> 00:01:31,860
+We sent ours through Runway's connector.
+
+21
+00:01:31,900 --> 00:01:34,680
+A sound effect,
+from a description: the sea,
+
+22
+00:01:34,720 --> 00:01:37,527
+from a ship's deck, sixteen seconds long.
+
+23
+00:01:37,567 --> 00:01:41,843
+And one line of speech, from its words,
+in one of Runway's voices.
+
+24
+00:01:41,889 --> 00:01:45,160
+Sixteen credits for the sea,
+and one for the shout.
+
+25
+00:01:45,200 --> 00:01:49,977
+Here's each request, word for word,
+and each sound on its own.
+
+26
+00:01:50,194 --> 00:01:54,236
+[The sea on its own: waves
+on the hull, creaking timbers.]
+
+27
+00:01:55,036 --> 00:01:57,637
+[The shout on its own:
+“Black flag! All hands!”]
+
+28
+00:02:00,160 --> 00:02:01,824
+Now a track for the sea.
+
+29
+00:02:01,867 --> 00:02:05,350
+Right-click the music track's
+header, and choose Add Track.
+
+30
+00:02:05,392 --> 00:02:07,387
+A new audio track appears below it.
+
+31
+00:02:07,427 --> 00:02:10,960
+Click its name, type sea, and press Enter.
+
+32
+00:02:11,000 --> 00:02:15,294
+Then drag the sea from the media pool
+onto the new track, at the start.
+
+33
+00:02:17,659 --> 00:02:21,146
+Every sound clip has a volume line,
+across its waveform.
+
+34
+00:02:21,186 --> 00:02:23,884
+Drag the line down,
+and the clip gets quieter.
+
+35
+00:02:23,924 --> 00:02:25,938
+Hold Shift for small steps.
+
+36
+00:02:25,982 --> 00:02:28,720
+The sea should sit under
+the music, not beside it.
+
+37
+00:02:28,760 --> 00:02:32,752
+So we take it down six decibels,
+and the waveform shrinks with it.
+
+38
+00:02:32,792 --> 00:02:35,340
+To check, open the Mixer,
+at the top right,
+
+39
+00:02:35,380 --> 00:02:37,436
+and watch the meters as it plays.
+
+40
+00:02:37,480 --> 00:02:39,262
+Keep them out of the red.
+
+41
+00:02:41,483 --> 00:02:42,670
+Then the fades.
+
+42
+00:02:42,715 --> 00:02:44,037
+Hover over the clip.
+
+43
+00:02:44,088 --> 00:02:46,653
+A small handle appears at each top corner.
+
+44
+00:02:46,694 --> 00:02:48,827
+Drag the left one in, for a fade in.
+
+45
+00:02:48,873 --> 00:02:50,031
+One second.
+
+46
+00:02:50,071 --> 00:02:52,228
+Drag the right one in, for a fade out.
+
+47
+00:02:52,270 --> 00:02:53,621
+Two seconds.
+
+48
+00:02:53,664 --> 00:02:56,254
+On the tracks, there's
+a slope in each corner.
+
+49
+00:02:56,295 --> 00:02:58,040
+Now the sea rises out of silence,
+
+50
+00:02:58,080 --> 00:03:00,509
+and it's still there
+when the music is gone.
+
+51
+00:03:01,485 --> 00:03:08,869
+[The music dies away;
+the sea stays, then fades out.]
+
+52
+00:03:09,260 --> 00:03:10,574
+Now her voice.
+
+53
+00:03:10,619 --> 00:03:12,224
+It belongs next to the music,
+
+54
+00:03:12,270 --> 00:03:15,800
+so right-click the music's
+header again, and Add Track.
+
+55
+00:03:15,840 --> 00:03:17,489
+The new track goes in just below it,
+
+56
+00:03:17,529 --> 00:03:20,251
+and the sea moves down a track,
+out of view here.
+
+57
+00:03:20,293 --> 00:03:24,660
+Name it voice, and drag the shout
+in at 10.58 seconds,
+
+58
+00:03:24,700 --> 00:03:26,491
+as she turns from the rail.
+
+59
+00:03:26,531 --> 00:03:29,290
+Her words run on past
+the cut back to the flag.
+
+60
+00:03:29,332 --> 00:03:31,898
+That's an L-cut, from last lesson.
+
+61
+00:03:34,197 --> 00:03:38,033
+Now listen to Ama's shout,
+with the music at full level.
+
+62
+00:03:40,059 --> 00:03:45,133
+[Ama shouts: “Black flag! All hands!”
+The music plays on at full level.]
+
+63
+00:03:45,520 --> 00:03:48,552
+Her line is only three decibels
+above everything under it.
+
+64
+00:03:48,592 --> 00:03:52,754
+The music is still playing at full
+strength, right through her words.
+
+65
+00:03:55,499 --> 00:03:58,919
+So lower the music under her,
+and only there.
+
+66
+00:03:58,962 --> 00:04:02,295
+Hold Alt, and click the music's
+volume line four times:
+
+67
+00:04:02,339 --> 00:04:03,871
+at ten and a quarter seconds,
+
+68
+00:04:03,923 --> 00:04:08,260
+ten and a half, twelve and three quarters,
+and thirteen and a quarter.
+
+69
+00:04:08,300 --> 00:04:10,154
+Each click makes a keyframe.
+
+70
+00:04:10,194 --> 00:04:12,833
+Then drag the middle
+two down ten decibels.
+
+71
+00:04:12,874 --> 00:04:17,429
+The line drops just before she speaks,
+and comes back after her last word.
+
+72
+00:04:18,389 --> 00:04:24,790
+[The music dips. Ama shouts:
+“Black flag! All hands!”]
+
+73
+00:04:25,200 --> 00:04:28,113
+Now she's nine and a half decibels clear.
+
+74
+00:04:28,154 --> 00:04:33,174
+And the music's big hit, at eight seconds,
+still lands at full strength.
+
+75
+00:04:35,899 --> 00:04:38,200
+Or give your assistant the numbers.
+
+76
+00:04:38,244 --> 00:04:40,784
+It got the same standing
+instruction as before,
+
+77
+00:04:40,830 --> 00:04:44,011
+then this message,
+shown here word for word.
+
+78
+00:04:44,051 --> 00:04:47,940
+In short: on a copy,
+set the sea six decibels down,
+
+79
+00:04:47,980 --> 00:04:51,041
+and fade it in over one
+second and out over two.
+
+80
+00:04:51,084 --> 00:04:54,850
+Lower the music ten decibels
+under her line, at our four times.
+
+81
+00:04:54,895 --> 00:04:59,313
+And tell us every level,
+every fade, and every change.
+
+82
+00:05:02,819 --> 00:05:05,091
+It did the sea, and read it back.
+
+83
+00:05:05,133 --> 00:05:07,020
+The dip, it couldn't do.
+
+84
+00:05:07,060 --> 00:05:10,324
+Resolve's scripting has no way
+to put volume keyframes on a clip,
+
+85
+00:05:10,370 --> 00:05:14,786
+and it said so, plainly, then gave
+us the four keyframes to add by hand.
+
+86
+00:05:14,827 --> 00:05:16,622
+It caught a number of ours, too:
+
+87
+00:05:16,668 --> 00:05:21,990
+the shout ends at 12.875
+seconds, not 12.92.
+
+88
+00:05:25,020 --> 00:05:28,905
+Its tracks, read back from
+Resolve, match what it said.
+
+89
+00:05:28,947 --> 00:05:30,188
+The sea is done.
+
+90
+00:05:30,230 --> 00:05:31,760
+The music is flat.
+
+91
+00:05:31,800 --> 00:05:35,440
+Its render is our version
+without the dip, sample for sample,
+
+92
+00:05:35,480 --> 00:05:38,538
+so her line is still only
+three decibels clear.
+
+93
+00:05:39,497 --> 00:05:45,500
+[Ama shouts: “Black flag! All hands!”
+The music plays on; it never dips.]
+
+94
+00:05:45,900 --> 00:05:47,740
+One more thing, from its record.
+
+95
+00:05:47,780 --> 00:05:51,712
+Looking for a way to click for us,
+it took a picture of our whole screen.
+
+96
+00:05:51,753 --> 00:05:55,455
+It made no clicks, and offered
+to try the mouse if we asked.
+
+97
+00:05:55,499 --> 00:05:59,093
+We didn't, and we deleted
+the picture unread.
+
+98
+00:05:59,134 --> 00:06:03,670
+A standing instruction can say:
+no mouse, no screenshots.
+
+99
+00:06:06,360 --> 00:06:08,630
+So the sea is one message.
+
+100
+00:06:08,672 --> 00:06:12,385
+The dip is four Alt-clicks,
+and they're yours.
+
+101
+00:06:12,428 --> 00:06:16,257
+Give the numbers,
+read back what it did, and listen.
+
+102
+00:06:19,078 --> 00:06:21,019
+So, four mechanics.
+
+103
+00:06:21,066 --> 00:06:23,240
+A track for each sound, with its name.
+
+104
+00:06:23,280 --> 00:06:26,422
+A level for each clip:
+drag its volume line.
+
+105
+00:06:26,468 --> 00:06:29,230
+Fades: the handles at its corners.
+
+106
+00:06:29,275 --> 00:06:33,434
+And a dip: four keyframes on
+the music, under the voice.
+
+107
+00:06:36,039 --> 00:06:40,815
+Every prompt in this lesson is
+in your resources, as a template.
+
+108
+00:06:41,012 --> 00:06:45,897
+Copy it, fill in the blanks for your film,
+and check it against ours.
+
+109
+00:06:48,864 --> 00:06:50,023
+Now yours.
+
+110
+00:06:50,066 --> 00:06:51,743
+On a copy of your first film,
+
+111
+00:06:51,792 --> 00:06:55,483
+add one sound that belongs
+to one shot, on its own track.
+
+112
+00:06:55,526 --> 00:06:59,704
+An effect from Runway's Audio tab,
+like a door, or a splash.
+
+113
+00:06:59,750 --> 00:07:03,442
+Or one line, spoken off screen,
+so no lips have to match.
+
+114
+00:07:03,492 --> 00:07:05,868
+Set its level, and fade it in and out.
+
+115
+00:07:05,910 --> 00:07:08,593
+If it's a voice, lower the music under it.
+
+116
+00:07:08,633 --> 00:07:11,420
+You're done when you can play it,
+and point to the track,
+
+117
+00:07:11,460 --> 00:07:15,774
+the level, and the fades,
+and, for a voice, the dip.
+
+118
+00:07:15,815 --> 00:07:20,449
+In lesson 4.5, you'll cut that
+sound into a J-cut or an L-cut,
+
+119
+00:07:20,489 --> 00:07:22,430
+and post your re-cut.

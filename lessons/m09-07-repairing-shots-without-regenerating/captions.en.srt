@@ -1,0 +1,501 @@
+1
+00:00:00,980 --> 00:00:04,000
+Seventh in Line is this
+lesson's example film.
+
+2
+00:00:04,040 --> 00:00:06,300
+You saw this take in lesson 9.2.
+
+3
+00:00:06,340 --> 00:00:09,120
+The chandelier falls,
+and about a second and a half in,
+
+4
+00:00:09,160 --> 00:00:12,520
+the red cloth turns white,
+and the feast is gone.
+
+5
+00:00:12,560 --> 00:00:15,420
+On the left, the take as it came.
+
+6
+00:00:15,460 --> 00:00:18,280
+On the right, the same take, repaired.
+
+7
+00:00:18,320 --> 00:00:21,300
+The same fall, the same heirs,
+the same chandelier.
+
+8
+00:00:21,340 --> 00:00:22,820
+Only the cloth changed.
+
+9
+00:00:22,860 --> 00:00:23,900
+We didn't make it again.
+
+10
+00:00:23,940 --> 00:00:25,550
+We fixed it.
+
+11
+00:00:25,960 --> 00:00:29,260
+This lesson: repairing a shot
+instead of making it again.
+
+12
+00:00:29,300 --> 00:00:30,420
+What a repair is.
+
+13
+00:00:30,460 --> 00:00:31,340
+Why it's worth it.
+
+14
+00:00:31,380 --> 00:00:33,060
+A famous fix in a big film.
+
+15
+00:00:33,100 --> 00:00:34,340
+The common mistakes.
+
+16
+00:00:34,380 --> 00:00:37,340
+Then two repairs of ours:
+an edit, and a stutter.
+
+17
+00:00:37,380 --> 00:00:38,730
+Then yours.
+
+18
+00:00:42,280 --> 00:00:44,660
+Most near-misses are one of two kinds.
+
+19
+00:00:44,700 --> 00:00:47,340
+Wrong content, in a good shot:
+the wrong colour,
+
+20
+00:00:47,380 --> 00:00:49,820
+something that shouldn't be there,
+something that vanishes.
+
+21
+00:00:49,860 --> 00:00:53,080
+For that, a video editor,
+like Runway's Aleph,
+
+22
+00:00:53,120 --> 00:00:56,380
+changes only what you name,
+and keeps everything else.
+
+23
+00:00:56,420 --> 00:00:59,520
+Or wrong motion: a stutter,
+a flicker, a judder.
+
+24
+00:00:59,560 --> 00:01:03,810
+For that, frame interpolation
+and retiming, or a deflicker, in the edit.
+
+25
+00:01:05,780 --> 00:01:06,860
+Why repair?
+
+26
+00:01:06,900 --> 00:01:10,160
+Because making a take again
+rolls the dice on everything.
+
+27
+00:01:10,200 --> 00:01:14,360
+In lesson 9.2, we fixed this cloth
+by making the take again,
+
+28
+00:01:14,400 --> 00:01:15,820
+for 150 credits.
+
+29
+00:01:15,860 --> 00:01:17,240
+The cloth stayed red.
+
+30
+00:01:17,280 --> 00:01:18,780
+But look at the chandelier.
+
+31
+00:01:18,820 --> 00:01:23,940
+It's a different one: a different shape,
+more candles, a different fall.
+
+32
+00:01:23,980 --> 00:01:29,170
+A repair keeps what worked: the motion,
+the timing, the sound you liked.
+
+33
+00:01:31,100 --> 00:01:33,740
+Repairs are as old as film.
+
+34
+00:01:33,780 --> 00:01:37,040
+In 2017,
+Justice League went back for reshoots.
+
+35
+00:01:37,080 --> 00:01:39,220
+Henry Cavill had grown a moustache
+
+36
+00:01:39,260 --> 00:01:42,480
+for Mission: Impossible – Fallout,
+and Paramount wouldn't let him shave it.
+
+37
+00:01:42,520 --> 00:01:46,880
+So he was covered in tracking dots,
+and the moustache was removed digitally.
+
+38
+00:01:46,920 --> 00:01:48,100
+Viewers noticed.
+
+39
+00:01:48,140 --> 00:01:50,160
+Online, they joked about his upper lip.
+
+40
+00:01:50,200 --> 00:01:54,790
+A repair has to hold up in motion,
+on the frames people actually watch.
+
+41
+00:01:56,700 --> 00:01:57,900
+Three mistakes.
+
+42
+00:01:57,940 --> 00:02:02,940
+Asking a repair to do too much: the more
+it changes, the more it can break.
+
+43
+00:02:02,980 --> 00:02:05,420
+Trusting the result
+without checking every frame.
+
+44
+00:02:05,460 --> 00:02:07,020
+And working in the wrong order.
+
+45
+00:02:07,060 --> 00:02:10,540
+The book's rule:
+fix the motion and the artefacts first,
+
+46
+00:02:10,580 --> 00:02:13,150
+then upscale, then grade.
+
+47
+00:02:15,480 --> 00:02:17,200
+Ours: the edit.
+
+48
+00:02:17,240 --> 00:02:19,400
+Take E, the cloth that turns white.
+
+49
+00:02:19,440 --> 00:02:22,760
+We gave the editor one instruction:
+make the cloth red again,
+
+50
+00:02:22,800 --> 00:02:25,420
+put the feast back,
+and keep everything else.
+
+51
+00:02:25,460 --> 00:02:26,720
+It works from a keyframe.
+
+52
+00:02:26,760 --> 00:02:29,540
+It offers four frames from the shot,
+we pick one,
+
+53
+00:02:29,580 --> 00:02:32,140
+and it edits that frame first,
+as a preview.
+
+54
+00:02:32,180 --> 00:02:34,480
+We picked a late frame,
+where the table is white.
+
+55
+00:02:34,520 --> 00:02:37,840
+First preview: the cloth is red,
+and the feast is back.
+
+56
+00:02:37,880 --> 00:02:39,540
+But the chandelier is gone.
+
+57
+00:02:39,580 --> 00:02:41,930
+It changed more than we asked.
+
+58
+00:02:42,600 --> 00:02:47,560
+So we named what to keep: the chandelier,
+on its chains, exactly as it is.
+
+59
+00:02:47,600 --> 00:02:50,740
+Second preview: the chandelier is back.
+
+60
+00:02:50,780 --> 00:02:52,020
+But look at its candles.
+
+61
+00:02:52,060 --> 00:02:55,480
+They're lit again, and in the shot
+they went out when it hit the table.
+
+62
+00:02:55,520 --> 00:02:58,400
+One more line: with its candles still out.
+
+63
+00:02:58,440 --> 00:03:00,780
+Third preview: close enough.
+
+64
+00:03:00,820 --> 00:03:03,260
+The chandelier is kept, its candles dark,
+
+65
+00:03:03,300 --> 00:03:06,720
+the cloth red,
+though the feast at the front is sparse.
+
+66
+00:03:06,760 --> 00:03:09,290
+Only then did we pay for the video.
+
+67
+00:03:10,660 --> 00:03:11,720
+Here it is.
+
+68
+00:03:11,760 --> 00:03:16,800
+The same fall, the same heirs,
+and the cloth stays red to the last frame.
+
+69
+00:03:16,840 --> 00:03:18,140
+Measured above the table,
+
+70
+00:03:18,180 --> 00:03:21,320
+the repair stays within about
+four levels of the original.
+
+71
+00:03:21,360 --> 00:03:24,480
+The take we made again differs by 23.
+
+72
+00:03:24,520 --> 00:03:27,640
+With the previews,
+it cost about 200 credits:
+
+73
+00:03:27,680 --> 00:03:29,280
+more than making the take again.
+
+74
+00:03:29,320 --> 00:03:32,490
+What you're paying for
+is the take you already liked.
+
+75
+00:03:33,860 --> 00:03:35,600
+There's a cheaper editor too.
+
+76
+00:03:35,640 --> 00:03:38,640
+FLUX Video Edit took the same words,
+in one step,
+
+77
+00:03:38,680 --> 00:03:41,180
+with no keyframe, for 16 credits.
+
+78
+00:03:41,220 --> 00:03:42,200
+The cloth is red.
+
+79
+00:03:42,240 --> 00:03:45,360
+But it redraws the whole frame,
+at a lower resolution.
+
+80
+00:03:45,400 --> 00:03:46,800
+Even before the cloth changes,
+
+81
+00:03:46,840 --> 00:03:49,020
+it's about 3 times
+further from the original.
+
+82
+00:03:49,060 --> 00:03:50,880
+Cheap is fine for a background shot.
+
+83
+00:03:50,920 --> 00:03:54,010
+For a hero shot, pay for the careful one.
+
+84
+00:03:56,360 --> 00:03:58,140
+The second repair is motion.
+
+85
+00:03:58,180 --> 00:04:00,640
+Point Last Seen is this
+part's example film:
+
+86
+00:04:00,680 --> 00:04:03,560
+shot 15,
+the one our first-cut screening logged.
+
+87
+00:04:03,600 --> 00:04:05,520
+Watch the trees as the camera moves.
+
+88
+00:04:05,560 --> 00:04:07,540
+Every fourth frame, they jump.
+
+89
+00:04:07,580 --> 00:04:10,520
+We measured it:
+three frames change about the same,
+
+90
+00:04:10,560 --> 00:04:13,910
+then the fourth changes
+almost half as much again.
+
+91
+00:04:14,760 --> 00:04:16,000
+Two steps fix it.
+
+92
+00:04:16,040 --> 00:04:19,320
+First, AI frame interpolation,
+for 3 credits,
+
+93
+00:04:19,360 --> 00:04:21,719
+makes 120 frames a second:
+
+94
+00:04:21,759 --> 00:04:24,060
+four new frames between every two.
+
+95
+00:04:24,100 --> 00:04:26,340
+Then we picked 24 of those a second,
+
+96
+00:04:26,380 --> 00:04:28,540
+at even steps along the camera's path.
+
+97
+00:04:28,580 --> 00:04:31,840
+After the repair, the fourth step
+is within 2% of the others.
+
+98
+00:04:31,880 --> 00:04:33,670
+Watch the trees again.
+
+99
+00:04:37,860 --> 00:04:40,220
+The book has a warning
+about interpolation.
+
+100
+00:04:40,260 --> 00:04:44,000
+Made-up frames can look too smooth:
+the soap opera effect.
+
+101
+00:04:44,040 --> 00:04:48,670
+We only used them to even out the steps,
+at the shot's own frame rate.
+
+102
+00:04:50,820 --> 00:04:55,390
+Every prompt in this lesson
+is in your resources, as a template.
+
+103
+00:04:55,560 --> 00:05:00,470
+Copy it, fill in the blanks for your film,
+and check it against ours.
+
+104
+00:05:02,040 --> 00:05:03,160
+Now yours.
+
+105
+00:05:03,200 --> 00:05:05,000
+Find one near-miss in your film.
+
+106
+00:05:05,040 --> 00:05:07,220
+Is it the content, or the motion?
+
+107
+00:05:07,260 --> 00:05:10,060
+If you can name the one thing
+that's wrong, repair it.
+
+108
+00:05:10,100 --> 00:05:13,000
+If you'd have to name half the shot,
+make it again.
+
+109
+00:05:13,040 --> 00:05:15,940
+Name what to change,
+and name what to keep.
+
+110
+00:05:15,980 --> 00:05:18,580
+Check the preview, then check every frame.
+
+111
+00:05:18,620 --> 00:05:21,733
+Next: Seventh in Line's
+prompted effects shot,
+
+112
+00:05:21,773 --> 00:05:23,290
+built pillar by pillar.

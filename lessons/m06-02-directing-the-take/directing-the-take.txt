@@ -1,0 +1,31 @@
+DIRECTING THE TAKE
+Learn AI Filmmaking, lesson 6.2. Example film: Point Last Seen.
+
+WHAT YOU NEED
+- The clip you made in lesson 6.1 for the hardest row of your animatic, and that row.
+
+1. READ THE TAKE
+- Against its row, not against "better". Name the fault: what, where, when (template 1).
+
+2. CHOOSE THE FIX
+- The prompt said the wrong thing: change one thing, and only that (template 2). One change, one fix, and you know why.
+- The model doesn't know where the shot ends: give it a last frame (template 3). Check that the frame says what you mean; the model lands on it exactly.
+- The take is right for the seconds you need: fix it in the edit. Trim it, crop it, slow it down, cut away. The edit can't add an action that isn't there, or take out a face.
+
+3. GOOD ENOUGH?
+Five checks (template 4 asks a chat the same five):
+- It does the row's one action.
+- Nothing else moves that shouldn't.
+- It breaks none of the film's rules.
+- The seconds the cut needs are clean.
+- Another take would cost more than the fault does.
+Write down the seconds you'll use.
+
+4. LOG IT, WITH THE REASON
+- Every take gets a line: the row, the model, the seconds, the credits, the take, and keep or not and why.
+- Ours, panel 6: take 1, Seedance 2.5, 5 s, 150 credits: not kept, the head barely tilts. Take 2, same, 150 credits: keep 1.5 to 3.5 s.
+- Ours, panel 9: takes 3 and 4 not kept (no eleventh lamp; it faded to a dot). Take 5: keep 2.5 to 5 s, past the bloom.
+- Ours today: five takes, 750 credits, two kept.
+
+DONE WHEN
+- You've kept a take, with the seconds you'll use, and its line, with the reason, is in your cost log.

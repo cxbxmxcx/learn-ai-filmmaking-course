@@ -1,0 +1,28 @@
+PROMPT TEMPLATES
+Learn AI Filmmaking, lesson 1.3: Cut it to music
+
+Every prompt this lesson shows, in the order it shows them, ready to copy. Replace each {blank in curly brackets} with your own film's details and leave the rest word for word. Under each template is ours, for No Quarter, so you can see one filled in.
+
+
+1. THE MUSIC REQUEST
+   In Runway's Audio tab, search for music, then paste this into the description and set the length. Music models don't keep time, so ask for one big hit and expect to slide the track to put it where you need it.
+
+    {mood} cinematic instrumental for a short film {where it's set}. {instruments} for the first {seconds before the hit} seconds, {what builds underneath}. At exactly {seconds} seconds, one huge {instruments} hit. Then {how it ends} by {length} seconds. Instrumental, no vocals.
+
+   Ours, as we sent it (Eleven Music v2.5 in Runway, 15 seconds asked, 5 credits):
+
+    Tense cinematic instrumental for a short film at sea. Low cello drone and a distant ship's bell for the first eight seconds, a slow heartbeat drum building underneath. At exactly eight seconds, one huge low brass and drum hit. Then dark sustained strings that ring out and fade to silence by fifteen seconds. Instrumental, no vocals.
+
+   What came back: 24 seconds, with big hits at about 11 and 16 seconds, not one at 8.
+
+
+2. THE EDITING JOB (for an assistant that can work in your editor)
+   DaVinci Resolve Studio can connect to an AI assistant. Give it one job, in plain language, then check what it built: watch every cut, and step through each one frame by frame.
+
+    Make a new project. Import {your takes} and the music. Use {which part of each shot, in order}. Then put a big hit on the first frame of {the shot that matters}.
+
+   Ours, as the lesson says it:
+
+    Make a new project. Import the three takes and the music. Use the first three seconds of shot one, then all of shots two and three. Then put a big hit on the first frame of shot three.
+
+   In the free version, you do the same steps by hand. They are in the lesson, on the Edit page.

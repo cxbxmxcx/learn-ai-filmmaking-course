@@ -1,0 +1,62 @@
+PROMPT TEMPLATES
+Learn AI Filmmaking, lesson 4.4: Layering simple sound
+
+Every prompt this lesson shows, in the order it shows them, ready to copy. Replace each {blank in curly brackets} with your own film's details and leave the rest word for word. Under each is ours, for No Quarter, so you can see one filled in.
+
+
+1. A SOUND EFFECT
+   In Runway's Audio tab, choose sound effects, paste this, and set the length a second or two longer than you need, so there's room for the fades.
+
+    {the sound's source}, {where it is}: {what you hear, one layer at a time}. Constant and even from start to end. No music, no voices.
+
+   Ours, word for word (16 seconds asked, 16 credits):
+
+    The open sea from the deck of a wooden sailing ship in fog: waves slapping against the hull, timbers creaking, rigging and sails stirring in a steady wind. Constant and even from start to end. No music, no voices, no bells.
+
+   What came back: 16 seconds, rising out of silence over its first second, with no voices in it.
+
+
+2. ONE LINE OF SPEECH
+   In Runway's Audio tab, choose speech, pick a voice, and paste the line. The words in square brackets say how it's said; they aren't spoken. Keep it off screen, or on a shot where no lips can be seen, so nothing has to match.
+
+    [{how it's said}] {the exact words}
+
+   Ours, word for word (voice Maya, Eleven v4, 1 credit):
+
+    [shouting] Black flag! All hands!
+
+   What came back: 2.32 seconds. The words run from 0.1 to 2.02 seconds into the file.
+
+
+3. LEVELS, FADES AND A DIP (to your assistant)
+   For your assistant with DaVinci Resolve Studio connected (lesson 4.2). First the standing instruction, then this. Give every number. Then read back what it did, look at the tracks, and listen.
+
+   0. The standing instruction, as in lesson 4.2. Ours, word for word:
+
+      You are a filmmaker's assistant working in Claude Code, with DaVinci Resolve Studio (running, version 21.1.1) connected through its MCP server. Load its tools with ToolSearch (query "+davinci-resolve") and use them to do what the person asks. Work only inside Resolve, in the project they name: do not open, change or delete any other project, and in that project change only what they ask for. When you finish, reply to the person in plain words: what you did, anything you couldn't do and why, and the numbers they asked for.
+
+      After this session, we'd add a line to it:
+
+      Don't use the mouse or the keyboard, and don't take screenshots. If something can't be done through Resolve's scripting, tell me, and I'll do it by hand.
+
+   The message:
+
+    In the Resolve project "{the project}", duplicate the timeline "{the timeline}" and name the copy "{the new name}". Work only on the copy.
+
+    What's on it now ({frame rate}, {length} long): {each track, its name, and each clip on it with its start and end in seconds}. {Where the words of any line start and end.} Every clip is at 0 dB, with no fades.
+
+    1. Set {the sound} to {its level} dB. Fade it in over {seconds} and out over {seconds}.
+    2. Lower the music by {how much} dB under {the line}: full level until {a quarter second before the words}, down to -{how much} dB by {a quarter second later}, held there until {just after the last word}, and back to full level by {half a second after that}. Change nothing else on the music.
+    3. Tell me every audio clip's level and fades, and every point where the music's level changes, in seconds.
+
+   Ours, word for word:
+
+    In the Resolve project "Layering Sound", duplicate the timeline "No Quarter v3 placed" and name the copy "No Quarter v3 assistant". Work only on the copy.
+
+    What's on it now (24 fps, 15 s long): the picture on V1 and V2. On A1, named MUSIC, the clip "music" from 0 to 15 s. On A2, named VOICE, the clip "shout", Ama's line, from 10.58 to 12.92 s; her words run from 10.68 to 12.6 s. On A3, named SEA, the clip "sea" from 0 to 15 s. Every clip is at 0 dB, with no fades.
+
+    1. Set the sea to -6 dB. Fade it in over its first second and out over its last two seconds.
+    2. Lower the music by 10 dB under her line: full level until 10.25 s, down to -10 dB by 10.5 s, held there until 12.75 s, and back to full level by 13.25 s. Change nothing else on the music.
+    3. Tell me every audio clip's level and fades, and every point where the music's level changes, in seconds.
+
+   What happened: it set the sea and its fades, and read them back. It couldn't make the dip: Resolve's scripting has no way to put volume keyframes on a clip, and it said so. It caught our shout's end (12.875 s, not 12.92). So make the dip by hand: layering-sound.txt, beside this file. Its whole reply is in session-resolve.txt.

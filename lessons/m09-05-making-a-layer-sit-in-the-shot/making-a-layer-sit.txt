@@ -1,0 +1,38 @@
+MAKING A LAYER SIT IN THE SHOT
+Learn AI Filmmaking, lesson 9.5
+
+THE CHECKLIST (the plate's rules)
+1. Edge: no dark or light line around the layer.
+2. Light and colour: the layer lit by the plate's light, at the plate's brightness and contrast.
+3. Depth and haze: far things fade toward the air's colour; near things less.
+4. Grain and softness: the layer no sharper or cleaner than the plate.
+5. Occlusion: what's nearer than the layer passes in front of it.
+6. Contact and interaction: the world reacts; the layer touches something real.
+7. Motion: the layer moves with the camera (a tracker, if the camera moves).
+
+WHY
+The eye knows the plate's rules even when it can't name them. The book: mismatched light makes layers look "pasted together, like a collage in a scrapbook" (ch. 8); without occlusion, effects look "like stickers placed on top of footage" (ch. 11). These are 9.2's pillars, for a layer.
+
+IN DAVINCI RESOLVE (FUSION)
+- Edge: an AI cut-out delivered as WebM may read wrongly in Resolve (ours got a dark line). Convert it to ProRes 4444, which keeps the transparency, before you build on it. A choke (Erode/Dilate on the alpha) hides a line but eats the outline.
+- Light and colour: a Color Corrector on the layer, before the merge. Match to something real in the plate: a coloured object for colour, the darkest shadow for blacks, the sky for the brightest. Don't drain the colour: ours went grey at saturation 0.1; the plate's red banner holds about 0.5; the fix held 0.4.
+- Depth and haze: a second Color Corrector, masked by a gradient (a Background node), working more on the far parts.
+- Grain and softness: Blur (small), then Film Grain (light), checked against a flat patch of the plate.
+- Occlusion: a holdout matte. Ours: a copy of the plate on a track above the layer, keyed by brightness (Luma Keyer, inverted, Low 0.25, High 0.35) so only the dark stone stays, and held inside Rectangle masks around the tower and wall. A whole-plate key held the dark army out too.
+- Contact: in flat, misty light there are no hard shadows to add; under a strong light, add the shadow the layer would cast.
+- Motion: a locked-off camera needs nothing; a moving one needs Fusion's Tracker (lesson 9.6).
+- An assistant can build all of this through Resolve's scripting: that needs DaVinci Resolve Studio. In the free version, the same nodes, by hand.
+
+A FILM THAT MADE LAYERS SIT
+Who Framed Roger Rabbit (1988, Robert Zemeckis): the animators drew on printouts of the live footage; ILM composited the animation and added three lighting layers (shadows, highlights and tone mattes) to each character, so they looked affected by the set lighting; the rule was "He should always be touching something real." Source: Wikipedia, "Who Framed Roger Rabbit" (Production).
+
+THE COMMON MISTAKE
+Fixing one item and calling it done (usually colour); fixing so hard you break something else; trusting the report without looking.
+
+YOUR FILM · STEPS
+[ ] Play your composite and go down the seven, one at a time.
+[ ] Edge: zoom in on the outline; convert WebM cut-outs to ProRes 4444.
+[ ] Light: grade the layer against something real in the plate.
+[ ] Depth, grain: haze the far parts; blur and grain to the plate's.
+[ ] Occlusion: a holdout for what's in front, limited by a mask.
+[ ] After every fix, look again, side by side with the plate.

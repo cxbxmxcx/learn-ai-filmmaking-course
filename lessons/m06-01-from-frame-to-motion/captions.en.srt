@@ -1,0 +1,441 @@
+1
+00:00:00,600 --> 00:00:03,151
+Liability is this lesson's example film.
+
+2
+00:00:03,191 --> 00:00:07,620
+In lesson 1.1, you saw four of its
+shots: the android's faceplate,
+
+3
+00:00:07,660 --> 00:00:12,110
+Dr. Okafor's good morning, the storm,
+and the rig going over the edge.
+
+4
+00:00:12,165 --> 00:00:15,320
+Each one started as
+a single still picture.
+
+5
+00:00:15,360 --> 00:00:17,513
+This lesson is how a still becomes a shot.
+
+6
+00:00:17,553 --> 00:00:20,450
+We do it on Liability,
+then you do it on yours.
+
+7
+00:00:25,520 --> 00:00:28,933
+Your animatic has a still
+for every row of your table.
+
+8
+00:00:28,978 --> 00:00:30,860
+Each still can be a first frame.
+
+9
+00:00:30,900 --> 00:00:32,470
+Give a video model that frame,
+
+10
+00:00:32,510 --> 00:00:35,820
+and a short prompt about what
+moves, and it makes the clip.
+
+11
+00:00:35,860 --> 00:00:37,110
+That's image-to-video.
+
+12
+00:00:37,150 --> 00:00:39,598
+In Runway, choose Video, then Keyframe.
+
+13
+00:00:39,642 --> 00:00:43,084
+Your still goes in First Video Frame,
+the action in the box below.
+
+14
+00:00:43,133 --> 00:00:45,327
+Set the length: it opens at ten seconds.
+
+15
+00:00:45,367 --> 00:00:47,733
+And check the model,
+the resolution and the sound:
+
+16
+00:00:47,773 --> 00:00:49,638
+each one changes the price.
+
+17
+00:00:49,685 --> 00:00:53,752
+The frame decides what's in the shot:
+the place, the light, who's there.
+
+18
+00:00:53,792 --> 00:00:55,953
+The prompt decides only what moves.
+
+19
+00:00:55,998 --> 00:01:00,006
+Your table already holds both:
+the still, and the action.
+
+20
+00:01:02,321 --> 00:01:04,323
+So the prompt is the action.
+
+21
+00:01:04,363 --> 00:01:06,906
+Here's the faceplate's, word for word.
+
+22
+00:01:06,948 --> 00:01:10,672
+It says what moves: fine dust
+drifting, and a heat shimmer.
+
+23
+00:01:10,712 --> 00:01:12,133
+It says what must not move:
+
+24
+00:01:12,173 --> 00:01:15,580
+the faceplate stays blank,
+and the head stays still.
+
+25
+00:01:15,627 --> 00:01:17,066
+Stillness is an action too.
+
+26
+00:01:17,108 --> 00:01:19,305
+Then the camera: locked off.
+
+27
+00:01:19,347 --> 00:01:20,827
+And one line of style.
+
+28
+00:01:20,867 --> 00:01:24,720
+It names the android, but never
+describes it: no armour, no stripes.
+
+29
+00:01:24,770 --> 00:01:26,708
+The frame already did.
+
+30
+00:01:33,541 --> 00:01:34,924
+One action per clip.
+
+31
+00:01:34,973 --> 00:01:38,700
+Here's the rig's frame, with two
+actions in one prompt: it falls,
+
+32
+00:01:38,744 --> 00:01:42,084
+then the camera pans along the edge
+and tilts up to the storm.
+
+33
+00:01:42,124 --> 00:01:43,667
+Here's what came back.
+
+34
+00:01:51,841 --> 00:01:53,910
+It did both, in five seconds.
+
+35
+00:01:53,950 --> 00:01:55,204
+The fall took two and a half,
+
+36
+00:01:55,244 --> 00:01:57,693
+then the camera went down
+into the canyon, not up.
+
+37
+00:01:57,733 --> 00:01:59,206
+The landing is lost.
+
+38
+00:01:59,248 --> 00:02:02,400
+Here's the take from
+lesson 1.1: one action.
+
+39
+00:02:02,440 --> 00:02:05,875
+The rig lands by three seconds,
+and the dust keeps rising.
+
+40
+00:02:05,915 --> 00:02:07,397
+The landing is the shot.
+
+41
+00:02:07,438 --> 00:02:12,149
+If a row needs two actions,
+make it two rows: two clips, and a cut.
+
+42
+00:02:21,220 --> 00:02:22,459
+Which model?
+
+43
+00:02:22,506 --> 00:02:27,009
+Same storm frame, same prompt,
+three models, side by side.
+
+44
+00:02:34,283 --> 00:02:38,760
+Seedance, from lesson 1.1:
+the wall swells,
+
+45
+00:02:38,820 --> 00:02:41,900
+creeps forward, and swallows the sun.
+
+46
+00:02:42,403 --> 00:02:45,429
+Kling churns, but hardly advances.
+
+47
+00:02:46,270 --> 00:02:51,391
+Veo moves the most, but it makes up
+a second wall, in front of the first.
+
+48
+00:02:51,507 --> 00:02:54,012
+Our prompt asks for one wall, advancing.
+
+49
+00:02:54,053 --> 00:02:55,320
+Seedance did that.
+
+50
+00:02:55,360 --> 00:02:58,420
+So for this row: Seedance.
+
+51
+00:03:00,811 --> 00:03:03,500
+And test a rule before you trust it.
+
+52
+00:03:03,540 --> 00:03:06,657
+In lesson 1.1,
+Okafor's shot went to Kling,
+
+53
+00:03:06,697 --> 00:03:09,872
+because Seedance was said
+to refuse photoreal faces.
+
+54
+00:03:09,916 --> 00:03:10,942
+We never tried it.
+
+55
+00:03:10,982 --> 00:03:14,849
+Today, we sent Seedance the same
+frame and the same prompt.
+
+56
+00:03:23,560 --> 00:03:24,400
+It took it.
+
+57
+00:03:24,440 --> 00:03:29,184
+She waves, her mouth moves, and her
+face holds, as well as it did on Kling.
+
+58
+00:03:29,233 --> 00:03:32,104
+Models and their rules change,
+sometimes in a week.
+
+59
+00:03:32,153 --> 00:03:36,930
+So send your hardest frame first,
+before you plan a shoot around one model.
+
+60
+00:03:39,240 --> 00:03:41,780
+So choose by what the row needs.
+
+61
+00:03:41,827 --> 00:03:44,912
+Big, slow movement: Seedance did it best.
+
+62
+00:03:44,956 --> 00:03:47,560
+Nearly still: Kling stayed
+closest to the frame.
+
+63
+00:03:47,600 --> 00:03:50,136
+And Veo moved most, and made things up.
+
+64
+00:03:50,176 --> 00:03:51,120
+Then the price.
+
+65
+00:03:51,170 --> 00:03:56,131
+Ours, today, per second: Seedance thirty
+credits, Kling twelve, Veo twenty.
+
+66
+00:03:56,171 --> 00:03:59,140
+Nine days earlier, lesson 1.1 paid more.
+
+67
+00:03:59,187 --> 00:04:01,512
+So check yours in the app
+before you generate.
+
+68
+00:04:01,553 --> 00:04:06,042
+And ask for the row's seconds,
+or the nearest length the model offers.
+
+69
+00:04:08,363 --> 00:04:10,486
+You don't have to write the action alone.
+
+70
+00:04:10,528 --> 00:04:12,460
+Give a chat the row and its still,
+
+71
+00:04:12,500 --> 00:04:14,772
+and ask for the prompt
+in the shape you've seen.
+
+72
+00:04:14,812 --> 00:04:17,920
+Here's ours, word for word:
+row two of Liability,
+
+73
+00:04:17,960 --> 00:04:20,544
+the faceplate turning to Okafor.
+
+74
+00:04:22,281 --> 00:04:23,500
+Here's what came back.
+
+75
+00:04:23,547 --> 00:04:26,155
+One action: the head turns, and stops.
+
+76
+00:04:26,202 --> 00:04:28,715
+What stays still:
+the body and the background.
+
+77
+00:04:28,755 --> 00:04:30,774
+The camera: locked off.
+
+78
+00:04:30,815 --> 00:04:32,102
+And a line of style.
+
+79
+00:04:32,142 --> 00:04:37,350
+We sent it as it came, with the row's
+still, for the row's four seconds.
+
+80
+00:04:44,560 --> 00:04:46,032
+Now check it against the row.
+
+81
+00:04:46,076 --> 00:04:47,446
+It starts on the still.
+
+82
+00:04:47,488 --> 00:04:50,780
+It does one thing:
+the head turns, and stops.
+
+83
+00:04:50,827 --> 00:04:51,812
+So it's a keeper.
+
+84
+00:04:51,852 --> 00:04:54,092
+Then write one line
+in your cost log: the row,
+
+85
+00:04:54,132 --> 00:04:57,267
+the model, the seconds,
+the credits, and the take.
+
+86
+00:04:57,316 --> 00:05:00,620
+Ours: row two, Seedance, four seconds,
+
+87
+00:05:00,670 --> 00:05:02,980
+a hundred and twenty credits, take one.
+
+88
+00:05:05,963 --> 00:05:09,233
+Every prompt in this lesson is
+in your resources, as a template.
+
+89
+00:05:09,273 --> 00:05:13,343
+Copy it, fill in the blanks for your film,
+and check it against ours.
+
+90
+00:05:16,362 --> 00:05:17,552
+Now yours.
+
+91
+00:05:17,592 --> 00:05:19,436
+Take the hardest row of your animatic.
+
+92
+00:05:19,476 --> 00:05:21,353
+Its still is your first frame.
+
+93
+00:05:21,393 --> 00:05:23,951
+Write its action, or have
+a chat write it from the row:
+
+94
+00:05:23,991 --> 00:05:28,200
+what moves, what stays still,
+the camera, and one line of style.
+
+95
+00:05:28,252 --> 00:05:29,066
+One action.
+
+96
+00:05:29,108 --> 00:05:30,640
+Ask for the row's seconds.
+
+97
+00:05:30,680 --> 00:05:32,945
+You're done when the clip
+does that one thing,
+
+98
+00:05:32,985 --> 00:05:36,127
+starts on your still,
+and its line is in your cost log.
+
+99
+00:05:36,169 --> 00:05:40,290
+Next: directing the take,
+for when the clip comes back wrong.

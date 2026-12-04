@@ -1,0 +1,108 @@
+BURNOUT: OUR EDIT FIXES, PRICED AS RE-TAKES. THE CHAT, WORD FOR WORD
+Learn AI Filmmaking, lesson 7.1. A fresh Claude Sonnet chat, 17 Nov 2026.
+
+SENT
+
+I'm editing my short film, Burnout, a car chase at night in the rain. Below is the list of faults from our dailies that we plan to fix in the edit, then three more fixes from later in the shoot, then our take log with what each take cost in Runway credits.
+
+For each fix, tell me what it would have cost to re-take the shot instead: the same model and the same length as the take we kept, at the cost in the log. Then total it. Put it in a table (fix, take, re-take cost in credits), and tell me in one or two sentences what that total means for how I should treat my edit.
+
+FIXES FROM THE DAILIES, WORD FOR WORD:
+
+**Fix in the edit:**
+- **Trims:**
+  - row 24, its first beat;
+  - row 44, before 3.6 s;
+  - row 6, before the turn;
+  - row 8, its first 2 s.
+- **Drop:** row 11 (cut from 10 to 12): the cut shows from the take's first frame, so no trim hides it. Or paint it out in effects.
+- **Crop:** row 16 (the stray hand); row 38 (punch in to the rear window).
+- **Grade:** match the car's paint across rows.
+- **Row 30:** let row 31 carry it.
+
+THREE MORE FIXES:
+- Take M1-S1 (6.7's run 1: Seedance 2.5, 12 s, 360 credits): four of its seven shots came out with the two characters on the wrong sides. We flip those four shots in the edit.
+- Take E2-S1 (6.8's retake: Seedance 2.5, 9 s, 270 credits): the model's cut holds Vic's whole line on Vic. We recut it so most of his line plays over Rosa's face.
+- Take M2-S1 (6.7's run 2: Seedance 2.5, 12 s, 360 credits): the gun leaving Vic's hand is easy to miss. We punch in on the shot and cut it short before a light that draws the eye away.
+
+TAKE LOG (6.5's shoot):
+
+take,row,model,seconds,credits,verdict
+TA1,26,gen-4.5,4,48,"fail"
+TB1,14,kling-4,4,48,"keeper"
+TC1,18,gen-4.5,3,36,"fail"
+TA2,26,seedance-2.5,4,120,"keeper"
+TC2,18,seedance-2.5-flash,4,80,"keeper"
+TA3,26,kling-4,4,48,"near-miss"
+TC3,18,kling-4,3,36,"fail"
+R01-K1,1,kling-4,4,48,"keeper"
+R09-K1,9,kling-4,3,36,"keeper"
+R10-K1,10,kling-4,3,36,"keeper"
+R11-K1,11,kling-4,3,36,"keeper"
+R15-K1,15,kling-4,3,36,"keeper"
+R16-K1,16,kling-4,3,36,"near-miss, fix in the edit"
+R17-K1,17,kling-4,4,48,"keeper"
+R22-K1,22,kling-4,3,36,"keeper"
+R34-K1,34,kling-4,4,48,"keeper"
+R37-K1,37,kling-4,3,36,"keeper"
+R38-K1,38,kling-4,4,48,"keeper"
+R41-K1,41,kling-4,3,36,"keeper"
+R42-K1,42,kling-4,4,48,"keeper"
+R44-K1,44,kling-4,4,48,"keeper"
+R45-K1,45,kling-4,4,48,"keeper"
+R46-K1,46,kling-4,4,48,"keeper"
+R06-K1,6,kling-4,4,48,"keeper with a trim"
+R07-K1,7,kling-4,4,48,"keeper"
+R08-K1,8,kling-4,3,36,"near-miss, fix in the edit"
+R23-K1,23,kling-4,4,48,"keeper"
+R24-K1,24,kling-4,4,48,"keeper"
+R25-K1,25,kling-4,3,36,"keeper"
+R27-K1,27,kling-4,3,36,"keeper, one detail missed"
+R28-K1,28,kling-4,3,36,"keeper"
+R29-K1,29,kling-4,4,48,"keeper"
+R33-K1,33,kling-4,4,48,"keeper"
+R35-K1,35,kling-4,4,48,"near-miss, usable"
+R36-K1,36,kling-4,3,36,"keeper"
+R39-K1,39,kling-4,4,48,"keeper"
+R02-F1,2,seedance-2.5-flash,4,80,"keeper"
+R03-F1,3,seedance-2.5-flash,4,80,"keeper"
+R04-F1,4,seedance-2.5-flash,4,80,"keeper"
+R05-F1,5,seedance-2.5-flash,4,80,"keeper, soft"
+R12-F1,12,seedance-2.5-flash,4,80,"keeper"
+R13-F1,13,seedance-2.5-flash,4,80,"keeper"
+R19-F1,19,seedance-2.5-flash,4,80,"keeper"
+R20-F1,20,seedance-2.5-flash,4,80,"keeper as framed"
+R21-F1,21,seedance-2.5-flash,4,80,"near-miss, fix in the edit"
+R30-F1,30,seedance-2.5-flash,4,80,"fail"
+R31-F1,31,seedance-2.5-flash,4,80,"keeper"
+R32-F1,32,seedance-2.5-flash,4,80,"keeper"
+R40-F1,40,seedance-2.5-flash,4,80,"keeper"
+R43-F1,43,seedance-2.5-flash,4,80,"keeper"
+R30-F2,30,seedance-2.5-flash,4,80,"fail"
+R35-F2,35,seedance-2.5-flash,4,80,"keeper"
+
+
+REPLY
+
+Re-take cost per fix (same model and length as the kept take, at the logged cost):
+
+| Fix | Take | Re-take cost (credits) |
+|---|---|---|
+| Trim row 24, first beat | R24-K1 (kling-4, 4 s) | 48 |
+| Trim row 44, before 3.6 s | R44-K1 (kling-4, 4 s) | 48 |
+| Trim row 6, before the turn | R06-K1 (kling-4, 4 s) | 48 |
+| Trim row 8, first 2 s | R08-K1 (kling-4, 3 s) | 36 |
+| Drop or paint out the cut in row 11 | R11-K1 (kling-4, 3 s) | 36 |
+| Crop row 16, stray hand | R16-K1 (kling-4, 3 s) | 36 |
+| Crop row 38, punch in to rear window | R38-K1 (kling-4, 4 s) | 48 |
+| Row 30: let row 31 carry it | R30-F1 / F2 (seedance-2.5-flash, 4 s) | 80 |
+| Flip four wrong-side shots | M1-S1 (Seedance 2.5, 12 s) | 360 |
+| Recut Vic's line over Rosa | E2-S1 (Seedance 2.5, 9 s) | 270 |
+| Punch in and shorten the gun shot | M2-S1 (Seedance 2.5, 12 s) | 360 |
+| **Total** | | **1,370** |
+
+Notes:
+- Grade (match the car's paint across rows): left out of the total. It is not tied to one take, so there is no single take to re-take.
+- Row 30: both takes (F1 and F2) failed, so no take was kept. I priced one more flash take at 80 credits. 160 credits are already spent on this row.
+
+The seven dailies fixes come to 300 credits, so each is a small edit saving 36 to 48 credits. The three later fixes alone come to 990 credits, because Seedance 2.5 is expensive. For those, the edit is the cheaper tool: treat it as your first fix and re-take only when no edit can hide the fault.

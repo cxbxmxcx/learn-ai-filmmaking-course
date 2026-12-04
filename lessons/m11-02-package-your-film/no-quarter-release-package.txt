@@ -1,0 +1,64 @@
+NO QUARTER: THE RELEASE PACKAGE (Learn AI Filmmaking, lesson 11.2, checked 1 Dec 2026)
+Drafted and built by an AI assistant from our messages; checked and corrected by us (the messages and replies are in messages-and-replies.txt).
+Platform rules change: check each page on the day you post (platform-checklist.txt).
+
+1. LOGLINE
+A young lookout spots a ship in the dawn fog. When it raises the black flag, she has one breath to warn her crew.
+(The assistant's draft listed pictures: "Dawn fog, an empty sea, one sail — and a young lookout watches the black flag go up."
+ A logline needs someone, what they want, and what's at stake.)
+
+2. YOUTUBE TITLE (100 characters at most)
+No Quarter — a 15-second AI pirate film
+
+3. YOUTUBE DESCRIPTION (5,000 characters at most; each paragraph is one line, ready to paste)
+A young lookout spots a ship in the dawn fog. When it raises the black flag, she has one breath to warn her crew.
+
+"Black flag! All hands!"
+
+NO QUARTER is the example film from Learn AI Filmmaking, built shot by shot in the course.
+
+How this film was made: No Quarter's picture and sound were generated with AI. We chose the takes, cut them and placed the sound by hand; the grade was built from our notes by an AI assistant in DaVinci Resolve Studio, which also did the AI upscale. Picture: five takes from Runway Gen-4.5. Music: Eleven Music. The sea and the bell: Runway's Sound Effects model. The shout: a stock ElevenLabs voice. All made through Runway. Ama and the ships are invented.
+
+Credits
+Picture and sound generated with AI (Runway Gen-4.5; Eleven Music, Runway Sound Effects and an ElevenLabs voice, through Runway).
+Cut and mixed by hand; graded from our notes with an AI assistant.
+
+#shortfilm #aifilm #pirates
+
+4. THE POSTER (ON YOUTUBE, THE THUMBNAIL)
+Frame 132 (5.5 s): her face at the glass, the film's one close-up. NO over QUARTER in the fog at the lower right, clear of her hand and
+of the corner where YouTube shows the running time. 1920x1080 PNG (the film's own size; scaling it up would only invent detail).
+Checked at 168 px wide: both words read. (Version 1, one line at 82 px, nearly vanished at that size.)
+
+5. THE TEASER (vertical, 6.5 s)
+Her face at the glass (master 4.0-6.0 s) > the flag (8.0-9.33 s) > her turn and the shout (10.29-11.46 s, ending on the real cut) >
+2 s card: NO QUARTER, "Made with AI" beneath. The film's own sound under each piece; under the card, the shout carries on.
+The shout burned in as a caption at the top. Held back for the film: the pirate ship.
+
+6. THE FILES
+| File | For | Made with | Spec (measured) |
+| nq-release-master.mov | the archive | Resolve (the credit clip: Pillow) | ProRes 422 HQ 1920x1080 24 fps, the end credit on the black tail, sound unchanged |
+| nq-youtube-1080p.mp4 | YouTube | ffmpeg | H.264 High, 1920x1080, 24 fps, 7.9 Mbps, AAC-LC 48 kHz stereo, faststart |
+| nq-captions-v2.srt | YouTube | written by the assistant | the opening sound and the shout |
+| nq-thumb-youtube-v2.png | YouTube | Pillow | 1920x1080 |
+| nq-teaser-vertical-24-v2.mp4 | YouTube Shorts, TikTok | ffmpeg | 1080x1920, 24 fps, 6.5 s |
+| nq-teaser-vertical-30-v2.mp4 | Instagram Reels | ffmpeg | 1080x1920, 30 fps (Instagram asks for at least 30) |
+| nq-thumb-shorts-v3.png | YouTube Shorts | Pillow | 1080x1920, from a frame the teaser shows; a cream title with a black edge on every letter (fill against edge 14.71:1; its worst letter 6.66:1). v1 (cream) vanished on the sky at 1.06:1; v2 (black) vanished on the mast at 1.05:1 |
+| nq-reels-cover.jpg | Instagram Reels | Pillow | 420x654 (can't be changed after posting) |
+
+7. THE VERTICAL REFRAME
+A 9:16 window keeps 608 of the frame's 1,920 pixels across, full height, scaled up plainly (no second AI upscale).
+Each shot is framed on its subject, measured: her eye (x 740-900, window centred at 826, held); the masthead (window at 1010, held);
+her turn (her head moves from x 690 to 910: the window pans 690 to 870 in 0.8 s, then holds).
+The caption and the card sit in the top two-thirds, away from the right edge (Meta: "Keep the bottom 35% of your 9:16 creative free").
+
+8. AT UPLOAD
+- YouTube Studio > Attributes > AI use: Yes (both the film and the Short).
+- Instagram: "Add AI label" on.
+- TikTok: More options > "AI-generated content" on.
+- YouTube: upload the caption file (Subtitles > Upload file).
+
+9. WHAT RESOLVE DID, AND WHAT IT DIDN'T
+In Resolve: the release master (the credit on V2 over the black tail). Outside Resolve (ffmpeg and Pillow): the credit clip itself, the
+teaser, the reframe, the burned caption, the stills and the YouTube encode, because Resolve's scripting can't keyframe a crop, burn a positioned caption
+or set the encoder's GOP. By hand in Resolve (free version): see platform-checklist.txt, "The vertical by hand".

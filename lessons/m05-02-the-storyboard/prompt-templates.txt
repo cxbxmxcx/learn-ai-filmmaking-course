@@ -1,0 +1,67 @@
+PROMPT TEMPLATES
+Learn AI Filmmaking, lesson 5.2: The storyboard
+
+Every prompt this lesson shows, in the order you use them, ready to copy. Replace each {blank in curly brackets} with your own film's details and leave the rest word for word. Under each template is ours, for Burnout, so you can see one filled in.
+
+How to lay the board out and read it is in reading-the-board.txt, beside this file. Our board is burnout-storyboard.pdf, and our three sheets are in the sheets folder. The whole conversation is in session-board.txt.
+
+
+1. ASK FOR THE SHEET PROMPTS
+   One sheet for every person and thing that shows up in more than one shot. Paste each description from your notes word for word: the same words your shot table carries in its brackets.
+
+    I'm about to storyboard my {length and genre} film: one picture for every row of my shot table, {how many} rows. Before I draw them, I want a reference sheet for everything that appears in more than one shot, so the frames look like one film. That's {how many} things. Here they are, word for word from my notes:
+
+    {NAME}: {the description, word for word from your notes}
+    {One line for each person or thing that comes back.}
+
+    I'll attach one picture of each as the reference. Write me the image prompt for each sheet: one picture with four views side by side (front, three-quarter, side and back), the whole person or the whole {thing}, on a plain background, with nothing else in the picture. Put every detail from my notes into the prompt in words, and end each with: No text anywhere.
+
+   Ours, word for word:
+
+    I'm about to storyboard my 90-second action film: one picture for every row of my shot table, 46 rows. Before I draw them, I want a reference sheet for everything that appears in more than one shot, so the frames look like one film. That's three things. Here they are, word for word from my notes:
+
+    ROSA: a Latina woman in her thirties with short dark hair, a scar through her left eyebrow, a scuffed brown leather jacket and black driving gloves.
+    VIC: a big man in his fifties in a rumpled dark suit, with grey stubble and a gold signet ring.
+    THE CAR: a battered orange 1980s three-door hatchback with a dented bonnet, round headlights and black bumpers.
+
+    I'll attach one picture of each as the reference. Write me the image prompt for each sheet: one picture with four views side by side (front, three-quarter, side and back), the whole person or the whole car, on a plain background, with nothing else in the picture. Put every detail from my notes into the prompt in words, and end each with: No text anywhere.
+
+
+2. A SHEET
+   What the chat sent back, one for each. Send each to your picture model with one picture of that person or thing attached. Then check the small details (a scar, a ring, a dent) in every view before you use the sheet. For a car or a prop, the chat writes "the whole car, bumper to bumper" in place of "the whole person, head to feet".
+
+    A character reference sheet: one picture showing four views of the same {woman, man or thing} side by side in a row, in this order from left to right: front view, three-quarter view, side view, and back view. Each view shows the whole person, head to feet, standing in a relaxed neutral pose, at the same size and on the same ground line. {The description, word for word from your notes.} {They look} the same in all four views, with the same {face, hair, clothes and details}. {Where each small detail must show.} Plain light grey background, even soft lighting, nothing else in the picture. No text anywhere.
+
+   Rosa's, from the chat, word for word:
+
+    A character reference sheet: one picture showing four views of the same woman side by side in a row, in this order from left to right: front view, three-quarter view, side view, and back view. Each view shows the whole person, head to feet, standing in a relaxed neutral pose, at the same size and on the same ground line. She is a Latina woman in her thirties with short dark hair, a scar through her left eyebrow, a scuffed brown leather jacket and black driving gloves. She looks the same in all four views, with the same face, hair, jacket and gloves. The scar through her left eyebrow is visible in the front and three-quarter views, and the jacket and gloves are visible in every view. Plain light grey background, even soft lighting, nothing else in the picture. No text anywhere.
+
+
+3. A BOARD FRAME
+   One for every row. The prompt is the row's first frame and nothing else: no extra words. Attach only the sheets for who and what the row names. Make each frame once. A frame that comes back wrong is what the board is for.
+
+    {The row's first frame, word for word, and nothing else.}
+
+    Attach: {the sheet for each person and thing the row names, and no others}.
+
+   Ours, for row 31, word for word:
+
+    Low-angle medium two-shot from the back seat of the hatchback [a battered orange 1980s three-door hatchback with a dented bonnet, round headlights and black bumpers]. Rosa [a Latina woman in her thirties with short dark hair, a scar through her left eyebrow, a scuffed brown leather jacket and black driving gloves] on the left is turned toward Vic with both gloved hands raised. Vic [a big man in his fifties in a rumpled dark suit, with grey stubble and a gold signet ring] on the right sits beside the open door, rain blowing in. Photoreal action film still, shot at night in the rain on a modern digital cinema camera, with natural sensor grain, motion blur and spray. Lighting: low-key and hard with high contrast and deep blacks, from magenta and teal neon and orange sodium street lamps mirrored in the wet road. No text anywhere.
+
+    Attach: sheet-rosa.png, sheet-vic.png, sheet-car.png
+
+
+4. READ THE BOARD
+   After you've laid the frames out in order and read them yourself. Attach the board's pages. Then check the chat's list against yours, frame by frame.
+
+    Here's the storyboard{, made with those sheets}: one frame for every row of my shot table, in order, on {how many} pages of {how many}. Under each frame are its row number, its seconds and its cut. My shot table is below.
+
+    Read the board as a sequence, the way the film will play: each frame against the one before it. List every frame that breaks the sequence: a person or {the thing} that changes, a place that changes when the script doesn't, anything moving the opposite way across the screen, or a cut that won't work. Give the row number first, then one line on what's wrong. Don't suggest fixes yet.
+
+    {Your whole shot table, pasted.}
+
+   Ours, word for word (our whole shot table went underneath):
+
+    Here's the storyboard, made with those sheets: one frame for every row of my shot table, in order, on four pages of twelve. Under each frame are its row number, its seconds and its cut. My shot table is below.
+
+    Read the board as a sequence, the way the film will play: each frame against the one before it. List every frame that breaks the sequence: a person or the car that changes, a place that changes when the script doesn't, anything moving the opposite way across the screen, or a cut that won't work. Give the row number first, then one line on what's wrong. Don't suggest fixes yet.

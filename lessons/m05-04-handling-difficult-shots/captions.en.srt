@@ -1,0 +1,413 @@
+1
+00:00:00,600 --> 00:00:05,654
+Burnout is this lesson's example
+film: a 90-second car chase.
+
+2
+00:00:05,695 --> 00:00:11,187
+In lesson 5.2, its board failed
+in 16 frames, in 9 places.
+
+3
+00:00:11,228 --> 00:00:12,907
+You could draw them all again.
+
+4
+00:00:12,949 --> 00:00:16,885
+But drawing a frame again
+asks the same question again.
+
+5
+00:00:16,925 --> 00:00:20,080
+This lesson fixes Burnout's board
+with the book's four fixes,
+
+6
+00:00:20,172 --> 00:00:21,754
+cheapest first.
+
+7
+00:00:21,799 --> 00:00:23,532
+Then you fix yours.
+
+8
+00:00:29,059 --> 00:00:31,465
+The book gives four fixes.
+
+9
+00:00:31,511 --> 00:00:35,495
+Alter the shot: change the row's
+words, and draw it again.
+
+10
+00:00:35,546 --> 00:00:38,340
+Stage it: pose real people or things,
+
+11
+00:00:38,390 --> 00:00:40,987
+photograph them, and repaint the photo.
+
+12
+00:00:41,027 --> 00:00:45,465
+Composite it: cut and paste pieces
+of pictures, then blend them in.
+
+13
+00:00:45,506 --> 00:00:50,320
+Grey-box it: plain blocks in a 3D app,
+a camera, and a repaint.
+
+14
+00:00:50,360 --> 00:00:53,120
+We gave our chat the marked
+list from our board notes,
+
+15
+00:00:53,160 --> 00:00:54,888
+with those four in a line each.
+
+16
+00:00:54,933 --> 00:00:57,740
+We asked for the cheapest fix
+that works for each one,
+
+17
+00:00:57,780 --> 00:01:00,226
+and what most of them have in common.
+
+18
+00:01:02,521 --> 00:01:03,800
+Here's what came back.
+
+19
+00:01:03,843 --> 00:01:08,040
+Alter, for nearly all of them,
+and grey-box for the car park.
+
+20
+00:01:08,080 --> 00:01:10,606
+And the cause: in 8 of the 9 places,
+
+21
+00:01:10,648 --> 00:01:14,969
+the picture prompt never says which
+way things face, or where we are.
+
+22
+00:01:15,014 --> 00:01:18,520
+The action cell does,
+but the picture model never reads it.
+
+23
+00:01:18,560 --> 00:01:21,851
+So drawing them again asks
+the same question again.
+
+24
+00:01:21,947 --> 00:01:23,396
+Now check its picks.
+
+25
+00:01:23,440 --> 00:01:25,925
+For the jump cut out of row 20,
+it said alter.
+
+26
+00:01:25,965 --> 00:01:28,220
+But a new drawing
+doesn't keep the framing:
+
+27
+00:01:28,260 --> 00:01:30,430
+panel 10 showed that, last lesson.
+
+28
+00:01:30,472 --> 00:01:32,850
+So we told it we'd composite that one.
+
+29
+00:01:35,360 --> 00:01:38,995
+Alter first: it costs only words.
+
+30
+00:01:39,039 --> 00:01:41,357
+We asked the chat to write row 8 its way.
+
+31
+00:01:41,397 --> 00:01:44,180
+It added three things: seen side-on,
+
+32
+00:01:44,220 --> 00:01:46,740
+the car facing right with
+its nose to the right edge,
+
+33
+00:01:46,780 --> 00:01:48,585
+and the trucks ahead to its right.
+
+34
+00:01:48,625 --> 00:01:51,990
+The descriptions and the look
+line stay word for word.
+
+35
+00:01:52,700 --> 00:01:55,540
+Drawn once: the car faces right.
+
+36
+00:01:57,223 --> 00:02:02,833
+Then the same for rows 28,
+32, 33, 36 and 39,
+
+37
+00:02:02,873 --> 00:02:06,690
+and row 38's camera moved
+inside the car, looking back.
+
+38
+00:02:06,732 --> 00:02:08,806
+Each was drawn once.
+
+39
+00:02:11,321 --> 00:02:14,400
+Row 42 lost the ferry.
+
+40
+00:02:14,440 --> 00:02:18,336
+The chat named the ferry, and put its
+deck and a rail through the glass.
+
+41
+00:02:18,379 --> 00:02:20,794
+Then it changed our look
+line's lighting words.
+
+42
+00:02:20,842 --> 00:02:23,275
+Street lamps mirrored in the wet road:
+
+43
+00:02:23,319 --> 00:02:26,040
+that line put a street
+outside every window.
+
+44
+00:02:26,080 --> 00:02:29,901
+On the deck, the light comes
+from floodlights, on wet steel.
+
+45
+00:02:29,941 --> 00:02:32,947
+Drawn once: the ferry is back.
+
+46
+00:02:32,989 --> 00:02:38,350
+Rows 41, 43, 44
+and 45 got the same sentence.
+
+47
+00:02:40,900 --> 00:02:44,815
+Point Last Seen is this
+lesson's second example film.
+
+48
+00:02:44,855 --> 00:02:48,819
+Last lesson, panels 5 and 6
+showed too much of the creature.
+
+49
+00:02:48,862 --> 00:02:53,288
+Alter these by edit: keep the frame,
+and take something out.
+
+50
+00:02:54,767 --> 00:02:58,412
+panel 5 came back right:
+only the fingers on the trunk.
+
+51
+00:02:59,333 --> 00:03:00,870
+panel 6 went too far.
+
+52
+00:03:00,912 --> 00:03:04,808
+With the body gone, the head
+hangs in the air like a ball.
+
+53
+00:03:04,850 --> 00:03:09,767
+Showing less still has to make sense,
+so read every edit against its beat.
+
+54
+00:03:09,807 --> 00:03:12,146
+Panel 6 stays marked.
+
+55
+00:03:14,681 --> 00:03:15,653
+Now the jump cut.
+
+56
+00:03:15,698 --> 00:03:18,262
+Row 21 has to keep row 20's frame.
+
+57
+00:03:18,305 --> 00:03:20,960
+So we cut Vic's hand and gun out of 21,
+
+58
+00:03:21,020 --> 00:03:23,883
+flipped them, and pasted them onto 20.
+
+59
+00:03:23,926 --> 00:03:29,110
+It looks pasted: no arm, a soft edge,
+and a ring on both hands.
+
+60
+00:03:30,840 --> 00:03:33,923
+Then one edit blends it
+in, with the chat's prompt.
+
+61
+00:03:33,966 --> 00:03:37,961
+The hand gets an arm, the light matches,
+and the ring stays on one hand.
+
+62
+00:03:38,004 --> 00:03:40,518
+Same face, same frame.
+
+63
+00:03:43,058 --> 00:03:45,497
+The car park can't be
+fixed with words alone:
+
+64
+00:03:45,547 --> 00:03:47,740
+three rows have to share one place.
+
+65
+00:03:47,790 --> 00:03:49,299
+So grey-box it.
+
+66
+00:03:49,339 --> 00:03:54,020
+A chat wrote us a Blender script:
+two car parks, the far one a level lower,
+
+67
+00:03:54,060 --> 00:03:57,576
+an orange box for the car,
+and a camera for each row.
+
+68
+00:03:57,616 --> 00:03:59,834
+We moved one camera by hand.
+
+69
+00:04:01,325 --> 00:04:04,227
+Then one repaint prompt, used three times.
+
+70
+00:04:04,272 --> 00:04:06,646
+One car park, in all three.
+
+71
+00:04:09,161 --> 00:04:11,217
+Staging is for bodies.
+
+72
+00:04:11,268 --> 00:04:12,560
+None of ours failed.
+
+73
+00:04:12,600 --> 00:04:14,470
+When yours do, pose them.
+
+74
+00:04:14,510 --> 00:04:17,868
+Two friends and a phone will do,
+or blocky dolls in Blender.
+
+75
+00:04:17,910 --> 00:04:20,737
+Then repaint the photo, the same way.
+
+76
+00:04:23,278 --> 00:04:28,025
+Now put every fix back on the board,
+and read each pair again.
+
+77
+00:04:28,065 --> 00:04:30,320
+15 of the 16 now read.
+
+78
+00:04:30,360 --> 00:04:34,380
+Row 28 faces the right way,
+but its top level still has a roof.
+
+79
+00:04:34,423 --> 00:04:38,066
+That's the car park again,
+so it goes to the grey-box.
+
+80
+00:04:38,109 --> 00:04:40,240
+One fix can show you the next.
+
+81
+00:04:40,280 --> 00:04:42,840
+Write each fix in a new
+column of your table,
+
+82
+00:04:42,880 --> 00:04:45,804
+so you know what changed, and why.
+
+83
+00:04:49,062 --> 00:04:52,912
+Every prompt in this lesson is
+in your resources, as a template.
+
+84
+00:04:53,327 --> 00:04:58,640
+Copy it, fill in the blanks for your film,
+and check it against ours.
+
+85
+00:05:01,523 --> 00:05:02,437
+Your turn.
+
+86
+00:05:02,481 --> 00:05:04,547
+Paste your marked list into your chat,
+
+87
+00:05:04,587 --> 00:05:08,287
+with the four fixes, and ask
+for the cheapest that works.
+
+88
+00:05:08,339 --> 00:05:09,635
+Check its picks.
+
+89
+00:05:09,679 --> 00:05:13,112
+Do each fix, draw it once,
+and put it back on the board.
+
+90
+00:05:13,152 --> 00:05:16,115
+You're done when no marked
+frame is left without a fix,
+
+91
+00:05:16,159 --> 00:05:17,965
+and every pair reads.
+
+92
+00:05:18,008 --> 00:05:20,190
+Next: the animatic.

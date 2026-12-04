@@ -1,0 +1,135 @@
+1
+00:00:00,500 --> 00:00:10,980
+[No Quarter, the graded master: the sea
+under the music, and a distant bell]
+
+2
+00:00:11,020 --> 00:00:14,300
+[Ama shouts: “Black flag! All hands!”]
+
+3
+00:00:14,700 --> 00:00:19,500
+That's No Quarter, finished:
+cleaned, then colour graded.
+
+4
+00:00:19,540 --> 00:00:23,190
+One cold blue dawn across six AI shots.
+
+5
+00:00:23,320 --> 00:00:25,780
+No Quarter is this module's example film.
+
+6
+00:00:25,820 --> 00:00:29,030
+We finish it first, then you finish yours.
+
+7
+00:00:33,780 --> 00:00:38,860
+Module 10 asks one question:
+why does it still look like AI,
+
+8
+00:00:38,900 --> 00:00:41,430
+and how do I finish it like a film?
+
+9
+00:00:42,120 --> 00:00:47,370
+On the loop, this is back at the cut:
+its last pass, on the picture.
+
+10
+00:00:49,860 --> 00:00:51,960
+There are five lessons.
+
+11
+00:00:52,000 --> 00:00:55,690
+Three on the craft:
+why AI footage looks like AI,
+
+12
+00:00:55,920 --> 00:01:00,530
+cleaning it without inventing detail,
+and colour grading.
+
+13
+00:01:01,480 --> 00:01:05,169
+One build:
+grading with an assistant in Resolve.
+
+14
+00:01:05,640 --> 00:01:08,250
+And the checkpoint: your master.
+
+15
+00:01:10,980 --> 00:01:12,800
+Here's how the work splits.
+
+16
+00:01:12,840 --> 00:01:16,960
+In Resolve Studio, your assistant
+sets the upscale, matches the shots,
+
+17
+00:01:17,000 --> 00:01:20,860
+and builds the look and its keys,
+through Resolve's scripting.
+
+18
+00:01:20,900 --> 00:01:23,400
+In the free version,
+you build the grade by hand,
+
+19
+00:01:23,440 --> 00:01:25,380
+and the upscaler isn't there.
+
+20
+00:01:25,420 --> 00:01:28,080
+You write the grade notes,
+read the scopes,
+
+21
+00:01:28,120 --> 00:01:32,290
+check what every key touches,
+and click when Resolve asks.
+
+22
+00:01:35,000 --> 00:01:36,420
+What it costs.
+
+23
+00:01:36,460 --> 00:01:41,260
+No Runway credits at all: every lesson
+works on the film you already shot.
+
+24
+00:01:41,300 --> 00:01:44,600
+To hand the grade to an assistant,
+you need Resolve Studio:
+
+25
+00:01:44,640 --> 00:01:48,140
+$295, list, once.
+
+26
+00:01:48,180 --> 00:01:51,040
+By hand,
+the free version grades the whole film.
+
+27
+00:01:51,080 --> 00:01:53,170
+Only the upscaler is missing.
+
+28
+00:01:55,900 --> 00:02:01,190
+At the end, you post a graded
+master of your film, with its sound.
+
+29
+00:02:03,700 --> 00:02:04,940
+That's Module 10.
+
+30
+00:02:04,980 --> 00:02:08,450
+Next: why AI footage looks like AI.

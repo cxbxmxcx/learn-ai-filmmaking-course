@@ -1,0 +1,42 @@
+PROMPT TEMPLATES
+Learn AI Filmmaking, lesson 3.6: Your look book
+
+Every prompt this lesson shows, in the order you use them, ready to copy. Replace each {blank in curly brackets} with your own film's details and leave the rest word for word. Under each template is ours, for Show and Tell, so you can see one filled in.
+
+What a look book is, the check, what to post, what our chat found and the whole conversation are in look-book-steps.txt, beside this file. Our page is show-and-tell-look-book.png.
+
+
+1. GATHER THE WORDS
+   In the chat you've used for the whole module, so the words are all in it. Check each line it gives you by searching the chat for it.
+
+    Last job for this module: a look book. One page that holds the film's look so far: the look, the cast, and three shots. I'll lay out the pictures myself. I need the words, and they're all somewhere in this conversation.
+
+    Gather these, and don't rewrite any of them:
+
+    1. The look: our style words and the look line.
+    2. {Your character's} anchors, as I decided them{, with anything you added}.
+    3. One line of shot words for each of my three shots: framing, angle, whose point of view, and the camera move if we chose one. The three shots are: {your three shots, one phrase each}.
+
+    If anything was said two ways in this conversation, don't choose for me. List it at the end, and I'll decide.
+
+   Ours, word for word:
+
+    Last job for this module: a look book. One page that holds the film's look so far: the look, the cast, and three shots. I'll lay out the pictures myself. I need the words, and they're all somewhere in this conversation.
+
+    Gather these, and don't rewrite any of them:
+
+    1. The look: our style words and the look line.
+    2. Pickles' anchors, as I decided them, with the five places.
+    3. One line of shot words for each of my three shots: framing, angle, whose point of view, and the camera move if we chose one. The three shots are: Theo opens the shoebox (I wrote that prompt myself: a medium shot at eye level); Pickles the size of a horse, with Ms. Pemberton; and Pickles as big as a bus, with his head through the roof.
+
+    If anything was said two ways in this conversation, don't choose for me. List it at the end, and I'll decide.
+
+
+2. THE EDIT THAT FIXED THE TEACHER
+   When a still made before your sheet has the wrong person in it. Use your image tool's edit on that still, with a picture of the right character attached as a second picture.
+
+    Replace only {the wrong character, and where they stand in the first picture}. {They} become{s} {your character}, the {one} in the second attached picture: {their description, with every anchor}. {They} stand{s} in the same place and at the same size as the {one} {they} replace{s}, {doing what the first one was doing}. Keep everything else exactly as it is: {everything else in the picture, listed}. Do not add, move or remove anything else. No text anywhere.
+
+   Ours, word for word (the bus shot, with the horse-size shot attached for Ms. Pemberton):
+
+    Replace only the teacher standing in front of the blackboard on the right of the first picture. She becomes Ms. Pemberton, the teacher in the second attached picture: a tall, thin clay teacher with a tall brown beehive hairdo, black cat-eye glasses on a gold bead chain, round yellow earrings, a red knitted cardigan over a cream blouse and a knee-length plaid skirt. She stands in the same place and at the same size as the teacher she replaces, staring up at the dinosaur with her mouth open. Keep everything else exactly as it is: the green dinosaur and every one of his yellow spots, his eyes, belly, feet and toes, the hole in the ceiling and the falling plaster, the children, the desks, the windows, the bunting, the blackboard, the bookshelf, the globe, the crayons and the drawing on the near desk, the framing, the colours, the clay texture and the lighting. Do not add, move or remove anything else. No text anywhere.

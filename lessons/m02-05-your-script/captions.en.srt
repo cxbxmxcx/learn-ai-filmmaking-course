@@ -1,0 +1,171 @@
+1
+00:00:00,580 --> 00:00:04,072
+At the end of the last
+module, you had a mood.
+
+2
+00:00:04,413 --> 00:00:08,202
+Now you have a page:
+a logline, five beats,
+
+3
+00:00:08,242 --> 00:00:10,590
+and a script that reads in under a minute.
+
+4
+00:00:10,799 --> 00:00:14,190
+Before you design a single shot,
+do two things with it.
+
+5
+00:00:14,230 --> 00:00:16,668
+Post it, and keep it.
+
+6
+00:00:21,621 --> 00:00:23,645
+First, post it.
+
+7
+00:00:23,685 --> 00:00:28,169
+Start a new post, paste in your
+logline, and attach your page.
+
+8
+00:00:28,211 --> 00:00:30,098
+Then add three short lines.
+
+9
+00:00:30,142 --> 00:00:31,721
+How long it reads out loud.
+
+10
+00:00:31,761 --> 00:00:35,186
+The question your assistant asked
+that you hadn't thought about.
+
+11
+00:00:35,226 --> 00:00:37,836
+And the one thing you
+want a reader to tell you.
+
+12
+00:00:37,944 --> 00:00:39,129
+Here are ours.
+
+13
+00:00:39,177 --> 00:00:40,895
+Fifty-eight seconds.
+
+14
+00:00:40,939 --> 00:00:42,934
+What's in the sample case?
+
+15
+00:00:42,982 --> 00:00:45,704
+And, does the last line land?
+
+16
+00:00:46,030 --> 00:00:49,794
+Then read someone else's page,
+and answer their question.
+
+17
+00:00:51,939 --> 00:00:54,090
+Second, keep it.
+
+18
+00:00:54,236 --> 00:00:56,904
+Save the page in your script
+folder as version one,
+
+19
+00:00:56,947 --> 00:00:59,258
+and keep the chat it came from.
+
+20
+00:00:59,505 --> 00:01:01,533
+Your script will change.
+
+21
+00:01:01,577 --> 00:01:05,595
+When a shot won't come out the way
+you wrote it, you'll rewrite the line.
+
+22
+00:01:05,760 --> 00:01:07,680
+Go back to that chat when you do.
+
+23
+00:01:07,720 --> 00:01:09,646
+It already knows your film.
+
+24
+00:01:11,741 --> 00:01:15,436
+Now read one line of your page,
+and picture the shot.
+
+25
+00:01:15,484 --> 00:01:16,867
+Here's one of ours.
+
+26
+00:01:16,909 --> 00:01:19,544
+A wall of dust comes over the ridge.
+
+27
+00:01:19,870 --> 00:01:21,418
+From far away?
+
+28
+00:01:21,461 --> 00:01:23,305
+From the ground, looking up?
+
+29
+00:01:23,345 --> 00:01:26,468
+From high above,
+with the rig tiny underneath?
+
+30
+00:01:26,762 --> 00:01:28,690
+All three are that sentence.
+
+31
+00:01:28,735 --> 00:01:31,982
+The page says what happens,
+not what we see.
+
+32
+00:01:32,144 --> 00:01:37,381
+Describing the shot in your head,
+so a model shoots it, is the next module.
+
+33
+00:01:39,463 --> 00:01:41,540
+You're done when your logline and your
+
+34
+00:01:41,580 --> 00:01:43,609
+page are posted with their three lines,
+
+35
+00:01:43,651 --> 00:01:45,932
+and version one is saved.
+
+36
+00:01:46,253 --> 00:01:50,418
+This module asked what makes
+a film a story instead of a mood.
+
+37
+00:01:50,461 --> 00:01:54,618
+Somebody wants something, something's
+in the way, and they make a choice.
+
+38
+00:01:54,661 --> 00:01:56,595
+That's what's on your page.
+
+39
+00:01:56,926 --> 00:02:02,070
+Next, film language: the words that
+tell a model where to put the camera.

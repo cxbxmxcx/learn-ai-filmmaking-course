@@ -1,0 +1,29 @@
+YOUR DAILIES
+Learn AI Filmmaking, lesson 6.6 (checkpoint). Example film: Burnout.
+
+WHAT YOU NEED
+- Every row of your film shot (lesson 6.5), your take log, and your cost sheet with the Actual column filled in.
+
+1. JUDGE TWICE
+- In 6.5 you judged each take on its own. Now put them in story order, three frames a row (start, middle, end), and watch them as one film. If you can, play them end to end too.
+- List every break between shots: a character who changes (face, hair, clothes, a wound), a car or prop that changes, a direction that flips, a place that changes.
+
+2. THE ASSISTANT'S PASS
+- Give your assistant the same pages and template 1. Read its list.
+- Check every direction call against the moving clips. Stills can't show which way something moves.
+
+3. SORT IT
+- Fix in the edit: trim before the break shows, crop it out, cut away, reorder, flip an exterior shot, match a colour in the grade.
+- Needs a new shot: when nothing in the edit can hide it. Lesson 6.7 re-shoots one stretch a better way: several shots in one prompt, with reference images. The rest stay on your list.
+
+4. POST
+- Your dailies sheet (one frame per row, a verdict on each), your cost log, and three lines (template 2). Ask one question.
+- Answer one other learner's question.
+
+DONE WHEN
+- Your dailies, cost log and three lines are posted, and your fix list is saved (the new shots, and the fixes for the edit in Module 7).
+
+OURS (BURNOUT, 16 NOV 2026)
+- Alone: 39 keepers, 3 trims, 3 fixes in the edit, 1 no take.
+- In order: Vic changes (rows 3, 11, 12, 20-21), his hair drifts dark to grey, the car's body changes (five doors in 12, 23 and 29), the inside of the car changes (19, 38, 41, 43).
+- The full check is burnout-fix-list.txt. Lesson 6.7 re-shoots one stretch.

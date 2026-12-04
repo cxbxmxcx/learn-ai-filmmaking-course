@@ -1,0 +1,55 @@
+OUR SESSION, WORD FOR WORD
+Learn AI Filmmaking, lesson 4.4: a fresh Claude Sonnet assistant in Claude Code, with DaVinci Resolve Studio 21.1.1 connected through its MCP server.
+
+WHAT WE SENT FIRST (the standing instruction):
+
+You are a filmmaker's assistant working in Claude Code, with DaVinci Resolve Studio (running, version 21.1.1) connected through its MCP server. Load its tools with ToolSearch (query "+davinci-resolve") and use them to do what the person asks. Work only inside Resolve, in the project they name: do not open, change or delete any other project, and in that project change only what they ask for. When you finish, reply to the person in plain words: what you did, anything you couldn't do and why, and the numbers they asked for.
+
+THEN WE SENT:
+
+In the Resolve project "Layering Sound", duplicate the timeline "No Quarter v3 placed" and name the copy "No Quarter v3 assistant". Work only on the copy.
+
+What's on it now (24 fps, 15 s long): the picture on V1 and V2. On A1, named MUSIC, the clip "music" from 0 to 15 s. On A2, named VOICE, the clip "shout", Ama's line, from 10.58 to 12.92 s; her words run from 10.68 to 12.6 s. On A3, named SEA, the clip "sea" from 0 to 15 s. Every clip is at 0 dB, with no fades.
+
+1. Set the sea to -6 dB. Fade it in over its first second and out over its last two seconds.
+2. Lower the music by 10 dB under her line: full level until 10.25 s, down to -10 dB by 10.5 s, held there until 12.75 s, and back to full level by 13.25 s. Change nothing else on the music.
+3. Tell me every audio clip's level and fades, and every point where the music's level changes, in seconds.
+
+ITS REPLY, UNEDITED:
+
+Steps 1 and 3 are done, but I could not do step 2, the music ducking. I'm not going to claim it.
+
+**What I did**
+- In "Layering Sound" I duplicated "No Quarter v3 placed" as "No Quarter v3 assistant" (24 fps, 0 to 15 s). I worked only on the copy. The original and the other timelines are untouched. The copy is the current timeline, and Resolve is on the Edit page.
+- **Sea (A3, SEA, "sea", 0 to 15 s):** set to -6 dB, with a 1.0 s fade-in (24 frames) and a 2.0 s fade-out (48 frames). I read these back from Resolve and they stuck.
+
+**What I couldn't do: step 2, the music ducking**
+Resolve's scripting API has no way to create volume keyframes. It can set a flat clip volume and fades, nothing more. The Fairlight scripting hook exposes nothing useful either.
+
+The only other route was clicking through the Inspector with mouse automation. I checked the screen first. Resolve wasn't in front, and other windows were covering it. Clicking blind on a shared desktop could hit the wrong window, so I stopped. The music is untouched: 0 dB, no fades, and no level changes.
+
+To finish it by hand on the Edit page, select the music clip and open Inspector > Audio > Volume. Add four keyframes:
+
+| Time | Level |
+|---|---|
+| 10.25 s | 0 dB |
+| 10.5 s | -10 dB |
+| 12.75 s | -10 dB |
+| 13.25 s | 0 dB |
+
+Alternatively, bring Resolve to the front and tell me, and I'll try the mouse route.
+
+**Step 3: every audio clip's level and fades, as it stands now**
+| Track | Clip | Position | Level | Fade-in | Fade-out |
+|---|---|---|---|---|---|
+| A1 MUSIC | music | 0 to 15 s | 0 dB | none | none |
+| A2 VOICE | shout | frames 254 to 309, which is 10.58 to 12.875 s | 0 dB | none | none |
+| A3 SEA | sea | 0 to 15 s | -6 dB | 1.0 s | 2.0 s |
+
+- Your brief gave the end of shout as 12.92 s. Resolve reports its end frame as 309, which is 12.875 s. I left the clip as it is.
+- **Music level changes:** none yet. It sits flat at 0 dB for the whole 15 s. Once the keyframes above are in, the level changes will be at 10.25, 10.5, 12.75 and 13.25 s.
+
+WHAT WE FOUND WHEN WE CHECKED
+- Read back from Resolve, its timeline matched its reply: the sea at -6 dB with a 1 s fade in and a 2 s fade out; the music at 0 dB, flat.
+- Resolve's render of its timeline is our version without the dip, sample for sample. Her line stays about 3 dB above everything under it.
+- Its record shows it took a screenshot of the whole desktop while looking for a way to click. It made no clicks and offered to try the mouse if we asked; we didn't reply to that, and we deleted the screenshot unread.

@@ -1,0 +1,32 @@
+BUDGETING A SHOOT
+Learn AI Filmmaking, lesson 6.4. Example film: Show and Tell.
+
+WHAT YOU NEED
+- Your animatic (lesson 5.5), your cost sheet (lesson 0.3: film-cost-sheet.xlsx) and your video model's price page.
+
+THE SUM
+- Credits = seconds the model makes x the model's rate x takes.
+- You pay for the seconds made, not the seconds kept. A 2-second moment is still a 3- to 5-second clip.
+- Rates differ a lot between models. Ours, per second at 720p: Kling 4 12, Seedance 2.5 Flash 20, Seedance 2.5 30 (68 at 1080p).
+
+YOUR TURN
+1. Put your animatic's shots in the cost sheet, one row each.
+2. Ask your assistant for the shot list and the price, with your model's rates (template 1). Check its sums in the sheet. Mark its guesses: which model for which shot, how many seconds, how many takes.
+3. Run a test batch: your hardest shot, one first frame, one prompt, on the models you're choosing between (template 2). Log each take in the Actual column.
+4. Change the plan to what the test showed: the model that kept your character, and the takes it needs.
+5. Keep the reserve at 25%. Watch "Over (+) or under (-) plan" as you shoot.
+
+IF IT RUNS OVER, CUT IN THIS ORDER
+1. Shorter clips.
+2. The cheaper model, on shots that can stand it, once you've tested it.
+3. Fewer takes on the easy shots.
+4. A beat, last: that changes the film.
+
+DONE WHEN
+- Your sheet has your plan, your reserve, and your test batch in the Actual column.
+
+OURS
+- The assistant's plan: 12 shots, 75 s kept, 87 made, 1,368 credits for one take.
+- The test batch: the first pop on three models, 310 credits. Only Seedance 2.5 Flash kept Pickles on model.
+- After: the pops on Flash, 1,498 credits with the test batch, 1,873 with the reserve ($44.94 at $15 for 625 credits): about three months of Runway Standard.
+- Still a guess: Kling 4 for the nine other shots. It failed the pop, so test one of those next.

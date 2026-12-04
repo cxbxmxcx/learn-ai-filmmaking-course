@@ -1,0 +1,616 @@
+1
+00:00:00,600 --> 00:00:02,967
+Theo opens the shoebox.
+
+2
+00:00:03,043 --> 00:00:04,620
+That's one line of a script.
+
+3
+00:00:04,660 --> 00:00:05,776
+Here it is as a shot.
+
+4
+00:00:05,827 --> 00:00:08,680
+And again. And again.
+
+5
+00:00:09,089 --> 00:00:10,469
+The line didn't change.
+
+6
+00:00:10,514 --> 00:00:14,310
+The camera did: how far
+away it is, how high it is,
+
+7
+00:00:14,352 --> 00:00:16,429
+and whose eyes it's looking through.
+
+8
+00:00:16,470 --> 00:00:20,293
+Film crews have had words for those
+three decisions for a hundred years.
+
+9
+00:00:20,334 --> 00:00:23,206
+This lesson gives you the words.
+
+10
+00:00:28,101 --> 00:00:29,940
+Here's why the words matter.
+
+11
+00:00:29,980 --> 00:00:31,952
+A model can't see the shot in your head.
+
+12
+00:00:31,992 --> 00:00:33,857
+It only has what you type.
+
+13
+00:00:34,170 --> 00:00:36,632
+We typed this scene
+with no camera in it at all,
+
+14
+00:00:36,680 --> 00:00:40,970
+and the model chose for us:
+a medium shot, at eye level.
+
+15
+00:00:41,300 --> 00:00:44,838
+If you want a different shot,
+you have to ask for it by name.
+
+16
+00:00:45,577 --> 00:00:49,218
+Our film for this module is a clay
+comedy called Show and Tell.
+
+17
+00:00:49,261 --> 00:00:52,070
+Theo brings his pet dinosaur,
+Pickles, to school,
+
+18
+00:00:52,112 --> 00:00:54,949
+and Pickles grows every
+time he eats something.
+
+19
+00:00:55,346 --> 00:00:58,413
+For every shot,
+we'll make three decisions.
+
+20
+00:00:58,454 --> 00:01:00,663
+The first is how far away.
+
+21
+00:01:02,816 --> 00:01:05,757
+The wide shots are about place.
+
+22
+00:01:05,800 --> 00:01:08,920
+In an extreme wide shot,
+the place is the subject,
+
+23
+00:01:08,960 --> 00:01:11,866
+and people are specks, or missing.
+
+24
+00:01:11,906 --> 00:01:14,308
+It tells the audience where we are.
+
+25
+00:01:14,350 --> 00:01:18,716
+Films often open on one, so it's
+also called an establishing shot.
+
+26
+00:01:19,010 --> 00:01:21,395
+Come closer, and you have a wide shot:
+
+27
+00:01:21,435 --> 00:01:24,934
+the whole room, and everyone
+in it from head to toe.
+
+28
+00:01:24,975 --> 00:01:27,789
+Now we know who's here,
+and where they're standing.
+
+29
+00:01:27,829 --> 00:01:30,578
+Use a wide shot when
+the audience needs the layout,
+
+30
+00:01:30,618 --> 00:01:33,591
+or when something big
+has to be seen whole.
+
+31
+00:01:35,934 --> 00:01:40,323
+A medium shot frames one
+person from about the waist up.
+
+32
+00:01:40,456 --> 00:01:43,753
+It's the everyday shot of film:
+close enough to read a face,
+
+33
+00:01:43,798 --> 00:01:46,397
+and wide enough to see
+what the hands are doing.
+
+34
+00:01:46,544 --> 00:01:50,018
+Theo, the box and Pickles all fit.
+
+35
+00:01:50,264 --> 00:01:53,767
+When people talk in films,
+they're often in medium shots.
+
+36
+00:01:53,968 --> 00:01:56,970
+It's also what the model
+gave us when we didn't ask.
+
+37
+00:01:59,100 --> 00:02:01,510
+The close-up is about feeling.
+
+38
+00:02:01,550 --> 00:02:05,106
+A face fills the frame,
+and there's nowhere else to look.
+
+39
+00:02:05,151 --> 00:02:08,242
+Use it when what matters
+is what someone feels.
+
+40
+00:02:08,476 --> 00:02:12,674
+Go closer still,
+and it's an extreme close-up.
+
+41
+00:02:12,715 --> 00:02:17,560
+One detail fills the screen:
+an eye, a hand, a key.
+
+42
+00:02:17,600 --> 00:02:20,583
+And there's a close shot
+that isn't of a person at all.
+
+43
+00:02:20,623 --> 00:02:23,327
+It's called an insert: one object,
+
+44
+00:02:23,369 --> 00:02:26,191
+shown because the story
+needs us to notice it.
+
+45
+00:02:26,332 --> 00:02:28,240
+Pickles grows every time he eats.
+
+46
+00:02:28,287 --> 00:02:31,650
+So the first thing he eats
+gets a shot of its own.
+
+47
+00:02:33,700 --> 00:02:35,654
+That's the first decision.
+
+48
+00:02:35,695 --> 00:02:39,959
+Five steps, from the place
+to the detail: extreme wide,
+
+49
+00:02:40,006 --> 00:02:45,137
+wide, medium, close-up, extreme close-up.
+
+50
+00:02:45,450 --> 00:02:47,301
+Notice what changed on the way in.
+
+51
+00:02:47,341 --> 00:02:49,320
+The wide shots told us where we are.
+
+52
+00:02:49,360 --> 00:02:51,931
+The close shots told us how it feels.
+
+53
+00:02:51,976 --> 00:02:55,001
+Every step closer trades
+place for feeling.
+
+54
+00:02:57,063 --> 00:02:59,873
+The second decision is
+how high the camera is.
+
+55
+00:02:59,914 --> 00:03:01,561
+Most shots are at eye level.
+
+56
+00:03:01,601 --> 00:03:03,940
+The camera sits at the height
+of the character's eyes,
+
+57
+00:03:03,980 --> 00:03:06,071
+and we meet them as equals.
+
+58
+00:03:06,507 --> 00:03:08,387
+Now lift the camera and look down.
+
+59
+00:03:08,427 --> 00:03:11,983
+That's a high angle,
+and it makes the subject look small.
+
+60
+00:03:12,156 --> 00:03:16,919
+Here's Pickles on his first morning at
+school: tiny, and no trouble at all.
+
+61
+00:03:17,204 --> 00:03:20,267
+Put the camera low and look up,
+and it's a low angle.
+
+62
+00:03:20,309 --> 00:03:22,369
+Now he towers over us.
+
+63
+00:03:22,874 --> 00:03:25,204
+But this is the same dinosaur,
+the same size,
+
+64
+00:03:25,244 --> 00:03:27,160
+still standing on a school desk.
+
+65
+00:03:27,200 --> 00:03:28,720
+He hasn't grown.
+
+66
+00:03:28,760 --> 00:03:31,030
+The camera made him a giant.
+
+67
+00:03:31,640 --> 00:03:33,463
+That's what an angle does.
+
+68
+00:03:33,506 --> 00:03:37,166
+It tells the audience how big
+someone is before the story does.
+
+69
+00:03:39,281 --> 00:03:42,028
+Two more angles are for special occasions.
+
+70
+00:03:42,070 --> 00:03:46,563
+Point the camera straight down from
+high above, and it's a bird's-eye view.
+
+71
+00:03:46,696 --> 00:03:51,224
+It turns a scene into a map,
+so it's good for patterns and for scale.
+
+72
+00:03:51,520 --> 00:03:54,781
+And tip the whole camera sideways,
+so the floor slopes.
+
+73
+00:03:54,824 --> 00:03:58,553
+That's a Dutch angle,
+and it says something has gone wrong.
+
+74
+00:03:58,853 --> 00:04:00,518
+Use these two rarely.
+
+75
+00:04:00,558 --> 00:04:03,170
+They're the loudest words you have.
+
+76
+00:04:05,240 --> 00:04:09,066
+The third decision is whose
+eyes we're looking through.
+
+77
+00:04:09,106 --> 00:04:10,780
+So far, nobody's.
+
+78
+00:04:10,820 --> 00:04:13,331
+The camera has been a visitor in the room.
+
+79
+00:04:13,427 --> 00:04:17,169
+A two-shot keeps it that way:
+two characters share the frame,
+
+80
+00:04:17,209 --> 00:04:19,248
+and we watch what's between them.
+
+81
+00:04:19,567 --> 00:04:22,993
+Move the camera behind someone's
+shoulder, and that changes.
+
+82
+00:04:23,034 --> 00:04:26,438
+In an over-the-shoulder shot,
+we stand with Ms. Pemberton.
+
+83
+00:04:26,478 --> 00:04:31,497
+We see what she sees, and her shoulder
+reminds us whose side we're on.
+
+84
+00:04:31,810 --> 00:04:33,452
+This one took two tries.
+
+85
+00:04:33,493 --> 00:04:37,035
+The first time, Pickles
+came back with a long neck.
+
+86
+00:04:37,075 --> 00:04:39,870
+Keeping a character
+the same is a later lesson.
+
+87
+00:04:41,980 --> 00:04:45,748
+Go one step further,
+and we're inside someone's head.
+
+88
+00:04:45,791 --> 00:04:49,408
+A point-of-view shot shows
+exactly what one character sees.
+
+89
+00:04:49,450 --> 00:04:51,563
+Here, we're in the box.
+
+90
+00:04:51,606 --> 00:04:55,574
+We're Pickles, and this is
+his first look at the class.
+
+91
+00:04:57,699 --> 00:04:59,736
+You don't have to choose alone.
+
+92
+00:04:59,776 --> 00:05:01,602
+Here's a harder line from our script.
+
+93
+00:05:01,642 --> 00:05:04,046
+Pickles eats the class globe.
+
+94
+00:05:04,086 --> 00:05:08,681
+Pop: he's the size of a bus,
+and his head goes through the roof.
+
+95
+00:05:08,721 --> 00:05:10,338
+We gave that line to an assistant,
+
+96
+00:05:10,378 --> 00:05:12,635
+and asked for five
+different ways to shoot it.
+
+97
+00:05:12,675 --> 00:05:14,584
+For each one, the framing, the angle,
+
+98
+00:05:14,633 --> 00:05:18,166
+whose point of view it is,
+and what it makes the audience feel.
+
+99
+00:05:18,206 --> 00:05:19,790
+And don't pick one.
+
+100
+00:05:21,840 --> 00:05:23,589
+It came back with five.
+
+101
+00:05:23,629 --> 00:05:26,561
+The whole room, like a dollhouse.
+
+102
+00:05:26,604 --> 00:05:28,581
+From the ceiling, looking down.
+
+103
+00:05:28,621 --> 00:05:30,311
+Over the teacher's shoulder.
+
+104
+00:05:30,351 --> 00:05:33,009
+Outside the school, like a monster movie.
+
+105
+00:05:33,049 --> 00:05:36,261
+And number two:
+looking up from a kid's desk.
+
+106
+00:05:36,487 --> 00:05:39,767
+We took number two, because it
+puts the audience in a kid's seat,
+
+107
+00:05:39,807 --> 00:05:41,590
+and this film is for kids.
+
+108
+00:05:41,720 --> 00:05:45,973
+But its framing was a medium close-up,
+too tight to see the roof go.
+
+109
+00:05:46,017 --> 00:05:47,858
+So we said so.
+
+110
+00:05:47,898 --> 00:05:50,920
+Keep the low angle and the kid's
+point of view, and make it wider.
+
+111
+00:05:50,960 --> 00:05:54,539
+Then write it as one prompt
+that starts with the shot words.
+
+112
+00:05:56,677 --> 00:05:58,215
+Here's what it wrote.
+
+113
+00:05:59,412 --> 00:06:01,136
+And here's the picture.
+
+114
+00:06:01,832 --> 00:06:03,145
+A wide shot.
+
+115
+00:06:03,188 --> 00:06:04,516
+A low angle.
+
+116
+00:06:04,564 --> 00:06:06,618
+A kid's point of view.
+
+117
+00:06:06,844 --> 00:06:10,304
+Three decisions,
+and every one of them was ours.
+
+118
+00:06:12,920 --> 00:06:14,714
+Now do it with your script.
+
+119
+00:06:14,759 --> 00:06:16,804
+Pick three lines that matter.
+
+120
+00:06:16,846 --> 00:06:19,195
+For each one, make the three decisions:
+
+121
+00:06:19,235 --> 00:06:22,609
+how far, how high, and whose eyes.
+
+122
+00:06:22,651 --> 00:06:24,890
+Then write down why, in a few words.
+
+123
+00:06:24,932 --> 00:06:26,000
+If you're stuck,
+
+124
+00:06:26,050 --> 00:06:29,441
+give the line to your assistant
+and ask for five ways, as we did.
+
+125
+00:06:29,481 --> 00:06:31,787
+Put the shot words at
+the front of a prompt,
+
+126
+00:06:31,829 --> 00:06:34,483
+and make one still for each line.
+
+127
+00:06:34,715 --> 00:06:38,441
+We made ours with GPT Image,
+on a ChatGPT plan.
+
+128
+00:06:38,481 --> 00:06:41,403
+Your generation account
+has image models too.
+
+129
+00:06:41,576 --> 00:06:45,769
+The request we typed, and a one-page
+sheet of every term in this lesson,
+
+130
+00:06:45,811 --> 00:06:47,654
+are in the resources.
+
+131
+00:06:50,419 --> 00:06:54,605
+Every prompt in this lesson is
+in your resources, as a template.
+
+132
+00:06:54,808 --> 00:06:59,637
+Copy it, fill in the blanks for your film,
+and check it against ours.
+
+133
+00:07:02,558 --> 00:07:05,831
+You're done when three lines
+of your script each have a framing,
+
+134
+00:07:05,883 --> 00:07:09,347
+an angle and a point of view,
+each with a reason,
+
+135
+00:07:09,392 --> 00:07:12,460
+and you've made a still of each one.
+
+136
+00:07:12,903 --> 00:07:15,639
+You now have the words
+for where the camera is.
+
+137
+00:07:15,865 --> 00:07:18,130
+Next, we move it.

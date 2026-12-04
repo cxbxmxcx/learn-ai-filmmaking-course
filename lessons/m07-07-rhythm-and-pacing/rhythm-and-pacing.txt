@@ -1,0 +1,41 @@
+LESSON 7.7 · RHYTHM AND PACING
+Learn AI Filmmaking · Module 7 (Editing)
+
+This file is a copy of the steps and the note from the video, so you can work from it. The teaching is in the video.
+
+THE STEPS
+1. Chart your cut: write down every shot's length, in seconds, in order. Look at the pattern. If the chase and the ending run at the same length, that's one tempo.
+2. Enter late, leave early: trim every head and tail you can. Start each shot as its movement begins, and leave while it's still going.
+3. Pick one stretch with music. Find its beat (the music's BPM: 60 divided by BPM is one beat in seconds), and measure it on the drums: the kick or hi-hat attacks, not a riser or build-up. Put its cuts on the beat, or against it on purpose. You can only shorten shots, so trim each one's head or tail to land its cut.
+4. Pick one moment to hold: a shot where something is still happening (a breath, rain, a face). Let it run to the end of its take.
+5. Send the changes to the assistant in Resolve as one note (template below). Then play its renders, and check the frames and the beat yourself.
+
+YOU'RE DONE WHEN
+Your ending runs at a different speed from your chase.
+
+PLAN AHEAD
+A generated take is only a few seconds long, so a hold can only be as long as the take. Decide where you'll hold before you generate, and pay for those seconds there.
+
+NOTE TO THE ASSISTANT · TEMPLATE
+(Paste it under your standing instruction from lesson 4.2. Fill in the brackets.)
+
+    I'm working on the rhythm of my film, [TITLE], in DaVinci Resolve. Please make a new project called "[PROJECT]" ([WIDTH]x[HEIGHT], [FPS] fps) and import these clips into its Media Pool:
+    - [FULL PATH TO CLIP] ([what it is; its frames; with or without sound])
+    - [FULL PATH TO MUSIC] ([its BPM])
+    Build these timelines. Each starts at 0 s. Frame numbers count from 0, and an end frame is the first frame not used. Put pictures on V1, and [the music / each clip's own sound] on A1.
+    1. "[TIMELINE NAME]": [clip] frames [A] to [B] at timeline frames [C] to [D]; [next piece] ... ([Why: e.g. every cut lands on a beat; the hit lands on frame N.])
+    2. "[TIMELINE NAME]": [the same, with the shots you hold running longer].
+    Then render each timeline as an H.264 MP4 file, [WIDTH]x[HEIGHT], [FPS] fps, with sound, into [FOLDER], named [names].
+    Tell me every clip on every timeline with its source frames and timeline frames, where the music starts, and each timeline's length.
+
+Then check its work: it reports what it did, but it doesn't play its renders.
+
+OUR NOTE, SHORTENED (BURNOUT, 19 NOV 2026)
+Sent to a fresh Claude Sonnet assistant with the Resolve MCP, under the standing instruction. The video shows it word for word. It built five timelines from our first message: the car park chase as made, on the beat and against the beat over our temp score, and the ending as cut and held. Then we found our own mistake: we had measured the beat from the riser before the hit, so our cuts were four frames off. Our second message gave it the score's new start (music frame 1009) and the corrected cuts, and it rebuilt the three car park timelines. We checked every render against the sources frame by frame, and the hit against touchdown on the render's own sound.
+
+FILMS MENTIONED (described, not shown; the pictures in the video are our own sketches)
+- Mad Max: Fury Road (2015): about 2,700 shots, about 2.6 seconds a shot on average; its chases cut far faster than that.
+- The Dark Knight (2008): film writers point to its magic-trick scene at a gangsters' table, which cuts away the instant the trick lands.
+- Baby Driver (2017): its car chases cut beat by beat to the songs, starting from animatics cut to the music before the shoot.
+- Lawrence of Arabia (1962): a rider takes nearly two minutes to come out of a mirage.
+- Enter late, leave early: popularized by the screenwriter William Goldman.

@@ -1,0 +1,715 @@
+1
+00:00:00,600 --> 00:00:04,020
+We gave an AI assistant our
+film's one-sentence logline,
+
+2
+00:00:04,060 --> 00:00:05,969
+and asked for a script.
+
+3
+00:00:06,011 --> 00:00:08,213
+In under half a minute, this came back.
+
+4
+00:00:08,254 --> 00:00:09,201
+A title.
+
+5
+00:00:09,244 --> 00:00:11,810
+Nine scenes, timed to the second.
+
+6
+00:00:11,855 --> 00:00:14,029
+A last line with a sting.
+
+7
+00:00:14,071 --> 00:00:15,486
+It looks finished.
+
+8
+00:00:15,528 --> 00:00:18,799
+It isn't our film,
+and parts of it can't be shot.
+
+9
+00:00:18,862 --> 00:00:21,038
+That's what one line gets you.
+
+10
+00:00:21,078 --> 00:00:24,329
+In this lesson, you'll learn five
+questions for judging any draft,
+
+11
+00:00:24,369 --> 00:00:29,047
+and five steps for working with
+an assistant that keep the film yours.
+
+12
+00:00:33,161 --> 00:00:34,638
+Let's be fair to this draft.
+
+13
+00:00:34,678 --> 00:00:35,905
+It's well made.
+
+14
+00:00:35,948 --> 00:00:37,268
+The format is right.
+
+15
+00:00:37,308 --> 00:00:40,260
+The seconds add up to exactly one minute.
+
+16
+00:00:40,300 --> 00:00:42,121
+The voice never slips.
+
+17
+00:00:42,164 --> 00:00:46,394
+That's polish, and polish
+is what these tools do best.
+
+18
+00:00:46,439 --> 00:00:50,288
+Ask for ten more scripts,
+and all ten will look this finished.
+
+19
+00:00:50,330 --> 00:00:53,379
+So polish can't tell you
+whether a draft is good.
+
+20
+00:00:54,017 --> 00:00:57,100
+These tools write the likeliest next word.
+
+21
+00:00:57,140 --> 00:00:59,147
+That's why the sentences are smooth.
+
+22
+00:00:59,187 --> 00:01:03,490
+It's also why you've seen the countdown
+and the flashing red warning before.
+
+23
+00:01:05,620 --> 00:01:08,223
+Now look at who made the decisions.
+
+24
+00:01:08,266 --> 00:01:12,566
+We gave it a rented android,
+a contract and a dust storm.
+
+25
+00:01:12,608 --> 00:01:14,542
+It decided everything else.
+
+26
+00:01:14,585 --> 00:01:17,266
+The title. The names. The planet.
+
+27
+00:01:17,311 --> 00:01:18,672
+The plot.
+
+28
+00:01:18,718 --> 00:01:20,658
+Its android is called Unit Seven,
+
+29
+00:01:20,698 --> 00:01:23,354
+and it climbs the rig
+and rips out a cable.
+
+30
+00:01:23,395 --> 00:01:25,008
+In our film, the rig falls,
+
+31
+00:01:25,050 --> 00:01:29,091
+and the android catches the scientist
+who says good morning to it.
+
+32
+00:01:29,318 --> 00:01:32,534
+Give it one sentence,
+and it has to guess the rest.
+
+33
+00:01:32,575 --> 00:01:34,286
+You'll get a competent film.
+
+34
+00:01:34,328 --> 00:01:35,930
+It won't be yours.
+
+35
+00:01:38,060 --> 00:01:41,727
+And a line that reads
+well still has to be shot.
+
+36
+00:01:41,772 --> 00:01:44,320
+Scene eight says the android
+builds a windbreak
+
+37
+00:01:44,360 --> 00:01:47,390
+from a cable and the rig's steel plating.
+
+38
+00:01:47,430 --> 00:01:51,918
+That's one sentence, and minutes
+of work, in a five-second shot.
+
+39
+00:01:51,958 --> 00:01:54,671
+We gave it to a video model
+for sixty credits.
+
+40
+00:01:54,716 --> 00:01:56,259
+It pulls on a cable.
+
+41
+00:01:56,306 --> 00:01:58,093
+Nothing gets built.
+
+42
+00:01:58,953 --> 00:02:01,615
+Scene three needs exact words on a screen.
+
+43
+00:02:01,659 --> 00:02:05,553
+A price tag, the word replaceable,
+and a countdown.
+
+44
+00:02:05,594 --> 00:02:07,714
+Here's that one, for another sixty.
+
+45
+00:02:07,755 --> 00:02:09,688
+The tags are misspelled.
+
+46
+00:02:09,734 --> 00:02:12,328
+The countdown goes up before it goes down.
+
+47
+00:02:12,370 --> 00:02:14,388
+Then the scientists are gone.
+
+48
+00:02:16,447 --> 00:02:21,463
+So here are five questions for any
+draft, yours or the assistant's.
+
+49
+00:02:21,647 --> 00:02:22,168
+One.
+
+50
+00:02:22,210 --> 00:02:23,386
+Is it mine?
+
+51
+00:02:23,429 --> 00:02:27,090
+Does it keep my beats,
+with nothing added that I didn't ask for?
+
+52
+00:02:27,236 --> 00:02:27,830
+Two.
+
+53
+00:02:27,870 --> 00:02:29,146
+Is it seen?
+
+54
+00:02:29,191 --> 00:02:30,860
+Can a camera shoot every line,
+
+55
+00:02:30,900 --> 00:02:34,404
+with no thoughts or feelings
+that only the writer knows?
+
+56
+00:02:34,523 --> 00:02:36,446
+Three. One action.
+
+57
+00:02:36,486 --> 00:02:40,341
+Does each shot do one thing
+that fits in five seconds?
+
+58
+00:02:40,469 --> 00:02:41,088
+Four.
+
+59
+00:02:41,130 --> 00:02:42,353
+Does it fit?
+
+60
+00:02:42,397 --> 00:02:45,092
+Sixty seconds and twelve shots.
+
+61
+00:02:45,216 --> 00:02:45,915
+Five.
+
+62
+00:02:45,959 --> 00:02:47,255
+Is it fresh?
+
+63
+00:02:47,303 --> 00:02:50,826
+Is there one moment you wouldn't
+find in another film like this?
+
+64
+00:02:52,941 --> 00:02:55,014
+You don't have to answer those alone.
+
+65
+00:02:55,055 --> 00:02:58,169
+Open a fresh chat, with no
+memory of how the draft was made,
+
+66
+00:02:58,217 --> 00:03:00,470
+and make it your reader.
+
+67
+00:03:00,520 --> 00:03:04,006
+We gave it our five beats,
+this draft and those five questions.
+
+68
+00:03:04,048 --> 00:03:08,129
+We told it to quote the exact words,
+and not to rewrite anything.
+
+69
+00:03:08,338 --> 00:03:09,675
+Mine? No.
+
+70
+00:03:09,719 --> 00:03:12,833
+The rig never falls, and nobody slides.
+
+71
+00:03:12,957 --> 00:03:14,366
+Seen? No.
+
+72
+00:03:14,411 --> 00:03:16,763
+A camera can't shoot a non-answer.
+
+73
+00:03:16,916 --> 00:03:18,632
+One action? No.
+
+74
+00:03:18,680 --> 00:03:21,471
+Shot seven is four actions.
+
+75
+00:03:21,595 --> 00:03:23,100
+Fits? No.
+
+76
+00:03:23,140 --> 00:03:25,420
+The last five seconds have
+to hold a conversation,
+
+77
+00:03:25,460 --> 00:03:28,257
+a reveal and a title card.
+
+78
+00:03:28,384 --> 00:03:30,510
+Fresh? Yes.
+
+79
+00:03:32,960 --> 00:03:35,442
+Four noes and a yes.
+
+80
+00:03:35,485 --> 00:03:37,086
+Look at the yes.
+
+81
+00:03:37,131 --> 00:03:40,674
+A stencil on the android's
+chest says who owns it.
+
+82
+00:03:40,715 --> 00:03:44,730
+By the end, the storm has scoured
+it away, and nobody says a word.
+
+83
+00:03:44,920 --> 00:03:46,324
+We hadn't thought of that.
+
+84
+00:03:46,367 --> 00:03:48,078
+It's worth stealing.
+
+85
+00:03:48,304 --> 00:03:51,670
+So you don't keep this draft,
+and you don't throw all of it away.
+
+86
+00:03:51,716 --> 00:03:55,441
+You take the one thing that's
+better than what you had.
+
+87
+00:03:57,563 --> 00:04:00,386
+So how do you get a draft worth reading?
+
+88
+00:04:00,429 --> 00:04:02,175
+You change what you type.
+
+89
+00:04:02,215 --> 00:04:04,919
+Same request, and this time, a brief.
+
+90
+00:04:04,962 --> 00:04:06,048
+Our logline.
+
+91
+00:04:06,088 --> 00:04:07,297
+Our five beats.
+
+92
+00:04:07,348 --> 00:04:08,694
+And our limits.
+
+93
+00:04:08,745 --> 00:04:10,915
+Sixty seconds. Twelve shots.
+
+94
+00:04:10,965 --> 00:04:12,292
+One action each.
+
+95
+00:04:12,340 --> 00:04:14,504
+Only what a camera can see.
+
+96
+00:04:14,596 --> 00:04:18,246
+This time, the rig falls,
+she slides, and it catches her.
+
+97
+00:04:18,286 --> 00:04:21,103
+One message, and the beats are ours.
+
+98
+00:04:21,236 --> 00:04:22,735
+But read shot two.
+
+99
+00:04:22,779 --> 00:04:25,734
+Its eye lenses refocus with a small click.
+
+100
+00:04:25,775 --> 00:04:27,692
+Our android has no eyes.
+
+101
+00:04:27,733 --> 00:04:30,083
+We never said so, so it guessed.
+
+102
+00:04:30,126 --> 00:04:32,995
+And in the last shot,
+it says good morning back.
+
+103
+00:04:33,039 --> 00:04:34,724
+Ours never does.
+
+104
+00:04:34,836 --> 00:04:36,710
+A brief gets you your beats.
+
+105
+00:04:36,759 --> 00:04:39,466
+Everything you left out,
+it still has to guess.
+
+106
+00:04:41,561 --> 00:04:43,088
+So let it ask.
+
+107
+00:04:43,128 --> 00:04:44,779
+Tell it not to write anything yet.
+
+108
+00:04:44,819 --> 00:04:46,330
+Then tell it to interview you.
+
+109
+00:04:46,375 --> 00:04:50,486
+One question at a time, about the things
+it would otherwise have to guess.
+
+110
+00:04:50,528 --> 00:04:52,397
+Don't suggest answers.
+
+111
+00:04:52,524 --> 00:04:53,748
+Here's question three.
+
+112
+00:04:53,788 --> 00:04:55,950
+What does the android look like?
+
+113
+00:04:55,990 --> 00:04:58,040
+A smooth black faceplate, we said.
+
+114
+00:04:58,080 --> 00:05:01,149
+No eyes, no mouth, no lights.
+
+115
+00:05:01,230 --> 00:05:04,244
+Eight questions later, it knew our film.
+
+116
+00:05:04,356 --> 00:05:06,479
+There's no blank page in this.
+
+117
+00:05:06,522 --> 00:05:10,336
+You answer questions about
+a film only you can describe.
+
+118
+00:05:12,364 --> 00:05:14,772
+When you're stuck, ask for options.
+
+119
+00:05:14,813 --> 00:05:16,400
+Don't ask for the answer.
+
+120
+00:05:16,440 --> 00:05:19,316
+Ask for ten, and tell it not to pick.
+
+121
+00:05:19,364 --> 00:05:21,672
+We asked for the android's last line.
+
+122
+00:05:21,717 --> 00:05:25,765
+All ten opened with good morning,
+and that's her line, not its line.
+
+123
+00:05:25,805 --> 00:05:29,046
+But number four was close,
+and so was number nine.
+
+124
+00:05:29,289 --> 00:05:30,880
+So we told it why.
+
+125
+00:05:30,920 --> 00:05:33,224
+Four talks about money
+with a straight face.
+
+126
+00:05:33,270 --> 00:05:36,076
+In nine, it's chosen to pay.
+
+127
+00:05:36,124 --> 00:05:36,805
+Ten more.
+
+128
+00:05:36,845 --> 00:05:38,916
+I cannot afford this.
+
+129
+00:05:38,960 --> 00:05:40,594
+I have done it anyway.
+
+130
+00:05:40,634 --> 00:05:42,204
+The loss is considerable.
+
+131
+00:05:42,250 --> 00:05:43,987
+I would do it again.
+
+132
+00:05:44,209 --> 00:05:45,981
+Say what you liked, and why.
+
+133
+00:05:46,021 --> 00:05:47,810
+The reasons are what steer it.
+
+134
+00:05:47,850 --> 00:05:50,212
+In the end, we kept
+the line we came in with.
+
+135
+00:05:50,253 --> 00:05:52,183
+Now we know why it works.
+
+136
+00:05:54,982 --> 00:05:58,090
+Then draft one beat at a time.
+
+137
+00:05:58,130 --> 00:06:01,794
+Write beat one only,
+use my words, and stop.
+
+138
+00:06:01,834 --> 00:06:05,525
+It came back as a long paragraph,
+describing everyone again.
+
+139
+00:06:05,565 --> 00:06:10,463
+So we said, this has to fit on one page,
+and we know what they look like.
+
+140
+00:06:10,596 --> 00:06:13,950
+Next try, two shots, two short lines.
+
+141
+00:06:14,088 --> 00:06:16,395
+One beat is small enough to correct.
+
+142
+00:06:16,439 --> 00:06:19,570
+A whole script is a lot
+to correct at once.
+
+143
+00:06:21,680 --> 00:06:24,412
+Brief. Interview. Options.
+
+144
+00:06:24,470 --> 00:06:25,980
+One beat at a time.
+
+145
+00:06:26,020 --> 00:06:28,774
+Then a fresh reader,
+with the five questions.
+
+146
+00:06:28,815 --> 00:06:30,575
+Those are the five steps.
+
+147
+00:06:30,615 --> 00:06:31,940
+The ideas are yours.
+
+148
+00:06:31,980 --> 00:06:34,277
+The assistant draws them out
+and writes them down,
+
+149
+00:06:34,317 --> 00:06:36,701
+and every decision stays with you.
+
+150
+00:06:38,763 --> 00:06:40,430
+Now try the first two.
+
+151
+00:06:40,540 --> 00:06:41,912
+Open your assistant.
+
+152
+00:06:41,954 --> 00:06:45,495
+Paste in your logline,
+your five beats and your limits,
+
+153
+00:06:45,535 --> 00:06:47,320
+and tell it not to write anything yet.
+
+154
+00:06:47,360 --> 00:06:49,630
+Ask it what it thinks your film is about.
+
+155
+00:06:49,672 --> 00:06:51,583
+Then have it interview you.
+
+156
+00:06:51,626 --> 00:06:53,142
+Answer in your own words.
+
+157
+00:06:53,188 --> 00:06:54,896
+Messy is fine.
+
+158
+00:06:54,984 --> 00:06:58,270
+All five requests are
+in this lesson's resources.
+
+159
+00:07:01,280 --> 00:07:05,255
+Every prompt in this lesson is
+in your resources, as a template.
+
+160
+00:07:05,472 --> 00:07:10,210
+Copy it, fill in the blanks for your film,
+and check it against ours.
+
+161
+00:07:13,140 --> 00:07:16,706
+You're done when your assistant has
+told you what your film is about,
+
+162
+00:07:16,746 --> 00:07:19,006
+it's asked you eight questions,
+
+163
+00:07:19,049 --> 00:07:22,329
+and your answers are saved
+in your script folder.
+
+164
+00:07:22,894 --> 00:07:23,386
+Next,
+
+165
+00:07:23,426 --> 00:07:26,907
+we'll use all five steps to write
+the script of our science fiction film,
+
+166
+00:07:26,947 --> 00:07:30,250
+in one conversation, from start to finish.

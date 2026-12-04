@@ -1,0 +1,167 @@
+1
+00:00:03,500 --> 00:00:08,400
+[The sea under the music.
+A distant bell, then the ship.]
+
+2
+00:00:11,100 --> 00:00:13,100
+[Ama, shouting] Black flag! All hands!
+
+3
+00:00:14,981 --> 00:00:17,777
+That's our first film, re-cut: a cutaway,
+
+4
+00:00:17,834 --> 00:00:21,722
+the sea, a shout,
+and a bell before the ship.
+
+5
+00:00:21,765 --> 00:00:25,107
+No Quarter is again the example
+film for most of this module.
+
+6
+00:00:25,156 --> 00:00:28,990
+We re-cut it first, then you re-cut yours.
+
+7
+00:00:33,720 --> 00:00:36,099
+Module 4 asks one question:
+
+8
+00:00:36,139 --> 00:00:38,552
+how do I put pictures
+and sound on a timeline,
+
+9
+00:00:38,592 --> 00:00:41,700
+by hand, and by directing an AI?
+
+10
+00:00:41,740 --> 00:00:45,129
+This is the loop's cut
+stage, with the tools.
+
+11
+00:00:45,174 --> 00:00:47,830
+When and why to cut is Module 7.
+
+12
+00:00:50,360 --> 00:00:52,051
+There are five lessons.
+
+13
+00:00:52,096 --> 00:00:56,185
+In the first, you learn Resolve's edit
+page by hand, in the free version.
+
+14
+00:00:56,225 --> 00:01:01,843
+In the second, an assistant in Resolve Studio
+makes the same edits from one message.
+
+15
+00:01:01,886 --> 00:01:05,878
+In the third, you see 10 cuts
+and transitions on the tracks.
+
+16
+00:01:05,921 --> 00:01:08,660
+In the fourth, you layer simple sound:
+
+17
+00:01:08,700 --> 00:01:12,703
+tracks, levels, fades,
+and a dip under a voice.
+
+18
+00:01:12,746 --> 00:01:17,161
+And in the fifth, you re-cut
+your first film, and post it.
+
+19
+00:01:19,837 --> 00:01:21,667
+Here's how the work splits.
+
+20
+00:01:21,709 --> 00:01:25,357
+In Resolve Studio,
+your assistant makes the edits you name,
+
+21
+00:01:25,404 --> 00:01:27,800
+and gives you every number back.
+
+22
+00:01:27,840 --> 00:01:31,000
+When it says it can't do
+something, check that too:
+
+23
+00:01:31,047 --> 00:01:34,543
+sometimes it's right,
+and sometimes it never tried.
+
+24
+00:01:34,583 --> 00:01:37,820
+It works from numbers,
+and it doesn't look at the picture.
+
+25
+00:01:37,860 --> 00:01:42,132
+So you check its numbers,
+watch every cut, and judge it.
+
+26
+00:01:44,786 --> 00:01:47,531
+What it costs: no new video.
+
+27
+00:01:47,583 --> 00:01:51,081
+Every picture in your re-cut comes
+from your first film's takes.
+
+28
+00:01:51,124 --> 00:01:54,730
+No Quarter's 3 new sounds came
+to 22 Runway credits:
+
+29
+00:01:54,772 --> 00:01:57,920
+the sea, the shout, and the bell.
+
+30
+00:01:57,960 --> 00:02:01,440
+The free version of Resolve
+does every edit by hand.
+
+31
+00:02:01,487 --> 00:02:05,730
+Studio is a one-time purchase,
+and you only need it for the assistant.
+
+32
+00:02:08,439 --> 00:02:10,699
+At the end, you post your re-cut,
+
+33
+00:02:10,740 --> 00:02:14,164
+as version 2, with 3 short lines.
+
+34
+00:02:14,206 --> 00:02:16,140
+Keep version 1, untouched:
+
+35
+00:02:16,183 --> 00:02:19,326
+it's the film you'll put
+beside your finished one.
+
+36
+00:02:21,761 --> 00:02:23,004
+That's Module 4.
+
+37
+00:02:23,050 --> 00:02:25,810
+Next: Resolve's edit page.

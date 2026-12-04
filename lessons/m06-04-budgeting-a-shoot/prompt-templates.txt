@@ -1,0 +1,41 @@
+PROMPT TEMPLATES
+Learn AI Filmmaking, lesson 6.4: Budgeting a shoot
+
+Every prompt this lesson shows, in the order it shows them, ready to copy. Replace each {blank in curly brackets} with your own film's details and leave the rest word for word. Under each is ours, for Show and Tell.
+
+
+1. THE SHOT LIST AND THE PRICE (your AI assistant)
+   Check today's rates first, on your video model's own price page.
+
+    I'm budgeting the shoot for my short film, {title}, {genre, in a few words}, about {length} seconds. Here are its beats:
+
+    {your beats, one per line, numbered}
+
+    Every shot will be an image-to-video clip on {where you generate}, at {resolution}. I pay for every second the model generates, including the parts I cut. Rates per second: {model 1}, {rate} credits (clips {shortest} to {longest} seconds); {model 2}, {rate} credits ({shortest} to {longest} seconds); {model 3}, {rate} credits ({shortest} to {longest} seconds).
+
+    Write me a shot list as a table, about {number} shots: shot number, beat, what we see, seconds kept in the cut, seconds to generate, model, and credits for one take. Use the cheapest model a shot can stand, and the best one for {your hardest shots}. Then give me the total for one take of every shot, and the total if every shot needs two takes.
+
+   Ours, word for word. The reply is in the lesson; its rows are in show-and-tell-cost-sheet.xlsx. Its sums were right. Its guesses (which model for which shot) weren't tested, so test them (template 2).
+
+    I'm budgeting the shoot for my short film, Show and Tell, a clay stop-motion kids' comedy, about 75 seconds. Here are its six beats:
+
+    1. Show-and-tell. Ms. Pemberton: "Theo?" He opens the shoebox. Theo: "This is Pickles." The class gasps.
+    2. Pickles eats a crayon. Pop: dog-sized.
+    3. Pickles eats the homework pile. Pop: horse-sized. Ms. Pemberton's glasses slide.
+    4. Pickles eats the class globe. Pop: bus-sized, with its head through the roof.
+    5. In the playground, the whole class rides Pickles, with Theo on its nose.
+    6. Ms. Pemberton, hair askew, checks her list. "Lovely. Priya?" Priya walks up holding an egg.
+
+    Every shot will be an image-to-video clip on Runway, at 720p. I pay for every second the model generates, including the parts I cut. Rates per second: Kling 4, 12 credits (clips 3 to 30 seconds); Seedance 2.5 Flash, 20 credits (4 to 30 seconds); Seedance 2.5, 30 credits (4 to 30 seconds).
+
+    Write me a shot list as a table, about 12 shots: shot number, beat, what we see, seconds kept in the cut, seconds to generate, model, and credits for one take. Use the cheapest model a shot can stand, and the best one for the pops. Then give me the total for one take of every shot, and the total if every shot needs two takes.
+
+
+2. A TEST BATCH: YOUR HARDEST SHOT
+   One prompt, several models: the same first frame and the same prompt on each model you're choosing between, at the length and resolution you'll shoot.
+
+    {who} {does the hard thing}. {What it turns into}, keeping exactly the same shape: {the character's anchors}. {What stays as it is}. Static locked-off camera. {One line of style}, no text, no logos.
+
+   Ours, word for word (5 s, 720p, the beat 2 still as the first frame). Kling 4, 60 credits: off model (took "puffs up" literally: puffed cheeks, slow growth). Seedance 2.5 Flash, 100: on model, the keeper. Seedance 2.5, 150: off model (dog's ears).
+
+    Pickles leans down and gobbles the red crayon in one bite. Pop: he instantly puffs up to the size of a big dog, sitting on the desk, keeping exactly the same shape: no neck, a round body, a yellow belly, yellow spots, huge white eyes. The shoebox, the desk and the classroom stay as they are. Static locked-off camera. Clay stop-motion style, no text, no logos.

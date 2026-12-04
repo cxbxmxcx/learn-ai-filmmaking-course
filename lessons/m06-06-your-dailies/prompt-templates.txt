@@ -1,0 +1,34 @@
+PROMPT TEMPLATES
+Learn AI Filmmaking, lesson 6.6: Your dailies
+
+Every prompt this lesson shows, in the order it shows them, ready to copy. Replace each {blank in curly brackets} with your own film's details and leave the rest word for word. Under each is ours, for Burnout.
+
+
+1. THE SECOND PASS: YOUR DAILIES IN ORDER (your AI assistant)
+   Attach your takes as pictures, in story order, three frames a row, with the row numbers on them.
+
+    These are the dailies from my short film, {title}: {what it is, in a few words}. Every row of my storyboard is now a generated clip, cut to its length and laid end to end in story order. The {number} pictures show three frames from each row, numbered 1 to {last row}.
+
+    I've already judged each clip on its own, and nearly all of them passed. Now watch them in order, as one film. List every place where a shot doesn't match the shots around it: a character who changes, a car that changes, a direction that flips, anything that would jar if you cut them together. Give the row numbers, what changes, and which rows it doesn't match. Then sort them into what I can fix in the edit (trim, flip, cut away, reorder) and what would need a new shot.
+
+   Ours, word for word (the reply is burnout-dailies-reply.txt). Check every direction call against the moving clips: two of its three were wrong, and so were three of ours.
+
+    These are the dailies from my short film, Burnout: a 91-second car chase at night in the rain. Every row of my storyboard is now a generated clip, cut to its length and laid end to end in story order. The four pictures show three frames from each row, numbered 1 to 46.
+
+    I've already judged each clip on its own, and nearly all of them passed. Now watch them in order, as one film. List every place where a shot doesn't match the shots around it: a character who changes, a car that changes, a direction that flips, anything that would jar if you cut them together. Give the row numbers, what changes, and which rows it doesn't match. Then sort them into what I can fix in the edit (trim, flip, cut away, reorder) and what would need a new shot.
+
+
+2. THE POST: THREE LINES AND A QUESTION
+   Post it with your dailies sheet and your cost log.
+
+    SHOT: {title}, {rows} rows, {takes} takes, on {models}.
+    COST: {credits spent} credits, {over or under} the plan ({why}).
+    FIX: {what you'll re-shoot and what you'll fix in the edit, with row numbers}.
+    ASK: {one question you want answered}
+
+   Ours:
+
+    SHOT: Burnout, all 46 rows, 52 takes, on Kling 4 and Seedance 2.5.
+    COST: 2,932 credits, 160 over the plan (the two retakes).
+    FIX: new shots for Vic (rows 3, 20-21) and the car (12, 23, 29); drop row 11; trim and crop the rest (row 16's stray hand).
+    ASK: Which break would you cover first?

@@ -1,0 +1,17 @@
+I'm about to post my short film No Quarter on YouTube. Draft its disclosure and a rights log from the film's own records.
+
+The film: G:\My Drive\Courses\Learn_AI_Filmmaking\films\no-quarter\film\renders\nq-master-graded.mov (15 s).
+Its records:
+- the picture: G:\My Drive\Courses\Learn_AI_Filmmaking\videos\m01-01-idea-to-three-shots\assets\clips\takes.json
+- the music: G:\My Drive\Courses\Learn_AI_Filmmaking\videos\m01-03-cut-it-to-music\assets\clips\takes.json
+- the sea and the shout: G:\My Drive\Courses\Learn_AI_Filmmaking\videos\m04-04-layering-simple-sound\assets\RECORDS.md
+- the bell: G:\My Drive\Courses\Learn_AI_Filmmaking\videos\m04-05-recut-your-first-film\assets\RECORDS.md
+- the upscale and the grade: an assistant set Resolve Studio's Super Scale (lesson 10.2) and built the grade (lesson 10.4).
+
+Give me:
+1. The disclosure for the YouTube description, and whether to tick YouTube's AI disclosure at upload, and why.
+2. One end-credit line.
+3. A rights log: every element, the tool and model that made it, who owns it under that tool's current terms, and anything I must check.
+4. Your sources for every rule you rely on, with links and dates.
+
+Check the current rules yourself; don't rely on memory. If something isn't settled, say so. Don't post or sign in anywhere.

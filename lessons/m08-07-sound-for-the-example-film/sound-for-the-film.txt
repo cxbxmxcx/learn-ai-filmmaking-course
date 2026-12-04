@@ -1,0 +1,29 @@
+LESSON 8.7 · SOUND FOR THE EXAMPLE FILM
+Learn AI Filmmaking · Module 8 (Sound)
+
+This file is a copy of the steps, checks and numbers from the video, so you can work from them. The teaching is in the video. The messages are in prompt-templates.txt.
+
+THE TARGET
+  LOUDNESS     how loud the whole film sounds, on average, to the ear. Measured in LUFS.
+  TRUE PEAK    the single loudest moment. Measured in dBTP.
+- YouTube plays videos at about -14 LUFS. It turns louder ones down; it doesn't turn quieter ones up.
+- Aim for about -14 LUFS, with no peak above -1 dBTP.
+
+OURS · POINT LAST SEEN, IN RESOLVE (24 NOV 2026)
+- Step 1, the assistant: five named tracks (DIALOGUE, EFFECTS, TAKES, BEDS, MUSIC), every level at 0 dB. Measured: -26.1 LUFS, -1.9 dBTP. Reaching -14 needs about 12 dB, which would put the peak near +10.
+- It said Normalize Audio Levels couldn't be scripted. It can (Timeline.NormalizeAudioLevel), but it raised ours only about 1 dB: it stops at the peaks.
+- Step 2, by hand: the limiter on the main bus (Fairlight mixer, Bus 1, Dynamics). A script can't switch it on.
+- Then the assistant raised all five tracks by 12 dB: -14.5 LUFS, but the peaks went over the top, and lowering the gain hardly moved them. An uncompressed render showed the overs were in Resolve's own mix (0.0 dBFS). We lowered the threshold (-1.5, then -2.0 dB) and made it faster. Every render still clipped at 0 dBFS. We didn't find why.
+- Step 3, after Resolve: tracks back to 0 dB, a clean export (-26.1 LUFS, -1.9 dBTP), then ffmpeg: volume=13.8dB, then alimiter=limit=0.75 (a ceiling of -2.5 dBFS). The gain first, the limiter last.
+- Why a ceiling of -2.5 for a -1 target: the limiter holds each sample, but the true peak, between the samples, lands a little higher, and the compressed (AAC) file can shift it again, up or down. Its tests with a -2.0 ceiling still peaked at -1.1 to -1.0 dBTP.
+- Result: -14.1 LUFS, true peak -1.7 dBTP (the MP4).
+- Step 4, listen: the end, as mixed and at the target; then the same seconds over-limited on purpose (not ours), to hear what squashed and pumping sound like. Per moment, as mixed and then at the target: his steps +13.3 dB; the radio line +9.5; "Daniel." +10.7; the end swell +11.5; the silence after the lamp still silent.
+
+YOUR FILM · STEPS
+[ ] Sounds on tracks by layer, one track each, every level at 0 dB.
+[ ] Let your assistant render and measure: LUFS and true peak.
+[ ] After Resolve: the gain, then a limiter last, to about -14 LUFS.
+[ ] Ceiling about 1.5 dB under your true-peak limit (-2.5 for -1).
+[ ] Check the export: no true peak above -1 dBTP.
+[ ] Check what your assistant says it can't do.
+[ ] Listen, start to finish: nothing squashed or pumping.

@@ -1,0 +1,383 @@
+1
+00:00:00,400 --> 00:00:10,900
+[No Quarter, the graded master: the sea
+under the music, and a distant bell]
+
+2
+00:00:10,980 --> 00:00:15,400
+[Ama shouts: “Black flag! All hands!”]
+
+3
+00:00:16,400 --> 00:00:19,220
+No Quarter is this lesson's example film.
+
+4
+00:00:19,260 --> 00:00:20,640
+It's finished.
+
+5
+00:00:20,680 --> 00:00:25,360
+But before anyone presses play,
+they meet its package: one line about it,
+
+6
+00:00:25,400 --> 00:00:30,340
+a poster, a trailer,
+and a file made for every place it goes.
+
+7
+00:00:30,380 --> 00:00:32,980
+An assistant drafts the package.
+We check it.
+
+8
+00:00:33,020 --> 00:00:36,150
+Then the assistant builds it,
+and we check that too.
+
+9
+00:00:37,420 --> 00:00:40,560
+We gave a fresh assistant the film,
+its story bible,
+
+10
+00:00:40,600 --> 00:00:44,960
+the disclosure from the last lesson,
+and its one line of dialogue.
+
+11
+00:00:45,000 --> 00:00:49,240
+We asked for six things: a logline,
+the title and description,
+
+12
+00:00:49,280 --> 00:00:54,360
+the poster, a teaser,
+every platform's file, and its sources.
+
+13
+00:00:54,400 --> 00:00:56,720
+It watched the film first, frame by frame.
+
+14
+00:00:56,760 --> 00:00:59,500
+And before anything else,
+it found something we'd missed.
+
+15
+00:00:59,540 --> 00:01:03,160
+The credit line we wrote
+last lesson isn't on the film.
+
+16
+00:01:03,200 --> 00:01:05,870
+The last two seconds are empty black.
+
+17
+00:01:06,060 --> 00:01:10,550
+So that was the first thing it built,
+in Resolve: the credit, on the black.
+
+18
+00:01:12,120 --> 00:01:16,680
+Its logline sells only what's on screen.
+That's the hard part, and it got it right:
+
+19
+00:01:16,720 --> 00:01:19,580
+the bible's logline is
+the 90-second story,
+
+20
+00:01:19,620 --> 00:01:22,040
+and this film is 15 seconds.
+
+21
+00:01:22,080 --> 00:01:23,580
+But it's a list of pictures.
+
+22
+00:01:23,620 --> 00:01:26,440
+Nobody wants anything,
+and nothing is at stake.
+
+23
+00:01:26,480 --> 00:01:29,960
+Ours: a young lookout spots
+a ship in the dawn fog.
+
+24
+00:01:30,000 --> 00:01:33,890
+When it raises the black flag,
+she has one breath to warn her crew.
+
+25
+00:01:33,940 --> 00:01:37,900
+The description carries last lesson's
+disclosure, word for word.
+
+26
+00:01:37,940 --> 00:01:40,660
+Instagram and TikTok
+have their own AI labels,
+
+27
+00:01:40,700 --> 00:01:44,140
+and both pages say they're
+required for realistic video.
+
+28
+00:01:44,180 --> 00:01:46,230
+Switch them on when you post.
+
+29
+00:01:47,780 --> 00:01:50,040
+On YouTube, the poster is the thumbnail.
+
+30
+00:01:50,080 --> 00:01:52,860
+It picked frame 132:
+her face at the glass,
+
+31
+00:01:52,900 --> 00:01:55,960
+the film's one close-up,
+seeing something we can't.
+
+32
+00:01:56,000 --> 00:01:59,220
+But it put the title in the upper right,
+where the spyglass is.
+
+33
+00:01:59,260 --> 00:02:01,500
+So the title went into the fog.
+
+34
+00:02:01,540 --> 00:02:04,850
+Then we looked at it the size
+people see it, in a list.
+
+35
+00:02:06,000 --> 00:02:08,040
+The title nearly vanished.
+
+36
+00:02:08,080 --> 00:02:10,150
+So it went back again, bigger.
+
+37
+00:02:15,760 --> 00:02:19,560
+YouTube recommends 3840 x 2160.
+
+38
+00:02:19,600 --> 00:02:21,740
+Ours stays at the film's own size.
+
+39
+00:02:21,780 --> 00:02:24,470
+Scaling it up would only invent detail.
+
+40
+00:02:25,980 --> 00:02:28,320
+Its teaser ran 10.5 seconds,
+
+41
+00:02:28,360 --> 00:02:31,820
+from 13 seconds of picture,
+and opened on the skull.
+
+42
+00:02:31,860 --> 00:02:33,640
+That's the film, reordered.
+
+43
+00:02:33,680 --> 00:02:35,880
+A teaser hooks, then holds back.
+
+44
+00:02:35,920 --> 00:02:40,700
+Ours runs 6.5 seconds: her face,
+the flag, her shout, the title.
+
+45
+00:02:40,800 --> 00:02:44,330
+[The teaser plays, with the film's sound]
+
+46
+00:02:44,370 --> 00:02:47,250
+[Ama shouts: “Black flag! All hands!”]
+
+47
+00:02:47,840 --> 00:02:51,740
+The pirate ship stays in the film. And
+the assistant caught a frame we'd missed.
+
+48
+00:02:51,780 --> 00:02:55,600
+At our out-point the next shot had
+already started: three frames of the flag.
+
+49
+00:02:55,640 --> 00:02:58,130
+It cut on the real cut instead.
+
+50
+00:02:59,620 --> 00:03:01,040
+Then the files.
+
+51
+00:03:01,080 --> 00:03:04,400
+For YouTube, an H.264 MP4.
+
+52
+00:03:04,440 --> 00:03:06,600
+YouTube recommends 8 megabits a second
+
+53
+00:03:06,640 --> 00:03:08,620
+for 1080p at 24 frames.
+
+54
+00:03:08,660 --> 00:03:10,640
+We measured 7.9.
+
+55
+00:03:10,680 --> 00:03:13,820
+The vertical goes to Shorts,
+Reels and TikTok.
+
+56
+00:03:13,860 --> 00:03:16,720
+A 9:16 window keeps 608
+
+57
+00:03:16,760 --> 00:03:19,200
+of the frame's 1,920 pixels.
+
+58
+00:03:19,240 --> 00:03:22,670
+So each shot is framed on its subject.
+
+59
+00:03:23,200 --> 00:03:24,740
+Her face holds still.
+
+60
+00:03:24,780 --> 00:03:28,410
+In her turn she moves,
+so the frame moves with her.
+
+61
+00:03:29,680 --> 00:03:32,720
+Meta says to keep the bottom 35% clear,
+
+62
+00:03:32,760 --> 00:03:35,350
+so the caption and the title sit high.
+
+63
+00:03:35,880 --> 00:03:40,550
+Instagram asks for 30 frames a second,
+so Reels gets its own copy.
+
+64
+00:03:41,240 --> 00:03:43,440
+And captions: a file for YouTube,
+
+65
+00:03:43,480 --> 00:03:47,340
+and the shout burned into the vertical,
+because feeds start muted.
+
+66
+00:03:47,380 --> 00:03:51,480
+Resolve's scripting built
+the release master, and nothing else.
+
+67
+00:03:51,520 --> 00:03:54,160
+It couldn't move a crop
+or burn in a caption,
+
+68
+00:03:54,200 --> 00:03:58,140
+so the assistant made the rest
+with command-line tools, and told us so.
+
+69
+00:03:58,180 --> 00:04:01,930
+In Resolve you'd do it by hand,
+with a keyframe on the position.
+
+70
+00:04:02,060 --> 00:04:04,600
+We got one thing wrong ourselves.
+
+71
+00:04:04,640 --> 00:04:07,320
+We told it to drop the Shorts thumbnail.
+
+72
+00:04:07,360 --> 00:04:09,620
+YouTube's own page says
+you can upload one.
+
+73
+00:04:09,660 --> 00:04:11,030
+It was right.
+
+74
+00:04:13,360 --> 00:04:17,250
+And when it made one,
+the title failed small, like the first.
+
+75
+00:04:17,620 --> 00:04:20,719
+Its fix was measured on the sky,
+not behind the letters,
+
+76
+00:04:20,759 --> 00:04:23,840
+and failed again where
+the mast crosses the title.
+
+77
+00:04:23,880 --> 00:04:27,870
+The third version puts an edge
+on every letter, and reads.
+
+78
+00:04:30,400 --> 00:04:33,040
+The package, our messages and its replies,
+
+79
+00:04:33,080 --> 00:04:37,470
+the platform checklist and every
+source are in your resources.
+
+80
+00:04:38,820 --> 00:04:39,960
+Now yours.
+
+81
+00:04:40,000 --> 00:04:43,700
+You're done when your film has a logline
+with someone and something at stake,
+
+82
+00:04:43,740 --> 00:04:45,460
+a thumbnail you've checked small,
+
+83
+00:04:45,500 --> 00:04:49,480
+a teaser that holds something back,
+and a file for each place you'll post,
+
+84
+00:04:49,520 --> 00:04:52,380
+with its captions and its AI label.
+
+85
+00:04:52,420 --> 00:04:54,590
+Next, the premiere.

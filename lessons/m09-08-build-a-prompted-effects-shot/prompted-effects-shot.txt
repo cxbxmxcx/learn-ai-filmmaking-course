@@ -1,0 +1,27 @@
+BUILD: A PROMPTED EFFECTS SHOT
+Learn AI Filmmaking, lesson 9.8
+
+THE METHOD
+- One beat, one first frame, one model: change only the words between takes.
+- Write the pillars in two steps (1-5, then all ten), so you can see what each step bought.
+- Judge every take against the list, by measure where you can (colour, motion, what it covers, the sound's peak).
+
+ITERATE ON WEAKNESSES (the book, ch. 11)
+- Keep what landed, word for word.
+- Rewrite what missed. Look for words that pull against each other ("pale gold" and "dark cloud").
+- State relations outright ("the tower stands in front of the swarm").
+
+WHEN TO STOP PROMPTING
+- If a pillar misses twice in different words, stop. Occlusion, exact placement and holding a character in view are composite jobs (9.5, 9.9).
+- Count the cost: each try is the full price, and a try buys a chance, not a promise.
+
+THE TEN PILLARS
+1 cause and timing · 2 light · 3 shadow and occlusion · 4 scale · 5 physics · 6 particles · 7 atmosphere · 8 camera · 9 surface interaction · 10 sound
+
+YOUR FILM: STEPS
+[ ] Pick one effects beat and one first frame.
+[ ] Write step A: pillars 1-5, one clause each.
+[ ] Generate, then mark each pillar: landed or missed.
+[ ] Rewrite the misses; remove words that fight; add pillars 6-10.
+[ ] Generate step B; mark the ten again.
+[ ] Stop when a pillar misses twice: plan it as a composite.

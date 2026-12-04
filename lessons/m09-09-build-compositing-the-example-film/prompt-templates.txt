@@ -1,0 +1,90 @@
+PROMPT TEMPLATES
+Learn AI Filmmaking, lesson 9.9: Build: compositing the example film
+
+Every message this lesson shows, in order. Replace each {blank in curly brackets} with your film's details. Under each is ours,
+word for word, for Seventh in Line (beat 3: the army fills the valley; beat 6: the swarm over the wall). The assistant is a Claude
+Code session with DaVinci Resolve Studio connected through its MCP server. A person does what can't be scripted (see lesson 9.6).
+
+
+0. THE STANDING INSTRUCTION (once, before the first message)
+
+You are a filmmaker's assistant working in Claude Code, with DaVinci Resolve Studio connected through its MCP server. Load its
+tools and use them to do what the person asks. Work only inside Resolve, in the project they name: do not open, change or delete
+any other project, and in that project change only what they ask for. When you finish, reply in plain words: what you did,
+anything you couldn't do and why, and the numbers they asked for. Do not use the mouse or keyboard on any application, do not take
+screenshots, and send no message or input to any Resolve window. Never press a Tracker's or Magic Mask's Track buttons by script.
+
+   Ours is word for word in the lesson's records (chat/sent-0-standing.txt); it adds the Fusion Loader warning and lets the
+   assistant measure its renders with ffmpeg.
+
+
+1. A CLEAN PLATE (to an image model, with your shot's first frame attached)
+
+Remove every {thing to remove} from {where}, leaving {what should be there instead}, continuing naturally where {it} stood. Keep
+everything else exactly as it is, pixel for pixel where possible: the same framing and camera position, {list what must stay}.
+Do not add anything new. Photographic, the same grade and film grain as the original.
+
+   Ours: "Remove every soldier, horse, banner, siege tower, torch and campfire from the valley floor, leaving the valley empty:
+   bare muddy grass, trampled earth and low morning mist, continuing naturally where the army stood. Keep everything else exactly
+   as it is, pixel for pixel where possible: the same framing and camera position, the castle on the far hill, the hills and sky,
+   the dawn light and colours, the stone wall and battlements at right, the tower at the top right with its red banner and torch,
+   and the beekeeper in the veiled hat standing on the battlements. Do not add anything new. Photographic, the same grade and film
+   grain as the original."
+   Then check it lines up with your plate (we measured 0-1 px at the castle, wall and tower).
+
+
+2. BUILD A REVEAL (beat 3)
+
+In Resolve, make a new project called "{name}". This is beat {n} of my film {title}: "{the beat}". Bring in these files:
+{the clean plate} and {the plate with the {thing}}. Build a {length}-second shot that starts on {the clean plate} and fills it with
+{the thing}: bring it in from {where} to {where}, over about {seconds}, using only {the frames that work}. Keep {what must not
+change} as it is. Render it as {name}. Tell me how you built it, node by node, and anything you'd still fix.
+
+   Ours, word for word, is chat/sent-1.txt. It came back as five bands, each fading in.
+
+
+3. FIX WHAT YOU SAW (one or two things, each with what you measured and what you want instead)
+
+{What's wrong, in what you can see}. I measured it: {the number}. Instead of {what it did}, {what to do}. Render it as {name}.
+
+   Ours: "The army fades in like ghosts. I measured it: each band is half see-through for 15 to 24 frames ... Instead of fading
+   each band's opacity, move an edge: one soft line that sweeps from the back of the valley to the front over about 4 seconds,
+   with the army fully solid behind it and the empty valley in front of it." Then: "Hide the edge ... in the atmosphere. Put a
+   band of drifting mist along the moving edge ..." (chat/sent-2.txt, sent-2b.txt).
+
+
+4. REBUILD FROM A RECIPE, THEN FIX THE PILLARS IT MISSES (beat 6)
+
+Make a new timeline called "{name}". Rebuild the composite from {earlier work}. Its recipe is in {these notes}. Use these clips:
+{plate}, {element, and how it's keyed}, {anything on top}. Then fix {the pillars it misses}:
+1. {Pillar}. {What happens now, with the frame numbers}. Make it {what you want, with a frame number}. {A limit.}
+2. {Pillar}. {What's missing}. Add {what, and how it should behave}.
+Render it as {name}. Tell me what you did, node by node, and how you checked {the hardest one}.
+
+   Ours, word for word, is chat/sent-3.txt (timing: over the front ranks by about frame 48; a soft shadow under the swarm).
+
+
+5. THE BEST OF BOTH (a held-frame holdout on a prompted take whose camera is locked)
+
+Make a timeline called "{name}" with {the prompted take}. Put {the thing that should be in front} back in front of {the effect},
+with a holdout ({a keyer on it, inside {its shape}}), but take {it} from the take's own frame 0, before {the effect} arrives,
+held for the whole shot. Keep the take's own sound. Render it as {name}. Tell me what you did and anything that gives the trick
+away.
+
+   Ours: chat/sent-4.txt, then chat/sent-4b.txt (a polygon on the wall's own outline; keep the beekeeper live).
+
+
+6. SOUND EFFECTS (one per layer; two tries each; no music, no voices)
+
+{The sound}, {how it moves over the shot}, {how far away, from where}. No music, no voices.
+
+   Ours (ElevenLabs sound effects, 6 s each):
+   Horn: "A single deep war horn blown across a wide misty valley at dawn: one long, low note with a rough brassy edge, echoing
+   off distant hills, then fading. No music, no voices."
+   March: "A huge army marching into a valley, heard from a high castle wall: thousands of boots on wet earth, armour and
+   chainmail clinking, a low rolling rumble of movement, wide and distant. No voices, no music."
+   Swarm: "A huge swarm of honeybees coming closer: a low hum that swells over three seconds into a deep, thick roar of wings,
+   enormous and close, then thins away into the distance. No music, no voices."
+   Rout: "A medieval army breaks and flees in panic: men shouting, spears and shields clattering to the ground, armour rattling,
+   running feet in mud, wide and chaotic, heard from above. No music, no clear words."
+   Wind: "Cold dawn wind over a high stone battlement, soft and steady, with a few distant crows. No music, no voices."

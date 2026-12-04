@@ -1,0 +1,37 @@
+LESSON 8.6 · MIXING: LAYERS, LEVELS AND SPACE
+Learn AI Filmmaking · Module 8 (Sound)
+
+This file is a copy of the steps and checks from the video, so you can work from them. The teaching is in the video.
+
+THREE CHOICES
+  LAYERS   which sounds play, and how many at once.
+  LEVELS   how loud each one is against the others.
+  SPACE    where each one sits: left or right, near or far, and in what kind of place.
+
+WHY IT WORKS
+- Your ears know a real place: every sound comes from somewhere, at a distance, in the same air, and it changes when you move.
+- Get that right and the mix is believed and stops being noticed. Get it wrong and it sounds pasted on.
+- In an AI film every sound comes clean and dry from a different model. Nothing sits anywhere until you place it.
+
+THE COMMON MISTAKES
+1. One sound for the whole world, so nothing changes.
+2. Every sound close and in the middle, so it's in the listener's head.
+3. Sound laid on top of the picture, the same through every cut.
+4. Checking each sound alone: a sound can be fine by itself and lost in the mix.
+
+OURS · POINT LAST SEEN, THREE MIXES
+- First (v8): one walking recording laid over the shot. The note: "in his head".
+- Second (v9): single steps in a walking rhythm, placed; four faint bed layers. The note: "layered on top of the video".
+- Third (v10): built inside each shot from each take's own sound (its music taken out); every added sound takes that shot's tone. The note: better.
+- The beds: forest air, far rain, near rain, rain on his hood (close shots only), single drips. In the film, more than 30 dB under the radio line.
+- The steps: a different recorded step each time, nudged in pitch and level; a little lower and duller, so they're underfoot; placed left and moving away as he walks into the trees; the third mix moved them onto the take's own steps.
+- The creak at 12 m: more than 20 dB under the drone that enters with it. Fine alone, lost in the mix.
+- Every mix was built in code by our assistant and measured; a person listened, and each new mix answered a note.
+
+YOUR MIX · STEPS
+[ ] Beds: 2-4 faint layers, well under the voices, dipping under each line.
+[ ] Place every effect: left or right, near or far (quieter, duller, more room).
+[ ] Steps on the footfalls, each one a little different.
+[ ] Start from each take's own sound; take out any music it made.
+[ ] Measure: voices at one loudness, the world under them.
+[ ] Listen to the whole mix, eyes closed: is every sound that matters heard?

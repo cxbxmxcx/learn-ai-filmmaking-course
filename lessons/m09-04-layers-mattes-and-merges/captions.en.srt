@@ -1,0 +1,767 @@
+1
+00:00:01,000 --> 00:00:04,160
+Seventh in Line is this
+lesson's example film.
+
+2
+00:00:04,200 --> 00:00:06,720
+Last lesson, our swarm came out faint.
+
+3
+00:00:06,760 --> 00:00:08,400
+On the left, that's it again.
+
+4
+00:00:08,440 --> 00:00:11,600
+On the right, the same swarm,
+over the same army.
+
+5
+00:00:11,640 --> 00:00:13,780
+Watch the bees as they cross the wall.
+
+6
+00:00:13,820 --> 00:00:15,640
+On the left, you can see
+the wall through them.
+
+7
+00:00:15,680 --> 00:00:17,340
+On the right, they're solid.
+
+8
+00:00:17,380 --> 00:00:19,120
+Same bees, same army.
+
+9
+00:00:19,160 --> 00:00:21,650
+One thing changed: the matte.
+
+10
+00:00:22,220 --> 00:00:27,260
+This lesson: layers, mattes
+and merges, in DaVinci Resolve.
+
+11
+00:00:27,300 --> 00:00:29,900
+What each one is, which merge to use when,
+
+12
+00:00:29,940 --> 00:00:32,440
+a film that made a matte for every frame,
+
+13
+00:00:32,480 --> 00:00:36,040
+the common mistake, and our swarm,
+every way we tried it.
+
+14
+00:00:36,080 --> 00:00:37,530
+Then yours.
+
+15
+00:00:41,080 --> 00:00:45,200
+A composite is a stack of layers,
+read from the bottom up.
+
+16
+00:00:45,240 --> 00:00:48,640
+At the bottom, the plate:
+the army, with no swarm.
+
+17
+00:00:48,680 --> 00:00:51,460
+Above it, the element:
+the swarm, on black.
+
+18
+00:00:51,500 --> 00:00:54,660
+A merge joins them,
+the top layer over the one below.
+
+19
+00:00:54,700 --> 00:00:55,940
+Order matters.
+
+20
+00:00:55,980 --> 00:00:58,640
+Here's the swarm laid
+straight over the army.
+
+21
+00:00:58,680 --> 00:01:01,360
+All you see is black, with bees in it.
+
+22
+00:01:01,400 --> 00:01:02,460
+Now swap them.
+
+23
+00:01:02,500 --> 00:01:05,990
+The army is on top, and the swarm is gone.
+
+24
+00:01:06,420 --> 00:01:08,220
+So what decides what shows through?
+
+25
+00:01:08,260 --> 00:01:09,080
+The matte.
+
+26
+00:01:09,120 --> 00:01:11,340
+It's a second picture
+that travels with the layer.
+
+27
+00:01:11,380 --> 00:01:12,300
+Look at the middle one:
+
+28
+00:01:12,340 --> 00:01:15,400
+white where the layer is solid,
+black where it's gone.
+
+29
+00:01:15,440 --> 00:01:18,100
+On the right, grey: partly see-through.
+
+30
+00:01:18,140 --> 00:01:20,380
+A video model gives you no matte.
+
+31
+00:01:20,420 --> 00:01:22,360
+Every pixel of its clip is solid,
+
+32
+00:01:22,400 --> 00:01:25,910
+so the black is solid too,
+and it covers the army.
+
+33
+00:01:26,660 --> 00:01:29,920
+A merge either uses the matte,
+or it doesn't.
+
+34
+00:01:29,960 --> 00:01:31,320
+Over uses the matte.
+
+35
+00:01:31,360 --> 00:01:32,440
+Screen and Add don't.
+
+36
+00:01:32,480 --> 00:01:34,340
+They add the element's light to the plate,
+
+37
+00:01:34,380 --> 00:01:37,300
+so black adds nothing, and drops out.
+
+38
+00:01:37,340 --> 00:01:41,800
+That's right for things that are light:
+fire, sparks, lightning, a glow.
+
+39
+00:01:41,840 --> 00:01:43,420
+Add is the stronger of the two.
+
+40
+00:01:43,460 --> 00:01:45,340
+Compare the bees, left and right.
+
+41
+00:01:45,380 --> 00:01:46,860
+But bees aren't light.
+
+42
+00:01:46,900 --> 00:01:49,600
+Look at the wall: you
+can see it through the swarm.
+
+43
+00:01:49,640 --> 00:01:53,550
+A dark bee adds almost nothing,
+so the swarm turns pale.
+
+44
+00:01:54,020 --> 00:01:56,880
+In Resolve, there are
+two places to set this.
+
+45
+00:01:56,920 --> 00:01:59,880
+On the edit page, put the clips
+on tracks, the plate below,
+
+46
+00:01:59,920 --> 00:02:05,140
+and set the top clip's Composite Mode:
+Normal, Screen, or Add.
+
+47
+00:02:05,180 --> 00:02:07,820
+On the Fusion page, it's a Merge node.
+
+48
+00:02:07,860 --> 00:02:08,560
+Here's one.
+
+49
+00:02:08,600 --> 00:02:12,040
+Two inputs: the background,
+and the foreground on top.
+
+50
+00:02:12,080 --> 00:02:15,930
+In the Inspector, the Apply Mode,
+and the Operator: Over.
+
+51
+00:02:16,700 --> 00:02:18,600
+So a solid element needs a matte,
+
+52
+00:02:18,640 --> 00:02:20,780
+and there are three
+common ways to get one.
+
+53
+00:02:20,820 --> 00:02:22,080
+Key it by brightness.
+
+54
+00:02:22,120 --> 00:02:26,060
+In Fusion, that's a Luma Keyer:
+bright stays, dark goes.
+
+55
+00:02:26,100 --> 00:02:28,060
+Cut it out with AI background removal.
+
+56
+00:02:28,100 --> 00:02:30,580
+That hands you a file
+that already has its matte.
+
+57
+00:02:30,620 --> 00:02:33,760
+Or make it on green,
+and key out the green,
+
+58
+00:02:33,800 --> 00:02:36,600
+with Fusion's Ultra Keyer or Delta Keyer.
+
+59
+00:02:36,640 --> 00:02:37,780
+Each one can fail.
+
+60
+00:02:37,820 --> 00:02:40,070
+We'll find where, on our swarm.
+
+61
+00:02:42,020 --> 00:02:43,460
+Mattes are old.
+
+62
+00:02:43,500 --> 00:02:46,480
+For The Thief of Bagdad, in 1940,
+
+63
+00:02:46,520 --> 00:02:49,880
+Lawrence Butler and his team used
+a blue-screen travelling matte.
+
+64
+00:02:49,920 --> 00:02:53,980
+Actors were filmed in front of blue,
+and a matte was made for every frame,
+
+65
+00:02:54,020 --> 00:02:56,040
+so they could be laid into another shot.
+
+66
+00:02:56,080 --> 00:02:58,680
+The film won the Oscar
+for special effects.
+
+67
+00:02:58,720 --> 00:03:03,330
+A matte that changes with every
+frame is what our swarm needs too.
+
+68
+00:03:05,240 --> 00:03:09,500
+The common mistake is reaching
+for Screen because the black disappears.
+
+69
+00:03:09,540 --> 00:03:12,340
+It does, but Screen is for light.
+
+70
+00:03:12,380 --> 00:03:15,540
+On anything solid,
+the element turns to a ghost.
+
+71
+00:03:15,580 --> 00:03:18,560
+The other mistake is trusting
+a matte you haven't looked at.
+
+72
+00:03:18,600 --> 00:03:21,360
+In Fusion, switch the viewer
+to the alpha channel,
+
+73
+00:03:21,400 --> 00:03:24,440
+and you're looking at the matte
+itself, in black and white.
+
+74
+00:03:24,480 --> 00:03:27,010
+Look at it before you judge the composite.
+
+75
+00:03:29,240 --> 00:03:30,100
+Ours.
+
+76
+00:03:30,140 --> 00:03:33,640
+We gave all of this to an assistant
+in Resolve, in plain words.
+
+77
+00:03:33,680 --> 00:03:36,160
+To do that, you need
+DaVinci Resolve Studio:
+
+78
+00:03:36,200 --> 00:03:38,520
+the assistant works through
+Resolve's scripting,
+
+79
+00:03:38,560 --> 00:03:42,280
+and since version 21.1,
+that's in Studio only.
+
+80
+00:03:42,320 --> 00:03:46,400
+In the free version, the keyers
+and the Merge node are all there, by hand.
+
+81
+00:03:46,440 --> 00:03:48,520
+First, we asked for four merges.
+
+82
+00:03:48,560 --> 00:03:49,540
+Here's the message.
+
+83
+00:03:49,580 --> 00:03:52,780
+Every message is word
+for word in your templates.
+
+84
+00:03:52,820 --> 00:03:54,660
+It built each one on the edit page:
+
+85
+00:03:54,700 --> 00:03:57,720
+two tracks, and the top
+clip's Composite Mode.
+
+86
+00:03:57,760 --> 00:04:00,230
+Later, we asked for one more, with Add.
+
+87
+00:04:00,640 --> 00:04:03,000
+Here they are, at the same frame.
+
+88
+00:04:03,040 --> 00:04:05,380
+Plain: the black covers the army.
+
+89
+00:04:05,420 --> 00:04:08,040
+Swapped: the army hides the swarm.
+
+90
+00:04:08,080 --> 00:04:11,860
+Screen: pale bees,
+and the wall shows through.
+
+91
+00:04:11,900 --> 00:04:14,560
+Add: brighter, and paler still.
+
+92
+00:04:14,600 --> 00:04:16,020
+And the AI cut-out.
+
+93
+00:04:16,060 --> 00:04:19,980
+It treated the swarm as one object,
+so it kept the black between the bees.
+
+94
+00:04:20,020 --> 00:04:23,960
+At least a third of its matte
+is black: bees in a dark cloud.
+
+95
+00:04:24,000 --> 00:04:25,760
+And notice what the assistant told us:
+
+96
+00:04:25,800 --> 00:04:28,820
+it measured brightness,
+and didn't look at the pictures.
+
+97
+00:04:28,860 --> 00:04:30,990
+Looking is our job.
+
+98
+00:04:31,440 --> 00:04:33,180
+So we asked for a brightness key,
+
+99
+00:04:33,220 --> 00:04:36,420
+set tight to the bees,
+and for the matte as a picture.
+
+100
+00:04:36,460 --> 00:04:38,880
+This is the Fusion page,
+with what it built.
+
+101
+00:04:38,920 --> 00:04:40,320
+Read the nodes from left to right:
+
+102
+00:04:40,360 --> 00:04:44,060
+the swarm comes in, through
+a Luma Keyer, and out.
+
+103
+00:04:44,100 --> 00:04:47,320
+In the left viewer,
+the keyed swarm over a checkerboard.
+
+104
+00:04:47,360 --> 00:04:49,220
+The checkerboard means see-through.
+
+105
+00:04:49,260 --> 00:04:51,660
+On the right, the swarm as it came in.
+
+106
+00:04:51,700 --> 00:04:53,820
+In the Inspector,
+the two numbers that matter:
+
+107
+00:04:53,860 --> 00:04:58,580
+Low, at 0.1, and High, at 0.25.
+
+108
+00:04:58,620 --> 00:04:59,940
+Below Low is gone.
+
+109
+00:04:59,980 --> 00:05:01,360
+Above High is solid.
+
+110
+00:05:01,400 --> 00:05:03,520
+In between, partly see-through.
+
+111
+00:05:03,560 --> 00:05:07,120
+Last lesson's key ran from
+0.08 all the way to 1,
+
+112
+00:05:07,160 --> 00:05:11,370
+so a dim bee sat low on that ramp,
+and stayed see-through.
+
+113
+00:05:11,820 --> 00:05:14,500
+Now switch the left viewer
+to the alpha channel.
+
+114
+00:05:14,540 --> 00:05:16,920
+That's the matte: white bees.
+
+115
+00:05:16,960 --> 00:05:20,240
+Here's last lesson's key,
+in the same view: grey bees.
+
+116
+00:05:20,280 --> 00:05:24,100
+Across the bee bodies,
+the old matte is about a sixth solid.
+
+117
+00:05:24,140 --> 00:05:25,920
+The new one is nearly solid.
+
+118
+00:05:25,960 --> 00:05:30,990
+Watch the bees cross the wall now:
+solid, golden, and no black.
+
+119
+00:05:31,680 --> 00:05:32,760
+Now the green.
+
+120
+00:05:32,800 --> 00:05:36,220
+Same prompt, with one sentence
+changed: the background.
+
+121
+00:05:36,260 --> 00:05:39,000
+The bees came out larger,
+because it's a new take.
+
+122
+00:05:39,040 --> 00:05:41,930
+Watch the wings:
+the green shows through them.
+
+123
+00:05:44,400 --> 00:05:46,320
+We asked the assistant to key it.
+
+124
+00:05:46,360 --> 00:05:48,680
+Resolve crashed twice on its first keyer,
+
+125
+00:05:48,720 --> 00:05:51,800
+the Delta Keyer, so we asked
+for the Ultra Keyer instead.
+
+126
+00:05:51,840 --> 00:05:54,020
+It reported no green left on the bees.
+
+127
+00:05:54,060 --> 00:05:58,400
+Here's its comp: the swarm
+in, an Ultra Keyer, and out.
+
+128
+00:05:58,440 --> 00:06:00,030
+Watch the result.
+
+129
+00:06:04,128 --> 00:06:05,988
+No green left, it says.
+
+130
+00:06:06,028 --> 00:06:07,388
+Look at the raw take.
+
+131
+00:06:07,428 --> 00:06:10,248
+Up to a fifth of the bee
+pixels lean green,
+
+132
+00:06:10,288 --> 00:06:12,008
+through the wings and at the edges.
+
+133
+00:06:12,048 --> 00:06:15,248
+The green bled in, and the keyer
+pulled it back out.
+
+134
+00:06:15,288 --> 00:06:17,408
+Now look at its matte, in the alpha view.
+
+135
+00:06:17,448 --> 00:06:19,768
+The bees are white,
+but the background is grey,
+
+136
+00:06:19,808 --> 00:06:22,048
+not black: about a tenth solid.
+
+137
+00:06:22,088 --> 00:06:24,628
+A veil over the whole army,
+and it darkens it.
+
+138
+00:06:24,668 --> 00:06:26,248
+In the Inspector's Matte page,
+
+139
+00:06:26,288 --> 00:06:30,408
+the Threshold runs from 0 to 1,
+so nothing clears that grey.
+
+140
+00:06:30,448 --> 00:06:33,768
+The assistant checked the colour,
+and never looked at the matte.
+
+141
+00:06:33,808 --> 00:06:35,498
+So we asked it to.
+
+142
+00:06:35,908 --> 00:06:39,488
+It raised the Low threshold
+to 0.25,
+
+143
+00:06:39,528 --> 00:06:41,968
+and High to 0.85.
+
+144
+00:06:42,008 --> 00:06:44,728
+Same view: the background is black.
+
+145
+00:06:44,768 --> 00:06:46,868
+And the army is back to full brightness.
+
+146
+00:06:46,908 --> 00:06:49,028
+Green costs you work at every step.
+
+147
+00:06:49,068 --> 00:06:52,538
+That's the book's rule:
+prompt white, not green.
+
+148
+00:06:53,328 --> 00:06:56,108
+And the two right cases.
+
+149
+00:06:56,148 --> 00:06:57,088
+Light first.
+
+150
+00:06:57,128 --> 00:06:59,768
+We asked for a glow,
+made in Fusion, on black.
+
+151
+00:06:59,808 --> 00:07:03,208
+Here it is: an orange Background,
+shaped by an ellipse mask,
+
+152
+00:07:03,248 --> 00:07:06,128
+merged over black,
+with a flicker on the Blend.
+
+153
+00:07:06,168 --> 00:07:08,448
+Screened over the army, it needs no matte.
+
+154
+00:07:08,488 --> 00:07:11,168
+The black adds nothing,
+and the fire burns brighter.
+
+155
+00:07:11,208 --> 00:07:14,278
+It's a first pass: wider than the fire.
+
+156
+00:07:14,768 --> 00:07:19,948
+One solid thing: the beekeeper,
+cut out by AI background removal.
+
+157
+00:07:19,988 --> 00:07:22,108
+Our first try asked for him
+and the wall together,
+
+158
+00:07:22,148 --> 00:07:23,748
+and got the whole frame back.
+
+159
+00:07:23,788 --> 00:07:26,008
+One thing at a time gave a clean matte.
+
+160
+00:07:26,048 --> 00:07:30,408
+On a third track, on top,
+and the swarm passes behind him.
+
+161
+00:07:30,448 --> 00:07:34,088
+In Resolve, a dark edge appeared
+around him that isn't in the cut-out.
+
+162
+00:07:34,128 --> 00:07:36,258
+Edges are next lesson's.
+
+163
+00:07:38,408 --> 00:07:42,398
+Every prompt in this lesson is
+in your resources, as a template.
+
+164
+00:07:42,568 --> 00:07:47,298
+Copy it, fill in the blanks for your film,
+and check it against ours.
+
+165
+00:07:48,828 --> 00:07:49,868
+Now yours.
+
+166
+00:07:49,908 --> 00:07:51,108
+Look at your element.
+
+167
+00:07:51,148 --> 00:07:54,868
+If it's light, make it on black,
+and Screen or Add it.
+
+168
+00:07:54,908 --> 00:07:58,588
+If it's one solid thing,
+cut it out with AI background removal.
+
+169
+00:07:58,628 --> 00:08:02,528
+If it's many small things,
+make it on black, and key it tight.
+
+170
+00:08:02,568 --> 00:08:05,528
+Then switch the viewer to alpha,
+and look at the matte.
+
+171
+00:08:05,568 --> 00:08:08,478
+Next: making a layer sit in the shot.

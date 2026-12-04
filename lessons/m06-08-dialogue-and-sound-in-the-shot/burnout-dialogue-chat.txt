@@ -1,0 +1,99 @@
+BURNOUT: THE DIALOGUE CHAT, WORD FOR WORD
+Learn AI Filmmaking, lesson 6.8. A fresh Claude Sonnet chat, 16 Nov 2026.
+
+SENT
+
+I'm making one exchange from my short film, Burnout, as a single generation, with the dialogue and the sound made by the video model along with the picture. It's a car chase at night in the rain. Rosa is driving; Vic, her passenger, has just pulled a gun on her.
+
+I'll attach three reference images, in this order: Vic, Rosa, the car. The model calls them @image1, @image2 and @image3, in that order.
+- Vic: a big man in his fifties in a rumpled dark suit, with grey stubble and a gold signet ring. A low, rough voice.
+- Rosa: a Latina woman in her thirties with short dark hair, a scar through her left eyebrow, a scuffed brown leather jacket and black driving gloves. A calm, flat voice.
+- The hatchback: a battered orange 1980s three-door hatchback.
+
+The look: photoreal action film, at night in the rain, low-key hard light from magenta and teal neon and orange sodium street lamps.
+
+Here are the rows, with seconds in the cut:
+14 | 3 | Vic says "Pull over. I'm taking the car."
+15 | 1.5 | Rosa's eyes drop to the gun.
+16 | 1.5 | Rosa looks back up at the road through the rain-streaked windscreen.
+17 | 2.5 | Rosa says "You can have it when it stops."
+
+I want both of them in frame for the lines, so we see who is talking and who is listening. Write me one video prompt with a header that names the characters and which reference image is which, then a timeline: one line per shot with its time range, framing, action and camera, and mark each cut. For each line of dialogue, say who speaks it, in what voice, and keep the words exactly as written. Give each line enough time to be spoken without rushing, and tell me if any of my timings are too short for the words. Then add the sound we should hear under it all: the rain, the engine, the sirens behind them. Tell me the total length.
+
+
+REPLY
+
+Here is the prompt, ready to paste, followed by my notes on timing and total length.
+
+**Prompt**
+
+Photoreal action film, one continuous exchange inside a moving car at night in heavy rain. Low-key hard light from magenta and teal neon and orange sodium street lamps, sweeping across the faces as the car passes them. Wet reflections, rain-streaked glass, shallow depth of field, 24fps film look.
+
+Characters and references:
+- Vic = @image1. A big man in his fifties, rumpled dark suit, grey stubble, gold signet ring. Passenger seat. Holds a pistol on Rosa. Voice: low, rough, gravelly.
+- Rosa = @image2. A Latina woman in her thirties, short dark hair, scar through her left eyebrow, scuffed brown leather jacket, black driving gloves. Driver. Voice: calm, flat, unhurried.
+- The car = @image3. A battered orange 1980s three-door hatchback, speeding through the rain with police cars chasing it.
+
+Keep Vic, Rosa and the car identical to their references in every shot.
+
+Timeline (8.5 seconds, 4 shots, 3 cuts):
+
+**0.0-3.0s. Shot 1, two-shot.** Medium two-shot from the back seat, centred between the front seats. Rosa is on the left at the wheel, in three-quarter profile. Vic is on the right, turned toward her, the pistol pointed at her ribs. Neon streaks wash across both faces. Rosa keeps her eyes on the road. Vic stares at her. Camera: handheld, slight sway with the car, very slow push in.
+VIC (@image1), low and rough, says: "Pull over. I'm taking the car." He starts speaking at about 0.3s and finishes by about 2.4s. He holds a short beat after the line, still staring.
+
+**CUT**
+
+**3.0-4.5s. Shot 2, close-up.** Tight close-up of Rosa (@image2) from the passenger side. Her eyes drop from the road to the gun at the edge of frame, with the barrel soft in the foreground. Her face stays still. Camera: handheld, a small rack focus from her eyes to the gun. No dialogue.
+
+**CUT**
+
+**4.5-6.0s. Shot 3, windscreen shot.** From the bonnet, looking back through the rain-streaked windscreen. Rosa looks back up at the road, her jaw set. Vic is a blurred dark shape beside her. Wipers sweep, and sodium light smears across the glass. Camera: locked off, with a slight vibration from the engine. No dialogue.
+
+**CUT**
+
+**6.0-8.5s. Shot 4, two-shot.** Return to the back-seat two-shot, a little tighter than Shot 1. Rosa is in focus at left, eyes on the road, and Vic is at right, listening with the gun still on her. Camera: slow push in toward Rosa.
+ROSA (@image2), calm and flat, no change in pitch, says: "You can have it when it stops." She starts at about 6.2s and finishes by about 8.3s. Vic does not speak. His eyes stay on her.
+
+Dialogue: speak exactly these words, nothing added or changed. Vic: "Pull over. I'm taking the car." Rosa: "You can have it when it stops." No other speech in the clip.
+
+Sound, under everything:
+- Heavy rain drumming on the roof and windows, constant.
+- The wipers beating steadily.
+- A strained four-cylinder hatchback engine, revving hard, with tyres hissing on the wet road.
+- Police sirens behind them, distant and wailing and getting closer through the clip. Keep them under the voices so both lines stay clear.
+- The sound stays continuous across the cuts, so the room tone doesn't change.
+- No music.
+
+**Timing check**
+
+- **Row 14 (3 s) is fine.** The line is about 8 syllables. At Vic's slow, rough pace that takes roughly 2.0 to 2.4 s. That leaves a short beat, which suits a man who is threatening her.
+- **Row 17 (2.5 s) is tight.** "You can have it when it stops." is about 8 syllables and needs about 2.0 to 2.3 s at a calm, flat pace. It fits, but there is no room for a pause before or after it, so the model may speed her up to make it fit. If the first take sounds rushed, make row 17 3 s, which brings the total to 9 s.
+- **Rows 15 and 16 (1.5 s each) are fine**, since both are silent looks.
+
+**Total length: 8.5 seconds** (3 + 1.5 + 1.5 + 2.5).
+
+Two things to check before you generate. Your references don't include the gun, so the model will invent one. If you want a particular pistol, add a short description of it to the header. Also, in Shot 4 Rosa is looking at the road while she speaks, so check the lip sync on the first take. If her mouth is hard to read in three-quarter profile, move the camera a little more toward her side.
+
+
+SENT (after the first takes)
+
+I made it at 9 seconds, with Rosa's shot at 3. Both lines came out word for word, and Vic's mouth moves on his line. Two problems with Rosa's line. First, in shot 4 the camera is behind her, so we see the back of her head and can't see her mouth at all. Second, her line takes only about one second, so it sounds quick rather than calm, and the rest of her shot is silence. Rewrite just shot 4, so we see her mouth while she speaks, and so the line is slower and calm, with a beat in it.
+
+
+REPLY
+
+Here is a replacement for shot 4 only. The camera position was my mistake: I wrote a back-seat two-shot pushing in toward Rosa, and the model put the camera behind her. The new version puts the camera on the passenger side, in front of her, and spreads the line over most of the 3 seconds.
+
+**6.0-9.0s. Shot 4, two-shot from the passenger side.**
+The camera is in the passenger footwell and dash area, looking across the car at Rosa's face. Vic fills the left foreground, turned away from the lens, soft and out of focus. We see only his shoulder, the side of his head and the pistol, which is aimed at Rosa. Rosa (@image2) is sharp in the right two-thirds of the frame. Her face is turned toward us in three-quarter view, with her eyes on the road ahead through the windscreen. Her mouth, her scar and her whole face stay clearly visible and lit by passing neon throughout. The camera never moves behind her, and we never see the back of her head. Camera: handheld with a gentle sway from the car, and a very slow push in toward her face.
+
+Timing and delivery in this shot:
+- 6.0-6.4s: Rosa says nothing. Her eyes stay on the road and her face is still.
+- 6.4-7.4s: ROSA (@image2), in a calm, flat, unhurried voice, speaks the first half slowly: "You can have it"
+- 7.4-7.9s: A held beat of about half a second. Her lips close, she does not look at Vic, and only the rain and engine are heard.
+- 7.9-8.7s: She finishes at the same slow, flat pace: "when it stops."
+- 8.7-9.0s: She holds, mouth closed, eyes on the road. Vic does not speak.
+
+The words are exactly: "You can have it when it stops." Nothing is added, and the beat is a pause only, with no extra words or sounds from her.
+
+Keep the rest of the prompt as it is. If the line still comes out fast, add this sentence under the dialogue block: "Rosa speaks slowly and deliberately, about one word per half second, with a clear pause after 'it'." If the model keeps putting the camera behind her, name the position again: "Camera is in front of Rosa, on the passenger side, facing her."

@@ -1,0 +1,162 @@
+1
+00:00:02,900 --> 00:00:14,400
+[The animatic's temp music.]
+
+2
+00:00:15,200 --> 00:00:19,648
+That's Burnout, 90 seconds long,
+with no shot paid for yet.
+
+3
+00:00:19,688 --> 00:00:22,924
+Every frame is a still,
+held for its seconds.
+
+4
+00:00:22,980 --> 00:00:25,890
+Burnout is the example film
+for most of this module.
+
+5
+00:00:26,120 --> 00:00:29,008
+We board it first, then you board yours.
+
+6
+00:00:33,741 --> 00:00:36,450
+Module 5 asks one question:
+
+7
+00:00:36,490 --> 00:00:39,470
+how do I see the whole film
+before I pay for any of it?
+
+8
+00:00:39,620 --> 00:00:42,647
+You lay it out on paper first:
+a shot table,
+
+9
+00:00:42,693 --> 00:00:45,629
+then a board, then an animatic.
+
+10
+00:00:45,671 --> 00:00:48,263
+On the loop, this is boards.
+
+11
+00:00:48,404 --> 00:00:51,126
+It's the cheapest place
+to find what won't work.
+
+12
+00:00:53,641 --> 00:00:55,268
+There are five lessons.
+
+13
+00:00:55,310 --> 00:00:58,580
+In the first, your chat turns
+the script into a shot table:
+
+14
+00:00:58,630 --> 00:01:00,870
+one row for every shot.
+
+15
+00:01:00,992 --> 00:01:03,738
+In the second, you draw
+a picture for every row,
+
+16
+00:01:03,782 --> 00:01:05,806
+and read the board as a film.
+
+17
+00:01:05,846 --> 00:01:09,545
+The frames that fail are
+your difficult shots.
+
+18
+00:01:09,643 --> 00:01:12,748
+In the third, on a second film,
+Point Last Seen,
+
+19
+00:01:12,790 --> 00:01:15,023
+you plan a scene before you draw it.
+
+20
+00:01:15,156 --> 00:01:20,002
+In the fourth, you fix the frames
+that failed, cheapest fix first.
+
+21
+00:01:20,236 --> 00:01:24,903
+And in the fifth, you time the board
+into an animatic, and post it.
+
+22
+00:01:27,522 --> 00:01:29,375
+Here's how the work splits.
+
+23
+00:01:29,419 --> 00:01:33,681
+Your chat writes the table,
+and an image model draws the frames.
+
+24
+00:01:33,724 --> 00:01:36,711
+In Resolve Studio,
+the assistant builds the timeline;
+
+25
+00:01:36,752 --> 00:01:40,796
+in the free version, you set
+each still's length by hand.
+
+26
+00:01:40,844 --> 00:01:45,720
+You check every row, read the board
+pair by pair, and mark what fails.
+
+27
+00:01:45,760 --> 00:01:49,703
+Then you choose each fix,
+and watch the animatic through.
+
+28
+00:01:52,442 --> 00:01:55,485
+What it costs: every frame is a still.
+
+29
+00:01:55,527 --> 00:01:59,515
+Ours came from a ChatGPT plan,
+so they cost no Runway credits.
+
+30
+00:01:59,559 --> 00:02:03,363
+In your generation account,
+stills cost credits.
+
+31
+00:02:03,406 --> 00:02:08,459
+We spent 86 Runway credits:
+one test clip, and the temp music.
+
+32
+00:02:08,499 --> 00:02:12,730
+And the table adds up what the shoot
+will cost, before you spend it.
+
+33
+00:02:15,340 --> 00:02:19,261
+At the end, you post your animatic,
+with 3 short lines.
+
+34
+00:02:19,304 --> 00:02:22,654
+Keep it. It's version 1 of your film.
+
+35
+00:02:25,159 --> 00:02:29,530
+That's Module 5.
+Next: script to shot table.

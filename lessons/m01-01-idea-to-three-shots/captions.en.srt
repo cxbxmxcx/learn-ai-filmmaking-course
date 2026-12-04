@@ -1,0 +1,337 @@
+1
+00:00:13,080 --> 00:00:17,621
+A sail, a woman with a spyglass,
+and a black flag.
+
+2
+00:00:17,663 --> 00:00:21,120
+You already know what's about
+to happen, and nobody said a word.
+
+3
+00:00:21,557 --> 00:00:24,249
+That film started as one line of text.
+
+4
+00:00:24,291 --> 00:00:27,611
+It took three prompts and one
+hundred and eighty credits.
+
+5
+00:00:27,728 --> 00:00:32,168
+In this lesson, you'll write your one
+line and turn it into three prompts.
+
+6
+00:00:32,210 --> 00:00:34,822
+In the next one, you'll generate them.
+
+7
+00:00:38,862 --> 00:00:41,230
+Start with your film goal
+from the last lesson.
+
+8
+00:00:41,272 --> 00:00:43,872
+That sentence describes a whole film.
+
+9
+00:00:43,947 --> 00:00:48,528
+Today you only need one moment from it,
+so write one line in this shape.
+
+10
+00:00:48,570 --> 00:00:51,833
+Someone notices something,
+and it changes things.
+
+11
+00:00:51,874 --> 00:00:53,122
+Here's ours.
+
+12
+00:00:53,165 --> 00:00:57,529
+A lookout sees a sail in the fog,
+and it's flying the black flag.
+
+13
+00:00:57,571 --> 00:01:01,758
+One person, one thing noticed, one change.
+
+14
+00:01:01,801 --> 00:01:06,522
+If your line needs the words and then,
+it's too long for three shots.
+
+15
+00:01:06,569 --> 00:01:08,503
+Cut it back to the moment.
+
+16
+00:01:10,524 --> 00:01:12,920
+Now split that line into three shots.
+
+17
+00:01:12,970 --> 00:01:14,644
+Shot one shows the place.
+
+18
+00:01:14,700 --> 00:01:16,526
+Shot two shows the person.
+
+19
+00:01:16,578 --> 00:01:19,023
+Shot three shows what changes.
+
+20
+00:01:19,066 --> 00:01:23,200
+For us, that's the sail,
+the lookout, and the flag.
+
+21
+00:01:23,240 --> 00:01:25,827
+Each shot gets five
+seconds and one action.
+
+22
+00:01:25,867 --> 00:01:28,538
+A five-second clip can do one thing well.
+
+23
+00:01:28,582 --> 00:01:31,694
+Ask for two, and you'll often get neither.
+
+24
+00:01:31,738 --> 00:01:36,079
+And save the change for shot three,
+so the audience finds out last.
+
+25
+00:01:38,197 --> 00:01:39,278
+Here's the template.
+
+26
+00:01:39,318 --> 00:01:40,629
+It has four parts.
+
+27
+00:01:40,674 --> 00:01:42,070
+The size of the shot.
+
+28
+00:01:42,111 --> 00:01:44,756
+Who or what, doing one thing.
+
+29
+00:01:44,796 --> 00:01:46,211
+How the camera moves.
+
+30
+00:01:46,253 --> 00:01:48,131
+And the light and look.
+
+31
+00:01:49,326 --> 00:01:50,431
+Here's shot one.
+
+32
+00:01:50,472 --> 00:01:51,160
+Wide shot.
+
+33
+00:01:51,240 --> 00:01:52,365
+That's the size.
+
+34
+00:01:52,407 --> 00:01:56,242
+A single patched grey sail,
+emerging from thick fog.
+
+35
+00:01:56,285 --> 00:01:58,917
+That's the subject and its one action.
+
+36
+00:01:58,973 --> 00:02:00,140
+Slow push in.
+
+37
+00:02:00,180 --> 00:02:01,667
+That's the camera.
+
+38
+00:02:01,709 --> 00:02:05,060
+Cold blue dawn light,
+thirty-five millimeter film look.
+
+39
+00:02:05,100 --> 00:02:06,687
+That's the light and look.
+
+40
+00:02:06,729 --> 00:02:10,352
+Finish with no text, so the model
+doesn't try to write on your picture.
+
+41
+00:02:10,398 --> 00:02:13,947
+Now the part that makes three
+shots look like one film.
+
+42
+00:02:14,549 --> 00:02:17,397
+Keep the light and look
+the same in all three.
+
+43
+00:02:17,440 --> 00:02:20,337
+Module three covers what
+each of these choices does.
+
+44
+00:02:20,381 --> 00:02:22,934
+Today, you only need
+to fill in the blanks.
+
+45
+00:02:24,941 --> 00:02:26,741
+You don't have to write these alone.
+
+46
+00:02:26,781 --> 00:02:30,620
+Open your assistant and paste in the
+request from this lesson's resources,
+
+47
+00:02:30,660 --> 00:02:32,211
+with your line at the top.
+
+48
+00:02:32,251 --> 00:02:34,993
+Here's what came back for ours, unedited.
+
+49
+00:02:35,034 --> 00:02:39,377
+It followed the template, and it kept
+the look the same in all three shots.
+
+50
+00:02:39,420 --> 00:02:41,383
+Now read it as the director.
+
+51
+00:02:41,429 --> 00:02:43,513
+Shot one is an empty crow's nest.
+
+52
+00:02:43,564 --> 00:02:48,150
+Our line says a sail in the fog,
+and the sail is gone.
+
+53
+00:02:48,840 --> 00:02:50,733
+Shot three is the bigger problem.
+
+54
+00:02:50,774 --> 00:02:53,650
+We generated it exactly as written.
+
+55
+00:02:53,940 --> 00:02:57,510
+It's a good-looking ship,
+and you can't tell what it's flying.
+
+56
+00:02:57,700 --> 00:03:00,347
+The flags are tiny,
+right at the top of the frame,
+
+57
+00:03:00,393 --> 00:03:03,321
+and the whole film depends on that flag.
+
+58
+00:03:05,470 --> 00:03:07,795
+So we put the sail in shot one,
+
+59
+00:03:08,552 --> 00:03:12,242
+and we made shot three the flag
+alone, seen from below.
+
+60
+00:03:12,285 --> 00:03:16,405
+It cost the same sixty credits,
+and now you can see the skull.
+
+61
+00:03:17,275 --> 00:03:19,394
+Ask this of every prompt.
+
+62
+00:03:19,435 --> 00:03:23,308
+What does this shot have to show,
+and will it be big enough to see?
+
+63
+00:03:23,627 --> 00:03:25,483
+The assistant writes the draft.
+
+64
+00:03:25,526 --> 00:03:28,052
+You decide what the shot has to show.
+
+65
+00:03:30,087 --> 00:03:34,147
+Every prompt in this lesson is
+in your resources, as a template.
+
+66
+00:03:34,369 --> 00:03:39,410
+Copy it, fill in the blanks for your film,
+and check it against ours.
+
+67
+00:03:42,360 --> 00:03:43,766
+Now do yours.
+
+68
+00:03:43,808 --> 00:03:45,349
+Write your one line.
+
+69
+00:03:45,404 --> 00:03:48,848
+Split it into the place,
+the person, and the change.
+
+70
+00:03:48,894 --> 00:03:52,818
+Have your assistant draft three
+prompts, then edit them yourself.
+
+71
+00:03:52,861 --> 00:03:54,517
+Check three things.
+
+72
+00:03:54,560 --> 00:03:56,206
+One action per shot.
+
+73
+00:03:56,246 --> 00:03:58,733
+The same light and look in all three.
+
+74
+00:03:58,774 --> 00:04:01,704
+And the thing that matters
+is big enough to see.
+
+75
+00:04:01,937 --> 00:04:05,975
+Save each prompt as a text file
+in your film's takes folder.
+
+76
+00:04:06,019 --> 00:04:10,090
+Next, you'll generate them,
+and you'll see exactly what they cost.

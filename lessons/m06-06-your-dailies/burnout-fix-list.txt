@@ -1,0 +1,31 @@
+BURNOUT: THE FIX LIST
+Learn AI Filmmaking, lesson 6.6. Checked against the moving clips.
+
+WE FOUND, WATCHING IN ORDER
+- Row 3: Vic is a different man (a shaved head).
+- Row 11: a bleeding cut on Vic's cheek; gone by row 12.
+
+THE ASSISTANT FOUND, AS WELL
+- Vic's hair goes from dark to grey and back (grey in 12, 18, 22, 31, 33).
+- Rows 20-21: a different man.
+- The car: three doors in rows 6, 35 and 39; five in 12, 23 and 29.
+- The back seat (38, 45) and the steering wheel (19, 41, 43) change.
+- Rosa's scrape (16-17) and her hair (9); row 28's riders' jackets.
+
+WRONG, CHECKED ON THE CLIPS
+- The assistant: rows 29 and 33 head right, not left. Every row has round headlights.
+  Row 11's cut shows from the first frame, so it can't be trimmed away. Row 40: she turns the engine off after the car stops.
+- Us: rows 20-21, 35-36 and 39 don't flip direction. Row 12's car isn't yellow.
+
+FIX IN THE EDIT
+- Trim: row 6 before the turn; row 8 to its first 2 s; row 24's first beat; row 44 before 3.6 s.
+- Drop: row 11 (cut from 10 to 12), or paint the cut out in effects.
+- Crop: row 16 (the stray hand); row 38 (punch in to the rear window).
+- Grade: match the car's paint across rows.
+- Row 30 (no take): let row 31 carry it.
+
+NEEDS A NEW SHOT
+- Vic: rows 3, 20 and 21.
+- The car: rows 12, 23 and 29.
+Lesson 6.7 re-shoots one of these stretches as several shots in one prompt.
+The rest stay on this list for the edit in Module 7.

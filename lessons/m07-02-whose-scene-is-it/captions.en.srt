@@ -1,0 +1,460 @@
+1
+00:00:01,060 --> 00:00:03,420
+VIC: Pull over. I'm taking the car.
+
+2
+00:00:06,820 --> 00:00:09,097
+ROSA: You can have it... when it stops.
+
+3
+00:00:09,987 --> 00:00:12,692
+Burnout is this lesson's example film.
+
+4
+00:00:12,732 --> 00:00:15,971
+That's the retake from 6.8,
+cut the way the model cut it.
+
+5
+00:00:16,011 --> 00:00:17,038
+Every shot works.
+
+6
+00:00:17,085 --> 00:00:18,711
+But whose scene is it?
+
+7
+00:00:18,751 --> 00:00:22,166
+We cut it on Burnout first,
+then you do it on yours.
+
+8
+00:00:27,261 --> 00:00:29,250
+Whose scene is it?
+
+9
+00:00:29,340 --> 00:00:32,631
+It's the first question
+an editor asks of any scene.
+
+10
+00:00:32,671 --> 00:00:34,176
+It comes from Norman Hollyn,
+
+11
+00:00:34,216 --> 00:00:37,248
+an editor who taught editing at
+the University of Southern California.
+
+12
+00:00:37,288 --> 00:00:39,948
+Every scene is told through
+one character's experience:
+
+13
+00:00:39,988 --> 00:00:42,712
+the one who wants something,
+and who changes.
+
+14
+00:00:42,756 --> 00:00:44,500
+Hollyn asked it in three parts.
+
+15
+00:00:44,547 --> 00:00:45,670
+Whose scene is it?
+
+16
+00:00:45,710 --> 00:00:46,940
+How do they change?
+
+17
+00:00:46,980 --> 00:00:49,763
+And where, exactly,
+does the change happen?
+
+18
+00:00:49,868 --> 00:00:51,433
+This lesson is the first part.
+
+19
+00:00:51,473 --> 00:00:53,300
+The next lesson takes the other two,
+
+20
+00:00:53,340 --> 00:00:56,886
+and uses them to find
+the scene's lean-forward moment.
+
+21
+00:00:59,601 --> 00:01:01,063
+Why does it matter?
+
+22
+00:01:01,106 --> 00:01:03,824
+Because we feel what the face
+we're watching feels.
+
+23
+00:01:03,877 --> 00:01:06,980
+The editor chooses whose
+face is on screen, and when.
+
+24
+00:01:07,047 --> 00:01:09,343
+So the editor chooses whose side we're on.
+
+25
+00:01:09,383 --> 00:01:10,377
+Hollyn put it simply:
+
+26
+00:01:10,417 --> 00:01:13,828
+the person who gets the first close-up
+gets the audience's attention.
+
+27
+00:01:13,868 --> 00:01:17,390
+In Burnout's retake,
+the first close-up is Rosa's.
+
+28
+00:01:20,120 --> 00:01:22,893
+Think of the final battle
+in Avengers: Endgame.
+
+29
+00:01:22,938 --> 00:01:26,131
+Captain America stands alone,
+in front of Thanos's army.
+
+30
+00:01:26,171 --> 00:01:29,866
+The edit stays with him: his face,
+what he sees, what he hears.
+
+31
+00:01:29,908 --> 00:01:33,013
+When a voice comes over his radio,
+we hear it the way he does.
+
+32
+00:01:33,058 --> 00:01:36,032
+It's his scene,
+so his feelings become ours.
+
+33
+00:01:36,076 --> 00:01:38,806
+In cinemas, audiences cheered with him.
+
+34
+00:01:41,541 --> 00:01:44,533
+The common mistake is cutting
+to whoever is talking.
+
+35
+00:01:44,573 --> 00:01:48,320
+The cut bounces from face to face,
+and the scene belongs to no one.
+
+36
+00:01:48,360 --> 00:01:51,000
+Often, the best shot during
+a line isn't the one speaking.
+
+37
+00:01:51,040 --> 00:01:54,790
+It's the one listening,
+because the line is changing them.
+
+38
+00:01:57,500 --> 00:02:00,571
+So, on Burnout: whose scene is it?
+
+39
+00:02:00,611 --> 00:02:02,166
+We asked a fresh chat.
+
+40
+00:02:02,206 --> 00:02:05,688
+We gave it the scene from
+Burnout's script, word for word,
+
+41
+00:02:06,228 --> 00:02:08,140
+and asked whose scene it is,
+
+42
+00:02:08,180 --> 00:02:11,010
+and whose face we should
+be watching on each line.
+
+43
+00:02:13,720 --> 00:02:15,189
+It said Rosa's.
+
+44
+00:02:15,241 --> 00:02:18,995
+She wants to keep driving, she makes
+the decisions, and she disarms him.
+
+45
+00:02:19,039 --> 00:02:20,673
+Vic only makes demands.
+
+46
+00:02:20,718 --> 00:02:23,000
+For Vic's line: start on Vic as he begins,
+
+47
+00:02:23,044 --> 00:02:25,107
+then move to Rosa before he finishes.
+
+48
+00:02:25,149 --> 00:02:27,430
+For her line, hold on her.
+
+49
+00:02:30,180 --> 00:02:33,710
+Now watch the model's cut
+again, up to Rosa's eyes.
+
+50
+00:02:34,320 --> 00:02:36,680
+VIC: Pull over. I'm taking the car.
+
+51
+00:02:38,840 --> 00:02:41,109
+Vic says his whole line on his own face.
+
+52
+00:02:41,161 --> 00:02:42,355
+Car lands on Vic.
+
+53
+00:02:42,395 --> 00:02:44,996
+Rosa's eyes drop to the gun
+only after he's finished.
+
+54
+00:02:45,036 --> 00:02:47,402
+We watch the threat,
+not what it does to her.
+
+55
+00:02:47,442 --> 00:02:52,066
+That's the common mistake, made by
+the model: the cut follows whoever talks.
+
+56
+00:02:54,781 --> 00:02:57,434
+The fix doesn't need a new take.
+
+57
+00:02:57,475 --> 00:03:00,432
+Keep his voice, and change the picture.
+
+58
+00:03:00,472 --> 00:03:04,005
+Here's our note to the assistant
+in Resolve, word for word.
+
+59
+00:03:06,248 --> 00:03:09,100
+In short: cut away from
+Vic after pull over,
+
+60
+00:03:09,140 --> 00:03:11,406
+in the breath before his next words.
+
+61
+00:03:11,449 --> 00:03:15,113
+Run the rest of his line on
+a second track, under Rosa's eyes.
+
+62
+00:03:15,154 --> 00:03:17,460
+That's an L-cut, from 4.3:
+
+63
+00:03:17,500 --> 00:03:20,250
+the sound runs on into the next shot.
+
+64
+00:03:20,300 --> 00:03:23,280
+In 4.3,
+the next shot slid in earlier.
+
+65
+00:03:23,320 --> 00:03:25,292
+Here there's nothing of her to slide in,
+
+66
+00:03:25,332 --> 00:03:28,919
+so we lift his picture out,
+and the cut gets shorter.
+
+67
+00:03:31,623 --> 00:03:35,240
+It built both timelines and rendered them.
+
+68
+00:03:35,757 --> 00:03:38,080
+Here are the tracks of around Rosa.
+
+69
+00:03:38,120 --> 00:03:40,620
+The picture cuts to her after pull over.
+
+70
+00:03:40,660 --> 00:03:46,368
+His voice runs on, on the second track,
+under her eyes: the shape of an L.
+
+71
+00:03:46,410 --> 00:03:48,250
+Now watch where car lands.
+
+72
+00:03:50,249 --> 00:03:52,593
+VIC: Pull over. I'm taking the car.
+
+73
+00:03:54,590 --> 00:03:56,870
+ROSA: You can have it... when it stops.
+
+74
+00:03:58,560 --> 00:04:00,434
+Car lands on her eyes.
+
+75
+00:04:00,475 --> 00:04:04,268
+The assistant told us the same,
+but it also said it didn't listen.
+
+76
+00:04:04,310 --> 00:04:07,174
+So we checked,
+with a transcript of its render.
+
+77
+00:04:07,215 --> 00:04:10,869
+Car is at 2.42
+seconds, inside Rosa's shot.
+
+78
+00:04:10,909 --> 00:04:12,357
+It was right.
+
+79
+00:04:15,498 --> 00:04:17,032
+Same take, same sound.
+
+80
+00:04:17,072 --> 00:04:20,072
+But now we watch her hear
+the threat, and decide.
+
+81
+00:04:20,113 --> 00:04:23,664
+The cut is nearly a second and a half
+shorter, so her answer comes sooner.
+
+82
+00:04:23,704 --> 00:04:24,958
+And it costs no credits.
+
+83
+00:04:25,005 --> 00:04:27,697
+A new take of this shot would
+have cost 270,
+
+84
+00:04:27,741 --> 00:04:30,626
+with no promise the model
+would cut it this way.
+
+85
+00:04:33,361 --> 00:04:34,825
+That's whose scene it is.
+
+86
+00:04:34,877 --> 00:04:37,033
+Ask it before every scene you cut.
+
+87
+00:04:37,078 --> 00:04:40,235
+Then, for every line,
+ask whose face we should be watching.
+
+88
+00:04:40,275 --> 00:04:42,652
+Often it's the one listening,
+not the one speaking.
+
+89
+00:04:42,692 --> 00:04:44,200
+The assistant does the cutting.
+
+90
+00:04:44,240 --> 00:04:46,110
+That choice is yours.
+
+91
+00:04:49,100 --> 00:04:53,291
+Every prompt in this lesson is
+in your resources, as a template:
+
+92
+00:04:53,331 --> 00:04:55,380
+the question about whose scene it is,
+
+93
+00:04:55,420 --> 00:04:57,592
+and the note to the assistant in Resolve.
+
+94
+00:04:57,632 --> 00:05:02,427
+Copy them, fill in the blanks for your
+film, and check yours against ours.
+
+95
+00:05:05,461 --> 00:05:06,460
+Now yours.
+
+96
+00:05:06,500 --> 00:05:08,660
+Pick a scene from your
+film with a line in it.
+
+97
+00:05:08,700 --> 00:05:10,724
+Ask a fresh chat whose scene it is.
+
+98
+00:05:10,773 --> 00:05:13,548
+Find one line where your
+cut watches the wrong face,
+
+99
+00:05:13,588 --> 00:05:16,358
+and have the assistant
+in Resolve recut it:
+
+100
+00:05:16,405 --> 00:05:18,320
+keep the sound, change the picture.
+
+101
+00:05:18,360 --> 00:05:19,264
+Then watch both.
+
+102
+00:05:19,304 --> 00:05:21,800
+You're done when you've kept the one
+that's about the right person.
+
+103
+00:05:21,840 --> 00:05:24,710
+Next: the lean-forward moment.

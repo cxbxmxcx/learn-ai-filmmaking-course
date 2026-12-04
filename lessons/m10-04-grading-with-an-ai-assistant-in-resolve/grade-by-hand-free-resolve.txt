@@ -1,0 +1,122 @@
+[Checked by us, 1 Dec 2026: the assistant wrote this file. Four notes are ours, in square brackets: where her skin's key goes, the repeated step numbers, the ProRes line, and its skin numbers, which come from its own sampler. On our measure (the one in the lesson) her skin reads 8.6 (S2) and 6.4 (S5) under the final grade, against 3.0 under the look alone.]
+
+BUILDING THE NO QUARTER GRADE BY HAND, IN THE FREE VERSION OF RESOLVE
+Learn AI Filmmaking · Module 10 · Lesson 4 resource
+
+This is the same grade the assistant built from the grade notes (10.3), as you
+would build it yourself. Everything below works in the free version: it needs
+only primaries, one qualifier, one window and a group. (The assistant used
+DCTLs because scripting cannot reach the qualifier or windows; DCTL is a
+Studio feature, but by hand you don't need it.)
+
+SET UP
+1. Open the project, duplicate the ungraded timeline if you want to keep one.
+2. Workspace > Video Scopes: RGB parade and vectorscope. On the vectorscope,
+   turn on the skin-tone indicator and set zoom to 2x.
+3. On the Color page, select all six clips in the timeline, right-click >
+   "Add Into a New Group" — call it "NQ cold dawn". Grading you do in the
+   GROUP POST-CLIP mode sits after every clip's own grade: that is where the
+   look will live, so the match stays underneath it.
+
+STEP 1 — THE MATCH (clip grades, one node per shot)
+Work in Clip mode. S4, S5 and S6 stay as they are (they already agree).
+4. S1 (the ship in mist): the lavender comes out and the darks go down.
+   Start from the notes' values — Lift -0.02 / -0.06 / -0.09, Gain 1.07 /
+   1.05 / 0.94 — then trim against the scopes:
+   - the sky corner (top right) on the parade: blue about 1.25x red,
+   - the waveform floor (the mist) down to about 17 of 255 (7% on the
+     parade) — NOT to black; the mist lifts the blacks and a thin mast
+     still touches 0.
+   You will need to pull harder than the start values to get the mist floor
+   down to 17 while the sky stays at 1.25 — keep Lift going down and bring
+   Gain up to put the sky back where it was.
+5. S2: Gain blue up to about 1.05. S3: Gain red 0.985, Gain blue about 1.05.
+6. Check every cut: grab a still (right-click the viewer > Grab Still) on the
+   last frame of each shot, then wipe it against the first frame of the next.
+   On the parade, the sky's blue-over-red must agree within 0.025 at every
+   cut. Trim the blue gains until it does.
+
+STEP 2 — THE LOOK (one recipe, the same on every shot)
+7. Switch the grading mode drop-down (above the node graph) from Clip to
+   Group Post-Clip. One node, the notes' recipe exactly:
+   Gain R 0.91, G 0.99, B 1.08; Lift R -0.01, G 0.00, B +0.01;
+   Saturation 41 (from 50). No power curve — it crushed her face.
+8. Check: the sky now reads 1.33-1.40 blue over red on every shot.
+
+[Ours: tracking is per shot, and the key has to sit in the same node as the look it holds her skin out of. So on her two shots (S2, S5) it is simplest to put the look in each shot's own node, after the match, with the inverted qualifier and the tracked window there; copy the same look node to the other four. That is where the assistant ended (messages-and-replies.txt, reply 4).]
+STEP 3 — KEEP HER SKIN OUT OF THE LOOK (note 4)
+Without this, the look pulls her skin to the centre of the vectorscope — it
+goes grey. Watch the vectorscope on S2 while you do this.
+9. Still in Group Post-Clip, select the look node. Open the Qualifier, take
+   the eyedropper and drag across her cheek in S2. Use the 3D qualifier.
+10. Press the highlight (magic-wand) button so you see the matte. Widen hue
+    and saturation ranges and add softness until her face and hands read
+    solidly white and the wood, brass and sky stay black. A little matte blur
+    (3-5) smooths the edge.
+11. Now INVERT the key (the invert button next to the eyedropper). The look
+    applies everywhere except her skin.
+12. CHECK THE KEY ITSELF, MOVING — not just the numbers. Press the highlight
+    button and play the shot. A colour key alone will also grab the wooden
+    rail, the hull boards, the mast and the shadowed folds of her shirt:
+    they sit on the same hue as her skin (we measured it: shirt folds at
+    hue 138-140 vs skin 128-133, same saturation, same brightness — no
+    colour control separates them cleanly). So:
+13. Add a Power Window on the same node and track it to her (or use Magic
+    Mask in Studio). Window AND qualifier intersect: the key is now her
+    skin only — face, neck, chest, hands — wherever she moves. In S5 she
+    turns and spreads her arms, so the window needs tracking or keyframes.
+14. Check on the vectorscope, S2 and S5: her skin should sit where it did
+    before the look — out near the skin-tone line, not pulled to the centre.
+    (Ours: S2 at ~11.3 and S5 at ~8.8 of 128 from centre, under 3 degrees
+    apart, before and after.) And play every shot once with the highlight
+    on: nothing but her skin should light up.
+
+STEP 4 — S1'S PINKER HORIZON (note 5)
+The match pinked the horizon clouds left of the sail and pushed their
+brightest reds over clip.
+[Ours: the numbering repeats here, as the assistant wrote it: 13 and 14 come twice.]
+13. Back to Clip mode on S1. Add a second node AFTER the match node
+    (Alt+S). The float pipeline between nodes means the clipped reds are
+    still recoverable here.
+14. On the new node: a linear Power Window over the horizon band, roughly
+    the left third to half of frame, from just above the horizon to just
+    below the cloud band, soft edges all round. Keep it left of the sail for
+    the whole shot (play it through).
+15. Add a Qualifier on the same node for the bright pink: luminance high
+    (roughly 50%+), and hue on the pinks. Window AND qualifier intersect, so
+    only the bright pink clouds inside the window are selected.
+16. Correction: Gain red down ~7%, Gain blue up ~5%, until the horizon
+    clouds read just a touch warmer than the sky on the parade (blue over
+    red back around 1.1 before the look; about 1.2 after it). Check the red
+    channel on the parade: the clipped flat-top in the pink clouds comes
+    back under 255.
+
+STEP 5 — CHECK EVERY CUT AGAIN, ONE LAST MATCH (note 6)
+After the look, two cuts drift apart (ours: S2|S3 and S5|S6, both over
+0.025).
+17. Stills + wipe again at every cut, parade on the sky corner. Fix in the
+    CLIP grades (the match layer), never the look:
+    - S2 Gain blue up a touch more (ours landed at 1.064),
+    - split the S5|S6 gap: S5 Gain blue ~1.015, S6 Gain blue ~0.986.
+    Moving both halves the move each shot makes — fewest shots, least
+    distance.
+18. Final numbers to hit: every cut within 0.025; sky 1.33-1.40 everywhere;
+    S1's darkest 1% ~17 (mast still 0); skin on the line; no red clip.
+    Brightness jumps between shots are the shots themselves — they stay.
+
+RENDER
+19. Deliver page: QuickTime, DNxHR HQ (the free version on Windows has no
+    ProRes export) [Ours: we could not confirm this either way; ProRes encoding on Windows arrived in Resolve 19.1.4. DNxHR HQ works in every version.], 1920x1080, whole timeline, no audio.
+
+WHAT THE ASSISTANT DID DIFFERENTLY (and why)
+- Scripting cannot add nodes, qualifiers or windows, so: the match went in
+  as CDL values on each clip's node; the look is a DCTL in each clip's node
+  LUT slot (S1's also carries the horizon fix, window + qualifier in code).
+- The skin keep-out could not be a colour key alone (see step 12), and
+  scripting cannot track a window. Instead the assistant built a per-frame
+  skin matte offline (colour key + regions following her + keeping only
+  connected skin areas), loaded it in a small Fusion comp on S2 and S5, and
+  used it to exactly cancel the look on her skin. Same result as a tracked
+  window + qualifier, built where scripting could reach.
+- The checks were measured on renders with a script instead of stills and
+  scopes — same numbers, same targets.

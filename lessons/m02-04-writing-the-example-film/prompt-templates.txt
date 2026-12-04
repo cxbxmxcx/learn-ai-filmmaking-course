@@ -1,0 +1,139 @@
+PROMPT TEMPLATES
+Learn AI Filmmaking, lesson 2.4: Writing the example film
+
+Every request this lesson uses on Liability, in the order we sent them, ready to copy. Replace each {blank in curly brackets} with your own film's details and leave the rest word for word. Under each template is ours, word for word, so you can see what we actually typed. Our messages often start with an answer to what came back before the request itself ("Yes, that's the film.", "Good catch."). Yours will too.
+
+The templates are the ones from lesson 2.3. The whole conversation, with every reply, is in liability-one-page-script.txt, beside this file.
+
+
+1. THE BRIEF (step 1)
+
+    I'm writing a one-minute short film, and I want you to be my writing partner. The ideas are mine. Here's what I have so far.
+
+    LOGLINE:
+    {your logline}
+
+    MY FIVE BEATS:
+    {your five beats}
+
+    LIMITS:
+    60 seconds and 12 shots at most. Each shot is one action that fits in five seconds. Only write what a camera can see or a microphone can hear. No words on screen, because video models get them wrong.
+
+    Don't write any script yet. In two sentences, tell me what you think this film is about, so I can check you've understood it.
+
+   Ours, word for word:
+
+    I'm writing a one-minute short film, and I want you to be my writing partner. The ideas are mine. Here's what I have so far.
+
+    LOGLINE:
+    A rented security android, whose contract values the drilling rig above the scientists it guards, has one dust storm to decide what it's actually for.
+
+    MY FIVE BEATS:
+    1. Set-up (10 seconds): Every morning, Dr. Okafor says good morning to the android. It has never worked out why.
+    2. Inciting incident (10 seconds): A dust storm comes over the ridge, and she goes back for a sample case.
+    3. Conflict (20 seconds): The ground gives way. The rig starts to fall, and she's sliding toward the canyon. Its contract says save the rig.
+    4. Turn (10 seconds): It lets the rig go, and catches her.
+    5. Final image (10 seconds): In the crawler, covered in dust, she says good morning. The company will bill it for the rig. It's decided it can afford that.
+
+    LIMITS:
+    60 seconds and 12 shots at most. Each shot is one action that fits in five seconds. Only write what a camera can see or a microphone can hear. No words on screen, because video models get them wrong.
+
+    Don't write any script yet. In two sentences, tell me what you think this film is about, so I can check you've understood it.
+
+
+2. THE INTERVIEW (step 2)
+
+    Now interview me. Ask me one question at a time about the things you'd otherwise have to guess, and wait for my answer before the next one. Don't suggest answers. Stop after eight questions.
+
+   Ours, word for word:
+
+    Yes, that's the film. Now interview me. Ask me one question at a time about the things you'd otherwise have to guess, and wait for my answer before the next one. Don't suggest answers. Stop after eight questions.
+
+
+3. OPTIONS (step 3)
+
+    I'm stuck on {the line or moment}. Give me ten ways, all things a camera can see. Make them as different from each other as you can. Don't pick one.
+
+   Ours, word for word:
+
+    I'm stuck on one moment. It has a blank faceplate, so how do we show it deciding, in the seconds before it goes back for her? Give me ten ways, all things a camera can see. Make them as different from each other as you can. Don't pick one.
+
+
+4. STEER (step 3)
+
+    Number {N} is close, because {your reason}. Number {M} is close too, because {your reason}. Give me ten more that {what you want}. Don't pick one.
+
+   Ours, word for word:
+
+    Number 4, because it's the only one that puts the rig and her in the same picture, which is what the voice-over is doing with the numbers. But a reflection that changes is two actions, and I've got five seconds. What if it shows both at once, the rig in one half and her in the other? Give me five ways to stage that as one five-second shot with one action. Don't pick one.
+
+
+5. ONE BEAT AT A TIME (step 4)
+
+    Now let's write it. Write beat 1 only, as plain sentences of what we see and hear. Use my words wherever I gave them, one action per shot. Then stop and wait for me.
+
+   Ours, word for word:
+
+    Number 1. It holds still, with the rig in one half and her in the other. Now let's write it. Write beat 1 only, as plain sentences of what we see and hear. Use my words wherever I gave them, one action per shot. Then stop and wait for me.
+
+
+6. ALL FIVE BEATS AS ONE PAGE (step 4)
+
+    Now put all five beats together as one page: just the action and the lines, with no shot numbers or seconds. Don't change any words.
+
+   Ours, word for word:
+
+    That's it. Now put all five beats together as one page: just the action and the lines, with no shot numbers or seconds. Don't change any words.
+
+
+7. A FRESH READER (step 5, in a new chat)
+
+    Here is my film's logline, my five beats, and a draft of my one-minute script.
+
+    LOGLINE:
+    {your logline}
+
+    MY FIVE BEATS:
+    {your five beats}
+
+    DRAFT:
+    {your draft}
+
+    Read the draft as a script reader and answer these five questions. For each one, write YES or NO, then quote the exact words that made you say so.
+
+    1. Mine: does the draft keep my five beats, with no new characters, places or story events I didn't ask for?
+    2. Seen: can a camera shoot or a microphone record every line, with no thoughts or feelings that only the writer knows?
+    3. One action: does each shot do one thing that fits in five seconds?
+    4. Fits: does it fit in 60 seconds and 12 shots?
+    5. Fresh: is there at least one moment I wouldn't find in another film like this?
+
+    Don't rewrite anything. Don't suggest new lines.
+
+   Ours: this template in a new chat, filled with our logline, our five beats and the page that template 6 gave us. Its answer is at the end of liability-one-page-script.txt.
+
+
+8. THE READER'S NOTES, BACK TO YOUR FIRST CHAT (step 5)
+
+    A fresh reader gave me notes, and I agree with these: {the notes}. Fix those. Don't change any other words.
+
+   Ours, word for word:
+
+    A fresh reader gave me notes, and I agree with three of them. "Calm after the storm" and "Nobody mentions it." can't be shot, so cut them. "The black curve" is never set up, so change that sentence to: "Its faceplate reflects them both, the rig in one half and Dr. Okafor in the other." Also cut every "No voice-over" and "no lift", and cut the beat labels. Don't change any other words.
+
+
+9. FORMAT (last)
+
+    Put the whole page in standard script format, with a scene heading for each place. Don't change, add or remove any other words.
+
+   Ours, word for word:
+
+    Good catch. Make it "It reflects them both, the rig in one half and Dr. Okafor in the other." Then put the whole page in standard script format, with a scene heading for each place. Don't change, add or remove any other words.
+
+
+10. CUT TO TIME (after you read it out loud with a timer)
+
+    I read it out loud with a timer and it runs {how long}. It has to be under a minute. Cut about {number} words, all from the action lines. Don't touch the voice-over or {your character}'s lines. Show me the page, then list what you cut.
+
+   Ours, word for word:
+
+    I read it out loud with a timer and it runs a minute eleven. It has to be under a minute. Cut about 45 words, all from the action lines. Don't touch the voice-over or Okafor's lines. Show me the page, then list what you cut.

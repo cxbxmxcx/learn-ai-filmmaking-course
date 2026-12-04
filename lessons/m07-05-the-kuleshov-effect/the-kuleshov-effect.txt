@@ -1,0 +1,41 @@
+THE KULESHOV EFFECT: LET THE CUT DO THE ACTING
+Learn AI Filmmaking, lesson 7.5. Example film: Liability.
+
+THE IDEA
+- The neighbour changes the reading. The same shot, cut against different shots, reads as different feelings. Liability's faceplate
+  android has no face that can act, yet against three shots it read as warmth, dread and shock. Its frames were identical every time.
+- The history, honestly: around a century ago, Lev Kuleshov cut an old close-up of the actor Ivan Mozzhukhin against, the story goes,
+  a bowl of soup, a coffin and a woman. The footage is lost. When researchers rebuilt the experiment in 1992 the effect mostly failed
+  to appear; later studies found it again, real but gentler than the legend.
+- Norman Hollyn's rule of threes: no shot stands alone. Its meaning depends on the shot before, and it changes the shot after. The
+  book's pattern: Shot A, the face. Shot B, what it sees. Shot C, back to the face, which resolves the feeling. (Not the rule of
+  thirds, which is framing.)
+- Order makes a story: the same three shots, reversed, tell a different one.
+- Shot C is a reaction shot: a cut to someone's response. The reaction is the meaning. For an AI filmmaker, reaction shots are the
+  cheapest shots there are: one face, no action, nothing to keep continuous.
+
+THE COMMON MISTAKE
+- Trying to prompt the feeling into the face ("subtle grief, take 9"), or showing the event and skipping the reaction.
+
+WHAT IT SAVES
+- Liability's faceplate cost 180 credits for one take. One take per feeling would have been 540, and a sealed plate can't play any of them.
+
+YOURS
+1. Pick one quiet reaction shot from your film: a face, holding, giving little away.
+2. Cut it against three different shots: something warm, something threatening, something that has just happened. Each pair: the
+   context shot, then the reaction. Do it yourself in Resolve, or ask the assistant in Resolve (lesson 4.2's standing instruction,
+   then a note like the one below).
+3. Show each pair to someone who hasn't seen the others, and ask what the face feels.
+4. Try one A-B-C: the face, what it sees, the face again. Then the same three in a different order.
+
+A NOTE FOR THE ASSISTANT IN RESOLVE (fill in the blanks)
+    In the project "{project}", build three timelines from the clips {reaction clip} and {context clip 1}, {context clip 2},
+    {context clip 3}. Each timeline is one pair: the context clip from {in} to {out} s, then {reaction clip} from 0 to {length} s,
+    the same frames every time. Picture on V1, no sound changes. Render each as H.264, {width}x{height}, named pair-1.mp4,
+    pair-2.mp4 and pair-3.mp4, into {folder}, and tell me every clip on every track with its start and end.
+
+YOU'RE DONE WHEN
+- The same shot reads three ways.
+
+NEXT
+- 7.6: cutting on action.

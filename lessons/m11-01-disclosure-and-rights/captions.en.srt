@@ -1,0 +1,635 @@
+1
+00:00:00,400 --> 00:00:10,900
+[No Quarter, the graded master: the sea
+under the music, and a distant bell]
+
+2
+00:00:10,980 --> 00:00:15,400
+[Ama shouts: “Black flag! All hands!”]
+
+3
+00:00:16,400 --> 00:00:19,140
+No Quarter is this lesson's example film.
+
+4
+00:00:19,180 --> 00:00:21,740
+Its master is graded and ready to post.
+
+5
+00:00:21,780 --> 00:00:23,740
+Before you post it, two questions.
+
+6
+00:00:23,780 --> 00:00:26,280
+What do you tell viewers
+about how it was made?
+
+7
+00:00:26,320 --> 00:00:29,120
+And what in it is actually yours?
+
+8
+00:00:29,160 --> 00:00:30,740
+This isn't legal advice.
+
+9
+00:00:30,780 --> 00:00:33,430
+Where you'd need a lawyer, we'll say so.
+
+10
+00:00:34,720 --> 00:00:35,980
+Start with the record.
+
+11
+00:00:36,020 --> 00:00:39,180
+Every part of No Quarter came
+from somewhere you can name.
+
+12
+00:00:39,220 --> 00:00:42,620
+The picture: five takes
+from Runway's Gen-4.5.
+
+13
+00:00:42,660 --> 00:00:45,320
+The music: Eleven Music,
+made through Runway.
+
+14
+00:00:45,360 --> 00:00:48,020
+The sea and the bell:
+Runway's sound effects model.
+
+15
+00:00:48,060 --> 00:00:51,220
+The one shouted line,
+black flag, all hands:
+
+16
+00:00:51,260 --> 00:00:54,120
+a stock ElevenLabs voice, through Runway.
+
+17
+00:00:54,160 --> 00:00:58,340
+The upscale and the grade:
+Resolve Studio, set by an assistant.
+
+18
+00:00:58,380 --> 00:01:01,480
+And what wasn't generated:
+the choice of takes, the cut,
+
+19
+00:01:01,520 --> 00:01:05,300
+where the shout and the bell land,
+the levels, the grade notes.
+
+20
+00:01:05,340 --> 00:01:07,100
+That part is yours.
+
+21
+00:01:07,140 --> 00:01:10,810
+Everything else in this
+lesson reads off this list.
+
+22
+00:01:12,340 --> 00:01:14,640
+First, disclosure.
+
+23
+00:01:14,680 --> 00:01:16,900
+YouTube's rule is on its help page.
+
+24
+00:01:16,940 --> 00:01:19,360
+Creators must disclose
+content that makes a real
+
+25
+00:01:19,400 --> 00:01:21,800
+person appear to say or
+do something they didn't,
+
+26
+00:01:21,840 --> 00:01:24,320
+alters footage of a real event or place,
+
+27
+00:01:24,360 --> 00:01:27,340
+generates a realistic scene
+that didn't actually occur,
+
+28
+00:01:27,380 --> 00:01:30,760
+or creates music that's
+the main focus of the video.
+
+29
+00:01:30,800 --> 00:01:33,240
+No Quarter is the third one,
+in every shot:
+
+30
+00:01:33,280 --> 00:01:37,100
+a realistic ship on a realistic sea,
+and none of it happened.
+
+31
+00:01:37,140 --> 00:01:38,380
+So we disclose.
+
+32
+00:01:38,420 --> 00:01:42,580
+Our score sits under the picture,
+so the fourth doesn't apply.
+
+33
+00:01:42,620 --> 00:01:44,060
+What doesn't need it?
+
+34
+00:01:44,100 --> 00:01:45,140
+Minor edits.
+
+35
+00:01:45,180 --> 00:01:50,540
+The page lists colour adjustment,
+and video sharpening, upscaling or repair.
+
+36
+00:01:50,580 --> 00:01:53,060
+So our grade and our
+upscale don't trigger it.
+
+37
+00:01:53,100 --> 00:01:54,680
+The footage does.
+
+38
+00:01:54,720 --> 00:01:57,580
+At upload, in YouTube
+Studio's Attributes section,
+
+39
+00:01:57,620 --> 00:02:00,900
+under AI use, you select Yes.
+
+40
+00:02:00,940 --> 00:02:03,660
+YouTube labels the video:
+in the description,
+
+41
+00:02:03,700 --> 00:02:07,360
+and for photorealistic content,
+maybe on the player too.
+
+42
+00:02:07,400 --> 00:02:11,400
+Disclosing alone won't limit your
+audience or your earnings, the page says.
+
+43
+00:02:11,440 --> 00:02:15,600
+Creators who consistently don't disclose
+can get a label added for them,
+
+44
+00:02:15,640 --> 00:02:18,640
+removal, or suspension
+from the Partner Program.
+
+45
+00:02:18,680 --> 00:02:20,380
+And YouTube may label it anyway,
+
+46
+00:02:20,420 --> 00:02:24,280
+if the file carries C2PA
+content credentials,
+
+47
+00:02:24,320 --> 00:02:26,640
+or its systems detect AI.
+
+48
+00:02:26,680 --> 00:02:29,860
+TikTok, Meta and Vimeo all
+have the same kind of rule.
+
+49
+00:02:29,900 --> 00:02:31,870
+Check it wherever you post.
+
+50
+00:02:33,360 --> 00:02:35,120
+Some places put it in law.
+
+51
+00:02:35,160 --> 00:02:36,220
+In the EU,
+
+52
+00:02:36,260 --> 00:02:38,400
+the AI Act's transparency rules have
+
+53
+00:02:38,440 --> 00:02:41,890
+applied since the second of August 2026.
+
+54
+00:02:42,040 --> 00:02:46,280
+Realistic AI content that resembles
+real people, places or events,
+
+55
+00:02:46,320 --> 00:02:49,920
+and would falsely seem real,
+has to be disclosed.
+
+56
+00:02:49,960 --> 00:02:51,780
+For an evidently fictional work,
+
+57
+00:02:51,820 --> 00:02:55,840
+the Act asks only that you disclose
+in a way that doesn't hamper the work.
+
+58
+00:02:55,880 --> 00:02:57,660
+A line in the credits does that.
+
+59
+00:02:57,700 --> 00:02:59,260
+Whether the Act applies to you,
+
+60
+00:02:59,300 --> 00:03:02,860
+one person posting a short film,
+is a question for a lawyer.
+
+61
+00:03:02,900 --> 00:03:06,740
+In the US, no general law makes
+you label a creative film.
+
+62
+00:03:06,780 --> 00:03:09,290
+There, the platform sets the rules.
+
+63
+00:03:10,820 --> 00:03:13,370
+Second question: what's yours?
+
+64
+00:03:13,620 --> 00:03:16,720
+In the US, the Copyright
+Office's report on AI,
+
+65
+00:03:16,760 --> 00:03:20,560
+from January 2025,
+is clear on three points.
+
+66
+00:03:20,600 --> 00:03:23,880
+Copyright doesn't extend
+to purely AI-generated material.
+
+67
+00:03:23,920 --> 00:03:26,700
+Prompts alone don't give you
+enough control to be the author.
+
+68
+00:03:26,740 --> 00:03:29,020
+But the human parts can be protected:
+
+69
+00:03:29,060 --> 00:03:32,700
+your creative selection,
+coordination and arrangement.
+
+70
+00:03:32,740 --> 00:03:33,880
+Its own example:
+
+71
+00:03:33,920 --> 00:03:37,980
+a film that includes AI-generated
+special effects is copyrightable,
+
+72
+00:03:38,020 --> 00:03:41,000
+even if the AI effects
+on their own are not.
+
+73
+00:03:41,040 --> 00:03:42,940
+The courts agree on the first point.
+
+74
+00:03:42,980 --> 00:03:47,540
+In Thaler versus Perlmutter,
+a work made by an AI alone was refused,
+
+75
+00:03:47,580 --> 00:03:51,760
+and in March 2026 the Supreme
+Court declined to hear it.
+
+76
+00:03:51,800 --> 00:03:56,880
+So for No Quarter: the takes,
+as generated, aren't ours to protect.
+
+77
+00:03:56,920 --> 00:03:59,580
+Which takes, in what order,
+at what length,
+
+78
+00:03:59,620 --> 00:04:02,340
+with the sound built around them, can be.
+
+79
+00:04:02,380 --> 00:04:05,360
+That's why you kept every
+version in Module 10.
+
+80
+00:04:05,400 --> 00:04:07,560
+Your records show the human work.
+
+81
+00:04:07,600 --> 00:04:11,310
+Outside the US the rules differ,
+so check where you live.
+
+82
+00:04:12,900 --> 00:04:16,219
+What you may do with each part
+depends on the tool's own terms,
+
+83
+00:04:16,259 --> 00:04:17,700
+on the day you post.
+
+84
+00:04:17,740 --> 00:04:20,920
+Runway's, last updated in October 2026,
+
+85
+00:04:20,960 --> 00:04:23,080
+don't claim ownership of your outputs,
+
+86
+00:04:23,120 --> 00:04:25,420
+and don't restrict your
+commercial use of them.
+
+87
+00:04:25,460 --> 00:04:27,740
+They also let Runway train on them.
+
+88
+00:04:27,780 --> 00:04:30,660
+Our music, sound and voice
+were all made inside Runway,
+
+89
+00:04:30,700 --> 00:04:32,600
+so they're Runway outputs.
+
+90
+00:04:32,640 --> 00:04:35,960
+Made in another tool directly,
+other terms apply.
+
+91
+00:04:36,000 --> 00:04:37,940
+Eleven Music's own terms, for one,
+
+92
+00:04:37,980 --> 00:04:41,660
+leave film out of every
+plan below its top licence.
+
+93
+00:04:41,700 --> 00:04:44,860
+Music: never put a commercial
+song under your film.
+
+94
+00:04:44,900 --> 00:04:47,340
+Expect a Content ID claim at least.
+
+95
+00:04:47,380 --> 00:04:50,120
+A legal removal request
+brings a copyright strike,
+
+96
+00:04:50,160 --> 00:04:53,200
+and three strikes
+in ninety days end a channel.
+
+97
+00:04:53,240 --> 00:04:57,360
+Likeness: Ama is invented,
+and the voice is a stock voice.
+
+98
+00:04:57,400 --> 00:04:59,500
+Never put a real person's face or voice
+
+99
+00:04:59,540 --> 00:05:01,780
+in your film without
+their written permission.
+
+100
+00:05:01,820 --> 00:05:06,820
+In Tennessee, the ELVIS Act made
+a person's voice their property in 2024.
+
+101
+00:05:06,860 --> 00:05:10,520
+A federal bill,
+the NO FAKES Act, isn't law yet.
+
+102
+00:05:10,560 --> 00:05:12,880
+And YouTube lets people
+ask for removal of AI
+
+103
+00:05:12,920 --> 00:05:15,650
+that simulates their face or voice.
+
+104
+00:05:17,140 --> 00:05:18,870
+Now ours.
+
+105
+00:05:18,980 --> 00:05:22,860
+We gave a fresh assistant
+the film's records and one message:
+
+106
+00:05:22,900 --> 00:05:26,860
+draft the disclosure and a rights log,
+and check the current rules.
+
+107
+00:05:26,900 --> 00:05:28,020
+Here's what came back.
+
+108
+00:05:28,060 --> 00:05:29,380
+Most of it holds.
+
+109
+00:05:29,420 --> 00:05:32,040
+It ticks Yes, for the realistic scene.
+
+110
+00:05:32,080 --> 00:05:34,460
+It knows the grade
+and the upscale are exempt.
+
+111
+00:05:34,500 --> 00:05:36,420
+It quotes Runway's terms correctly.
+
+112
+00:05:36,460 --> 00:05:40,380
+And it caught something: shot three's
+prompt was written by an assistant,
+
+113
+00:05:40,420 --> 00:05:43,100
+unedited, so it adds no human authorship.
+
+114
+00:05:43,140 --> 00:05:44,680
+It also found a gap.
+
+115
+00:05:44,720 --> 00:05:47,780
+The reaction shot's record wasn't
+in the files we gave it,
+
+116
+00:05:47,820 --> 00:05:49,600
+so we filled it in.
+
+117
+00:05:49,640 --> 00:05:51,320
+Five things we changed.
+
+118
+00:05:51,360 --> 00:05:54,320
+It called No Quarter fully AI-generated.
+
+119
+00:05:54,360 --> 00:05:57,860
+The takes are, but the cut,
+the timing and the sound are ours,
+
+120
+00:05:57,900 --> 00:05:59,900
+and that's the film's claim to copyright.
+
+121
+00:05:59,940 --> 00:06:02,100
+Don't write it away
+in your own description.
+
+122
+00:06:02,140 --> 00:06:05,360
+It credited ElevenLabs
+for the sea and the bell.
+
+123
+00:06:05,400 --> 00:06:09,320
+Our records say Runway's sound
+effects model, so we say only that.
+
+124
+00:06:09,360 --> 00:06:10,900
+It said five shots.
+
+125
+00:06:10,940 --> 00:06:12,960
+There are six, from five takes.
+
+126
+00:06:13,000 --> 00:06:15,740
+It gave the music as a second
+reason to tick the box,
+
+127
+00:06:15,780 --> 00:06:18,220
+but our score isn't the main focus.
+
+128
+00:06:18,260 --> 00:06:21,160
+And it told us to pick
+an option YouTube doesn't have.
+
+129
+00:06:21,200 --> 00:06:22,760
+It's one Yes.
+
+130
+00:06:22,800 --> 00:06:24,800
+It didn't check the EU, and said so.
+
+131
+00:06:24,840 --> 00:06:26,500
+Our credit line covers that.
+
+132
+00:06:26,540 --> 00:06:31,010
+Here's what we'll post: the description,
+the credit, and the log.
+
+133
+00:06:34,040 --> 00:06:37,760
+The rights log, the disclosure
+lines and every source,
+
+134
+00:06:37,800 --> 00:06:40,710
+with its date, are in your resources.
+
+135
+00:06:42,040 --> 00:06:43,180
+Now yours.
+
+136
+00:06:43,220 --> 00:06:45,680
+You're done when your
+film has a rights log,
+
+137
+00:06:45,720 --> 00:06:49,060
+every part, its tool,
+its terms, and what's yours;
+
+138
+00:06:49,100 --> 00:06:52,400
+a disclosure line for the description
+and one for the credits;
+
+139
+00:06:52,440 --> 00:06:55,880
+and the platform's AI box
+ticked where it applies.
+
+140
+00:06:55,920 --> 00:06:59,350
+Next, lesson two: packaging your film.
