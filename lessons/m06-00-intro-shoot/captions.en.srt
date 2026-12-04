@@ -1,0 +1,223 @@
+1
+00:00:01,060 --> 00:00:03,400
+VIC: Pull over. I'm taking the car.
+
+2
+00:00:03,450 --> 00:00:06,720
+[Rain, the engine and the sirens]
+
+3
+00:00:06,820 --> 00:00:09,000
+ROSA: You can have it... when it stops.
+
+4
+00:00:09,760 --> 00:00:14,420
+That's Vic and Rosa, from Burnout:
+four shots, two voices,
+
+5
+00:00:14,610 --> 00:00:19,000
+the rain, the engine and the sirens,
+all made in one generation.
+
+6
+00:00:19,270 --> 00:00:21,880
+By the end of this module,
+you can shoot that.
+
+7
+00:00:21,920 --> 00:00:26,440
+Burnout is this module's example film:
+a 90-second chase in the rain.
+
+8
+00:00:26,480 --> 00:00:28,960
+We shoot it first, then you shoot yours.
+
+9
+00:00:29,000 --> 00:00:32,940
+The first four lessons each
+open on another film: Liability.
+
+10
+00:00:32,980 --> 00:00:37,100
+Point Last Seen. Seventh in Line.
+And Show and Tell.
+
+11
+00:00:40,850 --> 00:00:43,080
+Module 6 asks one question:
+
+12
+00:00:43,490 --> 00:00:46,680
+how do I turn a board
+into the shot I actually want,
+
+13
+00:00:46,720 --> 00:00:48,656
+without burning my budget?
+
+14
+00:00:48,696 --> 00:00:51,980
+On the loop, this is shoot,
+the third stage:
+
+15
+00:00:52,020 --> 00:00:56,620
+the boards you made in Module 5
+become footage, and Module 7 cuts it.
+
+16
+00:00:58,970 --> 00:01:02,060
+There are eight lessons, in three runs.
+
+17
+00:01:02,310 --> 00:01:04,735
+First, the technique: one film each.
+
+18
+00:01:04,810 --> 00:01:08,280
+From frame to motion:
+a still becomes a moving take.
+
+19
+00:01:08,550 --> 00:01:12,372
+Directing the take: read what came back,
+and change one thing.
+
+20
+00:01:12,412 --> 00:01:16,180
+Characters in motion:
+keeping a face the same while it moves.
+
+21
+00:01:16,220 --> 00:01:20,040
+And budgeting a shoot:
+price the whole film before you pay.
+
+22
+00:01:20,080 --> 00:01:24,200
+Then the shoot:
+all 46 rows of Burnout, in batches.
+
+23
+00:01:24,240 --> 00:01:29,358
+And your dailies, the checkpoint:
+judge every take, and list what broke.
+
+24
+00:01:29,398 --> 00:01:30,540
+Last, the fixes.
+
+25
+00:01:30,750 --> 00:01:34,840
+Several shots in one prompt,
+so the breaks between shots disappear.
+
+26
+00:01:34,880 --> 00:01:38,380
+And dialogue and sound,
+made inside the shot.
+
+27
+00:01:40,890 --> 00:01:42,561
+Here's how the work splits.
+
+28
+00:01:42,870 --> 00:01:46,700
+Your assistant writes the prompts,
+from your rows and your sheets,
+
+29
+00:01:46,740 --> 00:01:49,020
+and the models generate the takes.
+
+30
+00:01:49,088 --> 00:01:53,540
+It reads the dailies with you,
+and keeps the cost log, take by take.
+
+31
+00:01:53,736 --> 00:01:55,201
+You direct each take.
+
+32
+00:01:55,370 --> 00:01:57,320
+You decide what's good enough.
+
+33
+00:01:57,360 --> 00:01:59,200
+And you keep the budget.
+
+34
+00:02:01,730 --> 00:02:05,380
+What it costs, at November 2026 prices.
+
+35
+00:02:05,650 --> 00:02:09,886
+The four technique lessons: 2,320 credits.
+
+36
+00:02:09,926 --> 00:02:12,945
+The shoot: 2,932.
+
+37
+00:02:13,030 --> 00:02:15,880
+Almost three times
+our 1,000-credit lesson rule;
+
+38
+00:02:15,920 --> 00:02:18,274
+we chose to pay, for the whole film.
+
+39
+00:02:18,530 --> 00:02:19,984
+The dailies cost nothing.
+
+40
+00:02:20,030 --> 00:02:22,428
+The two re-shoot lessons, tests included:
+
+41
+00:02:22,468 --> 00:02:24,920
+3,261.
+
+42
+00:02:24,960 --> 00:02:29,260
+All of Module 6: 8,513 credits.
+
+43
+00:02:29,340 --> 00:02:30,343
+And prices move.
+
+44
+00:02:30,384 --> 00:02:33,080
+Kling already costs more
+than it did in these lessons.
+
+45
+00:02:33,120 --> 00:02:36,380
+Current prices are on the Tool Desk,
+on the course website.
+
+46
+00:02:38,850 --> 00:02:42,460
+At the end, you post three things:
+your dailies,
+
+47
+00:02:42,500 --> 00:02:45,700
+your cost log, and one re-shot sequence.
+
+48
+00:02:45,740 --> 00:02:50,440
+So another learner can see what you shot,
+what it cost, and what you fixed.
+
+49
+00:02:52,790 --> 00:02:54,480
+That's Module 6.
+
+50
+00:02:54,520 --> 00:02:57,510
+Next: from frame to motion.

@@ -524,8 +524,10 @@
    "release": "2027-01-07",
    "folder": "m06-00-intro-shoot",
    "youtube": null,
-   "length": null,
-   "files": []
+   "length": "3:00",
+   "files": [
+    "captions.en.srt"
+   ]
   },
   {
    "lesson": "6.1",

@@ -107,7 +107,7 @@ This repository holds the files for every lesson: the prompt templates, workshee
 
 | Lesson | Title | Video | Files |
 |---|---|---|---|
-| 6.0 | Intro: Shoot | out Thu 7 Jan 2027 | coming |
+| 6.0 | Intro: Shoot | out Thu 7 Jan 2027 | [captions](lessons/m06-00-intro-shoot/) |
 | 6.1 | From frame to motion | out Fri 8 Jan 2027 | [2 files + captions](lessons/m06-01-from-frame-to-motion/) |
 | 6.2 | Directing the take | out Sat 9 Jan 2027 | [2 files + captions](lessons/m06-02-directing-the-take/) |
 | 6.3 | Characters in motion | out Sun 10 Jan 2027 | [2 files + captions](lessons/m06-03-characters-in-motion/) |
