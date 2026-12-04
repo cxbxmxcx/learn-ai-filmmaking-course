@@ -7,24 +7,24 @@ A pirate ship firing out of the fog.
 A search line in a birch forest at night.
 
 3
-00:00:05,650 --> 00:00:08,543
+00:00:05,650 --> 00:00:08,529
 A clay dinosaur eating the class globe.
 
 4
-00:00:08,586 --> 00:00:12,208
+00:00:08,571 --> 00:00:12,208
 A getaway car in the air between
 two floors of a car park.
 
 5
-00:00:12,250 --> 00:00:14,184
+00:00:12,250 --> 00:00:14,200
 None of these were shot with a camera.
 
 6
-00:00:14,227 --> 00:00:16,088
+00:00:14,240 --> 00:00:16,105
 All of them began the way yours will:
 
 7
-00:00:16,128 --> 00:00:19,968
+00:00:16,145 --> 00:00:19,968
 with one person, one idea,
 and a lot of decisions.
 
@@ -34,12 +34,12 @@ By the end of this course,
 you'll have written,
 
 9
-00:00:22,160 --> 00:00:26,883
+00:00:22,160 --> 00:00:26,894
 directed and finished your own short film,
 from first idea to premiere.
 
 10
-00:00:26,926 --> 00:00:31,527
+00:00:26,936 --> 00:00:31,527
 With AI at every stage,
 and you in charge of all of it.
 
@@ -54,12 +54,12 @@ Filmmakers, editors, artists,
 writers, anyone who makes video.
 
 13
-00:00:41,753 --> 00:00:44,340
+00:00:41,753 --> 00:00:44,350
 You don't need to code,
 and you don't need film school.
 
 14
-00:00:44,380 --> 00:00:45,570
+00:00:44,390 --> 00:00:45,570
 Here's what you will need.
 
 15
@@ -76,12 +76,12 @@ And DaVinci Resolve,
 which has a free version.
 
 18
-00:00:51,344 --> 00:00:54,880
+00:00:51,344 --> 00:00:54,888
 Generation credits run from
 about $25 on the budget path
 
 19
-00:00:54,920 --> 00:00:57,178
+00:00:54,928 --> 00:00:57,178
 to about $170 on the standard one,
 
 20
@@ -99,16 +99,16 @@ lets an AI assistant edit
 and grade inside Resolve.
 
 23
-00:01:05,312 --> 00:01:06,363
+00:01:05,312 --> 00:01:06,374
 It's optional.
 
 24
-00:01:06,403 --> 00:01:09,010
+00:01:06,416 --> 00:01:08,990
 We'll show you what it does,
 and you decide.
 
 25
-00:01:09,440 --> 00:01:10,792
+00:01:09,434 --> 00:01:10,792
 Here's the course.
 
 26
@@ -121,20 +121,20 @@ are made: story, shots,
 the editor, boards, shoot, cut,
 
 28
-00:01:17,982 --> 00:01:21,697
+00:01:17,982 --> 00:01:21,690
 sound, effects, colour, screen.
 
 29
-00:01:21,737 --> 00:01:23,032
+00:01:21,732 --> 00:01:23,032
 And we start fast.
 
 30
-00:01:23,076 --> 00:01:25,561
+00:01:23,076 --> 00:01:25,553
 Within your first hour,
 you'll make a film.
 
 31
-00:01:25,601 --> 00:01:27,600
+00:01:25,594 --> 00:01:27,600
 Three shots, cut to music.
 
 32
@@ -155,53 +155,53 @@ it next to the film you finish.
 Then we start again, properly.
 
 36
-00:01:36,108 --> 00:01:37,225
+00:01:36,108 --> 00:01:37,200
 Story.
 
 37
-00:01:37,265 --> 00:01:40,728
+00:01:37,245 --> 00:01:40,714
 What makes a one-minute film
 a story instead of a mood reel.
 
 38
-00:01:40,770 --> 00:01:44,080
+00:01:40,755 --> 00:01:44,080
 AI is your writing partner here,
 and your toughest reader.
 
 39
-00:01:44,120 --> 00:01:47,240
+00:01:44,120 --> 00:01:47,229
 You'll leave with a logline
 and a one-page script.
 
 40
-00:01:47,280 --> 00:01:48,420
+00:01:47,271 --> 00:01:48,420
 Shot design.
 
 41
-00:01:48,460 --> 00:01:51,783
+00:01:48,460 --> 00:01:51,769
 How to describe the picture
 in your head so a model can shoot it.
 
 42
-00:01:51,823 --> 00:01:54,218
+00:01:51,812 --> 00:01:54,201
 Framing, movement, light.
 
 43
-00:01:54,262 --> 00:01:57,333
+00:01:54,249 --> 00:01:57,326
 The language of film turns out
 to be the language of prompts.
 
 44
-00:01:57,376 --> 00:01:59,746
+00:01:57,368 --> 00:01:59,746
 You'll leave with a look
 book and a character.
 
 45
-00:01:59,786 --> 00:02:00,780
+00:01:59,786 --> 00:02:00,743
 The editor.
 
 46
-00:02:00,820 --> 00:02:04,520
+00:02:00,789 --> 00:02:04,520
 Before you board anything,
 you learn DaVinci Resolve's edit page:
 
@@ -219,16 +219,16 @@ You'll leave with your first film, re-cut.
 Boards.
 
 50
-00:02:12,781 --> 00:02:16,760
+00:02:12,781 --> 00:02:16,745
 AI breaks your script into a shot list
 and draws it, and you time it out.
 
 51
-00:02:16,800 --> 00:02:18,244
+00:02:16,787 --> 00:02:18,256
 By the end of that module,
 
 52
-00:02:18,290 --> 00:02:22,783
+00:02:18,300 --> 00:02:22,783
 before you've paid for a single
 second of video, your film exists.
 
@@ -241,70 +241,70 @@ The shoot.
 Turning boards into moving pictures,
 
 55
-00:02:28,129 --> 00:02:30,953
+00:02:28,129 --> 00:02:30,959
 directing each take,
 and doing it on a budget.
 
 56
-00:02:30,993 --> 00:02:34,832
+00:02:31,000 --> 00:02:34,832
 Models get things wrong, and you'll see
 our failures as well as our keepers,
 
 57
-00:02:34,873 --> 00:02:36,671
+00:02:34,873 --> 00:02:36,650
 with what each one cost.
 
 58
-00:02:36,711 --> 00:02:37,608
+00:02:36,694 --> 00:02:37,568
 The cut.
 
 59
-00:02:37,648 --> 00:02:39,805
+00:02:37,615 --> 00:02:39,805
 This is where shots become a film.
 
 60
-00:02:39,847 --> 00:02:42,987
+00:02:39,847 --> 00:02:43,001
 We'll direct an AI assistant
 inside DaVinci Resolve.
 
 61
-00:02:43,027 --> 00:02:47,464
+00:02:43,041 --> 00:02:47,464
 It logs the clips, it builds
 the timeline, it takes your notes.
 
 62
-00:02:47,513 --> 00:02:48,329
+00:02:47,513 --> 00:02:48,338
 Sound.
 
 63
-00:02:48,370 --> 00:02:50,286
+00:02:48,380 --> 00:02:50,286
 Half of what you see is what you hear.
 
 64
-00:02:50,326 --> 00:02:51,632
+00:02:50,326 --> 00:02:51,613
 Depending on your budget,
 
 65
-00:02:51,672 --> 00:02:55,990
+00:02:51,660 --> 00:02:55,990
 that's sound generated with your
 video, or a simple voice-over.
 
 66
-00:02:56,030 --> 00:02:59,008
+00:02:56,030 --> 00:02:58,972
 Then you have a first cut,
 and you screen it.
 
 67
-00:03:01,047 --> 00:03:01,800
+00:03:01,026 --> 00:03:01,800
 Effects.
 
 68
-00:03:01,840 --> 00:03:04,848
+00:03:01,840 --> 00:03:04,870
 Why AI effects look fake,
 how to make one that doesn't,
 
 69
-00:03:04,890 --> 00:03:08,059
+00:03:04,910 --> 00:03:08,059
 and how to repair a near miss
 without paying for a new take.
 
@@ -313,17 +313,17 @@ without paying for a new take.
 Colour.
 
 71
-00:03:09,067 --> 00:03:13,434
+00:03:09,067 --> 00:03:13,417
 Why AI footage still looks like AI,
 and how to finish it like a film,
 
 72
-00:03:13,474 --> 00:03:16,306
+00:03:13,460 --> 00:03:16,284
 with an assistant building
 the grade while you judge it.
 
 73
-00:03:16,346 --> 00:03:17,280
+00:03:16,328 --> 00:03:17,280
 And the screen.
 
 74
@@ -332,142 +332,141 @@ You package your film, you release
 it honestly, and it premieres.
 
 75
-00:03:22,395 --> 00:03:25,268
+00:03:22,392 --> 00:03:24,392
 So what will you actually be able to do?
 
 76
-00:03:25,468 --> 00:03:26,747
+00:03:24,432 --> 00:03:25,565
 Six things.
 
 77
-00:03:26,789 --> 00:03:28,888
+00:03:25,605 --> 00:03:27,694
 Turn an idea into a script.
 
 78
-00:03:28,930 --> 00:03:32,669
+00:03:27,735 --> 00:03:30,974
 Design shots, and turn them
 into prompts and boards.
 
 79
-00:03:32,714 --> 00:03:35,694
+00:03:31,015 --> 00:03:33,555
 Generate and direct
 those shots on a budget.
 
 80
-00:03:35,735 --> 00:03:38,299
+00:03:33,595 --> 00:03:36,446
 Edit and build sound so the film plays.
 
 81
-00:03:38,342 --> 00:03:40,253
+00:03:36,486 --> 00:03:38,242
 Create effects that hold up.
 
 82
-00:03:40,294 --> 00:03:42,800
+00:03:38,282 --> 00:03:40,726
 Finish it, and release it honestly.
 
 83
-00:03:42,840 --> 00:03:44,940
+00:03:40,767 --> 00:03:42,990
 Now look at what those have in common.
 
 84
-00:03:44,980 --> 00:03:47,095
+00:03:43,048 --> 00:03:45,227
 AI can do the work in every one of them,
 
 85
-00:03:47,135 --> 00:03:50,506
+00:03:45,267 --> 00:03:49,406
 and none of them comes out right unless
 someone knows what good looks like.
 
 86
-00:03:50,546 --> 00:03:52,547
+00:03:49,446 --> 00:03:51,786
 That's why this is a craft course.
 
 87
-00:03:52,592 --> 00:03:55,883
+00:03:51,855 --> 00:03:55,392
 Craft is how you give a good note,
 and it doesn't go out of date.
 
 88
-00:03:55,926 --> 00:03:58,168
+00:03:55,443 --> 00:03:57,446
 Tools do, fast.
 
 89
-00:03:58,210 --> 00:04:00,767
+00:03:57,486 --> 00:04:00,149
 So tool versions
 and prices live on one page,
 
 90
-00:04:00,809 --> 00:04:03,515
-the Tool Desk, and we keep it current.
+00:04:00,400 --> 00:04:04,100
+the Tool Desk, on the course website,
+and we keep it current.
 
 91
-00:04:03,559 --> 00:04:04,970
+00:04:04,172 --> 00:04:05,700
 Models make shots.
 
 92
-00:04:05,022 --> 00:04:06,657
+00:04:05,754 --> 00:04:07,423
 You make the film.
 
 93
-00:04:09,578 --> 00:04:11,260
+00:04:10,282 --> 00:04:11,950
 Here's how each module runs.
 
 94
-00:04:11,300 --> 00:04:16,152
+00:04:11,992 --> 00:04:16,157
 It opens on a real result from one
 of six example films: a pirate drama,
 
 95
-00:04:16,192 --> 00:04:19,000
+00:04:16,199 --> 00:04:19,140
 a night-time horror, a deadpan android,
 
 96
-00:04:19,040 --> 00:04:23,154
+00:04:19,180 --> 00:04:23,055
 a clay comedy, a car chase
 and a fantasy epic.
 
 97
-00:04:23,195 --> 00:04:26,530
+00:04:23,099 --> 00:04:26,320
 You watch the step done on that film,
 with the cost on screen.
 
 98
-00:04:26,570 --> 00:04:28,448
+00:04:26,360 --> 00:04:28,194
 Then you do it on yours.
 
 99
-00:04:28,502 --> 00:04:30,950
+00:04:28,246 --> 00:04:30,393
 Every module ends with something you post:
 
 100
-00:04:30,995 --> 00:04:34,525
+00:04:30,433 --> 00:04:33,510
 a script, an animatic, a rough cut.
 
 101
-00:04:34,565 --> 00:04:37,387
+00:04:33,550 --> 00:04:36,636
 Your own film will run 45 to 60 seconds.
 
 102
-00:04:37,433 --> 00:04:41,072
+00:04:36,684 --> 00:04:40,292
 Long enough to tell a story,
 and short enough to finish.
 
 103
-00:04:41,117 --> 00:04:44,092
-All told, it's about six
-and a half hours of video,
+00:04:40,520 --> 00:04:42,800
+All told, it's about
+seven hours of video,
 
 104
-00:04:44,134 --> 00:04:46,836
-and about five weeks if
-you take it steadily.
+00:04:42,920 --> 00:04:44,400
+one lesson a day.
 
 105
-00:04:47,492 --> 00:04:51,825
-First, a short tour of the six films,
-and what each one will teach you.
+00:04:45,180 --> 00:04:46,950
+Next, you'll set up your studio.
 
 106
-00:04:51,865 --> 00:04:56,230
-Then you'll set up your studio,
-and make your first film within the hour.
+00:04:47,120 --> 00:04:50,200
+Then, within the hour,
+you'll make your first film.
