@@ -25,6 +25,7 @@ def video(l, rel=""):
 
 def links(prefix=""):
     out = [f"- **Course page:** {K['course_page']}",
+           f"- **Tool Desk (current tools and prices):** {K['course_page']}tool-desk/",
            f"- **Watch on YouTube:** {K['playlist'] or K['channel']}" + ("" if K["playlist"] else " (The Bearded AI Guy; the course playlist link goes here at launch)")]
     if K["trailer"]:
         out.append(f"- **Trailer:** {K['trailer']}")

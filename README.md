@@ -9,6 +9,7 @@ This repository holds the files for every lesson: the prompt templates, workshee
 **The videos** are on YouTube, and each lesson's video, captions and files can be downloaded from the [course page](https://micheal-lanham.com/courses/learn-ai-filmmaking/) on the day it's released.
 
 - **Course page:** https://micheal-lanham.com/courses/learn-ai-filmmaking/
+- **Tool Desk (current tools and prices):** https://micheal-lanham.com/courses/learn-ai-filmmaking/tool-desk/
 - **Watch on YouTube:** https://www.youtube.com/@bearded-ai-guy (The Bearded AI Guy; the course playlist link goes here at launch)
 - **The book:** *Learn AI Filmmaking* (BPB), https://micheal-lanham.com/books/learn-ai-filmmaking/
 - **Earlier series:** seven prompts, seven films, https://cxbxmxcx.github.io/learn-ai-filmmaking/ ([repo](https://github.com/cxbxmxcx/learn-ai-filmmaking))
