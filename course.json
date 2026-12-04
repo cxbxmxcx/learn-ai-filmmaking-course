@@ -1232,8 +1232,10 @@
    "release": "2027-02-26",
    "folder": "m00-02-what-each-film-will-teach-you",
    "youtube": null,
-   "length": null,
-   "files": []
+   "length": "6:39",
+   "files": [
+    "captions.en.srt"
+   ]
   }
  ]
 }

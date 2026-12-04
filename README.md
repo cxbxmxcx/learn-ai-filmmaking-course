@@ -33,7 +33,7 @@ This repository holds the files for every lesson: the prompt templates, workshee
 | Lesson | Title | Video | Files |
 |---|---|---|---|
 | 0.1 | Welcome to the course | out Sun 6 Dec 2026 | [captions](lessons/m00-01-welcome-to-the-course/) |
-| 0.2 | What each film will teach you | out Fri 26 Feb 2027 | coming |
+| 0.2 | What each film will teach you | out Fri 26 Feb 2027 | [captions](lessons/m00-02-what-each-film-will-teach-you/) |
 | 0.3 | Set up your AI studio | out Mon 7 Dec 2026 | [1 file + captions](lessons/m00-03-set-up-your-ai-studio/) |
 
 ### Module 1: Your First Film in an Hour

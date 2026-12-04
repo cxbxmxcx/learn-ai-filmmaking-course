@@ -1,0 +1,552 @@
+1
+00:00:00,480 --> 00:00:02,800
+[The sea; the score]
+
+2
+00:00:03,000 --> 00:00:05,600
+[Engine and rain]
+
+3
+00:00:05,800 --> 00:00:08,100
+[The dust storm roars]
+
+4
+00:00:08,300 --> 00:00:10,700
+[A hum swells to a roar]
+
+5
+00:00:10,900 --> 00:00:13,500
+[Rain; the score swells]
+
+6
+00:00:13,780 --> 00:00:16,660
+A sail, a jump, a storm,
+
+7
+00:00:16,870 --> 00:00:19,760
+a swarm, and one lamp too many:
+
+8
+00:00:20,070 --> 00:00:24,000
+five of this course's six example films,
+with their own sound.
+
+9
+00:00:24,040 --> 00:00:28,860
+In the welcome, they got one line each:
+a pirate drama, a night-time horror,
+
+10
+00:00:28,900 --> 00:00:31,484
+a deadpan android, a clay comedy,
+
+11
+00:00:31,524 --> 00:00:34,040
+a car chase, and a fantasy epic.
+
+12
+00:00:34,290 --> 00:00:37,040
+All six would cost
+a fortune to shoot for real.
+
+13
+00:00:37,080 --> 00:00:40,360
+That's deliberate:
+hard films are where the models fail,
+
+14
+00:00:40,400 --> 00:00:42,740
+and where there's the most to teach.
+
+15
+00:00:46,170 --> 00:00:50,840
+First, No Quarter:
+a survival drama at sea, with pirates,
+
+16
+00:00:50,990 --> 00:00:53,985
+in a photoreal 35 mm look.
+
+17
+00:00:54,025 --> 00:00:56,169
+A patched sail in the dawn fog,
+
+18
+00:00:56,209 --> 00:00:59,428
+a lookout and her spyglass,
+and the black flag.
+
+19
+00:00:59,510 --> 00:01:03,100
+For real, that's a tall ship,
+a crew, and open water.
+
+20
+00:01:03,230 --> 00:01:06,680
+And water is the hardest thing
+you can ask a video model for.
+
+21
+00:01:06,720 --> 00:01:08,152
+Here's the whole film.
+
+22
+00:01:08,192 --> 00:01:13,392
+[The sea; the film's score]
+
+23
+00:01:13,692 --> 00:01:18,092
+[A ship's bell; the score swells]
+
+24
+00:01:18,392 --> 00:01:20,392
+AMA: Black flag! All hands!
+
+25
+00:01:20,730 --> 00:01:21,780
+Fifteen seconds.
+
+26
+00:01:22,210 --> 00:01:24,593
+Five takes of picture, 300 credits,
+
+27
+00:01:24,634 --> 00:01:26,604
+and 27 more for its sound.
+
+28
+00:01:26,644 --> 00:01:29,380
+Module 1 makes its first
+cut in your first hour:
+
+29
+00:01:29,420 --> 00:01:30,920
+three shots, cut to music.
+
+30
+00:01:30,960 --> 00:01:35,518
+Module 4 re-cuts it in Resolve,
+and adds the sea, a shout and a bell.
+
+31
+00:01:35,558 --> 00:01:36,898
+Module 10 grades it.
+
+32
+00:01:36,938 --> 00:01:38,600
+Module 11 releases it.
+
+33
+00:01:38,640 --> 00:01:41,220
+It's the film the course
+finishes end to end,
+
+34
+00:01:41,260 --> 00:01:44,560
+and your first film
+starts exactly this size.
+
+35
+00:01:45,990 --> 00:01:51,480
+Second, Liability: a science-fiction
+drama with a deadpan android narrator.
+
+36
+00:01:51,520 --> 00:01:55,240
+Bone-white armour,
+a featureless black faceplate,
+
+37
+00:01:55,280 --> 00:01:57,934
+a moon under a ringed gas giant.
+
+38
+00:01:57,974 --> 00:02:00,120
+For real: an alien desert,
+
+39
+00:02:00,160 --> 00:02:03,635
+a collapsing drilling rig,
+and this dust storm.
+
+40
+00:02:03,675 --> 00:02:06,875
+[The dust storm roars]
+
+41
+00:02:07,330 --> 00:02:09,800
+Liability is the story film.
+
+42
+00:02:09,870 --> 00:02:14,240
+Module 2 writes it with an AI partner,
+from logline to one-page script.
+
+43
+00:02:14,280 --> 00:02:16,820
+Module 4 practises cuts on its clips,
+
+44
+00:02:16,860 --> 00:02:19,400
+Module 6 turns its stills into motion,
+
+45
+00:02:19,440 --> 00:02:23,988
+and Module 7's Kuleshov lesson cuts
+the blank faceplate three ways.
+
+46
+00:02:24,090 --> 00:02:26,094
+It's never finished as one film;
+
+47
+00:02:26,170 --> 00:02:27,520
+it doesn't need to be.
+
+48
+00:02:27,560 --> 00:02:30,960
+Watch the faceplate:
+a lead with no face can't drift,
+
+49
+00:02:31,000 --> 00:02:33,180
+and never needs lip-sync.
+
+50
+00:02:34,630 --> 00:02:37,620
+Third, Show and Tell: a clay comedy.
+
+51
+00:02:37,810 --> 00:02:40,500
+A boy brings his pet dinosaur
+to show-and-tell,
+
+52
+00:02:40,540 --> 00:02:42,717
+and it grows every time it eats.
+
+53
+00:02:42,890 --> 00:02:45,340
+For real, that's years of stop-motion:
+
+54
+00:02:45,380 --> 00:02:49,280
+a class of puppets,
+and one dinosaur at 5 sizes.
+
+55
+00:02:49,320 --> 00:02:51,160
+Ours grows in one take.
+
+56
+00:02:52,490 --> 00:02:54,685
+That take cost 100 credits.
+
+57
+00:02:54,770 --> 00:02:58,066
+The same shot on two other models
+broke the character:
+
+58
+00:02:58,106 --> 00:03:00,869
+hamster cheeks on one,
+dog ears on the other.
+
+59
+00:03:01,290 --> 00:03:02,952
+Show and Tell is the design film:
+
+60
+00:03:02,992 --> 00:03:05,720
+Module 3 builds its look book
+and character sheet,
+
+61
+00:03:05,760 --> 00:03:09,780
+and lesson 6.4 prices the dinosaur,
+model against model.
+
+62
+00:03:09,820 --> 00:03:12,900
+Watch the clay:
+models drift toward glossy CG
+
+63
+00:03:12,940 --> 00:03:15,740
+unless your prompts defend the style.
+
+64
+00:03:17,294 --> 00:03:19,500
+Fourth, Burnout: action.
+
+65
+00:03:19,910 --> 00:03:22,840
+A getaway driver,
+the partner who double-crosses her,
+
+66
+00:03:22,880 --> 00:03:26,220
+and a battered orange hatchback,
+in rain and neon.
+
+67
+00:03:26,270 --> 00:03:28,800
+For real: closed streets, stunt drivers,
+
+68
+00:03:28,840 --> 00:03:31,780
+crashes,
+and a car jumping between buildings.
+
+69
+00:03:31,820 --> 00:03:34,068
+Here's that jump, from the rough cut.
+
+70
+00:03:34,108 --> 00:03:38,908
+[The engine; the jump lands]
+
+71
+00:03:40,450 --> 00:03:42,660
+Burnout goes from plan to cut.
+
+72
+00:03:42,790 --> 00:03:47,491
+Module 5 boards the whole 90-second chase
+before a single credit is spent.
+
+73
+00:03:47,550 --> 00:03:51,880
+Module 6 shoots its 46 rows,
+every take and credit logged.
+
+74
+00:03:51,970 --> 00:03:55,760
+Module 7 cuts it: eight lessons of craft,
+then this rough cut,
+
+75
+00:03:55,800 --> 00:03:58,960
+built by an assistant in Resolve
+making the cuts we name.
+
+76
+00:03:59,000 --> 00:04:02,960
+Watch for the boards:
+that jump existed on paper first.
+
+77
+00:04:04,410 --> 00:04:06,940
+Fifth, Point Last Seen: horror.
+
+78
+00:04:07,650 --> 00:04:11,940
+A night search for a missing hiker,
+in heavy rain, in a birch forest.
+
+79
+00:04:12,110 --> 00:04:15,960
+And a voice that keeps calling after
+the radio says he's been found.
+
+80
+00:04:16,000 --> 00:04:20,759
+For real: night rain, a helicopter,
+a search line, and a creature.
+
+81
+00:04:20,799 --> 00:04:23,460
+Here's the end of the search,
+with its finished mix.
+
+82
+00:04:23,602 --> 00:04:26,842
+[Rain; the line of lamps]
+
+83
+00:04:27,042 --> 00:04:29,142
+[A breath; the line, muffled]
+
+84
+00:04:29,342 --> 00:04:30,942
+[A radio squelch, on the lamp]
+
+85
+00:04:31,142 --> 00:04:33,142
+[A swell; the drone rises]
+
+86
+00:04:33,370 --> 00:04:35,020
+One headlamp too many.
+
+87
+00:04:35,170 --> 00:04:38,940
+Point Last Seen is the sound film,
+and the course's complete one:
+
+88
+00:04:38,980 --> 00:04:41,215
+a 60-second film, cut and mixed.
+
+89
+00:04:41,270 --> 00:04:43,275
+Module 2 scales its structure,
+
+90
+00:04:43,315 --> 00:04:48,700
+lesson 5.3 boards one scene of it,
+lesson 6.2 directs its takes.
+
+91
+00:04:48,750 --> 00:04:51,580
+Then Module 8 builds
+everything you just heard:
+
+92
+00:04:51,620 --> 00:04:54,800
+the rain, the radio, the voice, the music.
+
+93
+00:04:54,890 --> 00:04:57,700
+Watch what stays unseen:
+the creature is mostly sound,
+
+94
+00:04:57,740 --> 00:05:00,340
+and sound is the cheapest scare there is.
+
+95
+00:05:01,770 --> 00:05:05,560
+Sixth, Seventh in Line:
+a fantasy epic comedy.
+
+96
+00:05:05,730 --> 00:05:08,290
+The old king dies,
+and at the funeral feast
+
+97
+00:05:08,330 --> 00:05:10,329
+his heirs go down one by one,
+
+98
+00:05:10,369 --> 00:05:13,340
+until the only one left
+is the seventh in line:
+
+99
+00:05:13,380 --> 00:05:16,900
+a shy royal beekeeper,
+with an army at the gates.
+
+100
+00:05:16,940 --> 00:05:21,060
+For real: a castle,
+an army of thousands, and a swarm.
+
+101
+00:05:21,100 --> 00:05:22,735
+Here's what she does about it.
+
+102
+00:05:22,775 --> 00:05:26,575
+[A hum swells to a roar]
+
+103
+00:05:26,830 --> 00:05:28,400
+She opens the hives.
+
+104
+00:05:28,610 --> 00:05:33,280
+Lesson 6.3 holds 7 faces through
+one toast, nobody swapping.
+
+105
+00:05:33,320 --> 00:05:36,100
+Module 9 builds the swarm twice: prompted,
+
+106
+00:05:36,290 --> 00:05:39,900
+with the 10 pillars of a believable
+effect written into the words,
+
+107
+00:05:39,940 --> 00:05:44,880
+and composited in Fusion, layer by layer,
+its sound placed in the mix.
+
+108
+00:05:45,070 --> 00:05:47,500
+Seventh in Line is never finished whole.
+
+109
+00:05:47,540 --> 00:05:51,840
+That's the lesson:
+an effects film needs one great moment.
+
+110
+00:05:52,950 --> 00:05:56,040
+One more, outside the six: The Traveler.
+
+111
+00:05:56,190 --> 00:06:00,640
+The course's author made it in 2024,
+with that year's tools.
+
+112
+00:06:00,680 --> 00:06:04,940
+In 2026, we remade it with everything
+this course teaches,
+
+113
+00:06:04,980 --> 00:06:07,906
+and the remake is the course's trailer.
+
+114
+00:06:08,270 --> 00:06:11,825
+The last two lessons play them
+side by side and ask,
+
+115
+00:06:11,865 --> 00:06:16,040
+of every difference:
+did a decision make it, or did the tool?
+
+116
+00:06:16,080 --> 00:06:17,277
+Here's how it opens.
+
+117
+00:06:17,317 --> 00:06:19,867
+<i>Don't pick it up. Look at him.</i>
+
+118
+00:06:19,967 --> 00:06:23,317
+<i>Thinks it's his lucky day.</i>
+<i>Nobody ever listens.</i>
+
+119
+00:06:23,570 --> 00:06:25,000
+And that's all we'll show:
+
+120
+00:06:25,040 --> 00:06:28,540
+the rest waits for the last module,
+beside your own premiere.
+
+121
+00:06:28,580 --> 00:06:31,500
+Seven films on the shelf,
+and one empty slot.
+
+122
+00:06:31,540 --> 00:06:33,356
+Your film is the next one.
+
+123
+00:06:33,396 --> 00:06:35,480
+Next: lesson 0.3.
+
+124
+00:06:35,520 --> 00:06:37,310
+Set up your AI studio.

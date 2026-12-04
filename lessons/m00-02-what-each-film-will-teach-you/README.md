@@ -6,4 +6,6 @@ Lesson 0.2 of **Learn AI Filmmaking**, Module 0: Start Here.
 - **Download the video:** from the [course page](https://micheal-lanham.com/courses/learn-ai-filmmaking/) on its release day
 - **All lessons:** [the course files](../../README.md) · [course page](https://micheal-lanham.com/courses/learn-ai-filmmaking/)
 
-The files arrive with the lesson.
+## Files
+
+- [`captions.en.srt`](captions.en.srt): the lesson's English captions
